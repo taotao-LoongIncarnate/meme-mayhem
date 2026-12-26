@@ -296,9 +296,13 @@ class Board:
                     if not missing and (expected or (len(models) == 1 and previews)):
                         sources = expected or (models + previews)
                         label = verified or "手办源件与预览到件"
-                    elif work:
+                    # A queued team may prepare scripts before taking the job.
+                    # Explicit claims are handled above. Otherwise require a model
+                    # before inferring that a designated team has started.
+                    elif work and (not cfg.get("指定雕塑组") or
+                                   any(p.suffix.lower() in {".blend", ".glb"} for p in work)):
                         label = "制作中，待交付" + (f" {len(missing)} 件" if missing else "源件与预览")
-                        evidence.extend(map(link, work[:3]))
+                        evidence.extend(f"`{p.as_posix()}`（本机在制）" for p in work[:3])
                     else:
                         evidence.append(f"交付至 `{folder.as_posix()}/`")
                 if not sources:

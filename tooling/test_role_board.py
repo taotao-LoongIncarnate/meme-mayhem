@@ -45,6 +45,17 @@ class Handoffs(unittest.TestCase):
         b.character("07", "样例乙", self.cfg, True)
         self.assertEqual(b.waiting["静态雕塑组"], ["样例", "样例乙"])
 
+    def test_queued_team_with_preparatory_script(self):
+        job = "静态雕塑一组"
+        self.cfg["指定雕塑组"] = job
+        self.file("art/maquettes/test/sculpt.py")
+        b = self.board()
+        self.assertEqual(b.waiting[job], ["样例"])
+        self.assertIn("排队待接手", b.rows[0])
+        self.assertNotIn("sculpt.py", b.rows[0])
+        self.file("art/maquettes/test/source.blend")
+        self.assertEqual(self.board().active[job], ["样例"])
+
     def test_draft_and_review(self):
         model = self.file("art/maquettes/test/source.blend")
         self.file("art/maquettes/test/study.png")
