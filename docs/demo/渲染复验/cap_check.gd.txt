@@ -1,0 +1,23 @@
+extends SceneTree
+func _initialize():
+	call_deferred("run")
+
+func run():
+	var v = ProjectSettings.get_setting("display/window/vsync/vsync_mode")
+	print("Settings vsync=",v," max_fps=",Engine.max_fps," physics=",Engine.physics_ticks_per_second)
+	var ok: bool = Engine.max_fps == 60 and Engine.physics_ticks_per_second == 60 and v == DisplayServer.VSYNC_ENABLED
+	var main = load(ProjectSettings.get_setting("application/run/main_scene")).instantiate()
+	root.add_child(main)
+	await process_frame
+	print("Start fast=",main.fast," bench=",main.bench," fps=",Engine.max_fps," msaa=",root.msaa_3d," time_scale=",Engine.time_scale)
+	ok = ok and main.fast and not main.bench and root.msaa_3d == Viewport.MSAA_DISABLED and main.mode == "menu"
+	for high in [true,false]:
+		var e := InputEventKey.new()
+		e.keycode = KEY_F2
+		e.pressed = true
+		main._input(e)
+		await process_frame
+		print("Switch fast=",main.fast," fps=",Engine.max_fps," physics=",Engine.physics_ticks_per_second)
+		ok = ok and main.fast != high and Engine.max_fps == 60 and Engine.physics_ticks_per_second == 60 and Engine.time_scale == 1.0
+	print("CAP_TEST ",ok)
+	quit(0 if ok else 1)

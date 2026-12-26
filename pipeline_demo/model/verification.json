@@ -1,0 +1,35 @@
+{
+  "blender": "4.5.18 LTS",
+  "parts": 17,
+  "materials": [
+    "Alloy",
+    "Basalt",
+    "Flex",
+    "Ice",
+    "Obsidian",
+    "Porcelain",
+    "Tangerine"
+  ],
+  "triangles": 77452,
+  "min_xyz_m": [
+    -0.821601,
+    -0.238,
+    0.0
+  ],
+  "max_xyz_m": [
+    0.821601,
+    0.199,
+    1.825
+  ],
+  "size_xyz_m": [
+    1.643202,
+    0.437,
+    1.825
+  ],
+  "sha256": {
+    "Relay.glb": "1abeb16a401530d00334a7af48913f6702caa976188d309a152b9937a655353a",
+    "Relay.blend": "75b4a5eb6a473b963372ad5c9ee99c7451f88657fadef71cfc259ca86c1b4a8c",
+    "joints.json": "59e57460068e4bc2c489bee228074172a191972ef33267d7f7587b94c23df416"
+  },
+  "roundtrip": "PASS"
+}

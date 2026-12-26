@@ -1,0 +1,16 @@
+{
+  "负责人": "静态雕塑组 · 卡比·拉梅",
+  "状态": "已交付",
+  "输入": {
+    "art/concepts/卡比·拉梅_有这么复杂吗_三维卡通人物设定手板_主姿势与三视图.png": "339ce616619a3bdb2335f3b46303bed5e5e6f020492f4cf9c8a3181864250022"
+  },
+  "输出": {
+    "art/maquettes/khaby/Khaby.blend": "2d47f0eb25487111839814c419d54b726b65809fd99f2888755b5a7cf931a593",
+    "art/maquettes/khaby/Khaby.glb": "c0ddf7737275615f53e30818ce0505ee6316a5d1fd9e6f3179abc90615c606c6",
+    "art/maquettes/khaby/Studio.png": "4760886469343e4fffec4730114795b3b062f74eb192f1dfe566762e8aa1e394",
+    "art/maquettes/khaby/Portrait.png": "bed270aad2e87c1ebdc9f5c9453ffff524f50bb56edb7a54f9defbc4dc0e40f9",
+    "art/maquettes/khaby/Front.png": "636390290c07f5f40897cd2e42d27f69de6aaa4c0fe94518a906a07c38768221",
+    "art/maquettes/khaby/Profile.png": "ba2a3b2a5ba7b8e906d2bef71b367b59bd5d5619506eea65795f88ba860cf21c",
+    "art/maquettes/khaby/Back.png": "d39e7e4e8dc5519661bbe6d6eccd7b0ec373277c4cbc7cb1160fbc6bbfc4deb3"
+  }
+}

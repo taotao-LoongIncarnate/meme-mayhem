@@ -1,0 +1,57 @@
+{
+  "checked_with": "4.5.18 LTS",
+  "static_only": true,
+  "meshes": 36,
+  "triangles": 611766,
+  "materials": 33,
+  "size_xyz_m": [
+    0.720802,
+    0.684684,
+    1.84134
+  ],
+  "floor_z_m": 0.0,
+  "projected_hand_gap_m_at_10_degrees": 0.07991,
+  "digits_per_hand": 5,
+  "meshes_with_vertex_dye": [
+    "Hood • draped back and throat",
+    "Kangaroo pocket",
+    "Pleated sleeve -1",
+    "Pleated sleeve 1",
+    "Pullover • leaning torso"
+  ],
+  "roundtrip": "PASS",
+  "png_px": {
+    "Studio.png": [
+      1000,
+      1500
+    ],
+    "Portrait.png": [
+      1152,
+      1056
+    ],
+    "Front.png": [
+      840,
+      1260
+    ],
+    "Profile.png": [
+      840,
+      1260
+    ],
+    "Back.png": [
+      840,
+      1260
+    ]
+  },
+  "sha256": {
+    "Khaby.blend": "2d47f0eb25487111839814c419d54b726b65809fd99f2888755b5a7cf931a593",
+    "Khaby.glb": "c0ddf7737275615f53e30818ce0505ee6316a5d1fd9e6f3179abc90615c606c6",
+    "Studio.png": "4760886469343e4fffec4730114795b3b062f74eb192f1dfe566762e8aa1e394",
+    "Portrait.png": "bed270aad2e87c1ebdc9f5c9453ffff524f50bb56edb7a54f9defbc4dc0e40f9",
+    "Front.png": "636390290c07f5f40897cd2e42d27f69de6aaa4c0fe94518a906a07c38768221",
+    "Profile.png": "ba2a3b2a5ba7b8e906d2bef71b367b59bd5d5619506eea65795f88ba860cf21c",
+    "Back.png": "d39e7e4e8dc5519661bbe6d6eccd7b0ec373277c4cbc7cb1160fbc6bbfc4deb3",
+    "sculpt.py": "06f74be100789a28036d61df368a16088e8482cee5f75f49e615aa0d88f98645",
+    "verify.py": "0c1c92897f639e1a65f00b0487f597f43682c81b64e6866f9c97b2e18460536a"
+  },
+  "concept_sha256": "339ce616619a3bdb2335f3b46303bed5e5e6f020492f4cf9c8a3181864250022"
+}

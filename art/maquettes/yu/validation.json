@@ -1,0 +1,61 @@
+{
+  "blender": "4.5.18 LTS",
+  "native": {
+    "meshes": 45,
+    "triangles": 1075482,
+    "materials": 37,
+    "bounds_m": [
+      [
+        -0.386698,
+        -0.709464,
+        0.0
+      ],
+      [
+        0.386697,
+        0.198367,
+        1.751945
+      ]
+    ]
+  },
+  "imported_glb": {
+    "meshes": 45,
+    "triangles": 1075482,
+    "materials": 37,
+    "bounds_m": [
+      [
+        -0.386698,
+        -0.709464,
+        0.0
+      ],
+      [
+        0.386697,
+        0.198367,
+        1.751945
+      ]
+    ]
+  },
+  "static": true,
+  "per_object_geometry_and_material_counts_match": true,
+  "sha256": {
+    "YuTao.blend": "259f985789c18c8a1cac1851076bcef50780061f9d8d6782dda14b0a18cc4ab5",
+    "YuTao.glb": "dfcdbd7d8a75de5ad2dab28b199bde01521388d29e2f2dd103cef98fb537a930",
+    "sculpt.py": "e8e672ef5877880bd0ba3edb9dfb8dbdefc955355e0aa9eb712b613456a5bc22",
+    "YuTao_Studio.png": "32a3efebd06aefc2eb5413c7a80eac1991249ac8536e2abe1cf875b2a967368b",
+    "YuTao_Views.png": "a163a2b7484df6f317a290905d9a5beef63b2e9d92e7a97d31b45ca30b5dab97",
+    "YuTao_Detail.png": "9b047a964652f233ca58fcd9e22e3bad9ebdfe4ddfae1eb54eaee03677e30f69"
+  },
+  "images_px": {
+    "YuTao_Studio.png": [
+      1080,
+      1728
+    ],
+    "YuTao_Views.png": [
+      2232,
+      1000
+    ],
+    "YuTao_Detail.png": [
+      1160,
+      1160
+    ]
+  }
+}

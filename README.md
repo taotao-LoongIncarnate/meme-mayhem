@@ -1,6 +1,20 @@
 # 全明星大乱斗
 
-这里存放人物设定、概念美术和角色制作流程样例。当前用 Relay 练习人串联 Blender 4.5 LTS、Python 3 和 Godot 4.8。引擎目录用于验证 GLB 导入，尚无可玩主场景。
+## 山城夜市 Plus · 渲染修正版
+
+[成果总览](成果总览.html) · [启动与键位指南](docs/demo/README.md) · [离线人物库](design/人物检索.html) · [角色交接看板](design/角色交接看板.md) · [本地保留清单](docs/本地保留清单.md)
+
+本机在 Windows 64 位系统双击 `dist/Meme-Mayhem/Meme-Mayhem.exe`。当前版本 SHA-256 前缀为 `420b97faa539`。按 **Enter** 开始对战，**F3** 看演示，**F2** 切换画质。对战中按 **Esc** 暂停，选“返回选人”后可退出游戏。
+
+**从 Git 恢复**　仓库保留可独立构建的 [Godot 4.8 工程](game/project.godot)。程序及回退包仅在本机保存。安装 Godot 4.8 标准版和同版导出模板后，可按[无头验证与构建步骤](game/TESTING.md)在新目录生成 Windows 单文件。可用 [发行清单](docs/demo/Plus-渲染核验清单.json)核对交付时的文件，换行及导出缓存可能影响重新构建的字节摘要。
+
+**可玩范围**　山城夜市有誓约与回响两台机械测试人形。100 份文字提案中，4 件独立静态样稿通过统筹内部验收，未获用户确认，未接入可玩角色。人物原型授权待洽。
+
+**性能边界**　默认流畅优先，启用垂直同步，渲染上限 60 FPS，物理逻辑每秒 60 步。源工程和发行包均通过无头对战。Intel UHD 在早期不限帧压力测试中出现过 3 次图形驱动超时。限帧后的实机稳定性、实际帧率、画面、声音和键盘手感仍待确认。详见[诊断摘要](docs/demo/核显超时诊断.md)。
+
+## 人物与制作流程样例
+
+这里存放人物设定、概念美术和角色制作流程样例。当前用 Relay 练习人串联 Blender 4.5 LTS、Python 3 和 Godot 4.8。`pipeline_demo/engine/` 用于独立检查 GLB 导入。可玩主场景在 `game/main.tscn`。
 
 | 目录 | 分工与交接 |
 | --- | --- |
@@ -8,7 +22,7 @@
 | [art/concepts](art/concepts/) | 概念图、对应说明和来源 |
 | [pipeline_demo/model](pipeline_demo/model/) | 模型源文件、关节定义、GLB 和预览 |
 | [pipeline_demo/rig](pipeline_demo/rig/) | 从模型副本建立骨架和权重，交付绑定版及验证报告 |
-| `pipeline_demo/` 下独立动作子目录 | 从绑定版副本制作动作，记录片段名与时长 |
+| [pipeline_demo/motion](pipeline_demo/motion/) | 从绑定版副本制作动作，记录片段名与时长 |
 | [pipeline_demo/engine](pipeline_demo/engine/) | 检查 GLB、蒙皮和动画导入 |
 | [tooling](tooling/) | 环境检查、导出测试与工具说明 |
 

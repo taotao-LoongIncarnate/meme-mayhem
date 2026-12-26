@@ -1,0 +1,48 @@
+{
+  "01": {
+    "姓名": "王境泽",
+    "路线": "静态",
+    "手办目录": "art/maquettes/wang",
+    "校验报告": "verification.json",
+    "网格数": 22,
+    "预览基准": {
+      "Front.png": "ebcb6fa50475301ba955e6c624c6eb695b192b5f70256efb6e5931c01fe51db3",
+      "ThreeQuarter.png": "f1273b158494916bd42b38ae03e99e205564d59ba27dfce2596e132bcf6be917",
+      "Back.png": "7514bbb8a1c5efd17cbb06bbabf94823abc00915d42c9dea169a3a8bccb37d93",
+      "Portrait.png": "1dabfd8622d916a7a6b7c9a10edb286603b41429bcf3cc528ecd02041ce95297"
+    },
+    "正式文件": ["Zhenxiang.blend", "Zhenxiang.glb", "Front.png", "ThreeQuarter.png", "Back.png", "Portrait.png"],
+    "概念基准": "dbe71533771f4fb2dae1e6710ad36c451eb06bd4fcd00ad01c2440c1c8e4084f"
+  },
+  "02": {
+    "姓名": "俞涛",
+    "路线": "静态",
+    "手办目录": "art/maquettes/yu",
+    "校验报告": "validation.json",
+    "网格数": 45,
+    "正式文件": ["YuTao.blend", "YuTao.glb", "YuTao_Studio.png", "YuTao_Views.png", "YuTao_Detail.png"],
+    "概念基准": "2e7a1d309439a67fe600818d5e814542eecf43d699bccceae92490b129aae5b0"
+  },
+  "03": {
+    "姓名": "卡比·拉梅",
+    "路线": "静态",
+    "概念接手": "概念美术对话",
+    "概念基准": "339ce616619a3bdb2335f3b46303bed5e5e6f020492f4cf9c8a3181864250022",
+    "手办目录": "art/maquettes/khaby",
+    "校验报告": "verification.json",
+    "网格数": 36,
+    "正式文件": ["Khaby.blend", "Khaby.glb", "Studio.png", "Portrait.png", "Front.png", "Profile.png", "Back.png"]
+  },
+  "04": {
+    "姓名": "尤塞恩·博尔特",
+    "路线": "静态",
+    "概念接手": "概念美术对话",
+    "概念基准": "03ab8ac5e1d830c0878139a1fc81054815e81cc6bdd5b460784dd977c8054237",
+    "手板别名": ["博尔特"],
+    "手办目录": "art/maquettes/bolt",
+    "校验报告": "validation.json",
+    "网格数": 35,
+    "正式文件": ["Bolt.blend", "Bolt.glb", "Bolt_Studio.png", "Bolt_Views.png", "Bolt_Detail.png"],
+    "校验脚本基准": "9aa399ff1d63d0a6c9ba994e7949e3a7d5eb4df2ac393efefef991bed44ebc3c"
+  }
+}

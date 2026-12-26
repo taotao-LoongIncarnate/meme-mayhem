@@ -28,6 +28,8 @@
 
 # 模型和绑定报告校验原始字节，保留生成时的换行及文本差异视图。
 pipeline_demo/model/joints.json -text !eol diff merge=text
+# 俞涛静态手办的 validation.json 记录了制作脚本的原文件哈希。
+art/maquettes/yu/sculpt.py -text !eol diff merge=text
 
 # 原始二进制资产不做换行转换、文本比较或文本合并。
 *.blend binary

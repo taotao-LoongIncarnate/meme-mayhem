@@ -1,0 +1,22 @@
+; Standalone import probe. Run via check_glb.py.
+config_version=5
+
+[application]
+config/name="GLB Import Probe"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+
+[importer_defaults]
+scene={
+"_subresources": {
+"nodes": {
+"PATH:AnimationPlayer": {
+"optimizer/enabled": false
+}
+}
+},
+"animation/fps": 60.0
+}
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"

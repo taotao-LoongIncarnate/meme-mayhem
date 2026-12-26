@@ -1,0 +1,32 @@
+{
+  "animations": [
+    {
+      "name": "Lift",
+      "seconds": 0.5,
+      "tracks": 1
+    }
+  ],
+  "bound_meshes": 0,
+  "errors": [],
+  "lift_y": [
+    0.0,
+    0.25,
+    0.0
+  ],
+  "materials": [
+    "Jade"
+  ],
+  "meshes": 1,
+  "size": [
+    1.0,
+    1.0,
+    0.5
+  ],
+  "skeletons": [],
+  "surfaces": 1,
+  "triangles": 8,
+  "version": "4.8-stable (official)",
+  "file": "probe.glb",
+  "sha256": "23bc7fd4e14362361e6baaa7cc9bd0a4a275b6a6df2c40a499cdfc0453ffcaf6",
+  "ok": true
+}

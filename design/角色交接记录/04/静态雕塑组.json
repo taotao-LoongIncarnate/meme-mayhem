@@ -1,0 +1,14 @@
+{
+  "负责人": "静态雕塑组 · 尤塞恩·博尔特",
+  "状态": "已交付",
+  "输入": {
+    "art/concepts/尤塞恩·博尔特_回头一笑_三维卡通人物设定手板_主姿势与三视图.png": "03ab8ac5e1d830c0878139a1fc81054815e81cc6bdd5b460784dd977c8054237"
+  },
+  "输出": {
+    "art/maquettes/bolt/Bolt.blend": "d19a202b49837d9f4e5ac9bce1c1cb7eafc4023488026a59c74f1b6b1a81f9d5",
+    "art/maquettes/bolt/Bolt.glb": "05755477f92b9d6a00f72f21714dce3a3191df9fe089f4101a3929572d7ae3ed",
+    "art/maquettes/bolt/Bolt_Studio.png": "37d29235f2c065eda0ad2260ef34d576c44f07303d92f006935df1d1edc9fe77",
+    "art/maquettes/bolt/Bolt_Views.png": "df357a3e12410a7ad14e6b7363ada456e9297f69d0aa9d1155b46a1e2ad7c20f",
+    "art/maquettes/bolt/Bolt_Detail.png": "b022c62fe637c3cc850da5d61496734208a71cb734c128b657fce081bf434fa2"
+  }
+}

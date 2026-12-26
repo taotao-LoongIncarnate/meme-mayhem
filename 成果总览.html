@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>全明星大乱斗 · 成果总览</title>
+<style>
+:root{--ink:#14142a;--night:#101024;--paper:#f8f5ed;--gold:#ffcc48;--red:#ff604a;--cyan:#45e6ec;--line:#d6d3cc;--soft:#c3c5dd;--edge:clamp(22px,5vw,94px);--latin:Impact,"Arial Black",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.7 "Microsoft YaHei UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif;background:var(--night);color:var(--paper)}
+h1,h2,h3,p,figure,dl,dd{margin:0}a,button{color:inherit;text-decoration:none}
+button,input{font:inherit}button,a{touch-action:manipulation}button{padding:0;border:0;background:none;cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #3182ff;outline-offset:4px}
+svg{width:1.2em;height:1.2em;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:middle}
+img{display:block;width:100%;height:auto}
+.wrap{max-width:1500px;margin:auto;padding-inline:var(--edge)}
+header{background:#101023;border-bottom:1px solid #32304a}
+.top,.brand,nav,.inline,.btn,.thumbs,.caption,.title,.tags,.key,.keybar,.files,.stageHeader{display:flex;align-items:center}
+.top{height:74px;justify-content:space-between;gap:16px}
+.brand{font-size:22px;font-weight:1000;letter-spacing:-1px;transform:skew(-9deg);line-height:1}
+.brand svg{fill:var(--gold);stroke:none;height:36px;width:50px;margin-right:9px}
+.brand b{color:var(--gold)}
+nav{gap:clamp(24px,3.3vw,58px);font-size:15px;font-weight:700;color:#ddddee}
+nav a:hover,.textlink:hover,.files a:hover,.foot a:hover{color:var(--gold)}
+nav svg{width:14px;margin-left:4px}
+.hero{background:linear-gradient(106deg,transparent 35%,#2f274a55 35% 36.5%,transparent 36.5% 37.5%,#2f274a55 37.5% 39%,transparent 39% 40%,#2f274a55 40% 41.5%,transparent 41.5%),radial-gradient(ellipse at 80% 20%,#37224c 0,transparent 57%),linear-gradient(125deg,#101026,#191a34 70%,#0f1c33);position:relative;isolation:isolate}
+.hero:before{position:absolute;inset:0;content:"";background-image:radial-gradient(#aba5d93b .8px,transparent 1px);background-size:7px 7px;mask-image:linear-gradient(90deg,#000,transparent 32%,transparent 82%,#000);z-index:-1}
+.feature{display:grid;grid-template-columns:34fr 66fr;gap:4%;align-items:center;padding-block:clamp(36px,3.6vw,62px)}
+.kicker,.tag,.no{font-size:13px;letter-spacing:.11em;font-weight:800}
+.kicker{color:var(--gold);display:flex;align-items:center;gap:12px}
+.kicker:before,.no:before{content:"";display:inline-block;transform:skew(-15deg);width:32px;height:6px;background:var(--red)}
+h1{font-size:clamp(52px,6.52vw,98px);font-weight:1000;letter-spacing:.01em;transform:skew(-8deg);line-height:1.1;margin:24px 0 20px 3px;-webkit-text-stroke:.009em;white-space:nowrap;color:#fff8df;text-shadow:3px 5px #653956}
+h1 span{display:flex;align-items:center;color:var(--gold);font:1.12em/.99 var(--latin);letter-spacing:.012em;text-shadow:4px 5px #cc4437}
+h1 span:after{content:"";height:.61em;width:.86em;display:inline-block;margin-left:.15em;transform:skew(-7deg);background:repeating-linear-gradient(90deg,#ff604a 0 21%,transparent 21% 33.33%)}
+.lede{max-width:25em;line-height:1.85;color:#d3d4e7;font-size:clamp(15px,1.17vw,18px);text-wrap:pretty}
+.orange{color:#ff8469}.blue{color:var(--cyan)}
+.inline{gap:22px;flex-wrap:wrap;margin-top:28px}
+.btn{gap:14px;justify-content:center;background:var(--gold);color:var(--ink);font-weight:850;padding:13px 23px;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
+.btn:hover{background:#ffe08c}
+.btn:focus-visible{background:white;box-shadow:inset 0 0 0 4px #3182ff}
+.textlink{font-size:15px;font-weight:700;display:inline-flex;gap:7px;align-items:center}
+.screen{min-width:0;position:relative}
+.shot,.zoom{display:block;position:relative;width:100%;cursor:zoom-in}
+.shot{background:var(--ink);box-shadow:0 16px 44px #06041c80;border:1px solid #73628c}
+.shot img{aspect-ratio:16/9;object-fit:contain}
+.shot:before,.shot:after{position:absolute;content:"";width:38px;height:22px;pointer-events:none}
+.shot:before{top:-4px;left:-4px;border-top:4px solid var(--red);border-left:4px solid var(--red)}
+.shot:after{right:-4px;bottom:-4px;border-bottom:4px solid var(--cyan);border-right:4px solid var(--cyan)}
+.caption{position:relative;gap:16px;justify-content:space-between;margin-top:15px}
+.thumbs{gap:9px;min-width:0}
+.thumbs button{border:2px solid transparent;opacity:.66;position:relative;min-width:0;width:clamp(52px,5.2vw,78px)}
+.thumbs button[aria-pressed=true],.thumbs button:hover{border-color:var(--gold);opacity:1}
+.thumbs img{aspect-ratio:16/9;object-fit:cover}
+.figmeta{text-align:right;line-height:1.4;font-size:12px;color:var(--soft)}
+.figmeta button{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:800;margin:0 0 3px auto;color:var(--paper)}
+.strip{background:#1c1d38;border-block:1px solid #383957}
+.totals{display:grid;grid-template-columns:repeat(3,1fr);padding-block:24px}
+.totals a{display:flex;align-items:center;gap:clamp(10px,1.4vw,24px);padding-inline:clamp(18px,3vw,56px);border-left:1px solid #41415d}
+.totals a:first-child{padding-left:0;border:0}.totals a:last-child{padding-right:0}
+.totals a>svg:first-child{color:var(--tone);font-size:32px;stroke-width:1.5}
+.totals a>svg:last-child{margin-left:auto;color:#abaac4;font-size:16px}
+.totals a:hover>svg:last-child{color:var(--gold)}
+.totals b{font-size:clamp(17px,1.37vw,22px);line-height:1.35}.totals b i{font:italic 1.44em/1 var(--latin);color:var(--tone);margin-right:6px}
+.totals small{display:block;color:var(--soft);margin-top:5px;font-size:14px}
+.light{background:var(--paper);color:var(--ink);color-scheme:light}
+.pad{padding-block:clamp(48px,5vw,82px)}
+.title{justify-content:space-between;align-items:flex-end;gap:18px;flex-wrap:wrap;margin-bottom:28px}
+.no{display:flex;align-items:center;gap:10px;font:16px/1.5 var(--latin);letter-spacing:.11em;color:#696779}
+.no:before{width:24px;height:5px}
+h2{font-weight:1000;font-size:clamp(30px,3vw,46px);letter-spacing:-.035em;line-height:1.24;margin-top:6px}
+.title p{margin-top:10px;color:#595968;max-width:52em}
+.light .textlink{border-bottom:2px solid var(--ink);padding-bottom:2px}
+.light .textlink:hover{color:#ac2922;border-color:currentColor}
+.start{background:white;border:1px solid var(--line);border-left:5px solid var(--red);padding:22px clamp(18px,2vw,34px);margin-bottom:34px}
+.tags{flex-wrap:wrap;gap:7px 16px;margin-bottom:12px}
+.tags b{font-size:18px}
+.tag{color:#605d70;letter-spacing:.04em;font-size:13px}
+.pathbar{display:flex;gap:12px;align-items:stretch}
+.pathbar input{flex:1;min-width:0;border:1px solid #dbdae1;background:#f3f3f7;color:#242238;padding:10px 14px;font:15px/1.45 Consolas,monospace}
+.copy{background:var(--ink);color:white;padding:10px 20px;display:flex;align-items:center;justify-content:center;gap:9px;font-size:15px;font-weight:bold}
+.copy:hover{background:#343454}
+.hint{margin-top:10px;font-size:14px;color:#565568}
+#feedback{font-weight:700;color:#006962}
+.how{display:grid;grid-template-columns:1fr 1fr 1fr;gap:clamp(16px,2vw,42px);padding-bottom:40px}
+h3{font-size:20px;line-height:1.4}
+.how h3{display:flex;align-items:center;gap:10px;margin-bottom:9px}
+.how p{color:#4d4d61;line-height:1.85}
+kbd{display:inline-flex;justify-content:center;min-width:1.85em;align-items:center;padding:.14em .4em;line-height:1.35;border-radius:5px;background:#fff;color:#19182b;border:1px solid #cfced6;border-bottom-width:3px;font-family:Consolas,"Microsoft YaHei",monospace;font-weight:bold;font-size:.94em;vertical-align:middle}
+.how svg{color:#c13f2a}
+.learn{display:grid;grid-template-columns:46fr 54fr;gap:5%;padding-top:34px;border-top:1px solid var(--line)}
+.learn h3{margin-bottom:16px;font-size:23px}
+table{border-collapse:collapse;width:100%;text-align:left;font-size:15px}
+td,th{padding:10px 6px;border-bottom:1px solid #dcd9d4}
+th{background:#eae7e0;font-size:14px}
+td:first-child,th:first-child{padding-left:12px;width:42%}
+.keybar{gap:9px 22px;margin:16px 0 10px;flex-wrap:wrap;font-size:14px}
+.keybar span{white-space:nowrap}
+.move{padding:16px 21px 19px;color:var(--paper);background:var(--ink);border-left:5px solid var(--tone);margin-bottom:11px}
+.move h4{margin:0 0 10px;color:var(--tone);font-size:19px;display:flex;justify-content:space-between;align-items:center}
+.move h4 span{font-size:13px;letter-spacing:.06em}
+.move p{font-size:14px;color:#d4d5e4}
+.key{gap:7px;flex-wrap:wrap;color:#d9d9e6;line-height:1.4;margin:8px 0;font-size:15px}
+.key small{font-size:14px;min-width:4em;color:#d4d5e4}
+.key kbd{border:0;border-bottom:3px solid #a8a7be;border-radius:4px}
+.library{background:var(--gold);color:var(--ink);position:relative;overflow:hidden}
+.library .wrap{padding-block:clamp(42px,4vw,68px);display:grid;grid-template-columns:36fr 64fr;gap:7%;align-items:center}
+.library .btn{background:var(--ink);color:white;width:max-content}
+.library .btn:hover{background:#37334d}
+.library .no{color:#443959}.library .no:before{background:var(--ink)}
+.library p{margin:14px 0 24px}
+.sample{border-block:2px solid var(--ink)}
+.sample a{display:grid;grid-template-columns:38px 7em 1fr 22px;align-items:center;gap:8px;padding:16px 8px;border-bottom:1px solid #9f7520;font-size:15px}
+.sample a:last-child{border:0}.sample a:hover{background:#ffffff40}
+.sample i{font:italic 21px var(--latin);opacity:.6}.sample b{font-size:17px}
+.art{background:linear-gradient(150deg,#15142b,#282036 67%,#16162b)}
+.art .no{color:var(--gold)}.art .title p{color:var(--soft)}
+.artist{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:22px}
+.artist button{display:flex;align-items:center;gap:16px;color:#e8e8f5;text-align:left;border-bottom:3px solid #4f4a67;background:#ffffff0c;padding:10px 14px}
+.artist button:hover{background:#ffffff19}
+.artist button[aria-pressed=true]{border-color:var(--gold);background:#ffcc481a;color:var(--gold)}
+.artist img{height:64px;width:64px;object-fit:cover;object-position:50% 20%;border-radius:50%}
+.artist b{font-size:17px}.artist small{display:block;color:#c9c5d7}
+.stage{display:grid;grid-template-columns:1fr 1fr .82fr;gap:12px;align-items:stretch}
+.stage figure{min-width:0}
+.stage .zoom{background:#4d383a;isolation:isolate}
+.stage figure img{aspect-ratio:var(--portrait,2/3);object-fit:cover}
+#drawing{object-position:var(--crop) center}
+#studio{background:#ae8986}
+.zoom span{position:absolute;bottom:12px;right:12px;display:grid;place-items:center;background:#101024cc;color:white;width:35px;height:35px}
+.zoom:hover span{background:var(--gold);color:var(--ink)}
+.stage figcaption{font-size:14px;color:#eee9eb;margin-top:8px}
+.stage figcaption b{font:17px var(--latin);color:var(--gold);margin-right:8px}
+.notes{padding-left:clamp(12px,2vw,34px);align-self:center}
+.notes h3{font-size:clamp(25px,2.1vw,34px);font-weight:900}
+.notes p{margin:12px 0 20px;color:var(--soft);font-size:15px}
+.notes .textlink{margin-bottom:22px;color:var(--gold)}
+.files{gap:9px;flex-wrap:wrap}
+.files a{border:1px solid #615d76;font-size:14px;padding:6px 13px}
+.files svg{margin-left:7px}
+.notes .detail img{height:auto;object-fit:contain}
+.notes .detail{margin:0 0 14px}
+.foot{padding-block:28px;display:flex;gap:16px 30px;justify-content:space-between;align-items:center;font-size:14px;color:#cfcedf;flex-wrap:wrap}
+.foot div{display:flex;gap:12px 26px;flex-wrap:wrap}.foot svg{margin-left:5px}
+dialog{border:1px solid #53516b;color:white;background:#101024;width:max-content;max-width:97vw;max-height:96dvh;padding:0}
+dialog::backdrop{background:#04040ef2}
+dialog img{width:auto;max-width:95vw;max-height:calc(95dvh - 74px);object-fit:contain;margin:auto}
+.stageHeader{justify-content:space-between;gap:18px;padding:12px 15px;font-size:14px}
+.stageHeader button,.stageHeader a{display:flex;align-items:center;gap:5px;white-space:nowrap}
+.stageHeader a{margin-left:auto;color:var(--gold)}
+body:has(dialog[open]){overflow:hidden}
+@media(max-width:1080px){
+ :root{--edge:4vw}.feature{gap:3%;grid-template-columns:35fr 65fr}.inline{gap:16px;margin-top:20px}.inline .btn{padding:11px 16px}
+ .totals a{padding-inline:22px}.totals small{font-size:13px}.totals a>svg:first-child{font-size:26px}
+ .artist button{padding:9px;gap:9px}.artist img{width:50px;height:50px}.artist b{font-size:15px}
+ .sample a{grid-template-columns:30px 6em 1fr 20px;font-size:14px}.sample b{font-size:15px}.library .wrap{gap:4%}
+ .notes p{font-size:14px}.files a{padding:6px 9px}
+}
+@media(max-width:890px){
+ .top{height:65px}.brand{font-size:19px}.brand svg{width:36px}nav{gap:18px;font-size:14px}
+ .feature{display:flex;flex-direction:column;align-items:stretch;gap:30px}
+ .intro{display:grid;grid-template-columns:1fr 1fr;column-gap:24px;align-items:center}
+ h1{grid-column:1;grid-row:2/4;font-size:clamp(50px,8.8vw,76px);margin:12px 0 0 4px}
+ .lede{grid-column:2;grid-row:2}.inline{grid-column:2;grid-row:3;margin-top:10px}
+ .caption{margin-top:12px}.thumbs button{width:68px}.totals a{padding-inline:14px;gap:10px}.totals a>svg:last-child{display:none}
+ .learn{grid-template-columns:1fr;gap:24px}.how{gap:20px}.how h3{font-size:17px}.how p{font-size:14px}
+ .artist img{display:none}.artist button{padding:12px;justify-content:center;text-align:center}
+ .stage{grid-template-columns:1fr 1fr}.notes{grid-column:1/-1;padding:10px 0 0;display:grid;grid-template-columns:1fr 1.35fr;gap:0 24px}
+ .notes .detail{grid-column:1;grid-row:1/5;margin:0}.notes .detail img{max-height:230px;aspect-ratio:auto;object-fit:contain}.notes h3,.notes p,.notes .textlink,.files{grid-column:2}
+ .notes .textlink{margin-bottom:12px}.library .wrap{grid-template-columns:1fr;gap:30px}.library p{max-width:40em;margin:10px 0 18px}
+ .sample a{grid-template-columns:36px 7.5em 1fr 20px}
+}
+@media(max-width:680px){
+ :root{--edge:20px}.top{height:auto;padding-block:15px 11px;display:block}.brand{font-size:20px}.brand svg{height:27px}nav{justify-content:space-between;gap:7px;margin-top:14px;font-size:13px}
+ .feature{gap:20px;padding-block:32px}.intro{display:contents}.kicker{font-size:12px}h1{display:flex;align-items:center;gap:13px;font-size:clamp(35px,10vw,60px);margin:0;text-shadow:2px 3px #653956}
+ h1 span{font-size:1em;text-shadow:2px 3px #cc4437}h1 span:after{height:.6em;width:.68em}
+ .lede{max-width:none;line-height:1.72}.inline{order:4;margin:2px 0 0}.screen{order:3}.thumbs{gap:5px}.caption{gap:8px}.thumbs button{width:10vw}.figmeta{font-size:10px}.figmeta button{font-size:12px;margin-bottom:2px}.figmeta svg{display:none}
+ .totals{padding:16px 8px}.totals a{display:block;text-align:center;padding:0 4px}.totals a>svg:first-child{display:none}.totals b{font-size:14px}.totals b i{display:block;font-size:27px;margin:0 0 3px}.totals small{font-size:11px;margin-top:2px}
+ .pad{padding-block:36px}.title{margin-bottom:22px;gap:10px}.title p{font-size:14px}.no{font-size:14px}.start{padding:16px 14px;margin-bottom:24px}.pathbar{flex-direction:column;gap:8px}
+ .tags{gap:4px 12px}.copy{padding:8px 14px}.pathbar input{font-size:13px;width:100%;padding:10px}.how{grid-template-columns:1fr;gap:16px;padding-bottom:22px}.how h3{margin-bottom:4px}
+ .learn{padding-top:24px}.learn h3{font-size:20px}td,th{padding:9px 3px;font-size:13px}td:first-child,th:first-child{padding-left:6px;width:39%}
+ .move{padding:13px}.key{font-size:13px;gap:5px}.move p,.hint{font-size:13px}
+ .sample a{grid-template-columns:28px 1fr 20px;gap:2px 6px;padding:13px 0}.sample span{grid-column:2}.sample svg{grid-column:3;grid-row:1/3}.sample b{font-size:16px}
+ .artist{grid-template-columns:1fr 1fr;gap:7px;margin-bottom:12px}.artist button{padding:8px;justify-content:flex-start;text-align:left}.artist img{display:block;width:40px;height:40px}.artist b{font-size:13px}.artist small{font-size:11px}
+ .stage{gap:7px}.stage figcaption{font-size:12px}.stage figcaption b{margin-right:5px;font-size:14px}.zoom span{bottom:6px;right:6px;width:27px;height:27px;font-size:14px}
+ .notes{gap:0 12px;grid-template-columns:2fr 3fr}.notes h3{font-size:21px}.notes .detail img{max-height:190px}.notes p{font-size:13px;margin:5px 0 9px}.notes .textlink{font-size:13px;margin-bottom:0}.files{grid-column:1/-1;margin-top:13px}.files a{font-size:13px}
+ .foot{font-size:13px;gap:12px}.foot div{gap:8px 14px}.stageHeader{gap:9px;font-size:12px}
+}
+@media(max-width:370px){.artist img{display:none}.artist button{justify-content:center;text-align:center}.figmeta span{font-size:9px}.thumbs button{width:9vw}.totals small{font-size:10px}.key{gap:4px}.key small{min-width:3em}}
+.under{text-decoration:underline;text-underline-offset:3px;font-weight:700} .intro{min-width:0}
+.sample b{white-space:nowrap}
+@media(min-width:681px){.sample a{grid-template-columns:34px 8.4em 1fr 22px}}
+@media(min-width:891px){.notes .detail{max-width:260px;background:transparent}.notes{padding-left:clamp(10px,1.5vw,25px)}.files{gap:7px}.files a{padding:5px 9px}}
+@media(min-width:891px) and (max-width:1110px){.notes .detail{max-width:182px}.notes h3{font-size:22px}.notes p{margin:7px 0 12px}.notes .textlink{margin-bottom:12px}.files a{font-size:13px;padding:4px 6px}}
+</style>
+</head><body id="top">
+<svg width="0" height="0" aria-hidden="true" style="position:absolute;width:0;height:0"><defs><symbol id="i-up" viewBox="0 0 24 24"><path d="M5 12l7-7 7 7M12 6v14"/></symbol><symbol id="i-right" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19h14V5"/></symbol><symbol id="i-ext" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol><symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></symbol><symbol id="i-pad" viewBox="0 0 24 24"><path d="M6 5h12c3 0 4 9 4 12s-3 3-5 0l-2-2H9l-2 2c-2 3-5 3-5 0S3 5 6 5ZM6 10h4m-2-2v4m8-1h.1M18 9h.1"/></symbol><symbol id="i-cards" viewBox="0 0 24 24"><path d="M9 3h12v15H9zM6 6 2 7l3 15 12-2M12 7h6m-6 4h4"/></symbol><symbol id="i-box" viewBox="0 0 24 24"><path d="M12 2 2 7.5V17l10 5 10-5V7.5L12 2Zm0 20V12L2 7m10 5 10-5M7 5l10 5"/></symbol><symbol id="i-copy" viewBox="0 0 24 24"><path d="M8 8h12v13H8zM4 16H3V3h12v1"/></symbol><symbol id="i-ppl" viewBox="0 0 24 24"><path d="M5 7a3 3 0 1 1 6 0 3 3 0 1 1-6 0ZM2 20v-2a6 5 0 0 1 12 0v2M16 4a3 3 0 1 1 0 6m1 3a6 5 0 0 1 5 5v2"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M20 12 5 3v18Z"/></symbol><symbol id="i-key" viewBox="0 0 24 24"><path d="M2 5h20v14H2zM6 10h.1m3.9 0h.1m3.9 0h.1m3.9 0h.1M8 15h8"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q6-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol></defs></svg>
+<header><div class="wrap top">
+<a class="brand" href="#top" aria-label="全明星大乱斗，返回顶部"><svg viewBox="0 0 52 36" aria-hidden="true"><path d="M0 31 12 5h10L10 31z" fill="#ff604a"/><path d="M14 31 26 5h8l4 8L43 5h9L40 31h-9l-4-9-4 9z"/></svg>全明星<b>大乱斗</b></a>
+<nav aria-label="页内导航"><a href="#demo">试玩指南</a><a href="#library">人物创意</a><a href="#gallery">手办展厅</a><a href="#docs">项目资料<svg aria-hidden="true"><use href="#i-down"/></svg></a></nav></div></header>
+<main><section class="hero" aria-label="山城夜市试玩版"><div class="wrap feature">
+<div class="intro"><div class="kicker">重庆 · 屋顶夜市　/　1V1 格斗</div>
+<h1>山城夜市<span>PLUS</span></h1>
+<p class="lede">轻轨穿楼而过，屋顶擂台开打。用<span class="orange">誓约</span>立誓后反击，或用<span class="blue">回响</span>把第九击留到最后一秒。</p>
+<div class="inline"><a class="btn" href="#demo"><svg aria-hidden="true"><use href="#i-pad"/></svg> 开始试玩 <svg aria-hidden="true"><use href="#i-down"/></svg></a><a class="textlink" href="design/人物检索.html">查阅人物卡 <svg aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
+<figure class="screen"><button id="focusShot" class="shot" aria-label="放大当前实机截图"><img id="mainShot" src="docs/demo/duel.png" alt="橙红誓约与蓝白回响在李子坝夜市对峙" width="1280" height="720"></button>
+<figcaption class="caption"><div class="thumbs" aria-label="选择实机截图"><button type="button" aria-label="屋顶对决" title="屋顶对决" aria-pressed="true" data-name="屋顶对决"><img src="docs/demo/duel.png" alt="橙红誓约与蓝白回响在李子坝夜市对峙"></button><button type="button" aria-label="主菜单" title="主菜单" aria-pressed="false" data-name="主菜单"><img src="docs/demo/menu.png" alt="对战与练习模式选择"></button><button type="button" aria-label="推掌命中" title="推掌命中" aria-pressed="false" data-name="推掌命中"><img src="docs/demo/hit.png" alt="机械测试机近身命中的闪光"></button><button type="button" aria-label="第九击被挡" title="第九击被挡" aria-pressed="false" data-name="第九击被挡"><img src="docs/demo/blocked.png" alt="第九击触发格挡时的反馈"></button><button type="button" aria-label="回合结算" title="回合结算" aria-pressed="false" data-name="回合结算"><img src="docs/demo/result.png" alt="胜负结算与换边重赛菜单"></button></div>
+<div class="figmeta"><button id="bigShot"><strong id="shotTitle" aria-live="polite">屋顶对决</strong> <svg aria-hidden="true"><use href="#i-expand"/></svg></button><span>补键修正前的 Plus 实机截图</span></div></figcaption>
+</figure></div></section>
+<div class="strip"><div class="wrap totals">
+<a href="#demo" style="--tone:var(--red)"><svg aria-hidden="true"><use href="#i-pad"/></svg><div><b><i>2</i>台机械测试机</b><small>可玩 · 誓约与回响</small></div><svg aria-hidden="true"><use href="#i-down"/></svg></a>
+<a href="#library" style="--tone:var(--gold)"><svg aria-hidden="true"><use href="#i-cards"/></svg><div><b><i>100</i>位人物创意</b><small>文字 · 梗与攻防提案</small></div><svg aria-hidden="true"><use href="#i-down"/></svg></a>
+<a href="#gallery" style="--tone:var(--cyan)"><svg aria-hidden="true"><use href="#i-box"/></svg><div><b><i>4</i>件静态手办</b><small>美术 · 独立展示</small></div><svg aria-hidden="true"><use href="#i-down"/></svg></a>
+</div></div>
+<section class="light" id="demo"><div class="wrap pad">
+<div class="title"><div><div class="no">01　/　PLAY</div><h2>试玩指南</h2></div><a class="textlink" href="docs/demo/README.md">完整启动与键位指南 <svg aria-hidden="true"><use href="#i-ext"/></svg></a></div>
+<div class="start"><div class="tags"><b>在资源管理器中启动</b><span class="tag">Windows 64 位　·　Plus 渲染修正版</span></div>
+<div class="pathbar"><input readonly aria-label="游戏程序的本地路径" id="path" value="dist&#92;Meme-Mayhem&#92;Meme-Mayhem.exe" spellcheck="false"><button class="copy" id="copy"><svg aria-hidden="true"><use href="#i-copy"/></svg> 复制程序路径</button></div>
+<div class="hint" id="feedback" role="status" hidden></div>
+<p class="hint">按 <kbd>Win</kbd> + <kbd>E</kbd> 打开资源管理器，把路径粘贴到地址栏，按 <kbd>Enter</kbd> 运行。本机已有程序可直接启动。仅有源码时请看<a class="under" href="game/TESTING.md">构建说明</a>。</p></div>
+<div class="how"><div><h3><svg aria-hidden="true"><use href="#i-play"/></svg> 先看演示</h3><p>主菜单按 <kbd>F3</kbd>，用 <kbd>←</kbd> <kbd>→</kbd> 切换招式。按 <kbd>Enter</kbd> 接管当前测试机，进入满气练习。</p></div>
+<div><h3><svg aria-hidden="true"><use href="#i-pad"/></svg> 单人对战</h3><p>默认新手难度。按 <kbd>Tab</kbd> 对调测试机，按 <kbd>Enter</kbd> 开战。每回合 75 秒，先赢两回合获胜。</p></div>
+<div><h3><svg aria-hidden="true"><use href="#i-ppl"/></svg> 同键盘双人</h3><p>在“开始对战”一行按 <kbd>←</kbd> <kbd>→</kbd> 切到“本地双人”，再按 <kbd>Enter</kbd>。2P 可用数字行或小键盘。</p></div></div>
+<div class="learn"><div><h3>两人键位</h3>
+<table><thead><tr><th>操作</th><th>1P</th><th>2P</th></tr></thead><tbody>
+<tr><td>左右移动</td><td><kbd>A</kbd> / <kbd>D</kbd></td><td><kbd>←</kbd> / <kbd>→</kbd></td></tr><tr><td>跳跃 / 下蹲</td><td><kbd>W</kbd> / <kbd>S</kbd></td><td><kbd>↑</kbd> / <kbd>↓</kbd></td></tr><tr><td>轻击 / 重击</td><td><kbd>J</kbd> / <kbd>K</kbd></td><td><kbd>1</kbd> / <kbd>2</kbd></td></tr><tr><td>技能 / 按住防御</td><td><kbd>L</kbd> / <kbd>I</kbd></td><td><kbd>3</kbd> / <kbd>5</kbd></td></tr><tr><td>强化 · 一格气</td><td><kbd>L</kbd> + <kbd>I</kbd></td><td><kbd>3</kbd> + <kbd>5</kbd></td></tr><tr><td>大招 · 三格气</td><td><kbd>K</kbd> + <kbd>L</kbd></td><td><kbd>2</kbd> + <kbd>3</kbd></td></tr>
+</tbody></table>
+<div class="keybar"><span><kbd>F1</kbd> 招表</span><span><kbd>F2</kbd> 画质</span><span><kbd>M</kbd> 静音</span><span><kbd>Esc</kbd> 暂停</span></div>
+<p class="hint">贴身按“前 + 重击”投或拆投。前指向对手，换边后方向反转。蹲防扫腿，站防跳攻。退出时按 <kbd>Esc</kbd>，经“返回选人”回主菜单，选择“退出游戏”。</p></div>
+<div><h3>第一套连段</h3><p style="font-size:15px;margin-bottom:16px">选“自由练习”，<kbd>R</kbd> 满气复位，<kbd>Tab</kbd> 换人，<kbd>T</kbd> 切换靶子。下面按 1P 在左侧向右出招。箭头表示依次按，加号表示同时按。</p>
+<div class="move" style="--tone:#ff886a"><h4>誓约 <span>橙红　/　立誓反打</span></h4>
+<div class="key"><small>推掌</small><kbd>J</kbd> → <kbd>J</kbd> → <kbd>K</kbd></div><div class="key"><small>追击</small><kbd>J</kbd> → <kbd>K</kbd> → <kbd>D</kbd> + <kbd>L</kbd> + <kbd>I</kbd></div>
+<p>单按 L 立誓不用重击，等最多三秒再按 K，比较推掌的击飞距离。</p></div>
+<div class="move" style="--tone:var(--cyan)"><h4>回响 <span>蓝白　/　留招追击</span></h4>
+<div class="key"><small>上挑</small><kbd>J</kbd> → <kbd>J</kbd> → <kbd>J</kbd> → <kbd>K</kbd></div><div class="key"><small>接浮空</small><kbd>J</kbd> → <kbd>K</kbd> → <kbd>S</kbd> + <kbd>L</kbd></div>
+<p>满气近身按 K + L。看到 8/9 后，五秒内按 L 放第九击。对手可以跳开或防住。</p></div>
+<p class="hint">先用站立靶看命中闪光，再换格挡靶练停手。打空或被挡就别急着接下一招。</p></div></div>
+</div></section>
+<section id="library" class="library"><div class="wrap"><div><div class="no">02　/　ROSTER</div><h2>100 位人物创意</h2><p>誓约的“反悔”取自王境泽的真香梗，回响的“留招”来自俞涛的九转大肠。人物卡收录梗的出处与玩法提案，试玩版只开放两台机械测试机。</p><a class="btn" href="design/人物检索.html"><svg aria-hidden="true"><use href="#i-cards"/></svg> 检索全部人物 <svg aria-hidden="true"><use href="#i-ext"/></svg></a></div>
+<div class="sample"><a href="design/人物检索.html#fighter-01"><i>01</i><b>王境泽</b><span>什么时候违背誓言，换来一次强化？</span><svg aria-hidden="true"><use href="#i-ext"/></svg></a><a href="design/人物检索.html#fighter-02"><i>02</i><b>俞涛</b><span>第九击一直不出，对手敢先动吗？</span><svg aria-hidden="true"><use href="#i-ext"/></svg></a><a href="design/人物检索.html#fighter-03"><i>03</i><b>卡比·拉梅</b><span>一招截断花哨连段，遇到单拳怎么办？</span><svg aria-hidden="true"><use href="#i-ext"/></svg></a><a href="design/人物检索.html#fighter-04"><i>04</i><b>尤塞恩·博尔特</b><span>回头笑一下，还能赶上对手的落点吗？</span><svg aria-hidden="true"><use href="#i-ext"/></svg></a></div></div></section>
+<section class="art" id="gallery"><div class="wrap pad">
+<div class="title"><div><div class="no">03　/　STUDIO</div><h2>从概念手板到静态雕塑</h2><p>前四张人物卡各有一件独立的数字手办，仅供静态观赏，未接入对战。选择人物，再点图查看完整原图。</p></div></div>
+<div class="artist" aria-label="选择手办"><button aria-pressed="true" data-index="0"><img src="art/maquettes/wang/preview/Front.png" alt="" loading="lazy"><span><b>王境泽</b><small>真香</small></span></button><button aria-pressed="false" data-index="1"><img src="art/maquettes/yu/preview/YuTao_Studio.png" alt="" loading="lazy"><span><b>俞涛</b><small>九转大肠</small></span></button><button aria-pressed="false" data-index="2"><img src="art/maquettes/khaby/preview/Studio.png" alt="" loading="lazy"><span><b>卡比·拉梅</b><small>有这么复杂吗？</small></span></button><button aria-pressed="false" data-index="3"><img src="art/maquettes/bolt/preview/Bolt_Studio.png" alt="" loading="lazy"><span><b>尤塞恩·博尔特</b><small>回头一笑</small></span></button></div>
+<div id="pair" aria-live="polite"></div>
+<template id="piece-0"><div class="stage">
+<figure><button class="zoom" aria-label="放大王境泽概念手板主姿势与三视图"><img id="drawing" src="art/concepts/王境泽_真香_三维卡通人物设定手板_主姿势与三视图.png" alt="王境泽概念手板主姿势与三视图"><span><svg aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption><b>A</b> 概念手板 · 主姿势</figcaption></figure>
+<figure><button class="zoom" aria-label="放大王境泽静态手办全身渲染"><img id="studio" src="art/maquettes/wang/preview/Front.png" alt="王境泽静态手办全身渲染"><span><svg aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption><b>B</b> 静态手办 · 棚拍</figcaption></figure>
+<div class="notes"><button class="zoom detail" aria-label="放大王境泽手办细节"><img id="detail" src="art/maquettes/wang/preview/Portrait.png" alt="王境泽手办细节"><span><svg aria-hidden="true"><use href="#i-expand"/></svg></span></button>
+<h3>碗沿与筷尖</h3><p>看筷子夹住的那口饭，再看端碗的手指和青花纹样。手办选用张口尝饭的瞬间。</p><a class="textlink" href="design/人物检索.html#fighter-01">王境泽的玩法卡 <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+<div class="files"><a href="art/maquettes/wang/preview/ThreeQuarter.png" class="preview">斜侧面 <svg aria-hidden="true"><use href="#i-expand"/></svg></a><a href="art/maquettes/wang/preview/Back.png" class="preview">背面 <svg aria-hidden="true"><use href="#i-expand"/></svg></a>
+<a href="art/maquettes/wang/">源文件目录 <svg aria-hidden="true"><use href="#i-down"/></svg></a><a href="art/maquettes/wang/Zhenxiang.glb" download>GLB <svg aria-hidden="true"><use href="#i-down"/></svg></a><a href="art/maquettes/wang/README.md">手办说明 <svg aria-hidden="true"><use href="#i-ext"/></svg></a></div>
+</div></div></template><template id="piece-1"><div class="stage">
+<figure><button class="zoom" aria-label="放大俞涛概念手板主姿势与三视图"><img id="drawing" src="art/concepts/俞涛_九转大肠_三维卡通人物设定手板_主姿势与三视图.png" alt="俞涛概念手板主姿势与三视图"><span><svg aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption><b>A</b> 概念手板 · 主姿势</figcaption></figure>
+<figure><button class="zoom" aria-label="放大俞涛静态手办全身渲染"><img id="studio" src="art/maquettes/yu/preview/YuTao_Studio.png" alt="俞涛静态手办全身渲染"><span><svg aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption><b>B</b> 静态手办 · 棚拍</figcaption></figure>
+<div class="notes"><button class="zoom detail" aria-label="放大俞涛手办细节"><img id="detail" src="art/maquettes/yu/preview/YuTao_Detail.png" alt="俞涛手办细节"><span><svg aria-hidden="true"><use href="#i-expand"/></svg></span></button>
+<h3>向观众倾斜的盘子</h3><p>双手把盘子向前托起，盘中五个肠卷各自成形。近景里能看到卷心、酱汁和香菜。</p><a class="textlink" href="design/人物检索.html#fighter-02">俞涛的玩法卡 <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+<div class="files"><a href="art/maquettes/yu/YuTao_Views.png" class="preview">四视图 <svg aria-hidden="true"><use href="#i-expand"/></svg></a>
+<a href="art/maquettes/yu/">源文件目录 <svg aria-hidden="true"><use href="#i-down"/></svg></a><a href="art/maquettes/yu/YuTao.glb" download>GLB <svg aria-hidden="true"><use href="#i-down"/></svg></a><a href="art/maquettes/yu/README.md">手办说明 <svg aria-hidden="true"><use href="#i-ext"/></svg></a></div>
+</div></div></template><template id="piece-2"><div class="stage">
+<figure><button class="zoom" aria-label="放大卡比·拉梅概念手板主姿势与三视图"><img id="drawing" src="art/concepts/卡比·拉梅_有这么复杂吗_三维卡通人物设定手板_主姿势与三视图.png" alt="卡比·拉梅概念手板主姿势与三视图"><span><svg aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption><b>A</b> 概念手板 · 主姿势</figcaption></figure>
+<figure><button class="zoom" aria-label="放大卡比·拉梅静态手办全身渲染"><img id="studio" src="art/maquettes/khaby/preview/Studio.png" alt="卡比·拉梅静态手办全身渲染"><span><svg aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption><b>B</b> 静态手办 · 棚拍</figcaption></figure>
+<div class="notes"><button class="zoom detail" aria-label="放大卡比·拉梅手办细节"><img id="detail" src="art/maquettes/khaby/preview/Portrait.png" alt="卡比·拉梅手办细节"><span><svg aria-hidden="true"><use href="#i-expand"/></svg></span></button>
+<h3>先看手，再看眉毛</h3><p>两只手掌朝上，双眉一高一低。比较手板与雕塑的掌心角度、肩线和紫色连帽衫褶皱。</p><a class="textlink" href="design/人物检索.html#fighter-03">卡比·拉梅的玩法卡 <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+<div class="files"><a href="art/maquettes/khaby/preview/Front.png" class="preview">正面 <svg aria-hidden="true"><use href="#i-expand"/></svg></a><a href="art/maquettes/khaby/preview/Profile.png" class="preview">侧面 <svg aria-hidden="true"><use href="#i-expand"/></svg></a><a href="art/maquettes/khaby/preview/Back.png" class="preview">背面 <svg aria-hidden="true"><use href="#i-expand"/></svg></a>
+<a href="art/maquettes/khaby/">源文件目录 <svg aria-hidden="true"><use href="#i-down"/></svg></a><a href="art/maquettes/khaby/Khaby.glb" download>GLB <svg aria-hidden="true"><use href="#i-down"/></svg></a><a href="art/maquettes/khaby/README.md">手办说明 <svg aria-hidden="true"><use href="#i-ext"/></svg></a></div>
+</div></div></template><template id="piece-3"><div class="stage">
+<figure><button class="zoom" aria-label="放大尤塞恩·博尔特概念手板主姿势与三视图"><img id="drawing" src="art/concepts/尤塞恩·博尔特_回头一笑_三维卡通人物设定手板_主姿势与三视图.png" alt="尤塞恩·博尔特概念手板主姿势与三视图"><span><svg aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption><b>A</b> 概念手板 · 主姿势</figcaption></figure>
+<figure><button class="zoom" aria-label="放大尤塞恩·博尔特静态手办全身渲染"><img id="studio" src="art/maquettes/bolt/preview/Bolt_Studio.png" alt="尤塞恩·博尔特静态手办全身渲染"><span><svg aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption><b>B</b> 静态手办 · 棚拍</figcaption></figure>
+<div class="notes"><button class="zoom detail" aria-label="放大尤塞恩·博尔特手办细节"><img id="detail" src="art/maquettes/bolt/preview/Bolt_Detail.png" alt="尤塞恩·博尔特手办细节"><span><svg aria-hidden="true"><use href="#i-expand"/></svg></span></button>
+<h3>往前跑，向后看</h3><p>前膝抬起，后脚前掌着地。雕塑采用手板左侧的跨步姿势，右侧直立三视图用于核对比例和服装。</p><a class="textlink" href="design/人物检索.html#fighter-04">尤塞恩·博尔特的玩法卡 <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+<div class="files"><a href="art/maquettes/bolt/Bolt_Views.png" class="preview">三视图 <svg aria-hidden="true"><use href="#i-expand"/></svg></a>
+<a href="art/maquettes/bolt/">源文件目录 <svg aria-hidden="true"><use href="#i-down"/></svg></a><a href="art/maquettes/bolt/Bolt.glb" download>GLB <svg aria-hidden="true"><use href="#i-down"/></svg></a><a href="art/maquettes/bolt/README.md">手办说明 <svg aria-hidden="true"><use href="#i-ext"/></svg></a></div>
+</div></div></template>
+<p class="hint" style="color:#bcb9d0;margin-top:20px">BLEND 原件仅在本机源文件目录保存，仓库提供 GLB 静态模型与制作脚本。不同查看器的材质和光照可能与棚拍图有差异。</p></div></section></main>
+<footer id="docs"><div class="wrap foot"><b>项目资料</b><div>
+<a href="README.md">项目说明<svg aria-hidden="true"><use href="#i-ext"/></svg></a><a href="design/人物索引.md">人物索引<svg aria-hidden="true"><use href="#i-ext"/></svg></a><a href="design/角色交接看板.md">角色交接看板<svg aria-hidden="true"><use href="#i-ext"/></svg></a><a href="design/格斗系统研究与验收.md">格斗系统研究与验收<svg aria-hidden="true"><use href="#i-ext"/></svg></a><a href="design/首批核验.md">创意库核验<svg aria-hidden="true"><use href="#i-ext"/></svg></a></div>
+<a href="#top">返回顶部 <svg aria-hidden="true"><use href="#i-up"/></svg></a></div></footer>
+<dialog id="viewer" aria-labelledby="viewerTitle"><div class="stageHeader"><span id="viewerTitle"></span><a target="_blank" rel="noopener" id="full">原图 <svg aria-hidden="true"><use href="#i-ext"/></svg></a><button id="closeViewer" autofocus>关闭 <svg aria-hidden="true"><use href="#i-x"/></svg></button></div><img id="big" alt=""></dialog>
+<script>
+const $=id=>document.getElementById(id);
+const shot=$('mainShot'), dialog=$('viewer'), path=$('path');
+const tabs=Array.from(document.querySelectorAll('.artist button'));
+const thumbs=Array.from(document.querySelectorAll('.thumbs button'));
+function expand(src,alt){
+  $('viewerTitle').textContent=alt;
+  $('big').alt=alt;
+  $('big').src=src;
+  $('full').href=src;
+  dialog.showModal();
+}
+function enlarge(img){expand(img.getAttribute('src'),img.alt)}
+$('focusShot').onclick=$('bigShot').onclick=()=>enlarge(shot);
+$('closeViewer').onclick=()=>dialog.close();
+dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
+dialog.addEventListener('close',()=>$('big').removeAttribute('src'));
+thumbs.forEach(btn=>btn.onclick=()=>{
+  thumbs.forEach(b=>b.setAttribute('aria-pressed',b===btn));
+  const pic=btn.querySelector('img');
+  shot.src=pic.getAttribute('src');
+  shot.alt=pic.alt;
+  $('shotTitle').textContent=btn.dataset.name;
+});
+function select(i){
+  tabs.forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+  $('pair').replaceChildren($('piece-'+i).content.cloneNode(true));
+  $('pair').style.setProperty('--crop',['8.7%','2.4%','4.1%','1.3%'][i]);
+  $('pair').style.setProperty('--portrait',['2/3','.642','2/3','.75'][i]);
+  $('pair').querySelectorAll('.zoom').forEach(b=>b.onclick=()=>enlarge(b.querySelector('img')));
+  $('pair').querySelectorAll('.preview').forEach(a=>a.onclick=e=>{
+    if(e.ctrlKey||e.metaKey||e.shiftKey)return;
+    e.preventDefault();
+    expand(a.getAttribute('href'),tabs[i].querySelector('b').textContent+' · '+a.textContent.trim());
+  });
+}
+tabs.forEach((btn,i)=>btn.onclick=()=>select(i));
+select(0);
+if(location.protocol==='file:'){
+  const exe=new URL('dist/Meme-Mayhem/Meme-Mayhem.exe',location.href);
+  const local=decodeURIComponent(exe.pathname);
+  path.value=exe.host?('\\\\'+exe.host+local.replaceAll('/','\\')):/^\/[A-Za-z]:\//.test(local)?local.slice(1).replaceAll('/','\\'):local;
+}
+path.onclick=()=>path.select();
+$('copy').onclick=async()=>{
+  let done=false;
+  try{await navigator.clipboard.writeText(path.value);done=true}catch{
+    path.focus();path.select();
+    try{done=document.execCommand('copy')}catch{}
+  }
+  $('feedback').hidden=false;
+  $('feedback').textContent=done?'路径已复制，请粘贴到资源管理器地址栏。':'路径已选中，请按 Ctrl + C 复制。';
+};
+</script></body></html>

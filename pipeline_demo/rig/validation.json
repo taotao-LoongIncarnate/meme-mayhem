@@ -1,0 +1,553 @@
+{
+  "status": "PASS",
+  "blender": "4.5.18 LTS",
+  "input_sha256": {
+    "Relay.blend": "75b4a5eb6a473b963372ad5c9ee99c7451f88657fadef71cfc259ca86c1b4a8c",
+    "joints.json": "59e57460068e4bc2c489bee228074172a191972ef33267d7f7587b94c23df416"
+  },
+  "outputs": {
+    "Relay_Rig.blend": "8cb6dcf5486844e4148cd069cf590794bbef2e2f6d62e0513c1e9c677826f8a0",
+    "Relay_Rig.glb": "e84daa1b7fc9c2300bcc2d61256b34a5a95575d2529eac63244deb457729c43a",
+    "Relay_Rig.png": "7b4c9c7b39f7a8d4190dc73b82e90e9420cfd7843fedad7d1dfda3ccbacb7304"
+  },
+  "armature": "RelayRig",
+  "parents": {
+    "Root": null,
+    "Pelvis": "Root",
+    "Spine": "Pelvis",
+    "Chest": "Spine",
+    "Neck": "Chest",
+    "Head": "Neck",
+    "UpperArm.L": "Chest",
+    "Forearm.L": "UpperArm.L",
+    "Hand.L": "Forearm.L",
+    "Thigh.L": "Pelvis",
+    "Shin.L": "Thigh.L",
+    "Foot.L": "Shin.L",
+    "UpperArm.R": "Chest",
+    "Forearm.R": "UpperArm.R",
+    "Hand.R": "Forearm.R",
+    "Thigh.R": "Pelvis",
+    "Shin.R": "Thigh.R",
+    "Foot.R": "Shin.R"
+  },
+  "blender_rest_axes": {
+    "Root": {
+      "local_x": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "local_y": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "local_z": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "Pelvis": {
+      "local_x": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "local_y": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "local_z": [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    },
+    "Spine": {
+      "local_x": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "local_y": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "local_z": [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    },
+    "Chest": {
+      "local_x": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "local_y": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "local_z": [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    },
+    "Neck": {
+      "local_x": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "local_y": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "local_z": [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    },
+    "Head": {
+      "local_x": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "local_y": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "local_z": [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    },
+    "UpperArm.L": {
+      "local_x": [
+        -0.7484533786773682,
+        1.6391277313232422e-07,
+        -0.6631869077682495
+      ],
+      "local_y": [
+        0.6629191637039185,
+        -0.02841082215309143,
+        -0.7481516599655151
+      ],
+      "local_z": [
+        -0.018841788172721863,
+        -0.999596357345581,
+        0.0212640929967165
+      ]
+    },
+    "Forearm.L": {
+      "local_x": [
+        -0.7409297227859497,
+        2.431625034660101e-07,
+        -0.6715819239616394
+      ],
+      "local_y": [
+        0.660240650177002,
+        -0.18300148844718933,
+        -0.7284178137779236
+      ],
+      "local_z": [
+        -0.12290065735578537,
+        -0.983112633228302,
+        0.13559117913246155
+      ]
+    },
+    "Hand.L": {
+      "local_x": [
+        -0.756060779094696,
+        9.778887033462524e-08,
+        -0.6545007228851318
+      ],
+      "local_y": [
+        0.6459112763404846,
+        -0.16147786378860474,
+        -0.7461389899253845
+      ],
+      "local_z": [
+        -0.10568742454051971,
+        -0.986876368522644,
+        0.12208709120750427
+      ]
+    },
+    "UpperArm.R": {
+      "local_x": [
+        -0.7484533786773682,
+        -1.6391277313232422e-07,
+        0.6631869077682495
+      ],
+      "local_y": [
+        -0.6629191637039185,
+        -0.02841082215309143,
+        -0.7481516599655151
+      ],
+      "local_z": [
+        0.018841788172721863,
+        -0.999596357345581,
+        0.0212640929967165
+      ]
+    },
+    "Forearm.R": {
+      "local_x": [
+        -0.7409297227859497,
+        -2.431625034660101e-07,
+        0.6715819239616394
+      ],
+      "local_y": [
+        -0.660240650177002,
+        -0.18300148844718933,
+        -0.7284178137779236
+      ],
+      "local_z": [
+        0.12290065735578537,
+        -0.983112633228302,
+        0.13559117913246155
+      ]
+    },
+    "Hand.R": {
+      "local_x": [
+        -0.756060779094696,
+        -9.778887033462524e-08,
+        0.6545007228851318
+      ],
+      "local_y": [
+        -0.6459112763404846,
+        -0.16147786378860474,
+        -0.7461389899253845
+      ],
+      "local_z": [
+        0.10568742454051971,
+        -0.986876368522644,
+        0.12208709120750427
+      ]
+    },
+    "Thigh.L": {
+      "local_x": [
+        -0.995973527431488,
+        1.6987323760986328e-06,
+        -0.08963789790868759
+      ],
+      "local_y": [
+        0.08933663368225098,
+        -0.08189190924167633,
+        -0.9926291108131409
+      ],
+      "local_z": [
+        -0.0073406994342803955,
+        -0.9966404438018799,
+        0.08156204223632812
+      ]
+    },
+    "Shin.L": {
+      "local_x": [
+        -0.9974170923233032,
+        1.6209669411182404e-06,
+        -0.07181428372859955
+      ],
+      "local_y": [
+        0.07153908163309097,
+        0.08743661642074585,
+        -0.9935979247093201
+      ],
+      "local_z": [
+        0.006279173772782087,
+        -0.9961692690849304,
+        -0.08721115440130234
+      ]
+    },
+    "Foot.L": {
+      "local_x": [
+        -0.9999989867210388,
+        1.5557743608951569e-06,
+        3.864988684654236e-08
+      ],
+      "local_y": [
+        0.0,
+        -0.9462411403656006,
+        -0.32346001267433167
+      ],
+      "local_z": [
+        1.3480894267559052e-07,
+        -0.3234596252441406,
+        0.9462418556213379
+      ]
+    },
+    "Thigh.R": {
+      "local_x": [
+        -0.995973527431488,
+        -1.6987323760986328e-06,
+        0.08963789790868759
+      ],
+      "local_y": [
+        -0.08933663368225098,
+        -0.08189190924167633,
+        -0.9926291108131409
+      ],
+      "local_z": [
+        0.0073406994342803955,
+        -0.9966404438018799,
+        0.08156204223632812
+      ]
+    },
+    "Shin.R": {
+      "local_x": [
+        -0.9974170923233032,
+        -1.6209669411182404e-06,
+        0.07181428372859955
+      ],
+      "local_y": [
+        -0.07153908163309097,
+        0.08743661642074585,
+        -0.9935979247093201
+      ],
+      "local_z": [
+        -0.006279173772782087,
+        -0.9961692690849304,
+        -0.08721115440130234
+      ]
+    },
+    "Foot.R": {
+      "local_x": [
+        -0.9999989867210388,
+        -1.6517005860805511e-06,
+        2.3830216377973557e-07
+      ],
+      "local_y": [
+        1.862645149230957e-09,
+        -0.9462411403656006,
+        -0.32346001267433167
+      ],
+      "local_z": [
+        1.5576370060443878e-07,
+        -0.3234596252441406,
+        0.9462417960166931
+      ]
+    }
+  },
+  "tolerance_m": 2e-05,
+  "checks": {
+    "blend": {
+      "rest_vertex_error_m": 2.2364155977671794e-07,
+      "geometry": {
+        "triangles": 77452,
+        "parts": {
+          "Pelvis": {
+            "triangles": 1500,
+            "max_vertex_error_m": 0.0
+          },
+          "Spine": {
+            "triangles": 2596,
+            "max_vertex_error_m": 0.0
+          },
+          "Chest": {
+            "triangles": 6900,
+            "max_vertex_error_m": 0.0
+          },
+          "Neck": {
+            "triangles": 2388,
+            "max_vertex_error_m": 0.0
+          },
+          "Head": {
+            "triangles": 9668,
+            "max_vertex_error_m": 0.0
+          },
+          "UpperArm.L": {
+            "triangles": 3212,
+            "max_vertex_error_m": 1.687519528559278e-07
+          },
+          "Forearm.L": {
+            "triangles": 7568,
+            "max_vertex_error_m": 6.365778659755961e-08
+          },
+          "Hand.L": {
+            "triangles": 2520,
+            "max_vertex_error_m": 6.143906006172983e-08
+          },
+          "Thigh.L": {
+            "triangles": 3212,
+            "max_vertex_error_m": 7.45988799621955e-08
+          },
+          "Shin.L": {
+            "triangles": 8168,
+            "max_vertex_error_m": 6.828570064953965e-08
+          },
+          "Foot.L": {
+            "triangles": 2520,
+            "max_vertex_error_m": 6.143906006172983e-08
+          },
+          "UpperArm.R": {
+            "triangles": 3212,
+            "max_vertex_error_m": 1.687519528559278e-07
+          },
+          "Forearm.R": {
+            "triangles": 7568,
+            "max_vertex_error_m": 6.365778659755961e-08
+          },
+          "Hand.R": {
+            "triangles": 2520,
+            "max_vertex_error_m": 6.143906006172983e-08
+          },
+          "Thigh.R": {
+            "triangles": 3212,
+            "max_vertex_error_m": 7.45988799621955e-08
+          },
+          "Shin.R": {
+            "triangles": 8168,
+            "max_vertex_error_m": 7.028863535651908e-08
+          },
+          "Foot.R": {
+            "triangles": 2520,
+            "max_vertex_error_m": 3.650024282819686e-08
+          }
+        },
+        "oriented_triangles_and_materials_match": true
+      },
+      "vertices_checked": 39048,
+      "tests": {
+        "UpperArm.R": {
+          "degrees": 55,
+          "hand_forward_m": 0.5096746135526447,
+          "max_error_m": 4.4907041771793074e-07,
+          "reset_error_m": 0.0
+        },
+        "Forearm.R": {
+          "degrees": 90,
+          "hand_forward_m": 0.2742227289732107,
+          "max_error_m": 2.857688606723937e-07,
+          "reset_error_m": 0.0
+        },
+        "UpperArm.L": {
+          "degrees": 55,
+          "hand_forward_m": 0.5096746135526447,
+          "max_error_m": 4.4907041771793074e-07,
+          "reset_error_m": 0.0
+        },
+        "Forearm.L": {
+          "degrees": 90,
+          "hand_forward_m": 0.27422272890303256,
+          "max_error_m": 2.857688606723937e-07,
+          "reset_error_m": 0.0
+        }
+      }
+    },
+    "glb": {
+      "rest_bounds_error_m": 4.134904422018411e-07,
+      "geometry": {
+        "triangles": 77452,
+        "parts": {
+          "Chest": {
+            "triangles": 6900,
+            "max_vertex_error_m": 1.3328003944934608e-07
+          },
+          "Foot.L": {
+            "triangles": 2520,
+            "max_vertex_error_m": 2.430305983125436e-07
+          },
+          "Foot.R": {
+            "triangles": 2520,
+            "max_vertex_error_m": 3.0156448360685317e-07
+          },
+          "Forearm.L": {
+            "triangles": 7568,
+            "max_vertex_error_m": 3.632492280303268e-07
+          },
+          "Forearm.R": {
+            "triangles": 7568,
+            "max_vertex_error_m": 2.4978896817628993e-07
+          },
+          "Hand.L": {
+            "triangles": 2520,
+            "max_vertex_error_m": 2.488496591013245e-07
+          },
+          "Hand.R": {
+            "triangles": 2520,
+            "max_vertex_error_m": 2.163737207183658e-07
+          },
+          "Head": {
+            "triangles": 9668,
+            "max_vertex_error_m": 2.425733214295178e-07
+          },
+          "Neck": {
+            "triangles": 2388,
+            "max_vertex_error_m": 2.413114259525173e-07
+          },
+          "Pelvis": {
+            "triangles": 1500,
+            "max_vertex_error_m": 1.2731557319511921e-07
+          },
+          "Shin.L": {
+            "triangles": 8168,
+            "max_vertex_error_m": 2.2114548414720048e-07
+          },
+          "Shin.R": {
+            "triangles": 8168,
+            "max_vertex_error_m": 2.1658006232883054e-07
+          },
+          "Spine": {
+            "triangles": 2596,
+            "max_vertex_error_m": 1.2731557319511921e-07
+          },
+          "Thigh.L": {
+            "triangles": 3212,
+            "max_vertex_error_m": 1.281846380152274e-07
+          },
+          "Thigh.R": {
+            "triangles": 3212,
+            "max_vertex_error_m": 2.2724270820617676e-07
+          },
+          "UpperArm.L": {
+            "triangles": 3212,
+            "max_vertex_error_m": 3.7961422094667796e-07
+          },
+          "UpperArm.R": {
+            "triangles": 3212,
+            "max_vertex_error_m": 2.702825838696299e-07
+          }
+        },
+        "oriented_triangles_and_materials_match": true
+      },
+      "vertices_checked": 49792,
+      "tests": {
+        "UpperArm.R": {
+          "degrees": 55,
+          "hand_forward_m": 0.5117489562961155,
+          "max_error_m": 3.1276505534122476e-07,
+          "reset_error_m": 2.4586915969848633e-07
+        },
+        "Forearm.R": {
+          "degrees": 90,
+          "hand_forward_m": 0.2762886978117243,
+          "max_error_m": 5.422385832567168e-07,
+          "reset_error_m": 3.2192825515278536e-07
+        },
+        "UpperArm.L": {
+          "degrees": 55,
+          "hand_forward_m": 0.5117488686328947,
+          "max_error_m": 4.4220754738984467e-07,
+          "reset_error_m": 3.2192825515278536e-07
+        },
+        "Forearm.L": {
+          "degrees": 90,
+          "hand_forward_m": 0.2762886730948756,
+          "max_error_m": 5.137056197039795e-07,
+          "reset_error_m": 3.482698170101715e-07
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+.godot/
+.runs/
+__pycache__/
+*.glb.import

@@ -1,0 +1,68 @@
+{
+  "concept_sha256": {
+    "尤塞恩·博尔特_回头一笑_三维卡通人物设定手板_主姿势与三视图.png": "03ab8ac5e1d830c0878139a1fc81054815e81cc6bdd5b460784dd977c8054237"
+  },
+  "blender": "4.5.18 LTS",
+  "native": {
+    "trailing_shoe_min_z_m": 0.0,
+    "leading_shoe_min_z_m": 0.190088,
+    "meshes": 35,
+    "triangles": 1545068,
+    "materials": 29,
+    "bounds_m": [
+      [
+        -0.881036,
+        -0.295373,
+        0.0
+      ],
+      [
+        0.579786,
+        0.261258,
+        1.848505
+      ]
+    ]
+  },
+  "imported_glb": {
+    "trailing_shoe_min_z_m": 0.0,
+    "leading_shoe_min_z_m": 0.190088,
+    "meshes": 35,
+    "triangles": 1545068,
+    "materials": 29,
+    "bounds_m": [
+      [
+        -0.881036,
+        -0.295373,
+        0.0
+      ],
+      [
+        0.579786,
+        0.261258,
+        1.848505
+      ]
+    ]
+  },
+  "static": true,
+  "per_object_geometry_and_material_counts_match": true,
+  "sha256": {
+    "Bolt.blend": "d19a202b49837d9f4e5ac9bce1c1cb7eafc4023488026a59c74f1b6b1a81f9d5",
+    "Bolt.glb": "05755477f92b9d6a00f72f21714dce3a3191df9fe089f4101a3929572d7ae3ed",
+    "sculpt.py": "e6034ddfcc556ac97262bdadc6bc57b3ada57831c3eca222caa047adb5a26605",
+    "Bolt_Studio.png": "37d29235f2c065eda0ad2260ef34d576c44f07303d92f006935df1d1edc9fe77",
+    "Bolt_Views.png": "df357a3e12410a7ad14e6b7363ada456e9297f69d0aa9d1155b46a1e2ad7c20f",
+    "Bolt_Detail.png": "b022c62fe637c3cc850da5d61496734208a71cb734c128b657fce081bf434fa2"
+  },
+  "images_px": {
+    "Bolt_Studio.png": [
+      1224,
+      1530
+    ],
+    "Bolt_Views.png": [
+      1728,
+      1000
+    ],
+    "Bolt_Detail.png": [
+      1160,
+      1088
+    ]
+  }
+}

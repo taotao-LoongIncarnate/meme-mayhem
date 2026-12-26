@@ -1,0 +1,52 @@
+{
+  "engine": "4.8-stable (official)",
+  "animation": {
+    "name": "Relay_Straight_R",
+    "seconds": 1.0,
+    "tracks": 18
+  },
+  "sample_count": 61,
+  "model_sha256": "75b4a5eb6a473b963372ad5c9ee99c7451f88657fadef71cfc259ca86c1b4a8c",
+  "rig_sha256": "8cb6dcf5486844e4148cd069cf590794bbef2e2f6d62e0513c1e9c677826f8a0",
+  "glb_sha256": "fd37be68108d33bdff89bcb4de0cb2aff922cdee7fbafeecbd8a520bf7dceb57",
+  "blend_sha256": "df4f1d1b40f081b4955a43259b14621295764b08c99a17666fd52fb4fba7a70a",
+  "bones": 18,
+  "bound_meshes": 17,
+  "hand_z_m": {
+    "1": 0.311999976634979,
+    "16": 0.189999952912331,
+    "25": 0.818629562854767,
+    "26": 0.854555070400238,
+    "29": 0.854555070400238,
+    "30": 0.843728363513947,
+    "46": 0.28000009059906,
+    "61": 0.311999976634979
+  },
+  "hand_z_advance_m": 0.542555093765259,
+  "hand_return_error_m": 0.0,
+  "near_peak_frames": [
+    26,
+    27,
+    28,
+    29
+  ],
+  "near_peak_tolerance_m": 0.001,
+  "elbow_degrees_at_contact": 168.2308522576901,
+  "max_foot_drift_m": {
+    "Foot.L": 4.578319632746654e-07,
+    "Foot.R": 4.110668368389452e-07
+  },
+  "max_foot_turn_deg": {
+    "Foot.L": 6.329451948573073e-05,
+    "Foot.R": 5.8656175738274446e-05
+  },
+  "max_blender_godot_error_m": {
+    "Hand.R": 3.057216593049104e-07,
+    "Foot.L": 5.243555828584249e-07,
+    "Foot.R": 6.9040562046533e-07,
+    "Pelvis": 8.041902814207555e-08,
+    "UpperArm.R": 1.7083675199892918e-07,
+    "Forearm.R": 2.4543952898559175e-07
+  },
+  "status": "PASS"
+}

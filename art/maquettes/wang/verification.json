@@ -1,0 +1,18 @@
+{
+  "checked_with": "4.5.18 LTS",
+  "static_only": true,
+  "meshes": 22,
+  "triangles": 436286,
+  "materials": 38,
+  "size_xyz_m": [
+    0.655385,
+    0.531566,
+    1.756667
+  ],
+  "floor_z_m": 0.0,
+  "sha256": {
+    "Zhenxiang.blend": "41dfa61db01f936107bbe93ef68bf2c719df11aa790d7e70ca8fe680fb76cc54",
+    "Zhenxiang.glb": "2f9e5248ae69d1f564abf6de000f23f170fde2b7be062c9dab056b689e0bda00"
+  },
+  "roundtrip": "PASS"
+}

@@ -34,3 +34,35 @@ __pycache__/
 Thumbs.db
 Desktop.ini
 *~
+
+# 发行程序与现场日志留在本机。构建预设、测试脚本及核验摘要入库。
+/dist/Meme-Mayhem/*.exe
+/dist/rollback/*/*.exe
+/docs/demo/补键复验/*.log
+/docs/demo/渲染复验/*.log
+/tooling/combat_qa/*.log
+/art/maquettes/*/studies/
+
+# 仅列出已发现本机路径的原件。脱敏图位于同级 preview/。
+/art/maquettes/bolt/Bolt.blend
+/art/maquettes/bolt/Bolt_Detail.png
+/art/maquettes/bolt/Bolt_Studio.png
+/art/maquettes/khaby/Back.png
+/art/maquettes/khaby/Front.png
+/art/maquettes/khaby/Khaby.blend
+/art/maquettes/khaby/Portrait.png
+/art/maquettes/khaby/Profile.png
+/art/maquettes/khaby/Studio.png
+/art/maquettes/wang/Back.png
+/art/maquettes/wang/Front.png
+/art/maquettes/wang/Portrait.png
+/art/maquettes/wang/ThreeQuarter.png
+/art/maquettes/wang/Zhenxiang.blend
+/art/maquettes/yu/YuTao.blend
+/art/maquettes/yu/YuTao_Detail.png
+/art/maquettes/yu/YuTao_Studio.png
+/pipeline_demo/model/Relay.blend
+/pipeline_demo/model/Relay.png
+/pipeline_demo/motion/Relay_Straight_R.blend
+/pipeline_demo/rig/Relay_Rig.blend
+/pipeline_demo/rig/Relay_Rig.png

@@ -1,0 +1,25 @@
+{
+  "编号": "02",
+  "姓名": "俞涛",
+  "负责人": "主创统筹",
+  "状态": "通过",
+  "验收性质": "内部验收",
+  "用户确认": false,
+  "记录日期": "2026-12-27",
+  "范围": "独立静态手办样稿，仅限所列版本。",
+  "审看依据": "主创统筹审看俞涛四角度实物图，结合 Blender 4.5.18 LTS 本地复验，原生工程与 GLB 均为 45 个雕塑网格。",
+  "审看图": "art/maquettes/yu/YuTao_Views.png",
+  "校验报告": "art/maquettes/yu/validation.json",
+  "限制": [
+    "脸部与手势为卡通近似，未核准真人相似度。",
+    "GLB 简化材质细节，未完整保留 Blender 程序纹理与棚拍光照。",
+    "不涵盖用户确认、授权、实体打印、绑定、动作或引擎接入。"
+  ],
+  "输入": {
+    "art/maquettes/yu/YuTao.blend": "259f985789c18c8a1cac1851076bcef50780061f9d8d6782dda14b0a18cc4ab5",
+    "art/maquettes/yu/YuTao.glb": "dfcdbd7d8a75de5ad2dab28b199bde01521388d29e2f2dd103cef98fb537a930",
+    "art/maquettes/yu/YuTao_Studio.png": "32a3efebd06aefc2eb5413c7a80eac1991249ac8536e2abe1cf875b2a967368b",
+    "art/maquettes/yu/YuTao_Views.png": "a163a2b7484df6f317a290905d9a5beef63b2e9d92e7a97d31b45ca30b5dab97",
+    "art/maquettes/yu/YuTao_Detail.png": "9b047a964652f233ca58fcd9e22e3bad9ebdfe4ddfae1eb54eaee03677e30f69"
+  }
+}

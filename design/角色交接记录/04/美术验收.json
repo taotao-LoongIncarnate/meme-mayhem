@@ -1,0 +1,25 @@
+{
+  "编号": "04",
+  "姓名": "尤塞恩·博尔特",
+  "负责人": "主创统筹",
+  "状态": "通过",
+  "验收性质": "内部验收",
+  "用户确认": false,
+  "记录日期": "2026-12-27",
+  "范围": "独立静态手办样稿，仅限所列版本。",
+  "审看依据": "主创统筹已审看尤塞恩·博尔特静态棚拍。Blender 4.5.18 LTS 在临时副本回读原生工程和 GLB，35 个雕塑网格及整份复验报告与交付记录一致。",
+  "审看图": "art/maquettes/bolt/Bolt_Studio.png",
+  "校验报告": "art/maquettes/bolt/validation.json",
+  "限制": [
+    "肩臂肌肉和回望笑容略夸张。",
+    "GLB 保留基础材质参数，省略了原生工程的程序化微纹理与棚灯。单脚姿态的实体支撑尚未核验。",
+    "内部验收不涵盖用户确认、真人授权、实体打印、绑定、动作或可玩角色接入。"
+  ],
+  "输入": {
+    "art/maquettes/bolt/Bolt.blend": "d19a202b49837d9f4e5ac9bce1c1cb7eafc4023488026a59c74f1b6b1a81f9d5",
+    "art/maquettes/bolt/Bolt.glb": "05755477f92b9d6a00f72f21714dce3a3191df9fe089f4101a3929572d7ae3ed",
+    "art/maquettes/bolt/Bolt_Studio.png": "37d29235f2c065eda0ad2260ef34d576c44f07303d92f006935df1d1edc9fe77",
+    "art/maquettes/bolt/Bolt_Views.png": "df357a3e12410a7ad14e6b7363ada456e9297f69d0aa9d1155b46a1e2ad7c20f",
+    "art/maquettes/bolt/Bolt_Detail.png": "b022c62fe637c3cc850da5d61496734208a71cb734c128b657fce081bf434fa2"
+  }
+}

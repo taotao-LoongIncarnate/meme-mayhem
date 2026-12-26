@@ -1,0 +1,39 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://cdkpdd5u5swkk" path="res://ui/hud.gd" id="1_hud"]
+
+[sub_resource type="Shader" id="Shader_clearance"]
+code = "shader_type canvas_item;
+render_mode unshaded;
+
+uniform vec4 head_a = vec4(-10.0, -10.0, 1.0, 1.0);
+uniform vec4 head_b = vec4(-10.0, -10.0, 1.0, 1.0);
+uniform vec4 feet_a = vec4(-10.0, -10.0, 1.0, 1.0);
+uniform vec4 feet_b = vec4(-10.0, -10.0, 1.0, 1.0);
+
+float clearance(vec2 uv, vec4 oval) {
+	vec2 v = (uv - oval.xy) * oval.zw;
+	return smoothstep(1.0, 2.25, dot(v, v));
+}
+
+void fragment() {
+	float heads = min(clearance(SCREEN_UV, head_a), clearance(SCREEN_UV, head_b));
+	float feet = min(clearance(SCREEN_UV, feet_a), clearance(SCREEN_UV, feet_b));
+	COLOR.a *= min(heads, feet);
+}
+"
+
+[sub_resource type="ShaderMaterial" id="Material_clearance"]
+resource_local_to_scene = true
+shader = SubResource("Shader_clearance")
+
+[node name="HUD" type="Control"]
+material = SubResource("Material_clearance")
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_hud")

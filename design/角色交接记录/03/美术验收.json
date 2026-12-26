@@ -1,0 +1,27 @@
+{
+  "编号": "03",
+  "姓名": "卡比·拉梅",
+  "负责人": "主创统筹",
+  "状态": "通过",
+  "验收性质": "内部验收",
+  "用户确认": false,
+  "记录日期": "2026-12-27",
+  "范围": "独立静态手办样稿，仅限所列版本。",
+  "审看依据": "主创统筹已审看卡比·拉梅静态棚拍。Blender 4.5.18 LTS 在临时副本回读原生工程和 GLB，36 个雕塑网格及整份复验报告与交付记录一致。",
+  "审看图": "art/maquettes/khaby/Studio.png",
+  "校验报告": "art/maquettes/khaby/verification.json",
+  "限制": [
+    "掌心与手背之间的颜色过渡略硬，斜侧面更明显。",
+    "GLB 保留顶点色，布料微纹理与明暗细节比原生工程简化。",
+    "内部验收不涵盖用户确认、真人授权、实体打印、绑定、动作或可玩角色接入。"
+  ],
+  "输入": {
+    "art/maquettes/khaby/Khaby.blend": "2d47f0eb25487111839814c419d54b726b65809fd99f2888755b5a7cf931a593",
+    "art/maquettes/khaby/Khaby.glb": "c0ddf7737275615f53e30818ce0505ee6316a5d1fd9e6f3179abc90615c606c6",
+    "art/maquettes/khaby/Studio.png": "4760886469343e4fffec4730114795b3b062f74eb192f1dfe566762e8aa1e394",
+    "art/maquettes/khaby/Portrait.png": "bed270aad2e87c1ebdc9f5c9453ffff524f50bb56edb7a54f9defbc4dc0e40f9",
+    "art/maquettes/khaby/Front.png": "636390290c07f5f40897cd2e42d27f69de6aaa4c0fe94518a906a07c38768221",
+    "art/maquettes/khaby/Profile.png": "ba2a3b2a5ba7b8e906d2bef71b367b59bd5d5619506eea65795f88ba860cf21c",
+    "art/maquettes/khaby/Back.png": "d39e7e4e8dc5519661bbe6d6eccd7b0ec373277c4cbc7cb1160fbc6bbfc4deb3"
+  }
+}

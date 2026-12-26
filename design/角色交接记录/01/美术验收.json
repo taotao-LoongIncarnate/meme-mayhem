@@ -1,0 +1,26 @@
+{
+  "编号": "01",
+  "姓名": "王境泽",
+  "负责人": "主创统筹",
+  "状态": "通过",
+  "验收性质": "内部验收",
+  "用户确认": false,
+  "记录日期": "2026-12-27",
+  "范围": "独立静态手办样稿，仅限所列版本。",
+  "审看依据": "主创统筹审看王境泽棚拍近景，结合 Blender 4.5.18 LTS 本地复验，原生工程与 GLB 均为 22 个雕塑网格。",
+  "审看图": "art/maquettes/wang/Portrait.png",
+  "校验报告": "art/maquettes/wang/verification.json",
+  "限制": [
+    "脸部与手势为卡通近似，未核准真人相似度。",
+    "GLB 简化材质细节，未完整保留 Blender 程序纹理与棚拍光照。",
+    "不涵盖用户确认、授权、实体打印、绑定、动作或引擎接入。"
+  ],
+  "输入": {
+    "art/maquettes/wang/Zhenxiang.blend": "41dfa61db01f936107bbe93ef68bf2c719df11aa790d7e70ca8fe680fb76cc54",
+    "art/maquettes/wang/Zhenxiang.glb": "2f9e5248ae69d1f564abf6de000f23f170fde2b7be062c9dab056b689e0bda00",
+    "art/maquettes/wang/Front.png": "ebcb6fa50475301ba955e6c624c6eb695b192b5f70256efb6e5931c01fe51db3",
+    "art/maquettes/wang/ThreeQuarter.png": "f1273b158494916bd42b38ae03e99e205564d59ba27dfce2596e132bcf6be917",
+    "art/maquettes/wang/Back.png": "7514bbb8a1c5efd17cbb06bbabf94823abc00915d42c9dea169a3a8bccb37d93",
+    "art/maquettes/wang/Portrait.png": "1dabfd8622d916a7a6b7c9a10edb286603b41429bcf3cc528ecd02041ce95297"
+  }
+}
