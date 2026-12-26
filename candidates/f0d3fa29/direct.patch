@@ -1,0 +1,548 @@
+--- a/game/CONTROLS.md
++++ b/game/CONTROLS.md
+@@ -47,6 +47,11 @@
+ 
+ 自由练习从站立靶开始。挡后反打课切连续重击靶。复位补满气，保留靶型与课程。训练栏仅统计当前或最近一段连击，格挡削血单列。[逐课输入和伤害](training/README.md)。
+ 
+-对战中查看招表会暂停，关掉招表后再继续。失焦或正在使用的手柄断开会暂停，恢复时摇杆先回中，重新按住方向和防御。结算可立即重赛、交换角色再战或返回选人。有明确受击趋势时，结算只提示落败的人类玩家。
++对战中查看招表会暂停，关掉招表后再继续。失焦或在用手柄断开时，即使在两回合之间也会暂停。回焦后按 Esc 或 Start 继续，摇杆先回中，方向和防御重新按。键盘随时可用。
++暂停或返回时，请等页面切换后再按下一键。切换瞬间一起按下的方向、确认和攻击不会带进下一页或对战。
++
++单人或练习的 1P 手柄断开后，剩下的手柄接管 1P，重新接入的手柄先待用。本地双人掉线不会改变另一位玩家的席位。临时借给 1P 的手柄回到双人时恢复 2P，主动换席优先。
++
++比赛已经分出胜负时照常进入结算。结算可立即重赛、交换角色再战或返回选人。有明确受击趋势时，结算只提示落败的人类玩家。
+ 
+ **M** 切换游戏静音，**F2** 切换流畅 / 高画质。设置页可改音量、静音、画质、窗口、震屏和闪光，选“保存并返回”才写入。设置内 M / F2 只改草稿，Esc / B 取消。默认流畅，保留垂直同步和 60 FPS 上限。
+--- a/game/INTERFACE.md
++++ b/game/INTERFACE.md
+@@ -1,4 +1,6 @@
+ # 4.8 标准版 · 独立场景接口
++
++按两次主场景 _physics_process 之间划分输入批次。进入暂停、暂停中切页、返回、重赛或接管演示后，同批余下事件仍更新按键释放、手柄按下状态和摇杆回中，不再触发菜单或战斗命令。全局 F2 和 M 仍有效，但设置切换或被迫暂停时也要等下一步。下一个物理步起允许新按键，包括设置打开期间。主菜单选人开局和同一页面的方向加确认仍即时处理。自动化操作连续切页时，在两次独立操作之间推进一帧。
+ 
+ 主入口 res://main.tscn。交付的 game 已包含完整夜市舞台、HUD 和两台程序化测试机，直接从该目录导出。外部模块不控制相机、逻辑或输入。坐标单位为米。16:9，UI 设计尺寸 1600×900，保持宽高比。
+ 
+@@ -39,7 +41,7 @@
+ |音效和画面设置|F4|菜单或暂停 RB，B 取消，A 确认|
+ |换课或隐藏训练反馈|练习 F5|练习按下左摇杆 LS|
+ 
+-单手柄配键盘时，在首行左右切到本地双人，再按 F6 或 LS 可把手柄拨给 2P。键盘 1P 和 2P 从不互换。单人或练习开局仅有一只手柄时由它控制 1P，回到本地双人恢复原先偏好。有两只手柄时，单人模式的 2P 手柄不参与战斗。任何已分配手柄可操作菜单。掉线保留另一只的位置，拔掉正在使用的手柄会暂停，可用键盘继续。仅出现手柄事件而无设备连接登记时忽略，以免离线设备误入。
++单手柄配键盘时，在首行左右切到本地双人，再按 F6 或 LS 可把手柄拨给 2P。键盘 1P 和 2P 从不互换。单人或练习开局仅有一只手柄时由它控制 1P，回到本地双人恢复原先偏好。有两只手柄时，单人模式的 2P 手柄不参与战斗。任何已分配手柄可操作菜单。本地双人掉线保留另一只的位置。单人或练习的 1P 手柄断开时，唯一剩余手柄临时接管 1P，重连的手柄先待用。回到双人恢复临时借用的 2P，主动换席优先。失焦或在用手柄掉线会暂停比赛，包括非终局的回合过渡。回焦或重连后需显式继续，可用键盘。已决出胜负时照常进入结算。仅出现手柄事件而无设备连接登记时忽略，以免离线设备误入。
+ 
+ 摇杆分轴达到 0.55 触发，回到 0.35 以内释放。左右同按、上下同按各自中立。方向短点在当步保留，先松再反向以新方向为准。常规暂停、失焦和重置清除人类玩家的输入及待执行招式。回来后摇杆请先回中，重新按住防御。Alt+Tab 不会换人。每次从选人页进入练习都以站立靶开始，练习内复位保留靶型。
+ 
+--- a/game/main.gd
++++ b/game/main.gd
+@@ -30,6 +30,8 @@
+ var brains := []
+ var mode := "menu"
+ var prior := "menu"
++# Discard commands routed to another page within the same physics interval.
++var input_handoff := ""
+ var cursor := 0
+ var cpu := true
+ var level := 0
+@@ -200,7 +202,10 @@
+ func _lost_input():
+ 	resume_after_settings = false
+ 	_clear_player_input()
+-	if mode in ["fight","intro"] and not auto and not showing and captures == "": _pause()
++	# Only non-final KOs/timeouts advance to another round without a menu.
++	var advancing := mode in ["fight","intro"] or (mode=="end" and not match_point)
++	if advancing and not auto and not showing and captures == "": _pause()
++	if mode == "pause" or (mode == "guide" and fx.paused): input_handoff = "lost"
+ 
+ func _joy_changed(id: int, connected: bool):
+ 	if connected:
+@@ -214,7 +219,12 @@
+ 	if settings_open: settings_panel.queue_redraw()
+ 	if local_second == id: local_second = -1
+ 	if seat == 0 or not (cpu or training): _lost_input()
+-	_notice("手柄 %d 断开   ·   键盘可继续" % (id+1))
++	# Clear the parked controller's held inputs before making it playable.
++	if seat == 0 and (cpu or training) and not showing and controls.seats[1] >= 0:
++		_prefer_single()
++		_notice("手柄 %d 断开   ·   %s 接管 1P" % [id+1,_seat_text(0)])
++	else:
++		_notice("手柄 %d 断开   ·   键盘可继续" % (id+1))
+ 
+ func _notice(message: String):
+ 	input_notice = message
+@@ -230,7 +240,8 @@
+ 			local_second = controls.seats[1]
+ 			controls.seats.reverse()
+ 	elif local_second >= 0:
+-		if controls.seats[0] == local_second and controls.devices.size()==1:
++		# Restore the borrowed local seat even if a second pad joined practice.
++		if controls.seats[0] == local_second:
+ 			controls.seats.reverse()
+ 		local_second = -1
+ 
+@@ -267,16 +278,30 @@
+ 		_clear_player_input()
+ 		_sync()
+ 
++func _input_page() -> String:
++	return "settings" if settings_open else ("show" if showing else mode)
++
+ func _input(event):
+ 	if auto or captures != "" or not focused: return
+ 	var key := 0
+-	var state: String = "settings" if settings_open else ("show" if showing else mode)
++	# A non-playing route still tracks releases, pad button edges and stick centering.
++	var state := "handoff" if input_handoff != "" else _input_page()
+ 	if event is InputEventKey:
+ 		key = controls.keyboard(event,state in ["intro","fight"])
+ 	elif event is InputEventJoypadButton or event is InputEventJoypadMotion:
+ 		key = controls.gamepad(event,state,training,cpu or training)
+ 	else: return
+ 	if key == 0: return
++	if input_handoff != "":
++		# Quality and mute are global except when editing the settings draft.
++		if key in [KEY_F2, KEY_M] and not settings_open and input_handoff not in ["settings","lost"]:
++			_route_key(key)
++		return
++	_route_key(key)
++	# Keep normal selection, same-page navigation and combat chords immediate.
++	if state != "menu" and state != _input_page(): input_handoff = state
++
++func _route_key(key: int):
+ 	if settings_open:
+ 		settings_panel.handle_key(key)
+ 		return
+@@ -417,6 +442,7 @@
+ 	return 0
+ 
+ func _physics_process(_dt):
++	input_handoff = ""
+ 	if settings_open or _preview_hold: return
+ 	elapsed += 1
+ 	if captures != "": _preview()
+--- a/game/tests/after_round.gd
++++ b/game/tests/after_round.gd
+@@ -190,12 +190,15 @@
+ 	frames(254)
+ 	check(main.showing and main.duel.fighters[1].hp<100 and main.recap.counts==[{},{}],"demo excluded")
+ 	tap(KEY_ENTER)
++	frames(1)
+ 	tap(KEY_J)
+ 	frames(20)
+ 	check(main.training and main.duel.fighters[1].hp<100 and main.recap.counts==[{},{}],"practice excluded")
+ 	tap(KEY_ESCAPE)
++	frames(1)
+ 	tap(KEY_UP)
+ 	tap(KEY_ENTER)
++	frames(1)
+ 	tap(KEY_RIGHT)
+ 	tap(KEY_ENTER)
+ 	check(not main.cpu and main.mode=="intro","local setup")
+@@ -217,10 +220,13 @@
+ 	note = main.recap.advice(1,true,[0,-1])
+ 	check(note.size()==2 and "1P" in note[0] and "W" in note[1] and "手柄 ↑" in note[1],"1P pad and keyboard")
+ 	tap(KEY_ENTER)
++	frames(1)
+ 	check(main.recap.counts==[{},{}] and main.mode=="intro","immediate rematch")
+ 	tap(KEY_ESCAPE)
++	frames(1)
+ 	tap(KEY_UP)
+ 	tap(KEY_ENTER)
++	frames(1)
+ 	main.rng.seed = 3814
+ 	tap(KEY_RIGHT)
+ 	tap(KEY_ENTER)
+@@ -234,6 +240,7 @@
+ 	tap(KEY_UP)
+ 	tap(KEY_ENTER)
+ 	check(main.mode=="menu" and main.recap.counts==[{},{}],"return to selection")
++	frames(1)
+ 	main.rng.seed = 3814
+ 	tap(KEY_ENTER)
+ 	var prev := 0
+--- a/game/tests/audio_hooks.gd
++++ b/game/tests/audio_hooks.gd
+@@ -51,6 +51,7 @@
+ 	ticks(1)
+ 	check(sound._tick==234 and sound._serial.get("guard")==1 and main.demo_blocked,"demo guard on contact")
+ 	tap(KEY_ESCAPE)
++	ticks(1)
+ 	check(main.mode=="menu" and sound._tick==0,"back clears combat")
+ 	main.training=true
+ 	main._start()
+@@ -70,11 +71,13 @@
+ 	tap(KEY_M)
+ 	check(main.muted and sound._silent() and sound._tick==0,"mute flush")
+ 	tap(KEY_F4)
++	ticks(1)
+ 	check(main.mode=="pause" and panel.draft.muted and sound._tick==0,"F4 during practice")
+ 	tap(KEY_M)
+ 	ticks(12)
+ 	check(sound._tick==0 and not panel.draft.muted and main.muted,"draft does not unmute")
+ 	tap(KEY_ESCAPE)
++	ticks(1)
+ 	check(main.mode=="fight" and sound._silent(),"cancel preserves mute")
+ 	tap(KEY_M)
+ 	check(not main.muted and not sound._silent(),"unmute")
+@@ -83,6 +86,7 @@
+ 	tap(KEY_J)
+ 	ticks(6)
+ 	tap(KEY_F4)
++	ticks(1)
+ 	check(sound._tick==0 and sound._serial.is_empty(),"F4 clears live impact")
+ 	for i in 6: tap(KEY_LEFT)
+ 	for i in 4: tap(KEY_DOWN)
+@@ -103,6 +107,7 @@
+ 	main._notification(Node.NOTIFICATION_APPLICATION_FOCUS_OUT)
+ 	check(main.mode=="pause" and sound._tick==0 and sound._serial.is_empty(),"focus loss flush")
+ 	main._notification(Node.NOTIFICATION_APPLICATION_FOCUS_IN)
++	ticks(1)
+ 	tap(KEY_ESCAPE)
+ 	ticks(13)
+ 	check(not sound._serial.has("jab"),"focus return no replay")
+--- a/game/tests/local_controls.gd
++++ b/game/tests/local_controls.gd
+@@ -92,6 +92,7 @@
+ 	press(4,JOY_BUTTON_DPAD_RIGHT)
+ 	check(host.guide_page==1,"guide next")
+ 	press(4,JOY_BUTTON_B)
++	frames(1)
+ 	press(4,JOY_BUTTON_Y)
+ 	check(host.showing,"pad demo")
+ 	press(4,JOY_BUTTON_DPAD_RIGHT)
+@@ -119,17 +120,23 @@
+ 	chords()
+ 	press(4,JOY_BUTTON_BACK)
+ 	check(host.mode=="guide" and host.fx.paused,"guide from practice pauses")
++	frames(1)
+ 	press(4,JOY_BUTTON_BACK)
+ 	check(host.mode=="pause","guide returns to pause")
++	frames(1)
+ 	press(4,JOY_BUTTON_START)
+ 	check(host.mode=="fight","start resumes")
++	frames(1)
+ 	press(4,JOY_BUTTON_START)
++	frames(1)
+ 	press(4,JOY_BUTTON_DPAD_UP)
+ 	press(4,JOY_BUTTON_A)
+ 	check(host.mode=="menu" and not host.training,"pad returns to selection")
++	frames(1)
+ 	tap(KEY_F3)
+ 	press(4,JOY_BUTTON_B)
+ 	check(host.mode=="menu" and not host.showing,"F3 exit")
++	frames(1)
+ 	press(4,JOY_BUTTON_DPAD_RIGHT)
+ 	press(4,JOY_BUTTON_LEFT_STICK)
+ 	check(not host.cpu and host.controls.seats==[-1,4],"keyboard P1 pad P2")
+@@ -150,9 +157,11 @@
+ 	press(9,JOY_BUTTON_START)
+ 	check(host.mode=="fight","unassigned pad cannot pause")
+ 	press(4,JOY_BUTTON_START)
++	frames(1)
+ 	tap(KEY_F6)
+ 	check(host.controls.seats==[4,7] and host.mode=="pause","F6 swaps both seats")
+ 	press(7,JOY_BUTTON_START)
++	frames(1)
+ 	var bits := [D.LEFT,D.RIGHT,D.UP,D.DOWN,D.LIGHT,D.HEAVY,D.SKILL,D.GUARD]
+ 	for i in 8:
+ 		var button = host.controls.BUTTONS[i]
+@@ -188,7 +197,9 @@
+ 	press(7,JOY_BUTTON_START)
+ 	check(host.mode=="pause","unfocused input rejected")
+ 	host._notification(Node.NOTIFICATION_APPLICATION_FOCUS_IN)
++	frames(1)
+ 	press(7,JOY_BUTTON_START)
++	frames(1)
+ 	axis(4,JOY_AXIS_LEFT_X,-0.98)
+ 	check(host.mode=="fight" and host.held==[0,0],"resuming requires fresh stick tilt")
+ 	axis(4,JOY_AXIS_LEFT_X,0.0)
+@@ -199,9 +210,11 @@
+ 	check(host.mode=="pause" and host.held==[0,0] and host.controls.seats==[4,-1],"disconnect pauses and preserves other pad")
+ 	host._joy_changed(2,true)
+ 	check(host.controls.seats==[4,2],"replacement in empty seat")
++	frames(1)
+ 	press(2,JOY_BUTTON_START)
+ 	press(7,JOY_BUTTON_A)
+ 	check(host.mode=="fight" and host.held==[0,0] and host.edges==[0,0],"stale device rejected")
++	frames(1)
+ 	host._menu()
+ 	host.cpu=true
+ 	press(4,JOY_BUTTON_A)
+@@ -213,7 +226,9 @@
+ 	check(host.mode=="fight","unused CPU pad removal is harmless")
+ 	host._joy_changed(4,false)
+ 	check(host.mode=="pause","active pad unplug")
++	frames(1)
+ 	tap(KEY_ESCAPE)
++	frames(1)
+ 	key(KEY_I)
+ 	check(host.held[0]==D.GUARD,"keyboard available without pads")
+ 	host._menu()
+@@ -519,6 +534,7 @@
+ 	host._camera(1,true)
+ 	check(is_equal_approx(host.camera.h_offset,0.17*0.75*sin(5*2.46)) and is_equal_approx(host.camera.v_offset,0.17*0.75*cos(5*2.16)*0.53),"shake scales both axes")
+ 	host.fx.shake=0.0
++	frames(1)
+ 	tap(KEY_F4)
+ 	press(3,JOY_BUTTON_DPAD_UP)
+ 	press(3,JOY_BUTTON_DPAD_LEFT)
+@@ -535,6 +551,7 @@
+ 	check(host.fx.settings_panel==panel and panel.shake_scale==1.0 and not panel.reduce_flash,"default effects")
+ 	check(Engine.max_fps==60 and Engine.physics_ticks_per_second==60,"frame limits")
+ 	settings_roundtrip()
++	frames(1)
+ 	tap(KEY_M)
+ 	tap(KEY_F2)
+ 	tap(KEY_F4)
+@@ -544,6 +561,7 @@
+ 	check(host.muted and not host.fast and panel.draft.fast and not panel.draft.muted,"draft does not change live game")
+ 	tap(KEY_ESCAPE)
+ 	check(host.muted and not host.fast and not host.settings_open,"cancel discards options")
++	frames(1)
+ 	tap(KEY_M)
+ 	tap(KEY_F2)
+ 	tap(KEY_F4)
+@@ -551,9 +569,11 @@
+ 	check(host.settings_open and host.settings_panel.visible and host.settings_panel.cursor==1 and host.cursor==0,"isolated settings navigation")
+ 	press(3,JOY_BUTTON_B)
+ 	check(not host.settings_open and host.mode=="menu","cancel settings to menu")
++	frames(1)
+ 	press(3,JOY_BUTTON_RIGHT_SHOULDER)
+ 	tap(KEY_F4)
+ 	check(not host.settings_open and not host.settings_panel.visible,"pad settings / F4 cancel")
++	frames(1)
+ 	press(3,JOY_BUTTON_DPAD_UP)
+ 	press(3,JOY_BUTTON_DPAD_UP)
+ 	press(3,JOY_BUTTON_A)
+@@ -584,22 +604,30 @@
+ 	check(host.settings_open and host.clock==old_clock and not host.feedback.visible,"settings freeze practice")
+ 	tap(KEY_ESCAPE)
+ 	check(host.mode=="fight" and host.feedback.visible,"restore direct settings entry")
++	frames(1)
+ 	press(3,JOY_BUTTON_START)
++	frames(1)
+ 	press(3,JOY_BUTTON_RIGHT_SHOULDER)
++	frames(1)
+ 	press(3,JOY_BUTTON_BACK)
+ 	check(host.mode=="pause" and not host.settings_open and not host.feedback.visible,"settings from pause stay paused")
++	frames(1)
+ 	press(3,JOY_BUTTON_START)
++	frames(1)
+ 	tap(KEY_F4)
+ 	host._notification(Node.NOTIFICATION_APPLICATION_FOCUS_OUT)
+ 	host._notification(Node.NOTIFICATION_APPLICATION_FOCUS_IN)
++	frames(1)
+ 	tap(KEY_F4)
+ 	check(host.mode=="pause" and not host.settings_open,"focus loss prevents settings auto-resume")
++	frames(1)
+ 	host._menu()
+ 	tap(KEY_F3)
+ 	check(not host.feedback.visible,"coach hidden during demonstration")
+ 	frames(110)
+ 	press(3,JOY_BUTTON_A)
+ 	check(coach.visible and coach.coach.goal==0 and coach.coach.history.is_empty(),"F3 takeover fresh session")
++	frames(1)
+ 	tap(KEY_F5)
+ 	host._menu()
+ 	check(coach.coach.goal==0 and not coach.visible,"menu clears last lesson")
+--- a/game/tests/navigation.gd
++++ b/game/tests/navigation.gd
+@@ -59,20 +59,25 @@
+ 	frames(142)
+ 	check(main.duel.fighters[1].hp==80 and main.duel.fighters[0].stock==0,"demo ninth guarded")
+ 	tap(KEY_ESCAPE)
++	frames(1)
+ 	check(main.mode=="menu" and not main.showing and not main.swap,"exit demo restore")
+ 	tap(KEY_F3)
+ 	tap(KEY_RIGHT)
+ 	tap(KEY_ENTER)
+ 	check(main.training and not main.showing and main.swap and main.dummy==0,"demo to practice")
++	frames(1)
+ 	tap(KEY_TAB)
+ 	tap(KEY_ESCAPE)
++	frames(1)
+ 	tap(KEY_UP)
+ 	tap(KEY_ENTER)
++	frames(1)
+ 	tap(KEY_F1)
+ 	tap(KEY_RIGHT)
+ 	tap(KEY_RIGHT)
+ 	check(main.mode=="guide" and main.guide_page==2,"guide navigation")
+ 	tap(KEY_ESCAPE)
++	frames(1)
+ 	tap(KEY_TAB)
+ 	check(main.duel.fighters[0].id=="echo","swap")
+ 	tap(KEY_RIGHT)
+@@ -91,7 +96,9 @@
+ 	check(not main.fast and main.duel.remaining==before,"switch while paused")
+ 	tap(KEY_F2)
+ 	tap(KEY_F1)
++	frames(1)
+ 	tap(KEY_ESCAPE)
++	frames(1)
+ 	tap(KEY_ESCAPE)
+ 	check(main.mode=="fight","resume")
+ 	frames(40)
+@@ -106,9 +113,12 @@
+ 	tap(KEY_DOWN)
+ 	tap(KEY_ENTER)
+ 	check(main.mode=="intro" and main.wins==[0,0] and not main.swap,"swap rematch")
++	frames(1)
+ 	tap(KEY_ESCAPE)
++	frames(1)
+ 	tap(KEY_UP)
+ 	tap(KEY_ENTER)
++	frames(1)
+ 	check(main.mode=="menu","return")
+ 	tap(KEY_UP)
+ 	tap(KEY_UP)
+@@ -139,6 +149,7 @@
+ 	frames(40)
+ 	check(main.duel.fighters[0].hp<100,"heavy dummy")
+ 	tap(KEY_ESCAPE)
++	frames(1)
+ 	tap(KEY_UP)
+ 	tap(KEY_ENTER)
+ 	check(not main.training and main.mode=="menu","exit practice")
+--- a/game/training/README.md
++++ b/game/training/README.md
+@@ -18,6 +18,8 @@
+ | 第九击 | 无此课 | 满气 K＋L，八击实扣 18，收招后 5 秒内只按 L，命中 20，被挡削血 2 |
+ 
+ 回响重开大招时旧第九击作废。新大招被挡或打空不会留第九击，打满八击后重获完整倒计时。第九击课会提示旧招作废、重新留招和释放。
++
++切课时，已生效的重誓、已留的快击或上挑、仍在倒计时内的第九击都保留。真实消耗这些准备后已经起手、尚未接触的攻击也能被对应课程识别。必须在该课命中才算完成，过期、格挡和切换前已命中的招式不算。连段和挡后反打仍从该课的第一步练起。
+ 
+ ## 主程序接线
+ 
+--- a/game/training/coach.gd
++++ b/game/training/coach.gd
+@@ -37,9 +37,8 @@
+ var _heavy_start_edge := -1
+ var _guard_wait := false
+ var _guarded_move := ""
+-var _break_seen := false
+-var _stock_seen := false
+-var _released := false
++# Tracks a real resource spend until contact, even while another lesson is shown.
++var _committed := ""
+ var _late := false
+ var _distance_miss := false
+ var _start_seen := false
+@@ -74,6 +73,7 @@
+ 	grouped = false
+ 	_clock = 0
+ 	_combo_hits = 0
++	_committed = ""
+ 	_snapshot(p, duel.fighters[1])
+ 	_new_attempt()
+ 
+@@ -87,9 +87,6 @@
+ 	_heavy_start_edge = -1
+ 	_guard_wait = false
+ 	_guarded_move = ""
+-	_break_seen = false
+-	_stock_seen = false
+-	_released = false
+ 	_late = false
+ 	_start_seen = false
+ 
+@@ -98,6 +95,18 @@
+ 	if goal == Goal.NINTH and role == "oath":
+ 		goal = Goal.OFF
+ 	_new_attempt()
++	# Only the next contact may score. Never inherit a combo or a guard.
++	if goal == Goal.NINTH:
++		if _committed == "ninth": _say("第九击已放，等命中或格挡")
++		elif _old_stock == 9 and _old_timer > 0: _say("已留第九击，倒计时内只按技")
++	elif goal == Goal.MECHANIC and role == "echo":
++		if _committed == "release": _say("留击已放，等命中或格挡")
++		elif _old_stock in [1,2]: _say("已留击，收招后松方向只按技")
++		elif _old_stock == 9: _say("已留第九击，切到第九击课再放")
++	elif goal == Goal.MECHANIC and role == "oath":
++		if _committed == "break": _say("推掌已出，等命中或格挡")
++		elif _old_vow >= 0 and _old_oath == 0:
++			_say("蓄力已满，按重推掌" if _old_vow == 180 else "重誓生效，等收招后按重")
+ 
+ func sync_buttons(p):
+ 	# The host clears held input on pause and device loss, outside Duel.tick.
+@@ -217,10 +226,10 @@
+ func _hit(p, move: String):
+ 	if goal == Goal.MECHANIC:
+ 		if role == "oath":
+-			if move == "break" and _break_seen and p.power >= 3:
++			if move == "break" and _committed == move and p.power >= 3:
+ 				_pass("反悔推掌命中，蓄力加成 +%d" % p.power)
+ 			else: _say("先松方向只按技，再用重击反悔", true)
+-		elif move == "release" and _released:
++		elif move == "release" and _committed == move:
+ 			_pass("留击释放命中")
+ 		elif move == "light" or move == "upper":
+ 			_say("命中！松开方向只按技留招")
+@@ -228,7 +237,7 @@
+ 			_say("快击已留，收招后松方向只按技")
+ 		else: _say("轻击命中只按技留招，再按技释放", true)
+ 	elif goal == Goal.NINTH:
+-		if move == "ninth" and _released:
++		if move == "ninth" and _committed == move:
+ 			_pass("第九击命中")
+ 		elif move == "super":
+ 			_say("已留第九击，收招后 5 秒内只按技" if p.stock == 9 else "八击连打中，先松开重和技")
+@@ -239,28 +248,20 @@
+ func _observe_mechanic(p, started: bool):
+ 	if goal == Goal.MECHANIC and role == "oath":
+ 		if p.vow >= 0 and _old_vow < 0:
+-			_break_seen = false
+ 			_say("重誓生效，等收招后按重" if p.oath == 0 else "誓言不同，松开方向只按技", p.oath != 0)
+ 		if not failed and p.vow >= 0 and p.oath == 0 and _old_move == "vow" and p.move == "":
+ 			_say("按重反悔，也可等满 3 秒再按")
+ 		if p.vow == 180 and _old_vow < 180 and p.oath == 0: _say("蓄力已满，按重推掌")
+-		if started and p.move == "break":
+-			_break_seen = _old_vow >= 0 and _old_oath == 0 and p.power >= 3
++
+ 	if role == "echo" and goal in [Goal.MECHANIC,Goal.NINTH]:
+-		var wanted := "ninth" if goal == Goal.NINTH else "release"
+-		if p.stock != _old_stock and p.stock != 0:
+-			_stock_seen = p.stock == 9 if goal == Goal.NINTH else p.stock in [1,2]
+-			if _stock_seen: _say("已留第九击，收招后 5 秒内只按技" if p.stock == 9 else "已留击，收招后松方向只按技")
+-		# A late guard upgrades the same attack in place, after its stock was spent.
+-		if started and p.move == wanted and _old_move != wanted:
+-			_released = _stock_seen and _old_stock > 0 and not p.stock
+-			if wanted == "ninth": _say("第九击已放，等命中或格挡")
++		if p.stock != _old_stock:
++			if goal == Goal.NINTH and p.stock == 9: _say("已留第九击，收招后 5 秒内只按技")
++			elif goal == Goal.MECHANIC and p.stock in [1,2]: _say("已留击，收招后松方向只按技")
++		if goal == Goal.NINTH and started and p.move == "ninth":
++			_say("第九击已放，等命中或格挡")
+ 		if started and p.move == "super" and (_old_stock == 9 or _old_move == "ninth"):
+-			_stock_seen = false
+-			_released = false
+ 			_say("重开大招，旧第九击作废。打完八击再留")
+ 		elif _old_stock == 9 and p.stock == 0 and _old_timer == 1 and p.move != "ninth":
+-			_stock_seen = false
+ 			_say("第九击已过期。收招后 5 秒内只按技",true)
+ 	if goal == Goal.SECOND and progress == 2 and p.move == "vow" and p.frame == D.CHORD_FRAMES + 1:
+ 		progress = 0
+@@ -305,8 +306,17 @@
+ 		_combo_hits = 0
+ 		hits = 0
+ 		total = 0
++	var started: bool = p.move != "" and p.frame == 0 and (p.move != _old_move or _old_frame != 0)
++	# A late EX upgrade can restart frame zero of the same move after spending stock.
++	if started and p.move != _old_move:
++		_committed = ""
++		if p.move == "ninth" and _old_stock == 9 and _old_timer > 0 and not p.stock:
++			_committed = p.move
++		elif p.move == "release" and _old_stock in [1,2] and not p.stock:
++			_committed = p.move
++		elif p.move == "break" and _old_vow >= 0 and _old_oath == 0 and p.power >= 3:
++			_committed = p.move
+ 	if goal != Goal.OFF and not done:
+-		var started: bool = p.move != "" and p.frame == 0 and (p.move != _old_move or _old_frame != 0)
+ 		if started:
+ 			_start_seen = true
+ 			_distance_miss = true
+@@ -378,4 +388,5 @@
+ 			elif not p.plate and _old_plate != 0:
+ 				_say("餐盘已收回，前＋技可再次出盘")
+ 		if not cue.is_empty(): _say(cue,true)
++	if p.move != _committed or p.touched: _committed = ""
+ 	_snapshot(p,t)
