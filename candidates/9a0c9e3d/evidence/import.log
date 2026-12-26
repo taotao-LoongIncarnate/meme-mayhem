@@ -1,0 +1,84 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[   0% ] first_scan_filesystem | Started 项目初始化 (5 steps)
+[   0% ] first_scan_filesystem | 正在扫描文件结构……
+[  16% ] first_scan_filesystem | 正在加载全局类名……
+[  33% ] first_scan_filesystem | 正在校验 GDExtension……
+[  50% ] first_scan_filesystem | 正在创建自动加载脚本……
+[  66% ] first_scan_filesystem | 正在初始化插件……
+[  83% ] first_scan_filesystem | 正在启动文件扫描……
+[ DONE ] first_scan_filesystem
+
+[   0% ] update_scripts_classes | Started 正在注册全局类…… (35 steps)
+[   0% ] update_scripts_classes | 
+[   2% ] update_scripts_classes | 
+[   5% ] update_scripts_classes | 
+[   8% ] update_scripts_classes | 
+[  11% ] update_scripts_classes | 
+[  13% ] update_scripts_classes | 
+[  16% ] update_scripts_classes | 
+[  19% ] update_scripts_classes | 
+[  22% ] update_scripts_classes | 
+[  25% ] update_scripts_classes | 
+[  27% ] update_scripts_classes | 
+[  30% ] update_scripts_classes | 
+[  33% ] update_scripts_classes | 
+[  36% ] update_scripts_classes | 
+[  38% ] update_scripts_classes | 
+[  41% ] update_scripts_classes | 
+[  44% ] update_scripts_classes | 
+[  47% ] update_scripts_classes | 
+[  50% ] update_scripts_classes | 
+[  52% ] update_scripts_classes | 
+[  55% ] update_scripts_classes | 
+[  58% ] update_scripts_classes | 
+[  61% ] update_scripts_classes | 
+[  63% ] update_scripts_classes | 
+[  66% ] update_scripts_classes | 
+[  69% ] update_scripts_classes | 
+[  72% ] update_scripts_classes | 
+[  75% ] update_scripts_classes | 
+[  77% ] update_scripts_classes | 
+[  80% ] update_scripts_classes | 
+[  83% ] update_scripts_classes | 
+[  86% ] update_scripts_classes | 
+[  88% ] update_scripts_classes | 
+[  91% ] update_scripts_classes | 
+[  94% ] update_scripts_classes | 
+[ DONE ] update_scripts_classes
+
+[   0% ] _update_scan_actions | Started 正在扫描动作…… (5 steps)
+[   0% ] _update_scan_actions | kitchens.png
+[  16% ] _update_scan_actions | lettering.png
+[  33% ] _update_scan_actions | pavement.jpg
+[  50% ] _update_scan_actions | river.png
+[  66% ] _update_scan_actions | wayfinding.png
+[ DONE ] _update_scan_actions
+
+[   0% ] reimport | Started 正在导入或重新导入资产 (5 steps)
+[   0% ] reimport | 正在准备重新导入文件……
+[  16% ] reimport | 正在准备重新导入文件……
+[  33% ] reimport | 正在准备重新导入文件……
+[  50% ] reimport | 正在准备重新导入文件……
+[  66% ] reimport | 正在准备重新导入文件……
+[   0% ] reimport | 正在执行重新导入的前置操作……
+[   0% ] reimport | kitchens.png
+[   0% ] reimport | kitchens.png
+[  16% ] reimport | lettering.png
+[  33% ] reimport | pavement.jpg
+[  33% ] reimport | pavement.jpg
+[  50% ] reimport | river.png
+[  66% ] reimport | wayfinding.png
+[  66% ] reimport | wayfinding.png
+[  83% ] reimport | 正在结束资产导入……
+[ DONE ] reimport
+
+[   0% ] reimport | Started 正在导入或重新导入资产 (5 steps)
+[   0% ] reimport | 正在执行重新导入的后置操作……
+[ DONE ] reimport
+
+[   0% ] loading_editor_layout | Started 正在加载编辑器 (5 steps)
+[   0% ] loading_editor_layout | 正在加载编辑器布局……
+[  16% ] loading_editor_layout | 正在加载停靠面板……
+[ DONE ] loading_editor_layout
+

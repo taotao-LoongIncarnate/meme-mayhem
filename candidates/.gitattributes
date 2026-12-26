@@ -1,0 +1,2 @@
+# Frozen candidate. Preserve source and evidence file bytes, including mixed Windows line endings.
+9a0c9e3d/** -text !eol whitespace=cr-at-eol

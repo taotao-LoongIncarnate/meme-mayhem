@@ -1,0 +1,115 @@
+ARG main.gd for arg in OS.get_cmdline_user_args():
+ARG main.gd if arg == "--auto": auto = true
+ARG main.gd if arg == "--high": fast = false
+ARG main.gd if arg.begins_with("--shots="): captures = arg.trim_prefix("--shots=")
+ARG settings/panel.gd if "--high" in OS.get_cmdline_user_args():
+STATIC game files 104 reachable 30 tests excluded 41 excluded scripts 19
+RUNTIME scripts ['after_round/recap.gd', 'combat/brain.gd', 'combat/duel.gd', 'input/local_controls.gd', 'main.gd', 'settings/panel.gd', 'settings/preferences.gd', 'stage/market.gd', 'training/coach.gd', 'training/feedback.gd', 'ui/hud.gd', 'visual/body.gd', 'visual/dojo.gd', 'visual/overlay.gd', 'visual/sound.gd', 'visual/sparks.gd']
+GUARDS fps=60 physics=60 vsync=1, no project runtime switch
+ACCESS direct API scan only: settings file and preview PNG. No project native extension, process launch, network or recording API found.
+FILE other CONTROLS.md
+FILE other INTERFACE.md
+FILE other TESTING.md
+FILE reachable after_round/recap.gd
+FILE other after_round/recap.gd.uid
+FILE reachable combat/brain.gd
+FILE other combat/brain.gd.uid
+FILE reachable combat/duel.gd
+FILE other combat/duel.gd.uid
+FILE other export_presets.cfg
+FILE reachable input/local_controls.gd
+FILE other input/local_controls.gd.uid
+FILE reachable main.gd
+FILE other main.gd.uid
+FILE reachable main.tscn
+FILE reachable project.godot
+FILE reachable settings/panel.gd
+FILE other settings/panel.gd.uid
+FILE other settings/panel.tscn
+FILE reachable settings/preferences.gd
+FILE other settings/preferences.gd.uid
+FILE other settings/接入说明.md
+FILE reachable stage/arena.tscn
+FILE reachable stage/baked.tres
+FILE reachable stage/halo.gdshader
+FILE other stage/halo.gdshader.uid
+FILE reachable stage/kitchens.png
+FILE other stage/kitchens.png.import
+FILE reachable stage/lettering.png
+FILE other stage/lettering.png.import
+FILE reachable stage/market.gd
+FILE other stage/market.gd.uid
+FILE reachable stage/pavement.jpg
+FILE other stage/pavement.jpg.import
+FILE reachable stage/river.png
+FILE other stage/river.png.import
+FILE reachable stage/skyline.gdshader
+FILE other stage/skyline.gdshader.uid
+FILE reachable stage/steam.gdshader
+FILE other stage/steam.gdshader.uid
+FILE reachable stage/terrace.gdshader
+FILE other stage/terrace.gdshader.uid
+FILE reachable stage/wayfinding.png
+FILE other stage/wayfinding.png.import
+FILE exclude tests/Verify-Game.ps1
+FILE exclude tests/after_round.gd
+FILE exclude tests/after_round.gd.uid
+FILE exclude tests/audio_audit.gd
+FILE exclude tests/audio_audit.gd.uid
+FILE exclude tests/audio_hooks.gd
+FILE exclude tests/audio_hooks.gd.uid
+FILE exclude tests/audio_measure.py
+FILE exclude tests/body.a98dc15.gd.txt
+FILE exclude tests/camera_bounds.gd
+FILE exclude tests/camera_bounds.gd.uid
+FILE exclude tests/charged_chords.gd
+FILE exclude tests/charged_chords.gd.uid
+FILE exclude tests/cross_facing.gd
+FILE exclude tests/cross_facing.gd.uid
+FILE exclude tests/fast_pressure.gd
+FILE exclude tests/fast_pressure.gd.uid
+FILE exclude tests/local_controls.gd
+FILE exclude tests/local_controls.gd.uid
+FILE exclude tests/navigation.gd
+FILE exclude tests/navigation.gd.uid
+FILE exclude tests/night_cues.gd
+FILE exclude tests/night_cues.gd.uid
+FILE exclude tests/night_trajectory.gd
+FILE exclude tests/night_trajectory.gd.uid
+FILE exclude tests/ninth_lifetime.gd
+FILE exclude tests/ninth_lifetime.gd.uid
+FILE exclude tests/options.gd
+FILE exclude tests/options.gd.uid
+FILE exclude tests/pace.gd
+FILE exclude tests/pace.gd.uid
+FILE exclude tests/regression.gd
+FILE exclude tests/regression.gd.uid
+FILE exclude tests/render_geometry.gd
+FILE exclude tests/render_geometry.gd.uid
+FILE exclude tests/sound.18f972ef.gd.txt
+FILE exclude tests/sweep_response.gd
+FILE exclude tests/sweep_response.gd.uid
+FILE exclude tests/throw_symmetry.gd
+FILE exclude tests/throw_symmetry.gd.uid
+FILE other training/README.md
+FILE reachable training/coach.gd
+FILE other training/coach.gd.uid
+FILE reachable training/feedback.gd
+FILE other training/feedback.gd.uid
+FILE exclude training/verify.gd
+FILE other training/verify.gd.uid
+FILE reachable ui/hud.gd
+FILE other ui/hud.gd.uid
+FILE reachable ui/hud.tscn
+FILE reachable visual/body.gd
+FILE other visual/body.gd.uid
+FILE reachable visual/dojo.gd
+FILE other visual/dojo.gd.uid
+FILE reachable visual/overlay.gd
+FILE other visual/overlay.gd.uid
+FILE reachable visual/sound.gd
+FILE other visual/sound.gd.uid
+FILE reachable visual/sparks.gd
+FILE other visual/sparks.gd.uid
+SNAPSHOT 9a0c9e3d9592ae08407a31cd12d6f6b1aef10f70ca4bc7b1895292b2ba0ebf78
+PASS source only, no export

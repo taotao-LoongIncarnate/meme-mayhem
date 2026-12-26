@@ -1,0 +1,7 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=0
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+height=0.0 max_offset=(0.032205, 0.019407) camera=(0.065, 1.9861, 5.3)
+height=1.5 max_offset=(0.032205, 0.019407) camera=(0.065, 3.03384, 8.3492)
+SHAKE tests=10 ok=true

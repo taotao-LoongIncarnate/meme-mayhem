@@ -1,0 +1,6 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=0
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+SAMPLES 1947 TRACE 9a29b40faf9f22549a50d93e0a3d85384f9d9287a61808273e937e252884fda4 HULL 34/66 ok=true
+CAMERA cases=38 frames=1947 top=8.40492004864072 bottom=80.3154204380373 meter=13.1154204380373 side=76.3234309864007 crosses=5 ok=true

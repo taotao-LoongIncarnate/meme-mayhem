@@ -1,0 +1,9 @@
+QUALITY fast=true 3D=1.0 MSAA=0
+REPLAY steps=1020 trace=8f1b002aaa5c658fb6334cb8bba58b6e506665a92eccb085a406b8f9e662611e visits={ "menu": 16, "guide": 8, "settings": 4, "demo": 240, "practice": 47, "pause": 21, "intro": 126, "fight": 558 }
+REPLAY hits=16 local_hit=true local_block=true jump=true practice_hit=true demo_guard=true ok=true
+safe SHA256 A0F12EA3CCA70A6AE0AC4E0A834BDBE356A396A2CE37BC7B0B1BDA88F139EB89
+QUALITY fast=true 3D=1.0 MSAA=0
+REPLAY steps=1020 trace=8f1b002aaa5c658fb6334cb8bba58b6e506665a92eccb085a406b8f9e662611e visits={ "menu": 16, "guide": 8, "settings": 4, "demo": 240, "practice": 47, "pause": 21, "intro": 126, "fight": 558 }
+REPLAY hits=16 local_hit=true local_block=true jump=true practice_hit=true demo_guard=true ok=true
+reference SHA256 A0F12EA3CCA70A6AE0AC4E0A834BDBE356A396A2CE37BC7B0B1BDA88F139EB89
+PASS identical frame records

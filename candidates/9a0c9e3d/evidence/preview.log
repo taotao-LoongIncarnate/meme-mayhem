@@ -1,0 +1,9 @@
+before c29c9302bc0dc3a8732a49d77617d09b1ee1dacbcadb89b0255b1fe2b27bf64b
+MATRIX schedules=36 reads=144 max_reads=3 repeated_trials=32 wrong_trials=34 wrong_labels=80 ok=true
+SUMMARY mode=match t=4828 resets=6 released_refs=80 bursts=7 expired=3 max_reads=1 wrong_pages=0 hits=30 trace=9012a47cc7837712b434072cbdbc225af57586dd30c3642aab99b99245ccb191 ok=true
+transition t,builds,transforms,colors,nodes (650, 4, 756, 504, 70)
+after 9a0c9e3d9592ae08407a31cd12d6f6b1aef10f70ca4bc7b1895292b2ba0ebf78
+MATRIX schedules=36 reads=144 max_reads=1 repeated_trials=0 wrong_trials=0 wrong_labels=0 ok=true
+SUMMARY mode=match t=4828 resets=5 released_refs=80 bursts=7 expired=3 max_reads=1 wrong_pages=0 hits=30 trace=9012a47cc7837712b434072cbdbc225af57586dd30c3642aab99b99245ccb191 ok=true
+transition t,builds,transforms,colors,nodes (650, 2, 504, 252, 56)
+PASS PREVIEW matrix=36x2 match=4828x2 unchanged=true cpu_only=true

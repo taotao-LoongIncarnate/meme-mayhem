@@ -1,0 +1,2 @@
+game/visual/benchmark.gd
+game/visual/benchmark.gd.uid

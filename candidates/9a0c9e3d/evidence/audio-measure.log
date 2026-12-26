@@ -1,0 +1,59 @@
+base peak dBFS / max 50ms RMS / clips / stolen / sent / longest repeat
+bank -9.051 -15.127 0 0 6 1
+block -10.261 -21.557 0 0 2 1
+chain_echo -8.925 -15.198 0 0 6 2
+chain_oath -5.771 -14.138 0 0 7 1
+combo_echo -8.91 -15.253 0 0 8 3
+combo_oath -8.989 -15.142 0 0 6 2
+ex -4.871 -13.228 0 0 4 1
+expired -5.796 -13.598 0 0 11 6
+heavy -9.034 -15.225 0 0 2 1
+jump -19.285 -28.015 0 0 2 0
+ko -3.754 -11.94 0 0 3 1
+light -9.091 -15.392 0 0 2 1
+menu -19.312 -33.595 0 0 15 0
+need_meter 0.745 -6.927 347 110 120 120
+ninth -5.796 -13.598 0 0 13 6
+ninth_f3 -5.796 -13.598 0 0 13 6
+ninth_ko -3.853 -11.235 0 0 14 6
+oath_f3 -8.975 -14.699 0 0 5 1
+parry -7.171 -15.046 0 0 6 1
+punish -9.02 -15.279 0 0 4 1
+repeated_guard -10.247 -21.56 0 0 72 36
+seal -9.051 -14.999 0 0 5 1
+timeout -9.08 -14.245 0 0 1 0
+trade -3.07 -9.372 0 0 4 2
+trade_ko -0.169 -8.049 0 0 5 2
+whiff -19.009 -28.14 0 0 1 0
+summary {'peak_db': 0.745, 'clip_samples': 347, 'max_50ms_rms_db': -6.927, 'max_simultaneous': 10, 'raw_events': 1375, 'sent': 1375, 'stolen': 110}
+candidate peak dBFS / max 50ms RMS / clips / stolen / sent / longest repeat
+bank -10.575 -16.596 0 0 6 1
+block -12.245 -24.155 0 0 2 1
+chain_echo -10.39 -16.759 0 0 6 1
+chain_oath -7.934 -15.558 0 0 7 1
+combo_echo -10.547 -16.941 0 0 8 1
+combo_oath -10.58 -16.712 0 0 6 1
+ex -6.927 -15.08 0 0 4 1
+expired -10.57 -19.369 0 0 11 1
+heavy -10.542 -16.784 0 0 2 1
+jump -19.285 -28.015 0 0 2 0
+ko -7.47 -15.597 0 0 3 1
+light -13.645 -20.456 0 0 2 1
+menu -19.348 -33.354 0 0 15 0
+need_meter -20.686 -33.353 0 0 9 1
+ninth -10.57 -17.518 0 0 13 1
+ninth_f3 -10.57 -19.369 0 0 13 1
+ninth_ko -7.921 -16.743 0 0 14 1
+oath_f3 -10.533 -16.215 0 0 5 1
+parry -10.566 -16.535 0 0 6 1
+punish -10.222 -17.226 0 0 4 1
+repeated_guard -12.213 -23.996 0 0 72 1
+seal -10.575 -16.509 0 0 5 1
+timeout -12.08 -17.245 0 0 1 0
+trade -12.834 -20.106 0 0 4 1
+trade_ko -8.45 -16.923 0 0 5 1
+whiff -19.009 -28.14 0 0 1 0
+summary {'peak_db': -5.393, 'clip_samples': 0, 'max_50ms_rms_db': -13.636, 'max_simultaneous': 5, 'raw_events': 1375, 'sent': 1264, 'stolen': 0}
+base summary {'peak_db': 0.745, 'clip_samples': 347, 'max_50ms_rms_db': -6.927, 'max_simultaneous': 10, 'raw_events': 1375, 'sent': 1375, 'stolen': 110} deny 120 peak 0.745 heavy-light RMS dB 0.167
+candidate summary {'peak_db': -5.393, 'clip_samples': 0, 'max_50ms_rms_db': -13.636, 'max_simultaneous': 5, 'raw_events': 1375, 'sent': 1264, 'stolen': 0} deny 9 peak -20.686 heavy-light RMS dB 3.672
+AUDIO_MEASURE OK

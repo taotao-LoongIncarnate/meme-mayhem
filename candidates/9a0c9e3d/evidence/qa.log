@@ -1,0 +1,96 @@
+SNAPSHOT 9a0c9e3d9592ae08407a31cd12d6f6b1aef10f70ca4bc7b1895292b2ba0ebf78 104 candidate
+main.gd 4e6478ca1a71d2b2608fe2f446f47ef04c062c91cd0d22f3c9a0ccd70d1e5a90
+combat/duel.gd aeb06175aa32b83a5041107cbf4693fa6f8d321ff415aae1e746dd70aa041e15
+combat/brain.gd 8a5c0ef65a40eccdafd7299a4e5392f646ed81cb7cdf26cb9d1ad1d3ce55d271
+input/local_controls.gd 6216ee1d8491bc0908f01c050dc02c30f24ce997033a3d3d8055681afe91e8f6
+visual/overlay.gd 95a5579c7788464d9e78bf397c5bc58fc8c7f27111c755d9104f0a1a5add3cd9
+INTERFACE.md 006949b2940e238016bc4e9421ee89153a309c197a4acdefb0acb1185e877381
+training/coach.gd c0363a274c41990380d624389e3ce039b3da003ccac5eaeca763c81f0147473e
+training/feedback.gd f7d7d6caaa268fd77e3365eb8f1015506d1e69818cf04b92762276483597554e
+training/README.md 55358e12684c3d813b7fd7d67697b4f99f8c49a5cbe6d924af39a74d7b72e640
+settings/panel.gd bde489e95454638794f2cf5a959c5893c2d2300023a73865b7e402300f1b18bb
+settings/preferences.gd 635586cb27f3574d308d0b1d29e5cd4116384d1f4d1e338e248d006d26d5673c
+stage/market.gd 4fa68436fc6a1c06204df3aef8868676c687a073d5e142776fa6f5b52d66fae3
+ENGINE 4.8.stable.official.6b1d9928d
+STEP import exit 0
+FIXTURE focus_out + focus_in | document "前＋技出盘","餐盘在外时后＋技撤盘","下＋技用蒸汽对空"
+PROBE base c57fb7a417bca5b991ff883eba07b6c433de6af1421627e7c7ae5ad9773935a5
+PROBE night 2bcce7ef9736e9ad0812c974db295c5674eb89cd198d3b4093954da76f7da5eb
+PROBE menus 29f27f6c5350337ce578d7bbad87a42a86d26ad3d58735f4dc5235b3fca78c25
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+BASELINE|144|failures=0
+PASS|oath_cross_forward_plate|[1, 1, 93]
+PASS|oath_cross_back_recall|["recall", 85]
+PASS|cross_vow_0_true|[1, 1, "rush"]
+PASS|cross_vow_0_false|[2, 2, "evade"]
+PASS|echo_cross_forward_plate|[0, -1, 93]
+PASS|echo_cross_back_recall|["recall", 85]
+PASS|cross_vow_1_true|[2, 1, "rush"]
+PASS|cross_vow_1_false|[1, 2, "evade"]
+QA_DONE|cases=272 failures=0
+STEP base exit 0
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+NIGHT_DONE|cases=43 failures=0
+STEP night exit 0
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+MENU_DONE|save|cases=8 failures=0
+STEP save exit 0
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+MENU_DONE|restart|cases=8 failures=0
+STEP restart exit 0
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+MENU_DONE|pad|cases=19 failures=0
+STEP pad exit 0
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+MENU_DONE|coach|cases=24 failures=0
+STEP coach exit 0
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+PASS|match.jump_cross|[2.047, 0.879, -1, 1]
+PASS|match.oath_after_cross|[87, -1]
+PASS|match.p2_return_after_cross|[93, 85, 0]
+PASS|match.real_result|["result", [2, 0], 2]
+PASS|match.swap_after_result|["echo", "oath", [0, 0]]
+PASS|match.rematch_both_skills|[98, 6]
+PASS|match.restart_clears|
+MENU_DONE|match|cases=7 failures=0
+STEP match exit 0
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+PASS|cue.empty_recall|["无盘可撤 · 先按前＋技", "无盘可撤 · 先按前＋技", 0]
+PASS|cue.second_slide|["盘在外 · 后＋技收回", "盘在外 · 后＋技收回", 73]
+PASS|cue.second_recall|["餐盘回程中", "餐盘回程中", -26]
+PASS|cue.recovered|[0, 85]
+MENU_DONE|cue|cases=4 failures=0
+STEP cue exit 0
+REGRESSION 385 PASS
+PROBE extra 2d25a51ad35f104020ef897e5e8add69c8c6c9ef651fc3a9285793aa2e134096
+PACK|false|false|true|assets=30|excluded_scripts=19
+PASS|extra.assets|[[], []]
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+PASS|extra.modules|
+PASS|extra.f4|
+PASS|extra.oath_input|["L", "松开方向，只按技能立下重击誓言"]
+PASS|extra.oath_wait|180
+PASS|extra.oath_damage|["K", 79]
+PASS|extra.eight_start|["K + L", "满气发动，打完八击先留一手"]
+PASS|extra.eight_finish|["第九击已留，等收招和硬直结束", 9, 82, 8]
+PASS|extra.both_free|[[84, 3, "super", true, 10], 98, 98, []]
+PASS|extra.ninth_prompt|["1P  L", "2P 按 5 防御第九击"]
+PASS|extra.ninth_guard|[234, 80, "2P 按 5 挡住第九击，只掉 2 点血"]
+PASS|extra.one_pad|["1P  Y", "2P 按 5 挡住第九击，只掉 2 点血"]
+PASS|extra.two_pads|["1P  Y", "2P 按 B 挡住第九击，只掉 2 点血"]
+PASS|extra.cycle|
+PASS|extra.idle|T 站立   R 复位   Tab 换人   F1 招表   F5 换课
+PASS|extra.oath_dummy|["T 切到连续重击靶，再站防", "等重击打在防御上，再按轻击"]
+PASS|extra.oath_hide|T 站立   R 复位   Tab 换人   F1 招表   F5 显示
+PASS|extra.oath_restore|T 站立   R 复位   Tab 换人   F1 招表   F5 换课
+PASS|extra.echo_dummy|["RB 切到连续重击靶，再站防", "等重击打在防御上，再按轻击"]
+PASS|extra.echo_hide|RB 站立   LB 复位   RS 换人   Back 招表   LS 显示
+PASS|extra.echo_restore|RB 站立   LB 复位   RS 换人   Back 招表   LS 换课
+PASS|extra.practice_disconnect|
+PASS|extra.plate_missing|无盘可撤 · 先按前＋技
+PASS|extra.plate_out|盘在外 · 后＋技收回
+PASS|extra.plate_returning|餐盘回程中
+PASS|extra.challenge|2
+EXTRA_DONE|cases=26 failures=0
+STEP extra exit 0
+SOURCE_UNCHANGED

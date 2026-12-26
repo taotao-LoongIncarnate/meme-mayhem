@@ -1,0 +1,25 @@
+after_round.log  AFTER_ROUND cases=290 failures=0
+audio_audit.log  AUDIO cases=38 checks=2373 failures=0
+audio_hooks.log  AUDIO_HOOKS checks=35 failures=0
+audio_repeat.log  AUDIO cases=38 checks=2373 failures=0
+audio-measure.log  AUDIO_MEASURE OK
+camera_full.log  SAMPLES 3894 TRACE 9a29b40faf9f22549a50d93e0a3d85384f9d9287a61808273e937e252884fda4 HULL 34/66 ok=true
+camera_full.log  CAMERA cases=38 frames=3894 top=7.32128586405358 bottom=79.6444441014066 meter=12.4444441014066 side=76.3186818917461 crosses=5 ok=true
+camera_half.log  SAMPLES 1947 TRACE 9a29b40faf9f22549a50d93e0a3d85384f9d9287a61808273e937e252884fda4 HULL 34/66 ok=true
+camera_half.log  CAMERA cases=38 frames=1947 top=8.40492004864072 bottom=80.3154204380373 meter=13.1154204380373 side=76.3234309864007 crosses=5 ok=true
+charged_chords.log  CHORD cases=215 failures=0
+cross_facing.log  CROSS pairs=1242 cases=1340 failures=0
+cues.log  CUES assertions=13527 ticks=4374 failures=0
+fast_pressure.log  FAST_PRESSURE cases=1181 failures=0
+local_controls.log  INPUT cases=260 failures=0
+match.log  MATCH COMPLETE [2, 0]
+navigation.log  NAV cases=34 failures=0
+ninth_lifetime.log  NINTH cases=360 steps=56918 failures=0
+options.log  OPTIONS cases=203 failures=0
+regression.log  RESULT cases=187 failures=0 cpu wins=[48, 42, 0] mean seconds=31.3159259259259 longest=65.05
+render_geometry.log  RENDER cases=844 failures=0
+shake.log  SHAKE tests=10 ok=true
+sweep_response.log  SWEEP_RESPONSE cases=302 failures=0
+throw_symmetry.log  THROW_SYMMETRY cases=664 failures=0
+training.log  TRAINING checks=1440 failures=0 ticks=7252
+trajectory.log  floor 0.00100000947714 oath/evade/1/6:51 {  } errors 0
