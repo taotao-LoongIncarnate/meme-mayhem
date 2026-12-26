@@ -1,0 +1,3 @@
+# Keep the independently reproducible UTF-8 HTML identical on Windows.
+/出招与反制.html text eol=lf
+/RC-f0d3fa29/SHA256SUMS text eol=lf
