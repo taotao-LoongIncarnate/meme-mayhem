@@ -1,0 +1,9 @@
+{
+  "night/candidate.py": "06a8fe1197ceb5dc2c28064b1c118226003e1c563d9cd4650aa382d3a00686df",
+  "night/input.gd": "941d5a20bb27c2b384038b600281c2f0e950afdbfdb3146f9e7ae6d3720cdea7",
+  "night/menus.gd": "9bba1f52bfaacc9890b1f738c1cbe01a9258ee88e1744231dd72ac2d1ba6ffd0",
+  "night/recheck.gd": "7ad297089349b2467ef607645bbc84433d481c2f45078f2a35ef17dafa67427d",
+  "probe.gd": "e2afbf24f5027e949f639229448c26505cc37fff1844ce316a640779dd5ef141",
+  "timing.patch": "d7fabbef541b4b03ecb0f46113d50c980947a75100eb96494c9bd3cb732870fc",
+  "verify.py": "1f9a5196344a17dafd7d06e1971630f4a0874ad44d0c1a6411f1804d50e88e1a"
+}

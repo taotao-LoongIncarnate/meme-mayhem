@@ -1,0 +1,199 @@
+{
+  "status": "local headless candidate only, unsigned, Windows 141 unresolved, no GPU validation",
+  "source": "f0d3fa29ca93f572fe39089c9a449bd8fd3cb5986517225e4a942af617828b30",
+  "sha256": "51635092d7c64be0228e7251449eac016ca330abc2d4507e8566f7411344ac9a",
+  "bytes": 116258080,
+  "executable": "dist/Meme-Mayhem-RC-f0d3fa29/Meme-Mayhem.exe",
+  "engine": "Godot 4.8.stable.official.6b1d9928d",
+  "template_sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb",
+  "source_files": 104,
+  "handoff": "b9d5b254f1b85795a0da40e83757f4df6a5a56d16d8f3b68f8b40da6f8b5cc07",
+  "base": "9a0c9e3d9592ae08407a31cd12d6f6b1aef10f70ca4bc7b1895292b2ba0ebf78",
+  "direct_patch": "374b5a17f761bf7fbb12ef33fa71f69a8bfccec784b839c8523d275d4654d832",
+  "forward_reverse_files": [
+    104,
+    104
+  ],
+  "runtime": {
+    "cap": 60,
+    "vsync_mode": 1,
+    "physics_ticks_per_second": 60,
+    "default_fast": true,
+    "physical_fps": null,
+    "audio_driver": "Dummy"
+  },
+  "cases": {
+    "after_round": 290,
+    "audio_audit": 2373,
+    "audio_hooks": 35,
+    "charged_chords": 215,
+    "cross_facing": 1340,
+    "cues": 13527,
+    "fast_pressure": 1181,
+    "local_controls": 260,
+    "navigation": 34,
+    "ninth_lifetime": 360,
+    "options": 203,
+    "regression": 187,
+    "render_geometry": 844,
+    "sweep_response": 302,
+    "throw_symmetry": 664,
+    "training": 1440
+  },
+  "regression": 23255,
+  "camera_samples": [
+    3894,
+    1947
+  ],
+  "shake": 10,
+  "pace_rounds": 162,
+  "replay": {
+    "steps": 1023,
+    "combat_ticks": 558,
+    "hits": 16,
+    "sha256": "3f4e0ebb1fdfd8cac09ac2d20cf80088bcf0cf15c734ffbc2d1a492f447d4bf4"
+  },
+  "old_unpaced_base_failures_from_handoff": [
+    "guide_pause",
+    "resume_no_leak",
+    "pause_restart",
+    "menu_return",
+    "training_entry",
+    "demo_restore_echo",
+    "demo_enter_during_barrage",
+    "practice_fast_again",
+    "training_plate_reset",
+    "training_switch_ninth",
+    "training_pledge_reset",
+    "practice_ko_wait",
+    "practice_auto_reset",
+    "practice_exit"
+  ],
+  "paced_qa": {
+    "source": [
+      272,
+      43,
+      70,
+      26
+    ],
+    "mounted_repeat": 26,
+    "patch": "d7fabbef541b4b03ecb0f46113d50c980947a75100eb96494c9bd3cb732870fc"
+  },
+  "same_tick_cases": [
+    "minimal",
+    "race",
+    "cross_page"
+  ],
+  "cf7056f9_failures": [
+    2,
+    4,
+    15
+  ],
+  "f0d3fa29_failures": [
+    0,
+    0,
+    0
+  ],
+  "pause_markers": [
+    "before cf7056f9ffea2ba5373239de0804ee43a0e7285fc0aaf1349a1f63e7579ffedb",
+    "before-minimal MINIMAL failures=2",
+    "before-race RACE failures=4",
+    "before-cross_page CROSS_PAGE failures=15",
+    "before-probe PROBE failures=0",
+    "before-transitions TRANSITIONS failures=0",
+    "before-edges EDGES failures=0",
+    "before-lessons LESSONS failures=0",
+    "before-boundaries BOUNDARIES cases=50 failures=0",
+    "before-reconnect RECONNECT failures=0",
+    "before MIRROR credits=2 trace=f0a631d142fbe0452124a5e4c9bc36e0caa3b6dac5bd1330ac70a5438243b9a9 contacts=[[21, 29, 33, 37, 41, 45, 49, 53, 210], [21, 29, 33, 37, 41, 45, 49, 53, 210]]",
+    "after f0d3fa29ca93f572fe39089c9a449bd8fd3cb5986517225e4a942af617828b30",
+    "after-minimal MINIMAL failures=0",
+    "after-race RACE failures=0",
+    "after-cross_page CROSS_PAGE failures=0",
+    "after-held HELD cases=21 failures=0",
+    "after-probe PROBE failures=0",
+    "after-transitions TRANSITIONS failures=0",
+    "after-edges EDGES failures=0",
+    "after-lessons LESSONS failures=0",
+    "after-boundaries BOUNDARIES cases=50 failures=0",
+    "after-reconnect RECONNECT failures=0",
+    "after MIRROR credits=2 trace=f0a631d142fbe0452124a5e4c9bc36e0caa3b6dac5bd1330ac70a5438243b9a9 contacts=[[21, 29, 33, 37, 41, 45, 49, 53, 210], [21, 29, 33, 37, 41, 45, 49, 53, 210]]",
+    "PASS PAUSE unchanged=true mirrored=true lessons=24 cpu_only=true"
+  ],
+  "preview_cpu": [
+    "MATRIX schedules=36 reads=144 max_reads=1 repeated_trials=0 wrong_trials=0 wrong_labels=0 ok=true",
+    "SUMMARY mode=match t=4828 resets=5 released_refs=80 bursts=7 expired=3 max_reads=1 wrong_pages=0 hits=30 trace=9012a47cc7837712b434072cbdbc225af57586dd30c3642aab99b99245ccb191 ok=true",
+    "transition t,builds,transforms,colors,nodes (650, 2, 504, 252, 56)",
+    "PASS PREVIEW matrix=36x2 match=4828x2 unchanged=true cpu_only=true"
+  ],
+  "packed_members": 59,
+  "changed_vs_9a0c9e3d": [
+    ".godot/exported/133200997/export-3070c538c03ee49b7677ff960a3f5195-main.scn",
+    ".godot/exported/133200997/export-6a5bfb8f1b4ada27cba5bf6fdd8a284f-panel.scn",
+    ".godot/exported/133200997/export-bab6eb13998c1d76cbb0c1fb3e7dc228-hud.scn",
+    ".godot/exported/133200997/export-ef0edcc10e3c757356788f488da69384-arena.scn",
+    "main.gdc",
+    "training/coach.gdc"
+  ],
+  "runtime_scripts": 16,
+  "excluded_test_scripts": 19,
+  "asset_loads": 30,
+  "direct": [
+    "QUALITY fast=true 3D=1.0 MSAA=0",
+    "ROUND 1 score [1, 0] hp 14/0",
+    "ROUND 2 score [2, 0] hp 65/0",
+    "MATCH COMPLETE [2, 0]"
+  ],
+  "mounted": [
+    "PACK|false|false|true|assets=30|excluded_scripts=19",
+    "EXTRA_DONE|cases=26 failures=0",
+    "RC_SELECT mode=menu fast=true logic=60 vsync_setting=1 cap_setting=60",
+    "RC_PROTECTED round=2 wins=[1, 0] ticks=4500",
+    "RC_RESULT result wins=[2, 0] round=2",
+    "RC_REMATCH fight wins=[0, 0] round=1",
+    "RC_PROTECTED round=2 wins=[1, 0] ticks=4500",
+    "RC_RESULT_2 result wins=[2, 0] round=2",
+    "RC_BACK menu cursor=0 bodies=2",
+    "RC_RESELECT swap=true",
+    "RC_RESTART fight wins=[0, 0] round=1",
+    "RC_FLOW_OK"
+  ],
+  "ui": {
+    "html": "4ca0b6c6841f66bebe2d62d8a42d2e9e5bf842531595d84403f274c281a5eb45",
+    "fingerprint": "f0d3fa29ca93f572fe39089c9a449bd8fd3cb5986517225e4a942af617828b30",
+    "origin": "3cf6bdc1070b41e2a6200aad7afa7197ce8794f55b27563257f2ef5df7e20cef",
+    "queries": 600,
+    "multi": 464,
+    "single": 128,
+    "pairs": 6,
+    "inputs": 750,
+    "conditions": 114,
+    "independent": 85,
+    "lessons": 11,
+    "legacy_cascade_failures": 69,
+    "added_page_ticks": 10
+  },
+  "old_local_release_checks": {
+    "Meme-Mayhem/Meme-Mayhem.exe": "420b97faa539e490fb5f721dc1b25b0dd7e6fef4254b62dfa1a97ca678078975",
+    "Meme-Mayhem-RC-9a0c9e3d/Meme-Mayhem.exe": "1c9741edcdae13d6e393d78cf2eea1584c1be79f96a6b4e6426b1fbff05f6c35",
+    "rollback/Plus-90fac7e4/Meme-Mayhem.exe": "90fac7e444dd34a8e82099cb70ed01a8c1edfa729b52fb9e8664b03fa3cd871e",
+    "rollback/Plus-e810e573/Meme-Mayhem.exe": "e810e5737e05dc15dd91256ec0b8f2a17ccd3ee7215715a29d4098910a494ac7"
+  },
+  "old_unpaced_base_run": {
+    "attempted": 271,
+    "failed": 14,
+    "subsequent_groups_run": false,
+    "source": "independent review"
+  },
+  "protection_boundary": "Same physical step only. Next step accepts new navigation.",
+  "independent_natural_loop": {
+    "round": 2,
+    "score": [
+      1,
+      0
+    ],
+    "ticks_left": 4485,
+    "mode": "pause"
+  },
+  "asset_proof": "package.json"
+}
