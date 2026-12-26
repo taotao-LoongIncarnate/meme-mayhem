@@ -1,0 +1,6 @@
+# 保留已验收 UI 脚本的原始换行，避免跨平台检出改变交接摘要。
+/ui/app.js -text !eol diff merge=text whitespace=cr-at-eol
+/ui/check.cjs -text !eol diff merge=text whitespace=cr-at-eol
+/ui/page.html.in text eol=lf
+/ui/style.css text eol=lf
+/data/controls.json whitespace=cr-at-eol

@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "fingerprint": "3cf6bdc1070b41e2a6200aad7afa7197ce8794f55b27563257f2ef5df7e20cef",
+  "fighters": {
+    "shared": "通用",
+    "oath": "誓约",
+    "echo": "回响"
+  },
+  "groups": [
+    "基础",
+    "防守",
+    "招牌",
+    "强化",
+    "大招",
+    "连段"
+  ],
+  "controls": {
+    "keyboard": {
+      "p1": {
+        "left": "A",
+        "right": "D",
+        "up": "W",
+        "down": "S",
+        "light": "J",
+        "heavy": "K",
+        "skill": "L",
+        "guard": "I"
+      },
+      "p2": {
+        "left": "←",
+        "right": "→",
+        "up": "↑",
+        "down": "↓",
+        "light": "1",
+        "heavy": "2",
+        "skill": "3",
+        "guard": "5"
+      }
+    },
+    "gamepad": {
+      "left": "←",
+      "right": "→",
+      "up": "↑",
+      "down": "↓",
+      "light": "A",
+      "heavy": "X",
+      "skill": "Y",
+      "guard": "B"
+    },
+    "facing": {
+      "right": {
+        "forward": "right",
+        "back": "left"
+      },
+      "left": {
+        "forward": "left",
+        "back": "right"
+      }
+    },
+    "notes": [
+      "2P 数字兼容主键盘与小键盘。",
+      "手柄方向用十字键或左摇杆。A、X、Y、B 分别在下、左、上、右，两席相同。",
+      "朝向和席位分别选择。开局 1P 朝右，2P 朝左。越顶当步仍用原朝向，转身后再换方向。",
+      "＋ 表示同按，下一步请松开再按。只按技时要先松开方向。",
+      "LS / RS 表示按下左 / 右摇杆。练习中换课到最后一项，再按一次隐藏，继续按可恢复。",
+      "强化和大招最好把组合键一起按。先按一键时不要松手，紧接着补齐另一键。"
+    ],
+    "shortcuts": [
+      {
+        "action": "主菜单看演示",
+        "keyboard": "F3",
+        "gamepad": "Y"
+      },
+      {
+        "action": "演示接管练习",
+        "keyboard": "Enter",
+        "gamepad": "A"
+      },
+      {
+        "action": "切换演示",
+        "keyboard": "← / →",
+        "gamepad": "十字键左右"
+      },
+      {
+        "action": "查看招表",
+        "keyboard": "F1",
+        "gamepad": "菜单或暂停 X，对战 Back"
+      },
+      {
+        "action": "练习复位",
+        "keyboard": "R",
+        "gamepad": "LB"
+      },
+      {
+        "action": "切换练习靶",
+        "keyboard": "T",
+        "gamepad": "RB"
+      },
+      {
+        "action": "练习换角色",
+        "keyboard": "Tab",
+        "gamepad": "RS"
+      },
+      {
+        "action": "练习换课",
+        "keyboard": "F5",
+        "gamepad": "LS"
+      },
+      {
+        "action": "暂停或继续",
+        "keyboard": "Esc",
+        "gamepad": "Start"
+      },
+      {
+        "action": "菜单或暂停换手柄席位",
+        "keyboard": "F6",
+        "gamepad": "LS"
+      }
+    ]
+  },
+  "moves": [
+    {
+      "id": "shared.throw",
+      "fighter": "shared",
+      "group": "基础",
+      "title": "近投",
+      "steps": [
+        [
+          "forward",
+          "heavy"
+        ]
+      ],
+      "cost": "不耗气",
+      "use": "抓住一直站防或蹲防的人。",
+      "punish": "和对手同时按前和重拆投，或提前跳开。距离合适也能后退躲开。",
+      "note": "前指自己面朝的一侧。离远了就抓不到人。",
+      "hints": [
+        "贴身时同按"
+      ]
+    },
+    {
+      "id": "echo.combo-steam",
+      "fighter": "echo",
+      "group": "连段",
+      "title": "上挑接蒸汽",
+      "steps": [
+        [
+          "light"
+        ],
+        [
+          "heavy"
+        ],
+        [
+          "down",
+          "skill"
+        ]
+      ],
+      "cost": "不耗气",
+      "use": "近身打中后用蒸汽接住对手，三击共 25 点。",
+      "punish": "开头就按住防御。第一击被挡，进攻方应停手。",
+      "note": "每次命中再接下一步。",
+      "hints": [
+        "近身点轻",
+        "命中再按重",
+        "上挑命中马上接"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "贴身",
+      "text": "走到两人几乎挨在一起。"
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "想投却出了重击",
+      "fix": "再靠近一点，朝对手的方向和重击一起按。"
+    }
+  ]
+}

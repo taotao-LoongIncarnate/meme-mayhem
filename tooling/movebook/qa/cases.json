@@ -1,0 +1,892 @@
+{
+  "shared.walk": {
+    "setup": "open",
+    "at": [
+      [
+        1,
+        12
+      ]
+    ],
+    "want": "walk",
+    "loss": [],
+    "combo": 0
+  },
+  "shared.back": {
+    "setup": "open",
+    "at": [
+      [
+        1,
+        10
+      ]
+    ],
+    "want": "walk",
+    "loss": [],
+    "combo": 0
+  },
+  "shared.jump": {
+    "setup": "near",
+    "at": [
+      [
+        1
+      ]
+    ],
+    "want": "jump",
+    "loss": [],
+    "combo": 0
+  },
+  "shared.jump-in": {
+    "setup": "open",
+    "at": [
+      [
+        1,
+        22
+      ]
+    ],
+    "want": "jump",
+    "loss": [],
+    "combo": 0
+  },
+  "shared.jump-back": {
+    "setup": "open",
+    "at": [
+      [
+        1,
+        12
+      ]
+    ],
+    "want": "jump",
+    "loss": [],
+    "combo": 0
+  },
+  "shared.duck": {
+    "setup": "near",
+    "at": [
+      [
+        1,
+        28
+      ]
+    ],
+    "want": "crouch",
+    "loss": [],
+    "combo": 0
+  },
+  "shared.guard": {
+    "setup": "near",
+    "at": [
+      [
+        1,
+        52
+      ]
+    ],
+    "want": "guard",
+    "loss": [],
+    "combo": 0
+  },
+  "shared.lowguard": {
+    "setup": "near",
+    "at": [
+      [
+        1,
+        42
+      ]
+    ],
+    "want": "lowguard",
+    "loss": [],
+    "combo": 0
+  },
+  "shared.sweep": {
+    "setup": "near",
+    "at": [
+      [
+        1
+      ]
+    ],
+    "want": "sweep",
+    "loss": [
+      8
+    ],
+    "combo": 0
+  },
+  "shared.air": {
+    "setup": "near",
+    "at": [
+      [
+        1
+      ],
+      [
+        29
+      ]
+    ],
+    "want": "air",
+    "loss": [
+      8
+    ],
+    "combo": 0
+  },
+  "shared.throw": {
+    "setup": "wall",
+    "at": [
+      [
+        1
+      ]
+    ],
+    "want": "throw",
+    "loss": [
+      14
+    ],
+    "combo": 0
+  },
+  "shared.tech": {
+    "setup": "wall",
+    "at": [
+      [
+        1
+      ]
+    ],
+    "want": "tech",
+    "loss": [
+      0
+    ],
+    "combo": 0
+  },
+  "shared.counter": {
+    "setup": "near",
+    "at": [
+      [
+        1,
+        26
+      ],
+      [
+        27
+      ]
+    ],
+    "want": "light",
+    "loss": [
+      8
+    ],
+    "combo": 0
+  },
+  "shared.catch": {
+    "setup": "enemy-super",
+    "at": [
+      [
+        1,
+        39
+      ],
+      [
+        40
+      ]
+    ],
+    "want": "throw",
+    "loss": [
+      17
+    ],
+    "combo": 0
+  },
+  "shared.light-heavy": {
+    "setup": "near",
+    "at": [
+      [
+        1
+      ],
+      [
+        8
+      ]
+    ],
+    "want": "chain",
+    "loss": [
+      16,
+      15
+    ],
+    "combo": 2
+  },
+  "oath.light": {
+    "setup": "near",
+    "at": [
+      [
+        1
+      ]
+    ],
+    "want": "light",
+    "loss": [
+      5
+    ],
+    "combo": 0
+  },
+  "oath.heavy": {
+    "setup": "near",
+    "at": [
+      [
+        1
+      ]
+    ],
+    "want": "heavy",
+    "loss": [
+      11
+    ],
+    "combo": 0
+  },
+  "echo.light": {
+    "setup": "near",
+    "at": [
+      [
+        1
+      ]
+    ],
+    "want": "light",
+    "loss": [
+      5
+    ],
+    "combo": 0
+  },
+  "echo.heavy": {
+    "setup": "near",
+    "at": [
+      [
+        1
+      ]
+    ],
+    "want": "upper",
+    "loss": [
+      10
+    ],
+    "combo": 0
+  },
+  "oath.vow-heavy": {
+    "setup": "near",
+    "at": [
+      [
+        1
+      ],
+      [
+        192
+      ]
+    ],
+    "want": "break",
+    "loss": [
+      21
+    ],
+    "combo": 0
+  },
+  "oath.vow-forward": {
+    "setup": "near",
+    "at": [
+      [
+        1
+      ],
+      [
+        192
+      ]
+    ],
+    "want": "rush",
+    "loss": [
+      18
+    ],
+    "combo": 0
+  },
+  "oath.vow-back": {
+    "setup": "near",
+    "at": [
+      [
+        1
+      ],
+      [
+        192
+      ]
+    ],
+    "want": "evade",
+    "loss": [
+      18
+    ],
+    "combo": 0
+  },
+  "oath.vow-guard": {
+    "setup": "wall",
+    "at": [
+      [
+        1
+      ],
+      [
+        192
+      ]
+    ],
+    "want": "counter",
+    "loss": [
+      24
+    ],
+    "combo": 0
+  },
+  "oath.switch": {
+    "setup": "near",
+    "at": [
+      [
+        1
+      ],
+      [
+        192
+      ]
+    ],
+    "want": "switch",
+    "loss": [
+      0
+    ],
+    "combo": 0
+  },
+  "oath.ex-palm": {
+    "setup": "near",
+    "at": [
+      [
+        1
+      ]
+    ],
+    "want": "break",
+    "loss": [
+      17
+    ],
+    "combo": 0
+  },
+  "oath.ex-rush": {
+    "setup": "near",
+    "at": [
+      [
+        1
+      ]
+    ],
+    "want": "rush",
+    "loss": [
+      14
+    ],
+    "combo": 0
+  },
+  "oath.ex-evade": {
+    "setup": "near",
+    "at": [
+      [
+        1
+      ]
+    ],
+    "want": "evade",
+    "loss": [
+      14
+    ],
+    "combo": 0
+  },
+  "oath.ex-parry": {
+    "setup": "wall",
+    "at": [
+      [
+        1
+      ]
+    ],
+    "want": "counter",
+    "loss": [
+      20
+    ],
+    "combo": 0
+  },
+  "oath.super": {
+    "setup": "full",
+    "at": [
+      [
+        1
+      ],
+      [
+        242
+      ]
+    ],
+    "want": "super",
+    "loss": [
+      38
+    ],
+    "combo": 3
+  },
+  "oath.refund": {
+    "setup": "full",
+    "at": [
+      [
+        1
+      ]
+    ],
+    "want": "refund",
+    "loss": [
+      0
+    ],
+    "combo": 0
+  },
+  "oath.combo-palm": {
+    "setup": "near",
+    "at": [
+      [
+        1
+      ],
+      [
+        7
+      ],
+      [
+        17
+      ]
+    ],
+    "want": "heavy",
+    "loss": [
+      20
+    ],
+    "combo": 3
+  },
+  "oath.combo-vow": {
+    "setup": "near",
+    "at": [
+      [
+        1
+      ],
+      [
+        192
+      ],
+      [
+        198
+      ],
+      [
+        208
+      ]
+    ],
+    "want": "break",
+    "loss": [
+      28
+    ],
+    "combo": 3
+  },
+  "oath.combo-rush": {
+    "setup": "near",
+    "at": [
+      [
+        1
+      ],
+      [
+        8
+      ],
+      [
+        25
+      ]
+    ],
+    "want": "rush",
+    "loss": [
+      28
+    ],
+    "combo": 3
+  },
+  "oath.combo-pledge": {
+    "setup": "near",
+    "at": [
+      [
+        1
+      ],
+      [
+        8
+      ],
+      [
+        25
+      ]
+    ],
+    "want": "vow",
+    "loss": [
+      16
+    ],
+    "combo": 2
+  },
+  "echo.seal": {
+    "setup": "near",
+    "at": [
+      [
+        1
+      ]
+    ],
+    "want": "seal",
+    "loss": [
+      7
+    ],
+    "combo": 0
+  },
+  "echo.bank-light": {
+    "setup": "near",
+    "at": [
+      [
+        1
+      ],
+      [
+        7
+      ]
+    ],
+    "want": "bank1",
+    "loss": [
+      5
+    ],
+    "combo": 0
+  },
+  "echo.bank-upper": {
+    "setup": "near",
+    "at": [
+      [
+        1
+      ],
+      [
+        12
+      ]
+    ],
+    "want": "bank2",
+    "loss": [
+      10
+    ],
+    "combo": 0
+  },
+  "echo.release": {
+    "setup": "stored",
+    "at": [
+      [
+        1
+      ]
+    ],
+    "want": "release",
+    "loss": [
+      13
+    ],
+    "combo": 0
+  },
+  "echo.slide": {
+    "setup": "open",
+    "at": [
+      [
+        1
+      ]
+    ],
+    "want": "slide",
+    "loss": [
+      7
+    ],
+    "combo": 0
+  },
+  "echo.recall": {
+    "setup": "plate",
+    "at": [
+      [
+        1
+      ]
+    ],
+    "want": "recall",
+    "loss": [
+      8
+    ],
+    "combo": 0
+  },
+  "echo.steam": {
+    "setup": "sky",
+    "at": [
+      [
+        1
+      ]
+    ],
+    "want": "rise",
+    "loss": [
+      11
+    ],
+    "combo": 0
+  },
+  "echo.ex-seal": {
+    "setup": "near",
+    "at": [
+      [
+        1
+      ]
+    ],
+    "want": "seal",
+    "loss": [
+      12
+    ],
+    "combo": 0
+  },
+  "echo.ex-release": {
+    "setup": "stored2",
+    "at": [
+      [
+        1
+      ]
+    ],
+    "want": "release",
+    "loss": [
+      22
+    ],
+    "combo": 0
+  },
+  "echo.ex-slide": {
+    "setup": "open",
+    "at": [
+      [
+        1
+      ]
+    ],
+    "want": "slide",
+    "loss": [
+      12
+    ],
+    "combo": 0
+  },
+  "echo.ex-recall": {
+    "setup": "plate",
+    "at": [
+      [
+        1
+      ]
+    ],
+    "want": "recall",
+    "loss": [
+      13
+    ],
+    "combo": 0
+  },
+  "echo.ex-steam": {
+    "setup": "sky",
+    "at": [
+      [
+        1
+      ]
+    ],
+    "want": "rise",
+    "loss": [
+      16
+    ],
+    "combo": 0
+  },
+  "echo.super": {
+    "setup": "full",
+    "at": [
+      [
+        1
+      ]
+    ],
+    "want": "super",
+    "loss": [
+      18
+    ],
+    "combo": 8
+  },
+  "echo.ninth": {
+    "setup": "ninth",
+    "at": [
+      [
+        1
+      ]
+    ],
+    "want": "ninth",
+    "loss": [
+      20
+    ],
+    "combo": 0
+  },
+  "echo.ex-ninth": {
+    "setup": "charged9",
+    "at": [
+      [
+        1
+      ]
+    ],
+    "want": "ninth",
+    "loss": [
+      25
+    ],
+    "combo": 0
+  },
+  "echo.super-delay": {
+    "setup": "full",
+    "at": [
+      [
+        1
+      ],
+      [
+        100
+      ]
+    ],
+    "want": "ninth",
+    "loss": [
+      38
+    ],
+    "combo": 8
+  },
+  "echo.combo-upper": {
+    "setup": "near",
+    "at": [
+      [
+        1
+      ],
+      [
+        7
+      ],
+      [
+        17
+      ],
+      [
+        27
+      ]
+    ],
+    "want": "upper",
+    "loss": [
+      21
+    ],
+    "combo": 4
+  },
+  "echo.combo-steam": {
+    "setup": "near",
+    "at": [
+      [
+        1
+      ],
+      [
+        8
+      ],
+      [
+        25
+      ]
+    ],
+    "want": "rise",
+    "loss": [
+      25
+    ],
+    "combo": 3
+  },
+  "echo.combo-bank": {
+    "setup": "near",
+    "at": [
+      [
+        1
+      ],
+      [
+        8
+      ],
+      [
+        25
+      ]
+    ],
+    "want": "bank2",
+    "loss": [
+      15
+    ],
+    "combo": 2
+  },
+  "echo.combo-five": {
+    "setup": "near",
+    "at": [
+      [
+        1
+      ],
+      [
+        7
+      ],
+      [
+        17
+      ],
+      [
+        27
+      ],
+      [
+        44
+      ]
+    ],
+    "want": "rise",
+    "loss": [
+      28
+    ],
+    "combo": 5
+  },
+  "echo.combo-ninth": {
+    "setup": "ninth",
+    "at": [
+      [
+        1
+      ],
+      [
+        12
+      ]
+    ],
+    "want": "ninth",
+    "loss": [
+      30
+    ],
+    "combo": 2
+  },
+  "echo.plate-return": {
+    "setup": "open",
+    "at": [
+      [
+        1
+      ],
+      [
+        28
+      ]
+    ],
+    "want": "recall",
+    "loss": [
+      15
+    ],
+    "combo": 0
+  },
+  "shared.whiff": {
+    "setup": "edge",
+    "at": [
+      [
+        1,
+        10
+      ],
+      [
+        16,
+        6
+      ],
+      [
+        22
+      ]
+    ],
+    "want": "chain",
+    "loss": [
+      14,
+      13
+    ],
+    "combo": 0
+  },
+  "echo.disc-ninth": {
+    "setup": "far9",
+    "at": [
+      [
+        1
+      ],
+      [
+        28
+      ]
+    ],
+    "want": "ninth",
+    "loss": [
+      27
+    ],
+    "combo": 2
+  },
+  "echo.combo-super": {
+    "setup": "full",
+    "at": [
+      [
+        1
+      ],
+      [
+        7
+      ],
+      [
+        17
+      ],
+      [
+        27
+      ],
+      [
+        44
+      ]
+    ],
+    "want": "super",
+    "loss": [
+      39
+    ],
+    "combo": 12
+  }
+}

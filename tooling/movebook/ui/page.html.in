@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'; connect-src 'none'">
+<meta name="color-scheme" content="dark">
+<title>出招与反制 · 全明星大乱斗 · 山城夜市</title>
+<style>
+@@STYLE@@
+</style>
+</head>
+<body id="top">
+<a href="#search" class="skip">跳到招式搜索</a>
+<header class="hero">
+  <div class="wrap mast">
+    <svg class="city" viewBox="0 0 740 190" preserveAspectRatio="xMaxYMax slice" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="sky" x2="0" y2="1">
+          <stop stop-color="#352356"/><stop offset=".43" stop-color="#bc495a"/><stop offset=".8" stop-color="#ff9852"/><stop offset="1" stop-color="#ffcf71"/>
+        </linearGradient>
+        <linearGradient id="fade"><stop stop-color="#181530"/><stop offset=".38" stop-color="#181530" stop-opacity=".3"/><stop offset=".68" stop-color="#181530" stop-opacity="0"/></linearGradient>
+        <pattern id="wins" width="10" height="12" patternUnits="userSpaceOnUse">
+          <path fill="#f4a169" d="M1 2h3v4H1z"/><path fill="#7d95b9" d="M6 7h2v3H6z"/>
+        </pattern>
+      </defs>
+      <path fill="url(#sky)" d="M0 0h740v190H0z"/>
+      <path fill="#ffac70" opacity=".54" d="M120 55l271-38-114 25 167-12L279 55zm319 32 229-44-70 23 142-18v16zM189 103l202-37-79 25z"/>
+      <circle cx="508" cy="85" r="47" fill="#fff2ac"/>
+      <path fill="#ff9b53" d="M450 92h106v3H450zm0 9h106v4H450zm0 10h106v6H450z"/>
+      <path fill="#7c3b60" d="M0 125l203-19 100-42 60 22 36-13 79 43 37-15 30 8 92-54 103 17v118H0z"/>
+      <path fill="#402955" d="M0 139l212-62 81 28 23-7 78 29 33-7 57 10 79-22 30 8 106-36 41 6v104H0z"/>
+      <path fill="#252046" d="M0 155h277v-43h22v18h15V72h13V61h4v11h10v64h17v-32h7V90h21v27h9v-14h10v42h38v-18h23v12h29v-16h12v22h32v-37h19V88h19v44h9V96h12v-9h8V50h20v76h21V79h21v16h12V64h34v126H0z"/>
+      <path fill="url(#wins)" opacity=".8" d="M317 79h20v59h-20zm51 18h15v32h-15zm192-7h13v42h-13zm51-35h11v75h-11zm41 27h11v19h-11z"/>
+      <g stroke="#17152e" fill="none">
+        <path d="M200 153L752 121" stroke-width="11"/>
+        <path d="M223 149Q320 131 399 52Q537 203 662 24L746 80" stroke-width="3"/>
+        <path d="M386 182l9-128h9l10 128m229-10 14-146h10l13 146" stroke-width="6"/>
+        <path d="M284 127v23m32-39v38m30-57v54m25-68v66m57-64v61m29-38v36m30-21v20m29-12v11m30-12v10m30-19v17m29-35v33m30-64v61m62-81v80" stroke-width="2"/>
+        <path d="M212 151l535-32" stroke="#ffcf73" stroke-width="2" stroke-dasharray="4 7"/>
+      </g>
+      <path fill="#121228" d="M0 147l221-18 74 27 94 7 56-11 45 9 47-8 53 6 62-14 88-45v90H0z"/>
+      <path d="M458 -5Q585 48 748 0" stroke="#181329" stroke-width="4" fill="none"/>
+      <path d="M497 9Q577 39 740 3" stroke="#ffda7f" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 21" fill="none"/>
+      <g transform="translate(706 27) rotate(8)">
+        <path d="M0-18v94" stroke="#ffbd4a" stroke-width="4"/><rect x="-25" width="50" height="55" rx="20" fill="#db3641"/>
+        <ellipse cy="28" rx="15" ry="27" fill="#ff7040"/><path d="M-16 0h32m-32 55h32" stroke="#211529" stroke-width="6"/>
+        <path d="M-22 12h44m-44 31h44" stroke="#ffdb73" stroke-width="2"/>
+      </g>
+      <path fill="url(#fade)" d="M0 0h740v190H0z"/>
+    </svg>
+    <div class="brand"><i aria-hidden="true"></i>全明星大乱斗 <span>/</span> 山城夜市</div>
+    <h1>出招<span>与</span>反制</h1>
+    <p>近身先试 <kbd id="first">J</kbd> 轻击，命中再按 <kbd id="next">K</kbd> 重击。<strong>被挡就停。</strong></p>
+  </div>
+</header>
+<main class="wrap">
+  <noscript>请在允许本地 JavaScript 的浏览器中打开此文件，加载离线招表。</noscript>
+  <section class="setup" aria-label="按键与角色">
+    <div class="selectors">
+      <fieldset><legend>角色</legend><div class="switch">
+        <label><input type="radio" name="fighter" value="oath" checked><span><i class="mark oath"></i>誓约</span></label>
+        <label><input type="radio" name="fighter" value="echo"><span><i class="mark echo"></i>回响</span></label>
+      </div></fieldset>
+      <fieldset><legend>席位</legend><div class="switch">
+        <label><input type="radio" name="seat" value="p1" checked><span>1P</span></label>
+        <label><input type="radio" name="seat" value="p2"><span>2P</span></label>
+      </div></fieldset>
+      <fieldset><legend>操作方式</legend><div class="switch">
+        <label><input type="radio" name="device" value="keyboard" checked><span>键盘</span></label>
+        <label><input type="radio" name="device" value="gamepad"><span>手柄</span></label>
+      </div></fieldset>
+      <fieldset><legend>面向</legend><div class="switch">
+        <label><input type="radio" name="face" value="left"><span>← 朝左</span></label>
+        <label><input type="radio" name="face" value="right" checked><span>朝右 →</span></label>
+      </div></fieldset>
+    </div>
+    <div class="mapping" id="mapping"></div>
+    <div class="tipline"><span id="deviceTip"></span><span>开局 1P 朝右、2P 朝左。换边后看角色朝向，手动切换。</span></div>
+  </section>
+  <details id="help">
+    <summary>怎么练 <span>练习快捷键、常见失误与术语</span></summary>
+    <div class="learn">
+      <section><h2>先看演示，再接手</h2><p id="practice"></p>
+        <details><summary>练习与菜单快捷键</summary><dl id="shortcuts"></dl></details>
+        <details><summary>方向和按键说明</summary><ul id="notes"></ul></details>
+      </section>
+      <section><h2>常见失误</h2><div id="mistakes"></div></section>
+      <section><h2>术语速查</h2><div id="glossary"></div></section>
+    </div>
+  </details>
+  <section aria-label="找招式" id="results">
+    <div class="tools" id="tools">
+      <div class="searchbox">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+        <input type="search" id="search" aria-label="搜索招名、按键或反制方法" placeholder="搜招名、按键或反制方法" maxlength="80" autocomplete="off" spellcheck="false" aria-keyshortcuts="/">
+        <span id="slash" aria-hidden="true">/</span>
+        <button id="clear" type="button" hidden aria-label="清空搜索">×</button>
+      </div>
+      <div id="groups" role="group" aria-label="招式分类"></div>
+    </div>
+    <div class="status"><span id="count" role="status" aria-live="polite" aria-atomic="true"></span>
+    <button id="alternate" type="button" hidden></button>
+    <span class="how"><b>＋</b> 同时按　<b>① ②</b> 依次按，松开再按</span></div>
+    <p id="comboTip" hidden>命中再接，被挡停手。立誓和存招是准备动作，不增加连击。</p>
+    <div id="empty" hidden>
+      <h2>当前筛选下没有招式</h2>
+      <p>试试“近投”“扫腿”或“命中”，也可以换个角色。</p>
+      <button id="reset" type="button">清空搜索并显示全部分类</button>
+    </div>
+    <div id="cards"></div>
+  </section>
+  <footer>全明星大乱斗　/　试验场<a href="#top">回到顶部 ↑</a></footer>
+</main>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>
+@@APP@@
+</script>
+</body>
+</html>

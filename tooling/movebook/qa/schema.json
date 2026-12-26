@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "moves",
+    "controls",
+    "glossary",
+    "mistakes"
+  ],
+  "properties": {
+    "controls": {
+      "type": "object",
+      "required": [
+        "keyboard",
+        "gamepad",
+        "facing",
+        "notes"
+      ]
+    },
+    "moves": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "fighter",
+          "group",
+          "title",
+          "steps",
+          "cost",
+          "use",
+          "punish"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^(shared|oath|echo)\\.[a-z0-9-]+$"
+          },
+          "fighter": {
+            "enum": [
+              "shared",
+              "oath",
+              "echo"
+            ]
+          },
+          "group": {
+            "enum": [
+              "基础",
+              "防守",
+              "招牌",
+              "强化",
+              "大招",
+              "连段"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cost": {
+            "type": "string",
+            "minLength": 1
+          },
+          "use": {
+            "type": "string",
+            "minLength": 1
+          },
+          "punish": {
+            "type": "string",
+            "minLength": 1
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1
+          },
+          "steps": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "enum": [
+                  "forward",
+                  "back",
+                  "down",
+                  "up",
+                  "light",
+                  "heavy",
+                  "skill",
+                  "guard"
+                ]
+              }
+            }
+          },
+          "hints": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "glossary": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "term",
+          "text"
+        ]
+      }
+    },
+    "mistakes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "problem",
+          "fix"
+        ]
+      }
+    }
+  }
+}
