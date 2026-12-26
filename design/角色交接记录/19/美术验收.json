@@ -1,0 +1,26 @@
+{
+  "编号": "19",
+  "姓名": "麦凯拉·马罗尼",
+  "负责人": "主创统筹",
+  "状态": "通过",
+  "验收性质": "内部验收",
+  "用户确认": false,
+  "记录日期": "2026-12-27",
+  "范围": "不为所动 · 独立静态手办样稿，仅限本次交付版本。",
+  "审看依据": "主创统筹已审看表情、花束近景与三视图。主项目九件正式文件与二组交付逐件哈希一致。核对 GLB 的索引、42 个网格、48 种材质与 580142 个三角面，与原生工程及回读报告一致。",
+  "审看图": "art/maquettes/maroney/Maroney_Detail.png",
+  "三视图": "art/maquettes/maroney/Maroney_Views.png",
+  "校验报告": "art/maquettes/maroney/validation.json",
+  "限制": [
+    "表情和持花姿态只表现手板所示瞬间。GLB 省略原生工程的程序织纹、灯光及显色设置。",
+    "报告所列曲面检查限于指定配对，绶带与吊环按固定连接处理。未验证实体承重或打印适配。",
+    "仅为内部审图，不涵盖用户确认、真人授权、绑定、动作或游戏接入。"
+  ],
+  "输入": {
+    "art/maquettes/maroney/Maroney.blend": "2d513b30213e3929fe71a65f05c67c9f5544a356d263114b2cbbe49307637087",
+    "art/maquettes/maroney/Maroney.glb": "23c31c3ee006c24d83fd658172862cda03bffe4df10aad23e00a714d62b12419",
+    "art/maquettes/maroney/Maroney_Studio.png": "e6295ca4b6609dc9a64776fc11ed333e673e795b6fef805cb10c2bd385a7b38a",
+    "art/maquettes/maroney/Maroney_Views.png": "36507c16e6aac987e7755e0d6e4a3b3558088d8d3482800d85b993cbd1a5eee6",
+    "art/maquettes/maroney/Maroney_Detail.png": "2a3a605b59407610efa4ad3a9c0cfc7cb4744dc4c6594a48ecd8eae7583f2a1a"
+  }
+}

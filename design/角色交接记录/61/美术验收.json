@@ -1,0 +1,24 @@
+{
+  "编号": "61",
+  "姓名": "阿尔伯特·爱因斯坦",
+  "负责人": "主创统筹",
+  "状态": "通过",
+  "验收性质": "内部验收",
+  "用户确认": false,
+  "记录日期": "2026-12-27",
+  "范围": "拍照偏要吐舌 · 独立静态手办样稿，仅限此次交付版本。",
+  "审看依据": "主创统筹审图通过。核对九件交付、概念手板及交接说明摘要，静态 GLB 含 61 个网格、38 种材质、585798 个三角面，符合原生工程及 GLB 回读报告。未见动画或蒙皮，报告中活动、非线性动画轨道和驱动均为零。",
+  "审看图": "art/maquettes/einstein/Einstein_Views.png",
+  "校验报告": "art/maquettes/einstein/validation.json",
+  "限制": [
+    "头发和指节为卡通造型，人字纹与手板存在差异，未验证全部自交或打印稳定性。",
+    "内部验收不涵盖用户确认、真人授权、绑定、动作或游戏接入。"
+  ],
+  "输入": {
+    "art/maquettes/einstein/Einstein.blend": "956f4040db0291e331c50aaafc206d46d14d3f31b22cd535bb571ca1443a9582",
+    "art/maquettes/einstein/Einstein.glb": "48122ae7a00269b3d078d2702dbc6195e181668f1dfe78748eaa8465bc0d356c",
+    "art/maquettes/einstein/Einstein_Studio.png": "1e56ae77292c421760bfd34c853487e96dfd3b966d408db7144096bda7209831",
+    "art/maquettes/einstein/Einstein_Views.png": "2a2a6e8096a348d2f15c5b44d4c5f401f9a8ccc6851f21e9abf34025a79e4f72",
+    "art/maquettes/einstein/Einstein_Detail.png": "ef6f95071286a8bf473689687aea0a8930484ae6999157377a0bfd51156167f2"
+  }
+}

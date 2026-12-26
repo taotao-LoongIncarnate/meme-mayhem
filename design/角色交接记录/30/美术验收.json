@@ -1,0 +1,24 @@
+{
+  "编号": "30",
+  "姓名": "梅丽尔·斯特里普",
+  "负责人": "主创统筹",
+  "状态": "通过",
+  "验收性质": "内部验收",
+  "用户确认": false,
+  "记录日期": "2026-12-27",
+  "范围": "台下接句 · 独立静态手办样稿，仅限此次交付版本。",
+  "审看依据": "主创统筹审图通过。核对九件交付、概念手板及交接说明摘要，静态 GLB 含 44 个网格、38 种材质、611192 个三角面，符合原生工程及 GLB 回读报告。未见动画或蒙皮，报告中活动、非线性动画轨道和驱动均为零。",
+  "审看图": "art/maquettes/streep/Streep_Views.png",
+  "校验报告": "art/maquettes/streep/validation.json",
+  "限制": [
+    "GLB 镜片透明和金属反光受查看器影响，摄影棚和细密布料凹凸保留在原生工程。",
+    "内部验收不涵盖用户确认、真人授权、绑定、动作或游戏接入。"
+  ],
+  "输入": {
+    "art/maquettes/streep/Streep.blend": "588eeb472e240d1fd4ae181713a77a2cf981b5868768f0fe8386408d7d534c99",
+    "art/maquettes/streep/Streep.glb": "5f8eabab8291ac0f855e27b34d30733bf628d5cf9e6bbd6a7c64c862365b532a",
+    "art/maquettes/streep/Streep_Studio.png": "3a595f97def4e96438ec0d4a341ac150285fb6d409df20a1552d7c1ba1b4a352",
+    "art/maquettes/streep/Streep_Views.png": "c399a56865540de36e68dffa5cbb7b7a1df110e39def07aa884d077393226f23",
+    "art/maquettes/streep/Streep_Detail.png": "fa08e6324f247d641e43a4a849da8b8a7bdbb2c88e1043df21a6117dd79cea8b"
+  }
+}

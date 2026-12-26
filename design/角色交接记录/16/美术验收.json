@@ -1,0 +1,24 @@
+{
+  "编号": "16",
+  "姓名": "斯蒂芬·库里",
+  "负责人": "主创统筹",
+  "状态": "通过",
+  "验收性质": "内部验收",
+  "用户确认": false,
+  "记录日期": "2026-12-27",
+  "范围": "晚安 · 精修版独立静态手办样稿，仅限本次交付版本。",
+  "审看依据": "主创统筹审看最新精修三视图，确认袖窿与袜口问题已修复。实查 GLB 结构与原生工程及回读报告一致，42 个网格、26 种材质、482915 个三角面。报告记录两侧袜筒均有 6048 条采样射线首先命中织物。",
+  "审看图": "art/maquettes/curry/Curry_Views.png",
+  "校验报告": "art/maquettes/curry/validation.json",
+  "限制": [
+    "肩臂肌肉、衣褶和毛发仍有卡通化简化。袜筒采样限于中上段，未验证实体打印或密闭性。",
+    "内部验收不涵盖用户确认、真人授权、绑定、动作或游戏接入。"
+  ],
+  "输入": {
+    "art/maquettes/curry/Curry.blend": "22226fd26e522c74b73307f85426b18aa9f9515f249c10a6f275c7cd679bb940",
+    "art/maquettes/curry/Curry.glb": "0f81bbb558aa8acaef12ed6eeef9b4cae5dad0b6bfcdec753c5a889f4d8c9853",
+    "art/maquettes/curry/Curry_Studio.png": "a7b481d3f7e6336f22a3bf3c90a5387748e9986331cac68b10a8835c201ae41a",
+    "art/maquettes/curry/Curry_Views.png": "6a6941e0325da922cbde4e6b19f77b5ada79d0d8d93f0f0372d9a704dccc7c2b",
+    "art/maquettes/curry/Curry_Detail.png": "494af56e4811bd4195a9ba2bf927b1dff9890f950d94b5bf9c9edb459a802ff8"
+  }
+}

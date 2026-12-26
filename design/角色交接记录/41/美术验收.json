@@ -1,0 +1,26 @@
+{
+  "编号": "41",
+  "姓名": "朴载相",
+  "负责人": "主创统筹",
+  "状态": "通过",
+  "验收性质": "内部验收",
+  "用户确认": false,
+  "记录日期": "2026-12-27",
+  "范围": "骑马舞 · 独立静态手办样稿，仅限本次交付版本。",
+  "审看依据": "主创统筹已审看棚拍主图和正侧背三视图并通过。九个文件与二组交付逐件比对一致。看板核对 GLB 静态结构与交付报告一致，50 个网格、597518 个三角面、31 种材质。",
+  "审看图": "art/maquettes/psy/PSY_Studio.png",
+  "三视图": "art/maquettes/psy/PSY_Views.png",
+  "校验报告": "art/maquettes/psy/validation.json",
+  "限制": [
+    "脸颊、拳指与衣褶为卡通化取舍，GLB 简化了原生工程的程序纹理和灯光。",
+    "单脚支撑仅作静态展示，未验证实体重心、打印壁厚或实际承重。",
+    "本次内部验收不涵盖用户确认、真人授权、绑定、动作或游戏接入。"
+  ],
+  "输入": {
+    "art/maquettes/psy/PSY.blend": "d77af277f85f3bee0e7fab5b4cc941d54518170e318f5d1b0e48005a0544dd91",
+    "art/maquettes/psy/PSY.glb": "a00e4426734dc77f3b8bd246f49723d292f5e81efe897e1b6618c5c73112a09a",
+    "art/maquettes/psy/PSY_Studio.png": "491747ee60b3be91b7169989a50cc60e023268fdd57c49e11e07c5c49a924c09",
+    "art/maquettes/psy/PSY_Views.png": "33b02312f8c0000b2dedbc6a166cfc72b2ac3d0fea0ad1b2b07473bc28f56909",
+    "art/maquettes/psy/PSY_Detail.png": "388340d5708ac75c8349134e81552d57b7580cfe63c9847fde63f1c10057bec4"
+  }
+}

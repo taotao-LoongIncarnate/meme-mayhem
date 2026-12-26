@@ -1,0 +1,24 @@
+{
+  "编号": "55",
+  "姓名": "蔡亨愿",
+  "负责人": "主创统筹",
+  "状态": "通过",
+  "验收性质": "内部验收",
+  "用户确认": false,
+  "记录日期": "2026-12-27",
+  "范围": "还是喝一口吧 · 独立静态手办样稿，仅限此次交付版本。",
+  "审看依据": "主创统筹审图通过。两地九件交付逐项 SHA-256 一致。GLB 实查 55 个网格、694250 个三角面、51 种材质，和原生模型及回读报告相符。无动画、蒙皮或形态目标，内嵌 384 × 384 格纹贴图。原生文件另含棚拍背景与材质。",
+  "审看图": "art/maquettes/hyungwon/Hyungwon_Views.png",
+  "校验报告": "art/maquettes/hyungwon/validation.json",
+  "限制": [
+    "发束、手指、服装格纹及道具有造型简化。GLB 透明杯与冰块在不同查看器中的反光和透明排序可能不同。",
+    "接触复验限指定配对，未验证打印、结构承重或装配公差。内部通过不涵盖用户确认、真人授权、绑定、动作或游戏接入。"
+  ],
+  "输入": {
+    "art/maquettes/hyungwon/Hyungwon.blend": "fdc8e61351f38cd129fcaf71b8e2177dd2c1c7c56d210dc4dc0ba5e258780841",
+    "art/maquettes/hyungwon/Hyungwon.glb": "83945d394e315b69d991848b7cf8c2335f08cfa2c2058f0da2658a30bb773ed2",
+    "art/maquettes/hyungwon/Hyungwon_Studio.png": "3b13ae22d5bc0164d8ac4c3860c8d2bf5035f42b369472628b122dc762ed1be6",
+    "art/maquettes/hyungwon/Hyungwon_Views.png": "49124ec87e961d386e61abcb4a6a01080341179e5dd2c811582108b18d57380e",
+    "art/maquettes/hyungwon/Hyungwon_Detail.png": "dc50c66f6916161a0ac8ef28d9d6ff71a4baa035e7840b633a0fbf364d347fbb"
+  }
+}

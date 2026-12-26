@@ -1,0 +1,26 @@
+{
+  "编号": "30",
+  "姓名": "梅丽尔·斯特里普",
+  "负责人": "静态雕塑一组",
+  "状态": "已交付",
+  "工作区": "主项目",
+  "手办目录": "art/maquettes/streep",
+  "手板审看": "台下接句 · 独立静态手板审图通过",
+  "交接说明": "art/concepts/第五组_梅丽尔·斯特里普与蔡亨愿_静态手板交接.md",
+  "输入": {
+    "art/concepts/梅丽尔·斯特里普_台下接句_三维卡通人物设定手板_主姿势与三视图.png": "91936272306beaa44785cab151a764991520b9410b638be890f48f13d3947022"
+  },
+  "输出": {
+    "art/maquettes/streep/Streep.blend": "588eeb472e240d1fd4ae181713a77a2cf981b5868768f0fe8386408d7d534c99",
+    "art/maquettes/streep/Streep.glb": "5f8eabab8291ac0f855e27b34d30733bf628d5cf9e6bbd6a7c64c862365b532a",
+    "art/maquettes/streep/Streep_Studio.png": "3a595f97def4e96438ec0d4a341ac150285fb6d409df20a1552d7c1ba1b4a352",
+    "art/maquettes/streep/Streep_Views.png": "c399a56865540de36e68dffa5cbb7b7a1df110e39def07aa884d077393226f23",
+    "art/maquettes/streep/Streep_Detail.png": "fa08e6324f247d641e43a4a849da8b8a7bdbb2c88e1043df21a6117dd79cea8b"
+  },
+  "配套文件": {
+    "art/maquettes/streep/sculpt.py": "7d6277702a686a6d872b7182c7663fac93aa9466eb4528a49113263daa00eb3e",
+    "art/maquettes/streep/verify.py": "5393ef44c697931e315d26294320ec4132145b0b7549a4ace8535ce87a0cecee",
+    "art/maquettes/streep/validation.json": "b1e65faa3f055deaf8c05bb2b5fa2004bdb8787b53007576e778cc79e09a9a5b",
+    "art/maquettes/streep/README.md": "a1bfa9c7964439ad6cd0d015563fd53ae4cbd5db7270b7054dc8dbe5b744c624"
+  }
+}

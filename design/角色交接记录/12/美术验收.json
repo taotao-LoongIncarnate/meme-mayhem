@@ -1,0 +1,24 @@
+{
+  "编号": "12",
+  "姓名": "姚明",
+  "负责人": "主创统筹",
+  "状态": "通过",
+  "验收性质": "内部验收",
+  "用户确认": false,
+  "记录日期": "2026-12-27",
+  "范围": "发布会大笑 · 最终重渲版独立静态手办样稿，仅限本次交付版本。",
+  "审看依据": "主创统筹审看最终三视图通过。实查 GLB 为 32 个网格、30 种材质、474428 个三角面，与原生工程和 GLB 回读报告一致。建模与校验脚本、模型和三张预览的 SHA-256 与最终报告一致。",
+  "审看图": "art/maquettes/yao/Yao_Views.png",
+  "校验报告": "art/maquettes/yao/validation.json",
+  "限制": [
+    "站姿、服饰配色和细节依手板推定，垂手手指存在视角遮挡。",
+    "内部验收不涵盖用户确认、真人授权、绑定、动作或游戏接入。"
+  ],
+  "输入": {
+    "art/maquettes/yao/Yao.blend": "a8b9cfcc4825a62c08907ec81f991b84bccb930d811888cb059b5f1beec924ec",
+    "art/maquettes/yao/Yao.glb": "444c8de3e94383736944f80d5fa53ebe82e2844224ee9443b4577517b2a25d8d",
+    "art/maquettes/yao/Yao_Studio.png": "aaf3e319d68b509d47bb8d59d630065687a57fdecbdc017753fd73a853267331",
+    "art/maquettes/yao/Yao_Views.png": "cd3fd0b37390f70e9abfd2f347dd2dbc31ce536b10b1cce3e6a365491d0a6af3",
+    "art/maquettes/yao/Yao_Detail.png": "f0a44a956058b487b67eba1bc4799b7d050a11c1ca4642e6cc7d58b324f3a95a"
+  }
+}

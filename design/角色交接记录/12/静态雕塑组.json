@@ -1,0 +1,26 @@
+{
+  "编号": "12",
+  "姓名": "姚明",
+  "负责人": "静态雕塑一组",
+  "状态": "已交付",
+  "工作区": "主项目",
+  "手办目录": "art/maquettes/yao",
+  "手板审看": "发布会大笑 · 独立静态手板审图通过",
+  "交接说明": "art/concepts/第四组_姚明与麦凯拉·马罗尼_静态手板交接.md",
+  "输入": {
+    "art/concepts/姚明_发布会大笑_三维卡通人物设定手板_主姿势与三视图.png": "9818b20643ad66e035e9542044b484289d3ba8b604336f8ecf5a5211e4c4286f"
+  },
+  "输出": {
+    "art/maquettes/yao/Yao.blend": "a8b9cfcc4825a62c08907ec81f991b84bccb930d811888cb059b5f1beec924ec",
+    "art/maquettes/yao/Yao.glb": "444c8de3e94383736944f80d5fa53ebe82e2844224ee9443b4577517b2a25d8d",
+    "art/maquettes/yao/Yao_Studio.png": "aaf3e319d68b509d47bb8d59d630065687a57fdecbdc017753fd73a853267331",
+    "art/maquettes/yao/Yao_Views.png": "cd3fd0b37390f70e9abfd2f347dd2dbc31ce536b10b1cce3e6a365491d0a6af3",
+    "art/maquettes/yao/Yao_Detail.png": "f0a44a956058b487b67eba1bc4799b7d050a11c1ca4642e6cc7d58b324f3a95a"
+  },
+  "配套文件": {
+    "art/maquettes/yao/README.md": "95a4de10acf9f88209b1b0b89ba1e6dd2154261c6ffa83ca67d4b0dc70b1f599",
+    "art/maquettes/yao/sculpt.py": "b22d504fed241164e685feb536afe0c7fd91561af0640cb31908cbd2a5ade7a7",
+    "art/maquettes/yao/verify.py": "f3bb26c2ded44c1a034a4829e1ec3679213dada278d02932f308efac77bec1d9",
+    "art/maquettes/yao/validation.json": "cdba505d935e92325fde8fff547b6dc2fd40155e31cb27d8ffbe05421f8c3ab0"
+  }
+}

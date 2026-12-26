@@ -1,0 +1,26 @@
+{
+  "编号": "55",
+  "姓名": "蔡亨愿",
+  "负责人": "静态雕塑二组",
+  "状态": "已交付",
+  "工作区": "工作树 1481",
+  "手办目录": "art/maquettes/hyungwon",
+  "手板审看": "还是喝一口吧 · 独立静态手板审图通过",
+  "交接说明": "art/concepts/第五组_梅丽尔·斯特里普与蔡亨愿_静态手板交接.md",
+  "输入": {
+    "art/concepts/蔡亨愿_还是喝一口吧_三维卡通人物设定手板_主姿势与三视图.png": "b09aaf736e0343394f0a9c9a7ad7898dd8427e76e15cb1cb6ee3af46bddc9dd0"
+  },
+  "输出": {
+    "art/maquettes/hyungwon/Hyungwon.blend": "fdc8e61351f38cd129fcaf71b8e2177dd2c1c7c56d210dc4dc0ba5e258780841",
+    "art/maquettes/hyungwon/Hyungwon.glb": "83945d394e315b69d991848b7cf8c2335f08cfa2c2058f0da2658a30bb773ed2",
+    "art/maquettes/hyungwon/Hyungwon_Studio.png": "3b13ae22d5bc0164d8ac4c3860c8d2bf5035f42b369472628b122dc762ed1be6",
+    "art/maquettes/hyungwon/Hyungwon_Views.png": "49124ec87e961d386e61abcb4a6a01080341179e5dd2c811582108b18d57380e",
+    "art/maquettes/hyungwon/Hyungwon_Detail.png": "dc50c66f6916161a0ac8ef28d9d6ff71a4baa035e7840b633a0fbf364d347fbb"
+  },
+  "配套文件": {
+    "art/maquettes/hyungwon/README.md": "1f005cebc9d18e929ad0dc19b0920eb6d7509f526f37f87ffe6324a8a033e56d",
+    "art/maquettes/hyungwon/sculpt.py": "6580476b9062bd86a54c0d2b97fb7278e5cf5010bd9a69819b24916ef5af1ee5",
+    "art/maquettes/hyungwon/verify.py": "ba42694cc9bc04c6763c95cdf8c63088b8c0134dc393d49cc60a1d778a213596",
+    "art/maquettes/hyungwon/validation.json": "3b75a53f6faac3e27fc69f5066ba94025c72370913bdf579fd6be9d35fa1c8d6"
+  }
+}

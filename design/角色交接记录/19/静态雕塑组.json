@@ -1,0 +1,26 @@
+{
+  "编号": "19",
+  "姓名": "麦凯拉·马罗尼",
+  "负责人": "静态雕塑二组",
+  "状态": "已交付",
+  "工作区": "工作树 1481",
+  "手办目录": "art/maquettes/maroney",
+  "手板审看": "不为所动 · 独立静态手板审图通过",
+  "交接说明": "art/concepts/第四组_姚明与麦凯拉·马罗尼_静态手板交接.md",
+  "输入": {
+    "art/concepts/麦凯拉·马罗尼_不为所动_三维卡通人物设定手板_主姿势与三视图.png": "287d4705d107e21c4acecf79a288e850bd7db16ff5ad3621d34c1b39b8eca5de"
+  },
+  "输出": {
+    "art/maquettes/maroney/Maroney.blend": "2d513b30213e3929fe71a65f05c67c9f5544a356d263114b2cbbe49307637087",
+    "art/maquettes/maroney/Maroney.glb": "23c31c3ee006c24d83fd658172862cda03bffe4df10aad23e00a714d62b12419",
+    "art/maquettes/maroney/Maroney_Studio.png": "e6295ca4b6609dc9a64776fc11ed333e673e795b6fef805cb10c2bd385a7b38a",
+    "art/maquettes/maroney/Maroney_Views.png": "36507c16e6aac987e7755e0d6e4a3b3558088d8d3482800d85b993cbd1a5eee6",
+    "art/maquettes/maroney/Maroney_Detail.png": "2a3a605b59407610efa4ad3a9c0cfc7cb4744dc4c6594a48ecd8eae7583f2a1a"
+  },
+  "配套文件": {
+    "art/maquettes/maroney/README.md": "cc95a0a42256564a55b64555f546f25b2c0f301cb9eef23001d3190c464d799e",
+    "art/maquettes/maroney/sculpt.py": "0a699d69853a0c89a068b4e9bf2a1a1f200ed9083844e9886c962e7cb972aaca",
+    "art/maquettes/maroney/verify.py": "17d69c4056a12197e5f3216f18dddc3b26bcc3ce370d55a8d3e089731b94bac8",
+    "art/maquettes/maroney/validation.json": "30968231eff4a9f3418bf081d30ba6e0df5d0cc44c5b9ac988552f7c65aefd08"
+  }
+}

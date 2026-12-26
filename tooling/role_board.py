@@ -84,9 +84,10 @@ class Board:
         return sorted(p.relative_to(self.root) for p in (self.root / folder).glob(pattern)
                       if not SKIP.intersection(p.relative_to(self.root).parts) and present(p))
 
-    def receipt(self, stage, record, upstream):
+    def receipt(self, stage, record, upstream, data=None):
         """A human-authored record pins the exact prior and outgoing files."""
-        data = read(self.root / record)
+        if data is None:
+            data = read(self.root / record)
         state = data["状态"]
         if state not in ("已接手", "已交付", "通过", "退回"):
             raise ValueError("回执状态无效")
@@ -104,13 +105,18 @@ class Board:
         if review and state != "通过":
             raise ValueError("验收须有明确通过记录")
         outputs = []
-        for name, sha in data.get("输出", {}).items():
+        deliverables = data.get("输出", {})
+        extras = data.get("配套文件", {})
+        if set(deliverables) & set(extras):
+            raise ValueError("配套文件与正式输出重名")
+        for name, sha in {**deliverables, **extras}.items():
             path = Path(name)
             if (path.anchor or ".." in path.parts or SKIP.intersection(path.parts)
                     or self.root.resolve() not in (self.root / path).resolve().parents):
                 raise ValueError("回执须引用项目内正式文件")
             self.check(path, sha)
-            outputs.append(path)
+            if name in deliverables:
+                outputs.append(path)
         if not review and not outputs:
             raise ValueError("回执缺交付文件")
         if stage == "美术验收" and data.get("验收性质") == "内部验收":
@@ -119,7 +125,7 @@ class Board:
             return outputs or [record], f"{data['负责人']}内部验收通过（非用户确认）"
         return outputs or [record], f"{data['负责人']} {state}"
 
-    def maquette(self, cfg, folder):
+    def maquette(self, cfg, folder, upstream):
         """Check original reports and the delivered GLB without launching Blender."""
         report = read(self.root / folder / cfg["校验报告"])
         if "native" in report:
@@ -143,9 +149,11 @@ class Board:
             if len(concept) != 1:
                 raise ValueError("手办须对应一张独立手板")
             concept = next(iter(concept.values()))
-        if concept is not None and concept != cfg.get("概念基准"):
-            raise ValueError("手办报告与当前概念基准不一致")
-        if not ok or stats["meshes"] != cfg["网格数"]:
+        if concept is not None:
+            if (len(upstream) != 1 or concept != cfg.get("概念基准", concept)
+                    or concept != digest(self.root / upstream[0])):
+                raise ValueError("手办报告与当前概念基准不一致")
+        if not ok or stats["meshes"] <= 0 or ("网格数" in cfg and stats["meshes"] != cfg["网格数"]):
             raise ValueError("静态模型报告状态或网格数不符")
         for name in cfg["正式文件"]:
             key = report["sha256"].get(name) or cfg.get("预览基准", {}).get(name)
@@ -173,7 +181,8 @@ class Board:
 
     def character(self, num, name, cfg, card):
         route = cfg.get("路线", "文字")
-        if num in ("01", "02", "03", "04") and route != "静态":
+        review = self.root / "design/角色交接记录" / num / "美术验收.json"
+        if route != "静态" and ("手办目录" in cfg or present(review)):
             raise ValueError(f"{num} 与当前约定的路线冲突")
         stages = ROUTES[route]
         self.routes[route] += 1
@@ -188,20 +197,49 @@ class Board:
             done, next_job, stages = ["人物卡待补"], "人物设计组补卡", ()
         for i, stage in enumerate(stages):
             rec = Path("design/角色交接记录") / num / f"{stage}.json"
+            job = stage
             sources = []
             label = ""
             try:
                 verified = ""
-                if stage == "静态雕塑组" and cfg.get("校验报告"):
+                receipt = read(self.root / rec) if (self.root / rec).exists() else None
+                claimed = receipt is not None and receipt.get("状态") == "已接手"
+                revision = receipt.get("返修说明") if claimed and stage == "静态雕塑组" else None
+                if stage == "静态雕塑组":
+                    job = receipt.get("负责人", stage) if claimed else cfg.get("指定雕塑组", stage)
+                # Old files remain in place while the artist revises the piece.
+                if stage == "静态雕塑组" and cfg.get("校验报告") and not revision:
                     folder = Path(cfg["手办目录"])
                     report = folder / cfg["校验报告"]
-                    if not present(self.root / report):
+                    # A worktree claim assigns the job, but only main-project files count as delivered.
+                    partial = claimed and not all(present(self.root / folder / p) for p in cfg["正式文件"])
+                    if present(self.root / report) and not partial:
+                        if claimed:
+                            evidence.append(f"待交付报告 `{report.as_posix()}`（本机在制）")
+                        else:
+                            evidence.append(link(report))
+                        verified = self.maquette(cfg, folder, upstream)
+                    elif not present(self.root / report) and ("网格数" in cfg or present(review)):
                         raise ValueError(f"缺校验报告 {report.as_posix()}")
-                    evidence.append(link(report))
-                    verified = self.maquette(cfg, folder)
-                if (self.root / rec).exists():
+                if receipt is not None:
                     evidence.append(link(rec))
-                    sources, label = self.receipt(stage, rec, upstream)
+                    sources, label = self.receipt(stage, rec, upstream, receipt)
+                    if stage == "静态雕塑组" and claimed:
+                        if receipt.get("手办目录", cfg["手办目录"]) != cfg["手办目录"]:
+                            raise ValueError("接手目录与配置不一致")
+                        location = receipt.get("工作区", "主项目")
+                        progress = "主仓已核验到件，待交付回执" if verified else "待交件"
+                        if revision:
+                            progress = f"返修中，{revision}"
+                        label = f"已接手（{location}），{progress}"
+                        evidence.append(f"主仓接收目录 `{cfg['手办目录']}/`")
+                    if stage == "静态雕塑组" and receipt.get("交接说明") and not cfg.get("交接说明"):
+                        note = Path(receipt["交接说明"])
+                        if note.parent != Path("art/concepts") or not present(self.root / note):
+                            raise ValueError("缺概念组交接说明")
+                        evidence.append(link(note, "手板交接说明"))
+                    if stage == "静态雕塑组" and sources and cfg.get("校验报告") and not verified:
+                        raise ValueError(f"缺校验报告 {report.as_posix()}")
                     if stage == "美术验收" and "内部验收通过" in label:
                         next_job = "静态样稿内部验收通过，止于手办"
                         self.reviewed.append(link(rec, name))
@@ -220,14 +258,30 @@ class Board:
                         raise ValueError("多份独立三视图，请用回执指定交付版")
                     if not sources and cfg.get("概念基准"):
                         raise ValueError("已登记的独立三视图缺失或改名")
+                    # A candidate image alone is not a confirmed handoff. Pin its approved
+                    # SHA-256 in the config or supply a delivery receipt before queueing.
+                    candidate = bool(sources and cfg.get("手板需确认") and not cfg.get("概念基准"))
+                    if candidate:
+                        evidence.append(link(sources[0], "候选手板"))
+                        sources = []
                     if sources:
                         evidence.append(link(sources[0]))
                         if cfg.get("概念基准"):
                             self.check(sources[0], cfg["概念基准"])
                         label = "独立静态手板到件"
+                        if cfg.get("交接说明"):
+                            note = Path(cfg["交接说明"])
+                            if note.parent != Path("art/concepts") or not present(self.root / note):
+                                raise ValueError("缺概念组交接说明")
+                            evidence.append(link(note, "手板交接说明"))
+                            if cfg.get("概念基准"):
+                                label = "独立静态手板审图通过"
                     elif cfg.get("概念接手"):
-                        label = f"{cfg['概念接手']}已接手，待交静态手板"
+                        pending = "候选图待交接确认" if candidate else "待交静态手板"
+                        label = f"{cfg['概念接手']}已接手，{pending}"
                         evidence.append(link(CONFIG, "接手登记"))
+                        if route == "静态":
+                            evidence.append(f"雕塑预定目录 `{cfg['手办目录']}/`")
                 elif stage == "静态雕塑组":
                     folder = Path(cfg["手办目录"])
                     items = self.files(folder, "**/*")
@@ -237,6 +291,8 @@ class Board:
                     work = [p for p in items if p.suffix.lower() in {".py", ".blend", ".glb"}]
                     expected = [folder / name for name in cfg.get("正式文件", [])]
                     missing = [p.name for p in expected if p not in items]
+                    if cfg.get("校验报告") and not verified:
+                        missing.append(cfg["校验报告"])
                     if not missing and (expected or (len(models) == 1 and previews)):
                         sources = expected or (models + previews)
                         label = verified or "手办源件与预览到件"
@@ -250,9 +306,11 @@ class Board:
                                if (self.root / rec.with_name(s + ".json")).is_file()]
                     if pending:
                         self.errors.append(f"{name} · {stage} 尚未交付，{'、'.join(pending)}回执暂不生效")
-                    (self.active if label else self.waiting)[stage].append(name)
+                    (self.active if label else self.waiting)[job].append(name)
                     pending_label = "待审" if stage.endswith("验收") else "待接手确认"
-                    next_job = f"{stage} · {label or pending_label}"
+                    if stage == "静态雕塑组" and cfg.get("指定雕塑组"):
+                        pending_label = "排队待接手"
+                    next_job = f"{job} · {label or pending_label}"
                     if i + 1 < len(stages):
                         next_job += f" → {stages[i + 1]}"
                     break
@@ -380,12 +438,14 @@ class Board:
             waiting = self.waiting[job]
             working = self.active[job]
             hint = "建议增开并行对话" if waiting and len(waiting + working) > 1 else "确认接手" if waiting else "跟进交付"
+            if job != "静态雕塑组" and job.startswith("静态雕塑") and waiting and working:
+                hint = "待" + "、".join(working) + "交件后接手" + "、".join(waiting)
             if job.endswith("验收") and waiting:
                 hint = "可并行审看" if len(waiting) > 1 else "待审"
             queue.append(f"| {job} | {'、'.join(waiting) or '—'} | {'、'.join(working) or '—'} | {hint} |")
         lines = [
             "# 角色交接看板", "",
-            "由本地文件生成。更改交接信息请看[维护说明](角色交接说明.md)。完整哈希复核需要[本机原件](../docs/本地保留清单.md)，仓库预览仅供查看。",
+            "由本地文件生成。更改交接信息请看[维护说明](角色交接说明.md)。完整哈希复核需要[首批本机原件](../docs/本地保留清单.md)和[后续归档原件](../docs/阶段归档-9a0c9e3d.md)，仓库预览仅供查看。",
             "", f"[人物索引](人物索引.md)收录 **{self.cards} 份文字人物卡**。其中 {self.routes['静态']} 人进入静态手办路线，{self.routes['文字']} 人仅有文字提案，{self.routes['原创']} 人登记原创可玩路线。",
             "", f"**{len(self.reviewed)} 件独立静态美术样稿通过主创统筹内部验收**，未获用户确认，不计入可玩角色。"
                 + (" · ".join(self.reviewed) if self.reviewed else ""),
@@ -398,7 +458,7 @@ class Board:
             "", "## 人物交接", "",
             "| 编号与姓名 | 路线 | 已有依据 | 当前岗位与下一棒 | 文件（相对项目根目录） |",
             "| --- | --- | --- | --- | --- |", *self.rows, "",
-            f"{self.reference}。双人图仅供对照。首组和第二组均按独立静态手板 → 静态雕塑 → 美术验收交接，止于手办。空目录不能证明已接手。",
+            f"{self.reference}。双人图仅供对照。静态路线按独立静态手板 → 静态雕塑 → 美术验收交接，止于手办。空目录不能证明已接手。",
             "", "原创可玩路线为人物设计 → 概念 → 建模 → 绑定 → 动作 → 引擎验收。未登记下游交付时，进度停在最后一个有依据的环节。",
             "", "## Relay · 独立技术验证", "",
             "仅核对现有报告、输入输出哈希及采样数量。未重跑 Blender 或 Godot。通过范围限于机械练习人和右直拳导入采样，不代表角色可玩或美术通过。",
@@ -424,7 +484,8 @@ def run(check=False, watch=False):
                     temp.replace(target)
             if content != previous or changed:
                 print("看板已过期" if changed and check else "看板已更新" if changed else "看板一致",
-                      f"· {len(board.rows)} 人 · {sum(map(len, board.waiting.values()))} 待处理或待审 · {len(board.errors)} 异常")
+                      f"· {len(board.rows)} 人 · {sum(map(len, board.active.values()))} 已接手或制作中"
+                      f" · {sum(map(len, board.waiting.values()))} 待接手或待审 · {len(board.errors)} 异常")
                 print(content.split("## 当前排队")[1].split("## 人物交接")[0].strip(), flush=True)
             previous = content
             code = int(bool(board.errors) or (changed and check))

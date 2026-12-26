@@ -1,0 +1,26 @@
+{
+  "编号": "41",
+  "姓名": "朴载相",
+  "负责人": "静态雕塑二组",
+  "状态": "已交付",
+  "工作区": "工作树 1481",
+  "手办目录": "art/maquettes/psy",
+  "手板审看": "骑马舞 · 独立静态手板审图通过",
+  "交接说明": "art/concepts/第三组_库里与朴载相_静态手板交接.md",
+  "输入": {
+    "art/concepts/朴载相_骑马舞_三维卡通人物设定手板_主姿势与三视图.png": "c15f85732cf22e857c4bdd5a62877ea9874e018c64db5801f2c66f0ea5d85b07"
+  },
+  "输出": {
+    "art/maquettes/psy/PSY.blend": "d77af277f85f3bee0e7fab5b4cc941d54518170e318f5d1b0e48005a0544dd91",
+    "art/maquettes/psy/PSY.glb": "a00e4426734dc77f3b8bd246f49723d292f5e81efe897e1b6618c5c73112a09a",
+    "art/maquettes/psy/PSY_Studio.png": "491747ee60b3be91b7169989a50cc60e023268fdd57c49e11e07c5c49a924c09",
+    "art/maquettes/psy/PSY_Views.png": "33b02312f8c0000b2dedbc6a166cfc72b2ac3d0fea0ad1b2b07473bc28f56909",
+    "art/maquettes/psy/PSY_Detail.png": "388340d5708ac75c8349134e81552d57b7580cfe63c9847fde63f1c10057bec4"
+  },
+  "配套文件": {
+    "art/maquettes/psy/README.md": "d852387948c5f8ee4ad6f95a8bf3c7e8d1c602ea31aab2927244d49645b04603",
+    "art/maquettes/psy/sculpt.py": "034dcbae03ddab68cc3c4be7251aaee6bf2b19b0e98bde80a74b76f1a12bb8db",
+    "art/maquettes/psy/verify.py": "60295f804ea8d02c0d12dc0746b7a4a80d29d729c49ee7065bc2e02aedd90837",
+    "art/maquettes/psy/validation.json": "6c452f59dec1be08264d9a03bd90bb0ad621822cbfc0f0b2d068ed3f4682e463"
+  }
+}
