@@ -1,0 +1,112 @@
+{
+  "blender": "4.5.18 LTS",
+  "concept_sha256": {
+    "雷娜塔·索拉_数学女士_三维卡通人物设定手板_主姿势与三视图.png": "6f308bc7d026f4327f232cdb8f20b50228377233bdcf54308ebd440aa26154fc"
+  },
+  "native": {
+    "meshes": 54,
+    "triangles": 753226,
+    "materials": 42,
+    "bounds_m": [
+      [
+        -0.65353,
+        -0.277869,
+        0.0
+      ],
+      [
+        0.376352,
+        0.154667,
+        1.659197
+      ]
+    ],
+    "sole_contact_z_m": {
+      "right_heel": 0.0,
+      "right_forefoot": 0.0,
+      "left_heel": 0.0,
+      "left_forefoot": 0.0
+    },
+    "base_z_m": 0,
+    "projected_gap_mm": {
+      "front": 33.807,
+      "studio": 42.7
+    },
+    "side_arm_to_panel_mm": 2.422,
+    "required_contact_pairs": 31,
+    "tested_separate_pairs": 358,
+    "unexpected_intersections_in_tested_pairs": 0,
+    "attached_nails": 10,
+    "both_hands_closed_connected_euler_2": true,
+    "zero_area_triangles": 0
+  },
+  "imported_glb": {
+    "meshes": 54,
+    "triangles": 753226,
+    "materials": 42,
+    "bounds_m": [
+      [
+        -0.65353,
+        -0.277869,
+        0.0
+      ],
+      [
+        0.376352,
+        0.154667,
+        1.659197
+      ]
+    ],
+    "sole_contact_z_m": {
+      "right_heel": 0.0,
+      "right_forefoot": 0.0,
+      "left_heel": 0.0,
+      "left_forefoot": 0.0
+    },
+    "base_z_m": 0,
+    "projected_gap_mm": {
+      "front": 33.807,
+      "studio": 42.7
+    },
+    "side_arm_to_panel_mm": 2.422,
+    "required_contact_pairs": 31,
+    "tested_separate_pairs": 358,
+    "unexpected_intersections_in_tested_pairs": 0,
+    "attached_nails": 10,
+    "both_hands_closed_connected_euler_2": true,
+    "zero_area_triangles": 0
+  },
+  "static": true,
+  "actions": 0,
+  "nla_tracks": 0,
+  "drivers": 0,
+  "armatures": 0,
+  "sequence_strips": 0,
+  "shape_keys": 0,
+  "sounds": 0,
+  "per_object_geometry_and_material_counts_match": true,
+  "pbr_factors_match": true,
+  "raw_glb_indices_and_unit_normals_valid": true,
+  "host_path_checks": true,
+  "independent_opaque_diagrams": true,
+  "sha256": {
+    "Sorrah.blend": "758ed5112d6158259e4a5ead88c290eec47ae45855b357f53341e60e02bda347",
+    "Sorrah.glb": "4e87d81c0d0f4a56e6efc96c3cc734d6e77060689edd87bedd72cc3b9665bf14",
+    "sculpt.py": "5d19342fc1d61ab6fba76b57548a3e9a64e4e9c05eb6cb027a911f53c5db13a5",
+    "verify.py": "0da3bba5aacc1dbd6261bfc0662b08d0916631d8b01d183294616359031bf8ad",
+    "Sorrah_Studio.png": "cb554c475e6ade850a7c7e530567fd5d5fe967739abcd9731fd7864e41a6238f",
+    "Sorrah_Views.png": "1e4646d499c44e3d9fbf48c84310b75fc42a71c157be99b75fade5f5ec8a4d1f",
+    "Sorrah_Detail.png": "d11fe127896269eb3dafd98381a83e77af4239ac7fb9ef0e3b71b7b68613c979"
+  },
+  "images_px": {
+    "Sorrah_Studio.png": [
+      1224,
+      1696
+    ],
+    "Sorrah_Views.png": [
+      1956,
+      1000
+    ],
+    "Sorrah_Detail.png": [
+      1144,
+      1280
+    ]
+  }
+}

@@ -1,0 +1,562 @@
+{
+  "blender": "4.5.18 LTS",
+  "native": {
+    "meshes": 31,
+    "materials": 32,
+    "triangles": 564618,
+    "bounds_m": [
+      [
+        -0.477664,
+        -0.286338,
+        0.000111
+      ],
+      [
+        0.467312,
+        0.157523,
+        1.906354
+      ]
+    ],
+    "size_xyz_m": [
+      0.944976,
+      0.443861,
+      1.906243
+    ]
+  },
+  "imported_glb": {
+    "meshes": 31,
+    "materials": 32,
+    "triangles": 564618,
+    "bounds_m": [
+      [
+        -0.477664,
+        -0.286338,
+        0.000111
+      ],
+      [
+        0.467312,
+        0.157523,
+        1.906354
+      ]
+    ],
+    "size_xyz_m": [
+      0.944976,
+      0.443861,
+      1.906243
+    ]
+  },
+  "static": true,
+  "audio_strips": 0,
+  "actions": 0,
+  "nla_tracks": 0,
+  "drivers": 0,
+  "armatures": 0,
+  "per_object_geometry_and_material_counts_match": true,
+  "concept_sha256": {
+    "道恩·强森_挑眉_三维卡通人物设定手板_主姿势与三视图.png": "469a65331a2b8299ef5b11ded352914eb343de0d826c7ec95f72196af9a9509f"
+  },
+  "sha256": {
+    "Johnson.blend": "a30e8b221fbb71731d5ab5ede2b05b22fba74c12066585d689db35af8de13392",
+    "Johnson.glb": "540044058463db4a170a7893e932b3b451d491dc3d876976b0169afafae46b44",
+    "Johnson_Studio.png": "ede8681c3f87e028b0b8f976c8de43af56f942c0c12bc1d1d5875883c50ad69e",
+    "Johnson_Views.png": "b7702771071274b5d305d4b19798a47cdde3b29b41d95027282497e0196cf963",
+    "Johnson_Detail.png": "4a55f24e320a823e2bc774fb51fe8b8e6c5b4a02aa88d2b129a7c2788ceba573",
+    "sculpt.py": "89df14e7c0c799f5f6ef3502ca7a5521114b36ffff28cf8986391c07f8a7950d",
+    "verify.py": "07476d815ee682999fd1391a1a3f702c661cc09f9c348abb1a8e59a8c0c18569"
+  },
+  "zero_area_triangles": 0,
+  "previews": {
+    "Johnson_Studio.png": [
+      1000,
+      1540
+    ],
+    "Johnson_Views.png": [
+      2060,
+      1310
+    ],
+    "Johnson_Detail.png": [
+      1140,
+      1200
+    ]
+  },
+  "png_chunks": {
+    "Johnson_Studio.png": [
+      "IDAT",
+      "IEND",
+      "IHDR",
+      "oFFs",
+      "pHYs"
+    ],
+    "Johnson_Views.png": [
+      "IDAT",
+      "IEND",
+      "IHDR",
+      "oFFs",
+      "pHYs"
+    ],
+    "Johnson_Detail.png": [
+      "IDAT",
+      "IEND",
+      "IHDR",
+      "oFFs",
+      "pHYs"
+    ]
+  },
+  "local_identifiers_found": false,
+  "contact_native": {
+    "Right_face": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 513.6486
+    },
+    "Right_hip": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 0.2048
+    },
+    "Left_face": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 523.884
+    },
+    "Left_hip": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 0.1162
+    },
+    "hands": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 111.8771
+    },
+    "jaw_collar": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 35.6135
+    },
+    "case_hand": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 3.1524
+    },
+    "case_sleeve": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 5.7277
+    },
+    "case_bracelet": {
+      "intersecting_pairs": 251,
+      "nearest_sample_mm": 0.05
+    },
+    "bracelet_hand": {
+      "intersecting_pairs": 996,
+      "nearest_sample_mm": 0.0009
+    },
+    "Right_cuff": {
+      "intersecting_pairs": 690,
+      "nearest_sample_mm": 0.0104
+    },
+    "Left_cuff": {
+      "intersecting_pairs": 483,
+      "nearest_sample_mm": 1.5577
+    },
+    "support_min_mm": {
+      "Right • stacked heel and welt": 0.111,
+      "Left • stacked heel and welt": 0.111
+    },
+    "both_hands_connected": true,
+    "non_adjacent_hand_surface_pairs": {
+      "Right": 0,
+      "Left": 0
+    },
+    "non_adjacent_shell_surface_pairs": {
+      "Face • cheeks and chin": 0,
+      "Henley • rib knit": 0,
+      "Right • flexed sleeve": 0,
+      "Left • flexed sleeve": 0
+    },
+    "nail_plates_per_hand": 5,
+    "left_brow_rise_after_untilt_mm": 21.982
+  },
+  "contact_glb": {
+    "Right_face": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 513.6486
+    },
+    "Right_hip": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 0.2048
+    },
+    "Left_face": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 523.884
+    },
+    "Left_hip": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 0.1162
+    },
+    "hands": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 111.8771
+    },
+    "jaw_collar": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 35.6135
+    },
+    "case_hand": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 3.1524
+    },
+    "case_sleeve": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 5.7277
+    },
+    "case_bracelet": {
+      "intersecting_pairs": 251,
+      "nearest_sample_mm": 0.05
+    },
+    "bracelet_hand": {
+      "intersecting_pairs": 996,
+      "nearest_sample_mm": 0.0009
+    },
+    "Right_cuff": {
+      "intersecting_pairs": 690,
+      "nearest_sample_mm": 0.0104
+    },
+    "Left_cuff": {
+      "intersecting_pairs": 483,
+      "nearest_sample_mm": 1.5577
+    },
+    "support_min_mm": {
+      "Right • stacked heel and welt": 0.111,
+      "Left • stacked heel and welt": 0.111
+    },
+    "both_hands_connected": true,
+    "non_adjacent_hand_surface_pairs": {
+      "Right": 0,
+      "Left": 0
+    },
+    "non_adjacent_shell_surface_pairs": {
+      "Face • cheeks and chin": 0,
+      "Henley • rib knit": 0,
+      "Right • flexed sleeve": 0,
+      "Left • flexed sleeve": 0
+    },
+    "nail_plates_per_hand": 5,
+    "left_brow_rise_after_untilt_mm": 21.982
+  },
+  "mesh_checks": {
+    "Face • cheeks and chin": {
+      "triangles": 75044,
+      "distinct_positions_micron_grid": 37524,
+      "materials": {
+        "Ochre and umber": 75044
+      },
+      "area_m2": 0.1762661,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Ears • raised helix": {
+      "triangles": 5600,
+      "distinct_positions_micron_grid": 2824,
+      "materials": {
+        "Amber bronze": 3536,
+        "Temple": 1032,
+        "Soft contour": 1032
+      },
+      "area_m2": 0.0264436,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Nose • nostrils and glabella": {
+      "triangles": 2040,
+      "distinct_positions_micron_grid": 1040,
+      "materials": {
+        "Deep crease": 408,
+        "Soft contour": 944,
+        "Temple": 688
+      },
+      "area_m2": 0.0015308,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Forehead • concentric folds": {
+      "triangles": 1800,
+      "distinct_positions_micron_grid": 910,
+      "materials": {
+        "Temple": 1392,
+        "Soft contour": 408
+      },
+      "area_m2": 0.0006762,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Lips • half smile": {
+      "triangles": 2756,
+      "distinct_positions_micron_grid": 1449,
+      "materials": {
+        "Upper lip": 1012,
+        "Lower lip": 1012,
+        "Deep crease": 732
+      },
+      "area_m2": 0.0031692,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Eyes • asymmetric apertures": {
+      "triangles": 9424,
+      "distinct_positions_micron_grid": 5050,
+      "materials": {
+        "Sclera": 2816,
+        "Amber bronze": 2432,
+        "Soft contour": 1984,
+        "Lash line": 1368,
+        "Temple": 824
+      },
+      "area_m2": 0.0062121,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Eyes • clipped irises and highlights": {
+      "triangles": 8296,
+      "distinct_positions_micron_grid": 4552,
+      "materials": {
+        "Limbal": 3120,
+        "Chestnut": 2184,
+        "Pupil": 2184,
+        "Reflection": 808
+      },
+      "area_m2": 0.0016833,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Brows • independent arches": {
+      "triangles": 4436,
+      "distinct_positions_micron_grid": 2338,
+      "materials": {
+        "Brow": 1768,
+        "Brow arch": 920,
+        "Brow root": 1748
+      },
+      "area_m2": 0.0041963,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Neck • trapezius and throat": {
+      "triangles": 7340,
+      "distinct_positions_micron_grid": 3672,
+      "materials": {
+        "Amber bronze": 7340
+      },
+      "area_m2": 0.2366393,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Henley • rib knit": {
+      "triangles": 104708,
+      "distinct_positions_micron_grid": 52817,
+      "materials": {
+        "Black merino": 102672,
+        "Ribbed collar": 2036
+      },
+      "area_m2": 0.7561885,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Henley • folded hem": {
+      "triangles": 13424,
+      "distinct_positions_micron_grid": 7310,
+      "materials": {
+        "Ribbed collar": 13424
+      },
+      "area_m2": 0.0945179,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Henley • bound neck and split placket": {
+      "triangles": 17214,
+      "distinct_positions_micron_grid": 8936,
+      "materials": {
+        "Ribbed collar": 13544,
+        "Thread": 3670
+      },
+      "area_m2": 0.0683015,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Henley • horn buttons": {
+      "triangles": 3774,
+      "distinct_positions_micron_grid": 1917,
+      "materials": {
+        "Horn": 1782,
+        "Thread": 1260,
+        "Ribbed collar": 732
+      },
+      "area_m2": 0.0027682,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Right • flexed sleeve": {
+      "triangles": 39900,
+      "distinct_positions_micron_grid": 20115,
+      "materials": {
+        "Black merino": 35616,
+        "Ribbed collar": 2860,
+        "Thread": 1424
+      },
+      "area_m2": 0.3042428,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Right • sleeve cuff": {
+      "triangles": 7488,
+      "distinct_positions_micron_grid": 4021,
+      "materials": {
+        "Ribbed collar": 7488
+      },
+      "area_m2": 0.0238987,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Left • flexed sleeve": {
+      "triangles": 39900,
+      "distinct_positions_micron_grid": 20115,
+      "materials": {
+        "Black merino": 35616,
+        "Ribbed collar": 2860,
+        "Thread": 1424
+      },
+      "area_m2": 0.2808445,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Left • sleeve cuff": {
+      "triangles": 7488,
+      "distinct_positions_micron_grid": 4021,
+      "materials": {
+        "Ribbed collar": 7488
+      },
+      "area_m2": 0.0244798,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Right • pressed trousers": {
+      "triangles": 28208,
+      "distinct_positions_micron_grid": 14214,
+      "materials": {
+        "Worsteds": 19704,
+        "Welt": 5852,
+        "Trouser topstitch": 2652
+      },
+      "area_m2": 0.6176861,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Left • pressed trousers": {
+      "triangles": 28208,
+      "distinct_positions_micron_grid": 14214,
+      "materials": {
+        "Worsteds": 19704,
+        "Welt": 5852,
+        "Trouser topstitch": 2652
+      },
+      "area_m2": 0.6104296,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Trousers • fly and central seam": {
+      "triangles": 930,
+      "distinct_positions_micron_grid": 469,
+      "materials": {
+        "Welt": 930
+      },
+      "area_m2": 0.0022138,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Right • stacked heel and welt": {
+      "triangles": 8672,
+      "distinct_positions_micron_grid": 4350,
+      "materials": {
+        "Sole": 5592,
+        "Stacked heel": 3080
+      },
+      "area_m2": 0.1478961,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Right • boot last and gussets": {
+      "triangles": 15832,
+      "distinct_positions_micron_grid": 8034,
+      "materials": {
+        "Polished black": 10820,
+        "Elastic": 2304,
+        "Vamp": 1852,
+        "Stacked heel": 856
+      },
+      "area_m2": 0.2445914,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Left • stacked heel and welt": {
+      "triangles": 8672,
+      "distinct_positions_micron_grid": 4350,
+      "materials": {
+        "Sole": 5592,
+        "Stacked heel": 3080
+      },
+      "area_m2": 0.1478961,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Left • boot last and gussets": {
+      "triangles": 15832,
+      "distinct_positions_micron_grid": 8034,
+      "materials": {
+        "Polished black": 10820,
+        "Elastic": 2304,
+        "Vamp": 1852,
+        "Stacked heel": 856
+      },
+      "area_m2": 0.2445914,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Right • hand and five digits": {
+      "triangles": 44948,
+      "distinct_positions_micron_grid": 22476,
+      "materials": {
+        "Amber bronze": 44948
+      },
+      "area_m2": 0.0999825,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Right • nail plates and knuckles": {
+      "triangles": 2294,
+      "distinct_positions_micron_grid": 1270,
+      "materials": {
+        "Nail": 810,
+        "Temple": 1484
+      },
+      "area_m2": 0.0014726,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Left • hand and five digits": {
+      "triangles": 45024,
+      "distinct_positions_micron_grid": 22514,
+      "materials": {
+        "Amber bronze": 45024
+      },
+      "area_m2": 0.0976537,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Left • nail plates and knuckles": {
+      "triangles": 2294,
+      "distinct_positions_micron_grid": 1270,
+      "materials": {
+        "Nail": 810,
+        "Temple": 1484
+      },
+      "area_m2": 0.0014739,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Bracelet • articulated steel links": {
+      "triangles": 6220,
+      "distinct_positions_micron_grid": 4084,
+      "materials": {
+        "Brushed steel": 4600,
+        "Polished steel": 1620
+      },
+      "area_m2": 0.0258013,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Watch • bezel and crown": {
+      "triangles": 4784,
+      "distinct_positions_micron_grid": 2400,
+      "materials": {
+        "Polished steel": 3486,
+        "Brushed steel": 1298
+      },
+      "area_m2": 0.0080866,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Watch • unbranded dial": {
+      "triangles": 2068,
+      "distinct_positions_micron_grid": 1162,
+      "materials": {
+        "Graphite": 616,
+        "Polished steel": 1408,
+        "Brushed steel": 44
+      },
+      "area_m2": 0.0031442,
+      "triangles_under_1e_minus_15_m2": 0
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "编号": "69",
+  "姓名": "雷娜塔·索拉",
+  "负责人": "主创统筹",
+  "状态": "通过",
+  "验收性质": "内部验收",
+  "用户确认": false,
+  "记录日期": "2026-12-27",
+  "范围": "数学女士 · 独立静态手办样稿，仅限此次交付版本。",
+  "审看依据": "主创统筹审图通过。核对九件交付、概念手板及交接说明摘要，静态 GLB 含 54 个网格、42 种材质、753226 个三角面，符合原生工程及 GLB 回读报告。未见动画或蒙皮，报告中活动、非线性动画轨道和驱动均为零。",
+  "审看图": "art/maquettes/sorrah/Sorrah_Views.png",
+  "校验报告": "art/maquettes/sorrah/validation.json",
+  "限制": [
+    "发卷与指节经概括处理。透明片反射与排序受查看器影响，程序织纹和棚灯留在原生场景。",
+    "内部验收不涵盖用户确认、真人授权、绑定、动作或游戏接入。"
+  ],
+  "输入": {
+    "art/maquettes/sorrah/Sorrah.blend": "758ed5112d6158259e4a5ead88c290eec47ae45855b357f53341e60e02bda347",
+    "art/maquettes/sorrah/Sorrah.glb": "4e87d81c0d0f4a56e6efc96c3cc734d6e77060689edd87bedd72cc3b9665bf14",
+    "art/maquettes/sorrah/Sorrah_Studio.png": "cb554c475e6ade850a7c7e530567fd5d5fe967739abcd9731fd7864e41a6238f",
+    "art/maquettes/sorrah/Sorrah_Views.png": "1e4646d499c44e3d9fbf48c84310b75fc42a71c157be99b75fade5f5ec8a4d1f",
+    "art/maquettes/sorrah/Sorrah_Detail.png": "d11fe127896269eb3dafd98381a83e77af4239ac7fb9ef0e3b71b7b68613c979"
+  }
+}

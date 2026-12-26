@@ -5,12 +5,24 @@
     "art/concepts/卡比·拉梅_有这么复杂吗_三维卡通人物设定手板_主姿势与三视图.png": "339ce616619a3bdb2335f3b46303bed5e5e6f020492f4cf9c8a3181864250022"
   },
   "输出": {
-    "art/maquettes/khaby/Khaby.blend": "2d47f0eb25487111839814c419d54b726b65809fd99f2888755b5a7cf931a593",
-    "art/maquettes/khaby/Khaby.glb": "c0ddf7737275615f53e30818ce0505ee6316a5d1fd9e6f3179abc90615c606c6",
-    "art/maquettes/khaby/Studio.png": "4760886469343e4fffec4730114795b3b062f74eb192f1dfe566762e8aa1e394",
-    "art/maquettes/khaby/Portrait.png": "bed270aad2e87c1ebdc9f5c9453ffff524f50bb56edb7a54f9defbc4dc0e40f9",
-    "art/maquettes/khaby/Front.png": "636390290c07f5f40897cd2e42d27f69de6aaa4c0fe94518a906a07c38768221",
-    "art/maquettes/khaby/Profile.png": "ba2a3b2a5ba7b8e906d2bef71b367b59bd5d5619506eea65795f88ba860cf21c",
-    "art/maquettes/khaby/Back.png": "d39e7e4e8dc5519661bbe6d6eccd7b0ec373277c4cbc7cb1160fbc6bbfc4deb3"
-  }
+    "art/maquettes/khaby/Khaby.blend": "17147b8b661b15bd078e5e8feeae48cf5e48fc1e16b680207058c8eb91561a27",
+    "art/maquettes/khaby/Khaby.glb": "eb7cfef7ae9709a42195cd3fad74634337a9fc8c07b475925502727223f37834",
+    "art/maquettes/khaby/Studio.png": "f2fde742a52f0eed35646771f3a620e0f0475c6ed4c058b50c9c2d781592f3f7",
+    "art/maquettes/khaby/Portrait.png": "915065d4c90321e623703b685e16e5dfab42bb01388dd93c3471ecc83ce3ac2b",
+    "art/maquettes/khaby/Front.png": "3215ec032e428cdf0ad546a21ee1c0457ba617fd19eb72c849aeb72e0f79dd7b",
+    "art/maquettes/khaby/Profile.png": "2a48297fb813470d167ec91a475be78d68a2a2e9cac64bcee266d185d25e783b",
+    "art/maquettes/khaby/Back.png": "07d86e749db5a490afdf3abf60ee2462288f8fabe9e91b7b02d312ce98e169b4"
+  },
+  "配套文件": {
+    "art/maquettes/khaby/sculpt.py": "1ea8ca0e60b4788bd4a3e70fccffdbad7d566be608af7846ec1630a945208e72",
+    "art/maquettes/khaby/verify.py": "6384b97fb41903a80132d2cac58fef8c181f903c3268f46ed4f6f9c26b1cc2af",
+    "art/maquettes/khaby/README.md": "b4cca66fed6b79e4f59fe3dc298b961eb9fd5af676b3cf5b182ef58a833a20b7",
+    "art/maquettes/khaby/verification.json": "3f84dcb8b63495a1c588982152e8298bc4c641df9d5de8b11943920b7d0d364c",
+    "art/maquettes/khaby/preview/Studio.png": "f2fde742a52f0eed35646771f3a620e0f0475c6ed4c058b50c9c2d781592f3f7",
+    "art/maquettes/khaby/preview/Portrait.png": "915065d4c90321e623703b685e16e5dfab42bb01388dd93c3471ecc83ce3ac2b",
+    "art/maquettes/khaby/preview/Front.png": "3215ec032e428cdf0ad546a21ee1c0457ba617fd19eb72c849aeb72e0f79dd7b",
+    "art/maquettes/khaby/preview/Profile.png": "2a48297fb813470d167ec91a475be78d68a2a2e9cac64bcee266d185d25e783b",
+    "art/maquettes/khaby/preview/Back.png": "07d86e749db5a490afdf3abf60ee2462288f8fabe9e91b7b02d312ce98e169b4"
+  },
+  "版本": "掌色精修"
 }

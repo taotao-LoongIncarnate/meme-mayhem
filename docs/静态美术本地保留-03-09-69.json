@@ -1,0 +1,66 @@
+[
+  {
+    "original": "art/maquettes/johnson/Johnson.blend",
+    "size": 22883912,
+    "sha256": "a30e8b221fbb71731d5ab5ede2b05b22fba74c12066585d689db35af8de13392",
+    "reason": "原生工程",
+    "archive": "",
+    "archive_sha256": ""
+  },
+  {
+    "original": "art/maquettes/sorrah/Sorrah.blend",
+    "size": 10167116,
+    "sha256": "758ed5112d6158259e4a5ead88c290eec47ae45855b357f53341e60e02bda347",
+    "reason": "原生工程",
+    "archive": "",
+    "archive_sha256": ""
+  },
+  {
+    "original": "art/maquettes/khaby/Khaby.blend",
+    "size": 25062887,
+    "sha256": "17147b8b661b15bd078e5e8feeae48cf5e48fc1e16b680207058c8eb91561a27",
+    "reason": "原生工程",
+    "archive": "",
+    "archive_sha256": ""
+  },
+  {
+    "original": "art/maquettes/khaby/Studio.png",
+    "size": 1816674,
+    "sha256": "f2fde742a52f0eed35646771f3a620e0f0475c6ed4c058b50c9c2d781592f3f7",
+    "reason": "与仓库预览逐字节一致",
+    "archive": "art/maquettes/khaby/preview/Studio.png",
+    "archive_sha256": "f2fde742a52f0eed35646771f3a620e0f0475c6ed4c058b50c9c2d781592f3f7"
+  },
+  {
+    "original": "art/maquettes/khaby/Portrait.png",
+    "size": 1600834,
+    "sha256": "915065d4c90321e623703b685e16e5dfab42bb01388dd93c3471ecc83ce3ac2b",
+    "reason": "与仓库预览逐字节一致",
+    "archive": "art/maquettes/khaby/preview/Portrait.png",
+    "archive_sha256": "915065d4c90321e623703b685e16e5dfab42bb01388dd93c3471ecc83ce3ac2b"
+  },
+  {
+    "original": "art/maquettes/khaby/Front.png",
+    "size": 1308649,
+    "sha256": "3215ec032e428cdf0ad546a21ee1c0457ba617fd19eb72c849aeb72e0f79dd7b",
+    "reason": "与仓库预览逐字节一致",
+    "archive": "art/maquettes/khaby/preview/Front.png",
+    "archive_sha256": "3215ec032e428cdf0ad546a21ee1c0457ba617fd19eb72c849aeb72e0f79dd7b"
+  },
+  {
+    "original": "art/maquettes/khaby/Profile.png",
+    "size": 1226869,
+    "sha256": "2a48297fb813470d167ec91a475be78d68a2a2e9cac64bcee266d185d25e783b",
+    "reason": "与仓库预览逐字节一致",
+    "archive": "art/maquettes/khaby/preview/Profile.png",
+    "archive_sha256": "2a48297fb813470d167ec91a475be78d68a2a2e9cac64bcee266d185d25e783b"
+  },
+  {
+    "original": "art/maquettes/khaby/Back.png",
+    "size": 1292291,
+    "sha256": "07d86e749db5a490afdf3abf60ee2462288f8fabe9e91b7b02d312ce98e169b4",
+    "reason": "与仓库预览逐字节一致",
+    "archive": "art/maquettes/khaby/preview/Back.png",
+    "archive_sha256": "07d86e749db5a490afdf3abf60ee2462288f8fabe9e91b7b02d312ce98e169b4"
+  }
+]

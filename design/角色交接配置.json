@@ -70,6 +70,7 @@
     "手板别名": ["道恩·强森（Dwayne Johnson）", "Dwayne Johnson"],
     "手办目录": "art/maquettes/johnson",
     "校验报告": "validation.json",
+    "网格数": 31,
     "正式文件": ["Johnson.blend", "Johnson.glb", "Johnson_Studio.png", "Johnson_Views.png", "Johnson_Detail.png"]
   },
   "12": {
@@ -85,6 +86,19 @@
     "校验报告": "validation.json",
     "网格数": 32,
     "正式文件": ["Yao.blend", "Yao.glb", "Yao_Studio.png", "Yao_Views.png", "Yao_Detail.png"]
+  },
+  "14": {
+    "姓名": "克里斯蒂亚诺·罗纳尔多",
+    "路线": "静态",
+    "概念接手": "概念美术对话",
+    "手板需确认": true,
+    "概念基准": "7dfd5b809bfc0886c2801173b671a260951d05f7c75814e1925ed6848c200896",
+    "交接说明": "art/concepts/第九组_克里斯蒂亚诺·罗纳尔多与里克·阿斯特利_静态手板交接.md",
+    "指定雕塑组": "概念组增援",
+    "手板别名": ["克里斯蒂亚诺·罗纳尔多（Cristiano Ronaldo）", "Cristiano Ronaldo"],
+    "手办目录": "art/maquettes/ronaldo",
+    "校验报告": "validation.json",
+    "正式文件": ["Ronaldo.blend", "Ronaldo.glb", "Ronaldo_Studio.png", "Ronaldo_Views.png", "Ronaldo_Detail.png"]
   },
   "16": {
     "姓名": "斯蒂芬·库里",
@@ -134,6 +148,19 @@
     "校验报告": "validation.json",
     "网格数": 50,
     "正式文件": ["PSY.blend", "PSY.glb", "PSY_Studio.png", "PSY_Views.png", "PSY_Detail.png"]
+  },
+  "43": {
+    "姓名": "里克·阿斯特利",
+    "路线": "静态",
+    "概念接手": "概念美术对话",
+    "手板需确认": true,
+    "概念基准": "73177e56c983e2ad3e573aa0a50529c7f7148f2846b51c81fb06b206d46d2c69",
+    "交接说明": "art/concepts/第九组_克里斯蒂亚诺·罗纳尔多与里克·阿斯特利_静态手板交接.md",
+    "指定雕塑组": "静态雕塑组（待分配）",
+    "手板别名": ["里克·阿斯特利（Rick Astley）", "Rick Astley"],
+    "手办目录": "art/maquettes/astley",
+    "校验报告": "validation.json",
+    "正式文件": ["Astley.blend", "Astley.glb", "Astley_Studio.png", "Astley_Views.png", "Astley_Detail.png"]
   },
   "55": {
     "姓名": "蔡亨愿",
@@ -186,6 +213,7 @@
     "手板别名": ["雷娜塔·索拉（Renata Sorrah）", "Renata Sorrah"],
     "手办目录": "art/maquettes/sorrah",
     "校验报告": "validation.json",
+    "网格数": 54,
     "正式文件": ["Sorrah.blend", "Sorrah.glb", "Sorrah_Studio.png", "Sorrah_Views.png", "Sorrah_Detail.png"]
   },
   "95": {

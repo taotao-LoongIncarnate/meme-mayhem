@@ -1,6 +1,6 @@
 """Khaby Lame · static collectible. Blender 4.5 LTS, background process only.
-Usage: blender -b -t 2 --factory-startup --python-exit-code 1 -P sculpt.py -- draft
-Replace draft with final to save native model, GLB and studio plates.
+Usage: blender -b -t 2 --factory-startup --python-exit-code 1 -P sculpt.py -- final
+The original surfaces are kept intact. Only bare hand shading changes.
 """
 import os
 if os.name=='nt':
@@ -15,12 +15,13 @@ if os.name=='nt':
         if not k32.SetPriorityClass(this,64): raise RuntimeError('Priority limit failed')
         print('Blender idle priority, affinity',hex(mask),flush=True)
 import bpy as b, math, random, sys, os, json
+assert b.app.background and b.app.version == (4,5,18)
 from math import sin,cos,pi,sqrt,exp,atan2
 from mathutils import Vector as V, Matrix, Quaternion as Q
 from pathlib import Path
 D=Path(__file__).resolve().parent
 MODE=sys.argv[-1]
-final=MODE=='final'
+final=MODE in ('final','model')
 b.ops.wm.read_factory_settings(use_empty=True)
 b.context.preferences.filepaths.save_version=0
 sc=b.context.scene
@@ -490,6 +491,117 @@ def open_hand(s):
         end()
 for s in [-1,1]:open_hand(s)
 
+# One continuous spatial field shared by the wrist, the palm and its
+# overlapping pads. Units here are the original hand construction units.
+def smooth(lo,hi,value):
+    a=min(1.,max(0.,(value-lo)/(hi-lo)))
+    return a*a*(3-2*a)
+
+def tone_hand(s):
+    w=wrist(s)
+    direction=V((-s*.485,-.693,-.526 if s>0 else -.488)).normalized()
+    lateral=V((s*.805,-.561,-.138))
+    lateral=(lateral-direction*direction.dot(lateral)).normalized()
+    normal=direction.cross(lateral)*s
+    side='Left' if s>0 else 'Right'
+    back,light=color('5e3625'),color('a46643')
+    patches=[]
+    lengths={'Index':(39,2.4,0),'Middle':(46,1.3,1.1),
+             'Ring':(40,2.4,1.1),'Little':(32,2.4,2.2)}
+    for obj in batches.objects:
+        if not obj.name.startswith(side+' • '):continue
+        part=obj.name.split(' • ')[1]
+        me=obj.data
+        # Keep nail and crease surfaces unchanged. Share a single material
+        # across both halves, rather than tinting Umber on face and neck.
+        old=list(me.materials)
+        slots=[p.material_index for p in me.polygons]
+        used=[]
+        remap=[]
+        for m in old:
+            m=palm if m in (skin,palm,warm) else m
+            if m not in used:used.append(m)
+            remap.append(used.index(m))
+        me.materials.clear()
+        for m in used:me.materials.append(m)
+        me.polygons.foreach_set('material_index',[remap[i] for i in slots])
+        attr=me.color_attributes.new(name='HandTone',type='FLOAT_COLOR',domain='POINT')
+        shades=[]
+        for point in me.vertices:
+            d=point.co/U-w
+            u,v,h=d.dot(direction),d.dot(lateral),d.dot(normal)
+            # Cambered outer edge, warm thenar, fade toward dorsal wrist.
+            plane=1.15+1.8*(v/23.)**2+1.1*smooth(27,46,u)
+            volar=smooth(-8.,9.5,h-plane)*smooth(-9.,13.,u)
+            # Opposition turns the volar side of the thumb toward the index.
+            # Blend only after leaving the shared thenar pad.
+            roll=smooth(10.,24.,h)*smooth(8.,19.,v)
+            inner=smooth(-7.,8.,.82*(25.6-v)+.57*(u-18.))
+            val=volar*(1-roll)+(.075+.91*inner)*roll
+            if part in lengths:
+                length,tilt,lift=lengths[part]
+                t=min(1.,max(0.,(u-40.)/length))
+                axis=1.61+tilt*t+7.09*t**3+lift
+                radius=5.8-1.05*t
+                cushion=smooth(-1.,.94,(h-axis)/radius)
+                finger=.08+.12*t+.79*cushion
+                fade=smooth(37.,52.,u)
+                val=val*(1-fade)+finger*fade
+            shades.extend([a+(z-a)*val for a,z in zip(back,light)]+[1.])
+        attr.data.foreach_set('color',shades)
+        # Coincident seam vertices from the two parametric half rings get
+        # the same shading normal. No welding, no change in geometry.
+        pairs={}
+        for pt in me.vertices:
+            key=tuple(round(x*1000000) for x in pt.co)
+            pairs.setdefault(key,[]).append(pt.index)
+        normals=[v.normal.copy() for v in me.vertices]
+        for ids0 in pairs.values():
+            if len(ids0)!=2:continue
+            i,j=ids0
+            if normals[i].dot(normals[j])>.8:
+                normals[i]=normals[j]=(normals[i]+normals[j]).normalized()
+        bare=set(i for p in me.polygons if me.materials[p.material_index]==palm for i in p.vertices)
+        other=set(i for p in me.polygons if me.materials[p.material_index]!=palm for i in p.vertices)
+        assert not (bare & other)
+        # A GLB exporter can attach COLOR_0 to every primitive in the same
+        # mesh. Multiplying by white preserves nails and crease base factors.
+        for i in other:attr.data[i].color=(1.,1.,1.,1.)
+        patches.append((me,normals,bare))
+    # The original wrist, thenar mound, thumb and finger roots use separate
+    # intersecting shells. Blend only their lighting normals in a narrow
+    # band, never the nail plates, crease tubes, cuff, or vertex positions.
+    from mathutils.kdtree import KDTree
+    points=[]
+    for me,normals,bare in patches:
+        for i in sorted(bare):
+            d=me.vertices[i].co/U-w
+            u,h=d.dot(direction),d.dot(normal)
+            if u>53 or h>26 or u < -17:continue
+            weight=1-smooth(37,48,u)
+            weight*=smooth(-16,-6,u)*(1-smooth(14,23,h))
+            points.append((d,normals[i],weight,normals,i))
+    kd=KDTree(len(points))
+    for j,(d,*_) in enumerate(points):kd.insert(d,j)
+    kd.balance()
+    for d,n,weight,normals,i in points:
+        if weight<.01:continue
+        blended=V((0,0,0))
+        for _,j,r in kd.find_range(d,6.8):
+            other=points[j][1]
+            blended+=other*((1-(r/6.8)**2)**2*smooth(-.15,.64,other.dot(n)))
+        if blended.length>.1:
+            normals[i]=n.lerp(blended.normalized(),.94*weight).normalized()
+    for me,normals,bare in patches:
+        me.normals_split_custom_set_from_vertices(normals)
+        me.update()
+
+for s in (-1,1):tone_hand(s)
+palmtree=palm.node_tree
+tone=palmtree.nodes.new('ShaderNodeVertexColor')
+tone.layer_name='HandTone'
+palmtree.links.new(tone.outputs['Color'],palmtree.nodes['Principled BSDF'].inputs['Base Color'])
+
 group('05  /  Black denim')
 begin('Five-pocket jeans • waistband and fly')
 lathe(jeans,[(335,0,-1,6,27),(339,0,0,33,36),(347,0,0,68,42),(361,0,0,82,47),(380,0,0,76,43),(394,0,0,72,40)],n=72)
@@ -566,6 +678,12 @@ xf=I
 
 # Studio and publish
 sc.render.engine='CYCLES';sc.cycles.samples=5 if final else 3
+sc.cycles.device='CPU'
+sc.cycles.denoiser='OPENIMAGEDENOISE'
+sc.cycles.denoising_use_gpu=False
+sc.render.use_stamp=False
+for option in sc.render.bl_rna.properties.keys():
+    if option.startswith('use_stamp_'):setattr(sc.render,option,False)
 sc.cycles.use_denoising=True;sc.cycles.max_bounces=3;sc.render.threads_mode='FIXED';sc.render.threads=2
 sc.render.resolution_percentage=100
 sc.view_settings.view_transform='AgX';sc.view_settings.look='AgX - Medium High Contrast'
@@ -584,6 +702,12 @@ for m,g in fabrics:
     mix=nodes.new('ShaderNodeMixRGB');link(noise.outputs['Fac'],mix.inputs[0])
     for k,mul in [(1,1-.84*g),(2,1+1.15*g)]:mix.inputs[k].default_value=tuple(c*mul for c in m.diffuse_color[:3])+(1,)
     link(mix.outputs[0],p['Base Color'])
+    if m==palm:
+        # Grain modulates the same colour as the exported vertex data.
+        for k,mul in [(1,1-.84*g),(2,1+1.15*g)]:mix.inputs[k].default_value=(mul,mul,mul,1.)
+        mod=nodes.new('ShaderNodeMixRGB');mod.blend_type='MULTIPLY';mod.inputs[0].default_value=1.
+        link(tone.outputs[0],mod.inputs[1]);link(mix.outputs[0],mod.inputs[2])
+        link(mod.outputs[0],p['Base Color'])
     grain=nodes.new('ShaderNodeTexNoise');grain.inputs['Scale'].default_value=580;grain.inputs['Detail'].default_value=2;link(v,grain.inputs['Vector'])
     bump=nodes.new('ShaderNodeBump');bump.inputs['Strength'].default_value=.29*g;bump.inputs['Distance'].default_value=.00055
     link(grain.outputs['Fac'],bump.inputs['Height']);link(bump.outputs[0],p['Normal'])
@@ -612,6 +736,27 @@ floor.from_pydata([(-80,-80,0),(80,-80,0),(80,80,0),(-80,80,0)],[],[(0,1,2,3)])
 floor.materials.append(paint('Rosewater','d3acaa',.87))
 add('Seamless',floor,(0,0,-.00035))
 cam=add('Portrait',b.data.cameras.new('Lens'),(0,0,0));sc.camera=cam;cam.data.type='ORTHO'
+def portable_ui():
+    # Stock startup screens may retain a local Documents directory in an
+    # inactive file selector. Clear only that directory string in the
+    # 4.5.18 uncompressed FileSelectParams block; keep offsets and size.
+    import struct, re
+    path=D/'Khaby.blend'
+    blob=bytearray(path.read_bytes())
+    assert blob[:9]==b'BLENDER-v'
+    offset=12
+    while offset+24<=len(blob):
+        tag,size=struct.unpack_from('<4sI',blob,offset)
+        start=offset+24
+        if tag==b'DATA' and size==2088 and blob[start:start+20]==b'Save As Blender File':
+            at=start+96
+            if re.match(rb'[A-Za-z]:[\\/]',blob[at:at+3]):
+                stop=blob.index(0,at,at+1024)
+                blob[at:stop]=b'//'.ljust(stop-at,b'\0')
+        offset=start+size
+    assert offset==len(blob)
+    assert not re.search(rb'(?i)[a-z]:[\\/]users[\\/]',blob)
+    path.write_bytes(blob)
 def view(name,deg,high,center,scale,w,h,save=False):
     a=math.radians(deg);tar=V(center)*U
     cam.location=tar+V((8*sin(a),-8*cos(a),high));aim(cam,tar)
@@ -629,8 +774,9 @@ def view(name,deg,high,center,scale,w,h,save=False):
                     ar.spaces.active.shading.color_type='MATERIAL'
         sc.render.filepath='//Studio.png'
         b.ops.wm.save_as_mainfile(filepath=str(D/'Khaby.blend'))
+        portable_ui()
         sc.render.filepath=str(D/(name+'.png'))
-    b.ops.render.render(write_still=True)
+    if MODE!='model':b.ops.render.render(write_still=True)
 if MODE=='head':
     view('study_face',8,.59,(36,-64,736),190,520,520)
     view('study_profile',74,.3,(36,-64,736),205,390,390)
@@ -650,6 +796,14 @@ elif MODE=='finish':
 elif MODE=='digits':
     view('study_digits',90,.17,(17,-177,487),190,566,352)
     view('study_palms',16,.93,(20,-170,492),270,598,332)
+elif MODE=='check_side':
+    sc.cycles.samples=4
+    view('SideCheck',90,.17,(17,-177,487),190,700,434)
+elif MODE=='hands8':
+    sc.cycles.samples=7
+    view('SideHands',90,.17,(17,-177,487),190,940,584)
+    view('OpenHands',16,.93,(20,-170,492),270,1024,566)
+    view('ObliqueHands',-38,1.1,(21,-175,498),302,930,534)
 elif final:
     view('Studio',10,.71,(7,-68,412),903,1000,1500,True)
     view('Portrait',5,.82,(19,-88,622),472,1152,1056)

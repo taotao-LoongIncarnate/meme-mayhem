@@ -9,3 +9,7 @@ yao/validation.json -text !eol whitespace=cr-at-eol
 
 nusret/validation.json -text !eol whitespace=cr-at-eol
 geyou/validation.json -text !eol whitespace=cr-at-eol
+
+johnson/validation.json -text !eol whitespace=cr-at-eol
+sorrah/validation.json -text !eol whitespace=cr-at-eol
+khaby/verification.json -text !eol whitespace=cr-at-eol

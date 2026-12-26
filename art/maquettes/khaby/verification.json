@@ -20,6 +20,85 @@
     "Pullover • leaning torso"
   ],
   "roundtrip": "PASS",
+  "geometry_sha256": "9dc3f19824e17635274031599a8cb86d97c4363659591091b787e85cc1771679",
+  "hand_tone_levels_red_min_max": {
+    "Right • carpus and metacarpals": [
+      1249,
+      0.1113,
+      0.3787
+    ],
+    "Right • opposable thumb, pad and nail": [
+      656,
+      0.1205,
+      0.3787
+    ],
+    "Right • Index": [
+      645,
+      0.1138,
+      0.3754
+    ],
+    "Right • Middle": [
+      699,
+      0.1135,
+      0.372
+    ],
+    "Right • Ring": [
+      698,
+      0.1221,
+      0.374
+    ],
+    "Right • Little": [
+      714,
+      0.1331,
+      0.3728
+    ],
+    "Left • carpus and metacarpals": [
+      1243,
+      0.1113,
+      0.3787
+    ],
+    "Left • opposable thumb, pad and nail": [
+      642,
+      0.1204,
+      0.3787
+    ],
+    "Left • Index": [
+      644,
+      0.1138,
+      0.3754
+    ],
+    "Left • Middle": [
+      701,
+      0.1135,
+      0.372
+    ],
+    "Left • Ring": [
+      698,
+      0.1221,
+      0.374
+    ],
+    "Left • Little": [
+      713,
+      0.1331,
+      0.3728
+    ]
+  },
+  "unchanged_nails_and_crease_primitives": 22,
+  "hand_tone_max_absolute_error": 0.002609550952911377,
+  "hand_positions_compared": 19628,
+  "no_actions_tracks_drivers": true,
+  "original_comparison": "PASS",
+  "cpu_threads": 2,
+  "raw_glb_max_absolute_error": 0.0,
+  "blender_import_max_srgb_byte_error": 0.5235596974352461,
+  "import_note": "Blender glTF importer converts float to BYTE_COLOR. Native versus raw GLB compared before quantization.",
+  "blender_byte_color_mismatches": 0,
+  "original_glb_sha256": "c0ddf7737275615f53e30818ce0505ee6316a5d1fd9e6f3179abc90615c606c6",
+  "unchanged_non_hand_glb_meshes": 24,
+  "changed_glb_material_definitions": [
+    "Palm"
+  ],
+  "original_blend_sha256": "2d47f0eb25487111839814c419d54b726b65809fd99f2888755b5a7cf931a593",
   "png_px": {
     "Studio.png": [
       1000,
@@ -40,18 +119,56 @@
     "Back.png": [
       840,
       1260
+    ],
+    "studies/BeforeSide.png": [
+      700,
+      434
+    ],
+    "studies/BeforeOblique.png": [
+      780,
+      450
+    ],
+    "studies/AfterSide.png": [
+      700,
+      434
+    ],
+    "studies/AfterOblique.png": [
+      780,
+      450
+    ],
+    "studies/GLBSide.png": [
+      700,
+      434
+    ],
+    "studies/GLBOblique.png": [
+      780,
+      450
     ]
   },
+  "local_user_paths_found": false,
   "sha256": {
-    "Khaby.blend": "2d47f0eb25487111839814c419d54b726b65809fd99f2888755b5a7cf931a593",
-    "Khaby.glb": "c0ddf7737275615f53e30818ce0505ee6316a5d1fd9e6f3179abc90615c606c6",
-    "Studio.png": "4760886469343e4fffec4730114795b3b062f74eb192f1dfe566762e8aa1e394",
-    "Portrait.png": "bed270aad2e87c1ebdc9f5c9453ffff524f50bb56edb7a54f9defbc4dc0e40f9",
-    "Front.png": "636390290c07f5f40897cd2e42d27f69de6aaa4c0fe94518a906a07c38768221",
-    "Profile.png": "ba2a3b2a5ba7b8e906d2bef71b367b59bd5d5619506eea65795f88ba860cf21c",
-    "Back.png": "d39e7e4e8dc5519661bbe6d6eccd7b0ec373277c4cbc7cb1160fbc6bbfc4deb3",
-    "sculpt.py": "06f74be100789a28036d61df368a16088e8482cee5f75f49e615aa0d88f98645",
-    "verify.py": "0c1c92897f639e1a65f00b0487f597f43682c81b64e6866f9c97b2e18460536a"
+    "Khaby.blend": "17147b8b661b15bd078e5e8feeae48cf5e48fc1e16b680207058c8eb91561a27",
+    "Khaby.glb": "eb7cfef7ae9709a42195cd3fad74634337a9fc8c07b475925502727223f37834",
+    "Studio.png": "f2fde742a52f0eed35646771f3a620e0f0475c6ed4c058b50c9c2d781592f3f7",
+    "Portrait.png": "915065d4c90321e623703b685e16e5dfab42bb01388dd93c3471ecc83ce3ac2b",
+    "Front.png": "3215ec032e428cdf0ad546a21ee1c0457ba617fd19eb72c849aeb72e0f79dd7b",
+    "Profile.png": "2a48297fb813470d167ec91a475be78d68a2a2e9cac64bcee266d185d25e783b",
+    "Back.png": "07d86e749db5a490afdf3abf60ee2462288f8fabe9e91b7b02d312ce98e169b4",
+    "sculpt.py": "1ea8ca0e60b4788bd4a3e70fccffdbad7d566be608af7846ec1630a945208e72",
+    "verify.py": "6384b97fb41903a80132d2cac58fef8c181f903c3268f46ed4f6f9c26b1cc2af",
+    "compare.py": "98f2809e4b7be032f2bc4c33b0ad0e4563785d2d7481eb575758ee526acde947",
+    "README.md": "0027eb555a79c261e9eb953e7bdea447cb4308f74750fdcb48028cc87c85591f",
+    "preview/Studio.png": "f2fde742a52f0eed35646771f3a620e0f0475c6ed4c058b50c9c2d781592f3f7",
+    "preview/Portrait.png": "915065d4c90321e623703b685e16e5dfab42bb01388dd93c3471ecc83ce3ac2b",
+    "preview/Front.png": "3215ec032e428cdf0ad546a21ee1c0457ba617fd19eb72c849aeb72e0f79dd7b",
+    "preview/Profile.png": "2a48297fb813470d167ec91a475be78d68a2a2e9cac64bcee266d185d25e783b",
+    "preview/Back.png": "07d86e749db5a490afdf3abf60ee2462288f8fabe9e91b7b02d312ce98e169b4",
+    "studies/BeforeSide.png": "1157c501976af01de41f12f70aa23b9441113dea2603cee65a18bb776d8bc985",
+    "studies/BeforeOblique.png": "1695217074bd9b8a87632749de3def61f7a9b6e936ed7be672abeefe28120061",
+    "studies/AfterSide.png": "663b13f38b85f20331b0a6fe02254548959ab4cb33ffc5bacdd68bb978c43c6b",
+    "studies/AfterOblique.png": "b6b2d9c2418ad5f5384ed021e739623cc979ae5a0e3500cc477de9fc6feba216",
+    "studies/GLBSide.png": "99918a65bfe7378ee33475bfda5c8d906292146e22cc12645864d6e5f0c313e4",
+    "studies/GLBOblique.png": "85740793d9794a9c020a8a00f4b172230ddb08b5faa9c1c5d6c9777c05f0488c"
   },
   "concept_sha256": "339ce616619a3bdb2335f3b46303bed5e5e6f020492f4cf9c8a3181864250022"
 }

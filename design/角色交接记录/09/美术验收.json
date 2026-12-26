@@ -1,0 +1,24 @@
+{
+  "编号": "09",
+  "姓名": "道恩·强森",
+  "负责人": "主创统筹",
+  "状态": "通过",
+  "验收性质": "内部验收",
+  "用户确认": false,
+  "记录日期": "2026-12-27",
+  "范围": "挑眉 · 独立静态手办样稿，仅限此次交付版本。",
+  "审看依据": "主创统筹审图通过。核对九件交付、概念手板及交接说明摘要，静态 GLB 含 31 个网格、32 种材质、564618 个三角面，符合原生工程及 GLB 回读报告。未见动画或蒙皮，报告中活动、非线性动画轨道和驱动均为零。",
+  "审看图": "art/maquettes/johnson/Johnson_Views.png",
+  "校验报告": "art/maquettes/johnson/validation.json",
+  "限制": [
+    "眉眼、腕表和衣褶为近似造型，局部有嵌合，未验证所有交叠或打印。",
+    "内部验收不涵盖用户确认、真人授权、绑定、动作或游戏接入。"
+  ],
+  "输入": {
+    "art/maquettes/johnson/Johnson.blend": "a30e8b221fbb71731d5ab5ede2b05b22fba74c12066585d689db35af8de13392",
+    "art/maquettes/johnson/Johnson.glb": "540044058463db4a170a7893e932b3b451d491dc3d876976b0169afafae46b44",
+    "art/maquettes/johnson/Johnson_Studio.png": "ede8681c3f87e028b0b8f976c8de43af56f942c0c12bc1d1d5875883c50ad69e",
+    "art/maquettes/johnson/Johnson_Views.png": "b7702771071274b5d305d4b19798a47cdde3b29b41d95027282497e0196cf963",
+    "art/maquettes/johnson/Johnson_Detail.png": "4a55f24e320a823e2bc774fb51fe8b8e6c5b4a02aa88d2b129a7c2788ceba573"
+  }
+}

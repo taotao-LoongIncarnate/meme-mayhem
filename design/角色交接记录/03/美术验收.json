@@ -6,22 +6,23 @@
   "验收性质": "内部验收",
   "用户确认": false,
   "记录日期": "2026-12-27",
-  "范围": "独立静态手办样稿，仅限所列版本。",
-  "审看依据": "主创统筹已审看卡比·拉梅静态棚拍。Blender 4.5.18 LTS 在临时副本回读原生工程和 GLB，36 个雕塑网格及整份复验报告与交付记录一致。",
+  "范围": "独立静态手办 · 掌色精修，仅限此次版本。",
+  "审看依据": "主创统筹审看前后对照图后通过。核对 36 个网格、33 种材质、611766 个三角面和 5 个机位。12 个手部网格共 19628 个掌色位置，GLB 三角面位置与节点逐网格对照旧版一致。未见动作、轨道、驱动或音轨。",
   "审看图": "art/maquettes/khaby/Studio.png",
   "校验报告": "art/maquettes/khaby/verification.json",
   "限制": [
-    "掌心与手背之间的颜色过渡略硬，斜侧面更明显。",
+    "侧面双手投影有重叠，指根及腕部还可见局部起伏。",
     "GLB 保留顶点色，布料微纹理与明暗细节比原生工程简化。",
     "内部验收不涵盖用户确认、真人授权、实体打印、绑定、动作或可玩角色接入。"
   ],
   "输入": {
-    "art/maquettes/khaby/Khaby.blend": "2d47f0eb25487111839814c419d54b726b65809fd99f2888755b5a7cf931a593",
-    "art/maquettes/khaby/Khaby.glb": "c0ddf7737275615f53e30818ce0505ee6316a5d1fd9e6f3179abc90615c606c6",
-    "art/maquettes/khaby/Studio.png": "4760886469343e4fffec4730114795b3b062f74eb192f1dfe566762e8aa1e394",
-    "art/maquettes/khaby/Portrait.png": "bed270aad2e87c1ebdc9f5c9453ffff524f50bb56edb7a54f9defbc4dc0e40f9",
-    "art/maquettes/khaby/Front.png": "636390290c07f5f40897cd2e42d27f69de6aaa4c0fe94518a906a07c38768221",
-    "art/maquettes/khaby/Profile.png": "ba2a3b2a5ba7b8e906d2bef71b367b59bd5d5619506eea65795f88ba860cf21c",
-    "art/maquettes/khaby/Back.png": "d39e7e4e8dc5519661bbe6d6eccd7b0ec373277c4cbc7cb1160fbc6bbfc4deb3"
-  }
+    "art/maquettes/khaby/Khaby.blend": "17147b8b661b15bd078e5e8feeae48cf5e48fc1e16b680207058c8eb91561a27",
+    "art/maquettes/khaby/Khaby.glb": "eb7cfef7ae9709a42195cd3fad74634337a9fc8c07b475925502727223f37834",
+    "art/maquettes/khaby/Studio.png": "f2fde742a52f0eed35646771f3a620e0f0475c6ed4c058b50c9c2d781592f3f7",
+    "art/maquettes/khaby/Portrait.png": "915065d4c90321e623703b685e16e5dfab42bb01388dd93c3471ecc83ce3ac2b",
+    "art/maquettes/khaby/Front.png": "3215ec032e428cdf0ad546a21ee1c0457ba617fd19eb72c849aeb72e0f79dd7b",
+    "art/maquettes/khaby/Profile.png": "2a48297fb813470d167ec91a475be78d68a2a2e9cac64bcee266d185d25e783b",
+    "art/maquettes/khaby/Back.png": "07d86e749db5a490afdf3abf60ee2462288f8fabe9e91b7b02d312ce98e169b4"
+  },
+  "旧版原生摘要": "2d47f0eb25487111839814c419d54b726b65809fd99f2888755b5a7cf931a593"
 }
