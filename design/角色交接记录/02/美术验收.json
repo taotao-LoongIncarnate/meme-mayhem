@@ -7,19 +7,19 @@
   "用户确认": false,
   "记录日期": "2026-12-27",
   "范围": "独立静态手办样稿，仅限所列版本。",
-  "审看依据": "主创统筹审看俞涛四角度实物图，结合 Blender 4.5.18 LTS 本地复验，原生工程与 GLB 均为 45 个雕塑网格。",
-  "审看图": "art/maquettes/yu/YuTao_Views.png",
+  "审看依据": "主创统筹审看同机位托盘双手前后对照。双格式手臂和指甲无非相邻自交或零面积三角面，十指距盘最近采样值 0.116 至 0.171 毫米。核对交付双格式报告、原生文件数据块和 GLB，雕塑为 45 个网格、37 种材质、1099218 个三角面。",
+  "审看图": "art/maquettes/yu/YuTao_Detail.png",
   "校验报告": "art/maquettes/yu/validation.json",
   "限制": [
-    "脸部与手势为卡通近似，未核准真人相似度。",
-    "GLB 简化材质细节，未完整保留 Blender 程序纹理与棚拍光照。",
-    "不涵盖用户确认、授权、实体打印、绑定、动作或引擎接入。"
+    "托盘精修保留面部细线 36 个及香菜 629 个零面积三角面，共 665 个。采样存在微隙，手势为卡通近似，未验证实际承重。",
+    "GLB 省略原生工程部分程序纹理与棚拍光照。",
+    "内部验收不涵盖用户确认、真人授权、实体打印、绑定、动作或游戏接入。"
   ],
   "输入": {
-    "art/maquettes/yu/YuTao.blend": "259f985789c18c8a1cac1851076bcef50780061f9d8d6782dda14b0a18cc4ab5",
-    "art/maquettes/yu/YuTao.glb": "dfcdbd7d8a75de5ad2dab28b199bde01521388d29e2f2dd103cef98fb537a930",
-    "art/maquettes/yu/YuTao_Studio.png": "32a3efebd06aefc2eb5413c7a80eac1991249ac8536e2abe1cf875b2a967368b",
-    "art/maquettes/yu/YuTao_Views.png": "a163a2b7484df6f317a290905d9a5beef63b2e9d92e7a97d31b45ca30b5dab97",
-    "art/maquettes/yu/YuTao_Detail.png": "9b047a964652f233ca58fcd9e22e3bad9ebdfe4ddfae1eb54eaee03677e30f69"
+    "art/maquettes/yu/YuTao.blend": "de69992fa0042e8d1661662855b4043b8c1cbde4ba61ca201aa38994f62955ee",
+    "art/maquettes/yu/YuTao.glb": "2af9b1e60e13b5bccf180e0a87b1f7af4c180c302844f348afe8e1f3edb9fb10",
+    "art/maquettes/yu/YuTao_Studio.png": "770c5229cc601d9a719aff157c6f4a5481059b349e70d8f55065c0e72ed3c458",
+    "art/maquettes/yu/YuTao_Views.png": "d3e0574fce7c64f7f2ff72ea51e305e68530e0286f020b56b7e7b605a9f48ece",
+    "art/maquettes/yu/YuTao_Detail.png": "7b3224c18eddf3e821bc8b5f3a1f6763aa4ba4e4023d4cabd9e16ead33d96a19"
   }
 }

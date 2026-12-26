@@ -1,0 +1,27 @@
+{
+  "编号": "02",
+  "姓名": "俞涛",
+  "负责人": "静态雕塑二组",
+  "手办目录": "art/maquettes/yu",
+  "版本": "托盘手部精修",
+  "输入": {
+    "art/concepts/俞涛_九转大肠_三维卡通人物设定手板_主姿势与三视图.png": "2e7a1d309439a67fe600818d5e814542eecf43d699bccceae92490b129aae5b0"
+  },
+  "旧版原生工程SHA256": "259f985789c18c8a1cac1851076bcef50780061f9d8d6782dda14b0a18cc4ab5",
+  "状态": "已交付",
+  "输出": {
+    "art/maquettes/yu/YuTao.blend": "de69992fa0042e8d1661662855b4043b8c1cbde4ba61ca201aa38994f62955ee",
+    "art/maquettes/yu/YuTao.glb": "2af9b1e60e13b5bccf180e0a87b1f7af4c180c302844f348afe8e1f3edb9fb10",
+    "art/maquettes/yu/YuTao_Studio.png": "770c5229cc601d9a719aff157c6f4a5481059b349e70d8f55065c0e72ed3c458",
+    "art/maquettes/yu/YuTao_Views.png": "d3e0574fce7c64f7f2ff72ea51e305e68530e0286f020b56b7e7b605a9f48ece",
+    "art/maquettes/yu/YuTao_Detail.png": "7b3224c18eddf3e821bc8b5f3a1f6763aa4ba4e4023d4cabd9e16ead33d96a19"
+  },
+  "配套文件": {
+    "art/maquettes/yu/README.md": "416d4e8b9316e011cef474a05216cd4fbd187444563aa6a512a0463364e92279",
+    "art/maquettes/yu/sculpt.py": "ab98f33f52a44804ded58ee34ee5e1cf1f9766cc9ee9b83d2be141de2c9891ce",
+    "art/maquettes/yu/verify.py": "d083535082295304bf056c3cd1c13b6e7da67f354fe3e75758fa12f634ac5edc",
+    "art/maquettes/yu/validation.json": "46a706a595bc3a883042d4e1edbbb09aa1ad636b72a7dba214fdefd0e955938b",
+    "art/maquettes/yu/preview/YuTao_Studio.png": "770c5229cc601d9a719aff157c6f4a5481059b349e70d8f55065c0e72ed3c458",
+    "art/maquettes/yu/preview/YuTao_Detail.png": "7b3224c18eddf3e821bc8b5f3a1f6763aa4ba4e4023d4cabd9e16ead33d96a19"
+  }
+}

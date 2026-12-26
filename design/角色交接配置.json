@@ -98,6 +98,7 @@
     "手板别名": ["克里斯蒂亚诺·罗纳尔多（Cristiano Ronaldo）", "Cristiano Ronaldo"],
     "手办目录": "art/maquettes/ronaldo",
     "校验报告": "validation.json",
+    "网格数": 39,
     "正式文件": ["Ronaldo.blend", "Ronaldo.glb", "Ronaldo_Studio.png", "Ronaldo_Views.png", "Ronaldo_Detail.png"]
   },
   "16": {
@@ -160,6 +161,7 @@
     "手板别名": ["里克·阿斯特利（Rick Astley）", "Rick Astley"],
     "手办目录": "art/maquettes/astley",
     "校验报告": "validation.json",
+    "网格数": 39,
     "正式文件": ["Astley.blend", "Astley.glb", "Astley_Studio.png", "Astley_Views.png", "Astley_Detail.png"]
   },
   "55": {

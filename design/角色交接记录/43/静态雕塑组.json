@@ -2,12 +2,25 @@
   "编号": "43",
   "姓名": "里克·阿斯特利",
   "负责人": "概念组增援",
-  "状态": "已接手",
+  "状态": "已交付",
   "工作区": "独立候选区 .runs/maquettes-supplement/art/maquettes/astley/",
   "手办目录": "art/maquettes/astley",
   "手板审看": "被钓到了 · 独立静态手板审图通过",
   "交接说明": "art/concepts/第九组_克里斯蒂亚诺·罗纳尔多与里克·阿斯特利_静态手板交接.md",
   "输入": {
     "art/concepts/里克·阿斯特利_被钓到了_三维卡通人物设定手板_主姿势与三视图.png": "73177e56c983e2ad3e573aa0a50529c7f7148f2846b51c81fb06b206d46d2c69"
+  },
+  "输出": {
+    "art/maquettes/astley/Astley.blend": "b491ec42be0b8bd12f02aa621b228a9fdc870b156cea92cf4acfb26a5604f024",
+    "art/maquettes/astley/Astley.glb": "775ad5c5c86902dad0c5a560a08ca17eb68e5d76952f8aa280ae7ab4c57568e4",
+    "art/maquettes/astley/Astley_Studio.png": "b29c39fb5ef3e90837fe6a27979655d1de01d3657a30229de6fe8da1b6f442eb",
+    "art/maquettes/astley/Astley_Views.png": "73ed3e91e20c09007ff3153a0b5beedbcac66b45741688e5c07c1ef7957a8dc1",
+    "art/maquettes/astley/Astley_Detail.png": "599bb20a210c9d58cc2ecc86afd893adb3074e3b6062571bfeb424a24a29b170"
+  },
+  "配套文件": {
+    "art/maquettes/astley/README.md": "829e01af1cfa797fd02bea34906c6e7bd742a85ae789bd368a4194512a5f594e",
+    "art/maquettes/astley/sculpt.py": "7931a24b7055556d0b78dfedc008f75ead81d0404912bf8ac3979725320dd0e5",
+    "art/maquettes/astley/verify.py": "e6b42ef10d495c72fb3cb1916eabc8731baf571506d18debbc825553d40fc316",
+    "art/maquettes/astley/validation.json": "1a1a23ef10412cdcb27fb754128b05a3aa279052b624a66561599d83ce6608c7"
   }
 }

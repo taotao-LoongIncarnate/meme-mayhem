@@ -13,3 +13,10 @@ geyou/validation.json -text !eol whitespace=cr-at-eol
 johnson/validation.json -text !eol whitespace=cr-at-eol
 sorrah/validation.json -text !eol whitespace=cr-at-eol
 khaby/verification.json -text !eol whitespace=cr-at-eol
+
+# 保留制作组原始换行，避免签验字节变化。
+ronaldo/validation.json -text !eol whitespace=cr-at-eol
+astley/README.md -text !eol whitespace=cr-at-eol
+astley/sculpt.py -text !eol whitespace=cr-at-eol
+astley/verify.py -text !eol whitespace=cr-at-eol
+astley/validation.json -text !eol whitespace=cr-at-eol

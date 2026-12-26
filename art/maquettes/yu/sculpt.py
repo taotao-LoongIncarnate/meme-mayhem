@@ -1,7 +1,7 @@
 """九转 · static collectible. Yu Tao, Blender 4.5 LTS, background process only.
 Shared mesh helpers, base paints and studio adapted from the Wang maquette.
 Place this file in an output folder. The final mode replaces the named outputs.
-Usage: blender -b -t 9 --factory-startup --python-exit-code 1 -P sculpt.py -- draft
+Usage: blender -b -t 2 --factory-startup --python-exit-code 1 -P sculpt.py -- draft
 Replace draft with final to save native model, GLB and studio plates.
 """
 import bpy as b, math, random, sys, os, json
@@ -10,7 +10,8 @@ from mathutils import Vector as V, Matrix
 from pathlib import Path
 D=Path(__file__).resolve().parent
 MODE=sys.argv[-1]
-final=MODE=='final'
+final=MODE in ('model','final')
+(D/'.runs').mkdir(exist_ok=True)
 b.ops.wm.read_factory_settings(use_empty=True)
 b.context.preferences.filepaths.save_version=0
 sc=b.context.scene
@@ -403,7 +404,8 @@ if MODE!='head':
     tray=pose((0,-215,446),('X',.276),('Z',-.012))
     xf=tray
     begin('22 • Wheel-thrown platter')
-    profile(china,[(0,.2),(0,50),(-2,55),(-3,57),(-3,61),(.2,63),(2,72),(5,85),(10,99),(14,106),(16,107),(17,105),(16.6,101),(13,93),(9,84),(6.2,74),(5.2,64),(5,.2)],120,4)
+    rim_section=[(0,.2),(0,50),(-2,55),(-3,57),(-3,61),(.2,63),(2,72),(5,85),(10,99),(14,106),(16,107),(17,105),(16.6,101),(13,93),(9,84),(6.2,74),(5.2,64),(5,.2)]
+    profile(china,rim_section,120,4)
     ring(china,16,106,1.16,120)
     end()
     amber=paint('Soy caramel','812f0c',.23)
@@ -455,50 +457,154 @@ if MODE!='head':
         end()
     xf=I
     group('06  /  Hands')
-    # Dorsal thumb over porcelain. Four fingers wrap underneath.
+    # Construct all phalanges in the tilted dish frame. Stagger the MCP joints
+    # towards the little finger. The two strongest pads take the load.
+    from mathutils.bvhtree import BVHTree
+    import numpy as np
+    section=curve(rim_section,4)
+    def conform(obj,margin,width):
+        # Signed meridian distance to the thrown profile, plus its raised bead.
+        # Press skin into a flat pad without ever pushing vertices into the china.
+        inv=tray.inverted()
+        vv=obj.data.vertices
+        sel=[]; coords=[]
+        for i,v in enumerate(vv):
+            p=inv@(v.co/U)
+            if abs(p.x)<126 and -105<p.y<75 and -14<p.z<31:
+                sel.append(i);coords.append(p)
+        xyz=np.array(coords)
+        r=np.hypot(xyz[:,0],xyz[:,1])
+        z=xyz[:,2].copy()
+        d2=np.full(len(r),1.e8)
+        nx=np.zeros_like(r);nz=nx.copy();sg=np.ones_like(r)
+        for (az,ar),(bz,br) in zip(section,section[1:]):
+            dr=br-ar;dz=bz-az
+            t=np.clip(((r-ar)*dr+(z-az)*dz)/(dr*dr+dz*dz),0,1)
+            x=r-ar-t*dr;h=z-az-t*dz
+            e=x*x+h*h
+            m=e<d2
+            d2[m]=e[m]
+            nx[m]=x[m];nz[m]=h[m];sg[m]=np.sign(x[m]*dz-h[m]*dr)
+        d=np.sqrt(d2)*sg
+        nx/=d;nz/=d
+        bead=np.hypot(r-106,z-16)
+        m=bead-1.18<d
+        d[m]=bead[m]-1.18
+        nx[m]=(r[m]-106)/bead[m];nz[m]=(z[m]-16)/bead[m]
+        # Gradual radial clearance around the rolled lip. Draw the contact
+        # patches gently towards the platter and let the surrounding skin fall off.
+        zone=np.clip((r-100)/4,0,1)
+        margin=margin+zone**2*(3-2*zone)*.26
+        off=width*np.logaddexp(0,(margin-d)/width)
+        xyz[:,:2]*=(1+nx*off/r)[:,None]
+        xyz[:,2]+=nz*off
+        for i in np.where(off>1.e-5)[0]:
+            vv[sel[i]].co=(tray@V(xyz[i]))*U
+        obj.data.update()
+    xf=tray
+    begin('Form • temporary hollow for the rim')
+    profile(china,[(z+(-.045 if i<9 else -1.1 if i==9 else .24 if i==10 else 1.0 if i==11 else .07),r+(1.06 if i in [9,10,11] else 0)) for i,(z,r) in enumerate(rim_section)],120,3)
+    mould=end()
+    xf=I
     for s in [-1,1]:
         begin('26 • Arms and supporting fingers '+str(s))
-        tube(skin,[(s*x,y,z,r) for x,y,z,r in [(112,-4,531,31),(126,-12,495,32),(137,-26,468,34),(142,-43,452,34),(142,-64,448,34),(139,-99,447,33),(131,-141,445,29.5),(124,-186,444,23.5),(118,-214,444,20),(111,-233,440,17),(104,-247,440,12),(99,-252,439,6)]],n=36,s=5,axis=X,flat=.98)
+        tube(skin,[(s*x,y,z,r) for x,y,z,r in [(112,-4,531,31),(126,-12,495,32),(137,-26,468,34),(142,-43,452,34),(142,-64,448,34),(139,-99,447,33),(131,-141,445,29.5),(124,-186,444,23.5),(118,-214,444,20),(112,-232,437,17.5),(107,-247,432,13),(103,-252,430,6)]],n=36,s=5,axis=X,flat=.98)
         xf=tray
-        def handpath(pts):
-            return [(s*x,y,z,r) for x,y,z,r in pts]
-        sphere(skin,(s*104,-34,1),(19.5,27,16.8),rot('Z',-.28*s),32,24)
-        thumb=[(111,-26,6,11),(107,-36,15,10.3),(99,-44,20,8.55),(89,-51,22.5,7.35),(85,-53,22.5,5.7),(82,-54,22.4,2.3)]
-        tube(skin,handpath(thumb),s=5,n=18)
-        for i in range(4):
-            y=-60+13*i
-            l=[60,56,59,70][i]
-            z=1-i*3.8
-            pts=[(105-i,y+11,z+2,8.1-i*.47),(98-i,y+1,z,7.4-i*.49),(87-i,y-6,z-.78,7.25-i*.48),(l+6,y-3,z+.16,6.56-i*.36),(l+1,y-2,z+1,4.5-i*.29),(l-1,y-2,z+1,1.8)]
-            tube(skin,handpath(pts),s=5,n=18)
+        def handpath(pts):return [(s*x,y,z,r) for x,y,z,r in pts]
+        # Cupped palm, high on the radial side, dropping towards the ulna.
+        sphere(skin,(s*107,-34,-3),(17.55,26,16.4),rot('Z',-.22*s)@rot('X',-.63),36,26)
+        sphere(skin,(s*109,-38,5),(14.1,20.1,12.8),rot('Z',-.39*s)@rot('X',-.48),32,24)
+        sphere(skin,(s*104,-23,-13.2),(13.6,15.7,10.8),rot('Y',-.49*s),26,18)
+        thumb=[(111,-30,7,11.3),(107,-37,15,10.1),(101,-43,19.75,8.35),(96,-47,21.13,7.92),(92,-50,21.76,8.14),(87.5,-52.8,22,7.38),(84.7,-54.4,21.7,6.02),(82.4,-55.7,21.4,3.81),(81.6,-56.3,21.1,1.08)]
+        tube(skin,handpath(thumb),s=4,n=22)
+        fingers=[
+            [(111,-40,2,10.2),(104,-51,1.6,9.5),(96,-59,2.1,8.03),(90,-62,3.3,7.65),(84,-63,2.62,7.86),(76,-63.9,1.55,6.83),(70,-63.6,1.19,7.06),(65,-63.2,1.66,6.54),(62,-62.8,1.4,5.46),(59.7,-61.8,1.45,3.38),(58.8,-61.5,1.47,.93)],
+            [(109,-32,-5,11),(103,-41,-8,9.55),(95,-46,-9.7,8.22),(89,-48,-10.85,7.58),(82,-49.2,-11.39,7.81),(73,-49.35,-11.4,6.88),(66,-48.55,-10.2,7.03),(59,-47.76,-6.57,6.56),(55,-47.13,-2.96,6.18),(52.3,-46.4,-.99,4.72),(50.6,-46.12,-.32,2.39),(50.35,-46,-.2,.77)],
+            [(109,-27,-8,10),(101,-32,-14,9.42),(94,-34,-18.22,7.85),(87,-34.8,-21.98,7.21),(81,-34.6,-23.66,7.43),(73,-33.5,-22.97,6.46),(67,-32.9,-18.47,6.72),(62.9,-32.1,-12.98,6.21),(61.44,-31.5,-6.1,5.91),(61.3,-31.1,-2.41,5.25),(61.55,-31,.26,4.01),(61.75,-30.9,1.61,2.13),(62,-30.9,1.92,.89)],
+            [(109,-20,-10,9.05),(102,-20,-16.36,8.05),(96,-21,-21.6,6.98),(90,-20.8,-26.23,6.39),(84,-19,-27.84,6.65),(77.8,-18.2,-25.5,5.91),(73,-17.5,-20.8,6.08),(70.12,-16.8,-14.15,5.33),(69,-16.3,-7.45,5.68),(69.2,-16.2,-3.21,5.24),(69.5,-16.2,-.41,4.14),(69.8,-16,1.76,2.45),(70,-15.9,2.3,.86)]
+        ]
+        for path in fingers:
+            tube(skin,handpath(path),s=4,n=20)
         o=end()
         b.context.view_layer.objects.active=o
         o.data.remesh_voxel_size=1.02*U
-        b.ops.object.voxel_remesh()
-        sm=o.modifiers.new('Blend knuckles','SMOOTH');sm.factor=.79;sm.iterations=5
-        b.ops.object.modifier_apply(modifier=sm.name)
-        # Offset flesh around the turned rim and the underside.
-        inv=tray.inverted()
-        for vertex in o.data.vertices:
-            v=inv@(vertex.co/U)
-            r=math.hypot(v.x,v.y)
-            if r<108 and -8<v.z<24:
-                under=-.3+max(0,r-64)*.31
-                over=5+max(0,r-72)*.352
-                if v.z>(under+over)*.5 and v.z<over and r>95:
-                    v.z=over-.28
-                elif v.z>under and v.z<=max(over,(under+over)*.5):
-                    v.z=under+.26
-                vertex.co=(tray@v)*U
-        b.ops.object.voxel_remesh()
-        sm=o.modifiers.new('Settle grip','SMOOTH');sm.factor=.77;sm.iterations=4
-        b.ops.object.modifier_apply(modifier=sm.name)
+        for it in [0,1]:
+            b.ops.object.voxel_remesh()
+            sm=o.modifiers.new('Settle grip','SMOOTH');sm.factor=.76;sm.iterations=5 if it==0 else 4
+            b.ops.object.modifier_apply(modifier=sm.name)
+            if it==0:
+                carve=o.modifiers.new('Porcelain seat','BOOLEAN')
+                carve.operation='DIFFERENCE';carve.solver='EXACT';carve.object=mould
+                b.ops.object.modifier_apply(modifier=carve.name)
+            else:
+                # A thin sliver can detach on the inside of the saddle during
+                # voxelisation. Keep only the continuous arm component.
+                import bmesh
+                bm=bmesh.new()
+                bm.from_mesh(o.data)
+                todo=[max(bm.verts,key=lambda v:v.co.z)]
+                seen=set(todo)
+                while todo:
+                    v=todo.pop()
+                    for edge in v.link_edges:
+                        u=edge.other_vert(v)
+                        if u not in seen:
+                            seen.add(u);todo.append(u)
+                debris=[v for v in bm.verts if v not in seen]
+                if debris:
+                    assert len(debris)<100
+                    bmesh.ops.delete(bm,geom=debris,context='VERTS')
+                    bm.to_mesh(o.data)
+                    o.data.update()
+                bm.free()
+                # Subtle flexion around the knuckles in the skin itself.
+                inv=tray.inverted()
+                normals=[v.normal.copy() for v in o.data.vertices]
+                for vertex,normal in zip(o.data.vertices,normals):
+                    q=inv@(vertex.co/U);x=s*q.x;y=q.y;z=q.z
+                    if x<124 and -77<y<-9 and -41<z<33:
+                        dt=0
+                        for x0,y0,z0,lean in [(84,-64,2,.19),(82,-49,-11,.25),(80,-35,-21,.18),(84,-19,-27,.36),
+                                              (70,-64,1,.11),(68,-48,-10,.28),(68,-33,-19,.35),(73,-17,-21,.48),(96,-47,22,-.12)]:
+                            dy=y-y0;dz=z-z0
+                            if abs(dy)>10 or abs(dz)>10:continue
+                            along=x-x0+lean*dy+.018*dz*dz
+                            dt+=.38*(gauss((along+.34)/.81)+.55*gauss((along-1.35)/.7))*gauss(dy/10)*gauss(dz/11)
+                        if dt>.001:vertex.co-=normal*(dt*U)
+                o.data.update()
+                conform(o,.043,.045)
         o.data.polygons.foreach_set('use_smooth',[True]*len(o.data.polygons))
-        begin('27 • Thumbnails and creases '+str(s))
-        sphere(nail,(s*87.9,-56.7,27.32),(5.1,4.4,1.5),rot('Z',s*.52)@rot('X',.67)@rot('Y',s*.19),24,14)
-        tube(warm,handpath([(92,-54.5,25.35,.1),(94,-53,26.4,.38),(96,-50,26.5,.07)]))
+        inv=tray.inverted()
+        surface=BVHTree.FromPolygons([inv@(v.co/U) for v in o.data.vertices],[p.vertices[:] for p in o.data.polygons])
+        begin('27 • Shaped nails '+str(s))
+        def local(p):return V((s*p[0],p[1],p[2]))
+        def nailbed(center,axis,normal,length,width):
+            c=local(center);u=local(axis).normalized()
+            v=local(normal).cross(u).normalized()
+            w=u.cross(v)
+            rows=[]
+            for rad,height in [(.08,-.66),(.74,-.63),(1,-.42),(1.03,.03),(.95,.26),(.70,.37),(.39,.47),(.07,.52)]:
+                row=[]
+                for a in circle(22):
+                    x=cos(a);y=sin(a)
+                    def soft(t):return math.copysign(abs(t)**.78,t)
+                    q=c+rad*(u*length*soft(x)+v*width*soft(y)*(1-.045*x))
+                    hit,n,_,_=surface.ray_cast(q+12*w,-w,21)
+                    assert hit is not None,(center,q)
+                    row.append(hit+w*height)
+                rows.append(row)
+            grid(rows,nail,True,True)
+        nailbed((87.7,-52.7,21.9),(-1,-.6,-.1),(.11,-.59,.83),4.76,4.06)
+        nailbed((65,-63.19,1.66),(-1,.16,.13),(-.12,-.71,-.79),4.13,3.61)
+        nailbed((56,-47.33,-4.16),(-1,.13,.87),(-.28,-.38,-.88),4.31,3.56)
+        nailbed((61.41,-31.45,-5.11),(-.07,.10,1),(-.63,-.35,-.71),4.02,3.26)
+        nailbed((69.1,-16.3,-4.93),(-.052,.08,1),(-.81,-.15,-.54),3.52,2.86)
         end()
         xf=I
+    unused=mould.data
+    b.data.objects.remove(mould,do_unlink=True)
+    b.data.meshes.remove(unused)
+
 
 
 
@@ -573,6 +679,42 @@ if MODE!='head':
     xf=I
 
 
+import struct, gzip, re
+sc.render.use_stamp=False
+for prop in sc.render.bl_rna.properties:
+    if prop.identifier.startswith('use_stamp_') and prop.type=='BOOLEAN' and not prop.is_readonly:
+        setattr(sc.render,prop.identifier,False)
+def clear_png(path):
+    # No descriptive metadata. The pixel data, colour tags and checksums are unchanged.
+    src=path.read_bytes()
+    out=bytearray(src[:8]);k=8
+    while k<len(src):
+        size=struct.unpack_from('>I',src,k)[0]+12
+        if src[k+4:k+8] not in (b'tEXt',b'zTXt',b'iTXt',b'eXIf',b'tIME'):
+            out.extend(src[k:k+size])
+        k+=size
+    path.write_bytes(out)
+def save_portable():
+    import tempfile
+    path=D/'YuTao.blend'
+    sc.render.filepath='//YuTao_Studio.png'
+    with tempfile.TemporaryDirectory(dir=D/'.runs') as tmp:
+        raw=Path(tmp)/'YuTao.blend'
+        b.ops.wm.save_as_mainfile(filepath=str(raw),compress=False,relative_remap=False,copy=True)
+        data=raw.read_bytes()
+        # The factory startup file browser can retain the OS documents folder.
+        # Clear only the literal local directory fields, without changing offsets.
+        for prefix in [str(Path.home()),Path.home().as_posix(),str(D),D.as_posix(),str(Path.home())[3:],Path.home().as_posix()[3:]]:
+            if len(prefix)<5:continue
+            rx=re.compile(re.escape(prefix.encode())+rb'[^\x00]{0,1024}(?=\x00)',re.I)
+            data=rx.sub(lambda m:b'//'.ljust(len(m[0]),b'\x00'),data)
+        for k in ('USERNAME','COMPUTERNAME'):
+            token=os.environ.get(k,'')
+            if len(token)>4:assert token.lower().encode() not in data.lower(),k
+        assert data.startswith(b'BLENDER')
+        path.write_bytes(gzip.compress(data,compresslevel=4,mtime=0))
+
+sc.cycles.device='CPU';sc.render.threads_mode='FIXED';sc.render.threads=2
 # Studio and publish
 sc.render.engine='CYCLES';sc.cycles.samples=11 if final else 4;sc.cycles.adaptive_min_samples=4;sc.cycles.adaptive_threshold=.082
 sc.cycles.use_denoising=True;sc.cycles.max_bounces=3;sc.cycles.diffuse_bounces=1
@@ -636,8 +778,18 @@ def view(name,deg,high,center,scale,w,h,save=False):
                     ar.spaces.active.region_3d.view_perspective='CAMERA'
                     ar.spaces.active.overlay.show_overlays=False
                     ar.spaces.active.shading.color_type='MATERIAL'
-        b.ops.wm.save_as_mainfile(filepath=str(D/'YuTao.blend'),compress=True)
+        save_portable()
+        sc.render.filepath=str(D/(name+'.png'))
+    if MODE=='model':return
     b.ops.render.render(write_still=True)
+    clear_png(Path(sc.render.filepath))
+if MODE=='grip':
+    sc.cycles.samples=3
+    view('.runs/grip',-12,.95,(0,-255,441),287,884,345)
+    b.data.objects['Seamless'].visible_camera=False
+    view('.runs/pads',-6,-11.86,(0,-253,433),304,814,406)
+    view('.runs/side',77,-1.27,(107,-254,437),145,544,330)
+    view('.runs/other',27,-1.95,(-91,-257,427),125,535,359)
 if MODE=='head':
     view('study',0,.42,(0,-26,698),225,620,620)
     view('profile',76,.42,(0,-26,698),230,540,540)
@@ -655,6 +807,7 @@ elif MODE=='draft':
 
 elif final:
     view('YuTao_Studio',2.5,.62,(0,-54,398),882,1080,1728,True)
+    if MODE=='model':sys.exit(0)
     # Render separate stills and typeset the native pixels on one sheet.
     import numpy as np
     from tempfile import TemporaryDirectory
@@ -675,6 +828,11 @@ elif final:
     out.file_format='PNG'
     out.filepath_raw=str(D/'YuTao_Views.png')
     out.save()
+    clear_png(Path(out.filepath_raw))
     sc.cycles.samples=10
     view('YuTao_Detail',-12,.95,(0,-130,575),511,1160,1160)
-
+    import shutil
+    (D/'preview').mkdir(exist_ok=True)
+    for suffix in ('Studio','Detail'):
+        file=D/('YuTao_'+suffix+'.png')
+        shutil.copyfile(file,D/'preview'/file.name)

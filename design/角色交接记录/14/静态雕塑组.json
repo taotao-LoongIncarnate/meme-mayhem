@@ -2,12 +2,25 @@
   "编号": "14",
   "姓名": "克里斯蒂亚诺·罗纳尔多",
   "负责人": "概念组增援",
-  "状态": "已接手",
+  "状态": "已交付",
   "工作区": "独立候选区 .runs/maquettes-supplement/art/maquettes/ronaldo/",
   "手办目录": "art/maquettes/ronaldo",
   "手板审看": "Siuuu · 独立静态手板审图通过",
   "交接说明": "art/concepts/第九组_克里斯蒂亚诺·罗纳尔多与里克·阿斯特利_静态手板交接.md",
   "输入": {
     "art/concepts/克里斯蒂亚诺·罗纳尔多_Siuuu_三维卡通人物设定手板_主姿势与三视图.png": "7dfd5b809bfc0886c2801173b671a260951d05f7c75814e1925ed6848c200896"
+  },
+  "输出": {
+    "art/maquettes/ronaldo/Ronaldo.blend": "7882eed94be89242b865bf11dc91a1ef4ac303e61a919059fb1b10e425baadc5",
+    "art/maquettes/ronaldo/Ronaldo.glb": "6982846a0a1eed6ebf5f5465c3c2ceec0f774c461470524fc5fa6a240e1614cd",
+    "art/maquettes/ronaldo/Ronaldo_Studio.png": "eb1c39f7faff40ff7b8d934926b17de6420bdd7ad9ccc9306007ccca9ed97973",
+    "art/maquettes/ronaldo/Ronaldo_Views.png": "686cfec259efc90a5c47834c5192a02e9e7fba4c43a5ac5b46c1edbfc5d8ce09",
+    "art/maquettes/ronaldo/Ronaldo_Detail.png": "cfc2eb29d5a65ee93f852af43aafea1759eb48da6fa8ea30692fcfbfebf3922c"
+  },
+  "配套文件": {
+    "art/maquettes/ronaldo/README.md": "83145bf88ab67813f131caa6e8749e2b95a7c0919c485d903172928b6e0e9e0f",
+    "art/maquettes/ronaldo/sculpt.py": "4e1b6d76920e62ab213b9a0cc24f647bfcf30b37e40bf0a2e1f7ac83a68567d9",
+    "art/maquettes/ronaldo/verify.py": "e33d3a6d4ba5fbc25b5d1d217558f6e27c3245755162fb06a263469567345414",
+    "art/maquettes/ronaldo/validation.json": "e0be6d54a114992379488603de6e784a94e1cdb1c1898250dd7ff5e1678969ba"
   }
 }

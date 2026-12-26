@@ -1,0 +1,617 @@
+{
+  "blender": "4.5.18 LTS",
+  "native": {
+    "meshes": 39,
+    "materials": 40,
+    "triangles": 321930,
+    "bounds_m": [
+      [
+        -0.658107,
+        -0.283983,
+        0.0
+      ],
+      [
+        0.275544,
+        0.174486,
+        1.786067
+      ]
+    ],
+    "size_xyz_m": [
+      0.933651,
+      0.458469,
+      1.786067
+    ]
+  },
+  "imported_glb": {
+    "meshes": 39,
+    "materials": 40,
+    "triangles": 321930,
+    "bounds_m": [
+      [
+        -0.658107,
+        -0.283983,
+        0.0
+      ],
+      [
+        0.275544,
+        0.174486,
+        1.786067
+      ]
+    ],
+    "size_xyz_m": [
+      0.933651,
+      0.458469,
+      1.786067
+    ]
+  },
+  "static": true,
+  "audio_strips": 0,
+  "actions": 0,
+  "nla_tracks": 0,
+  "drivers": 0,
+  "armatures": 0,
+  "per_object_geometry_and_material_counts_match": true,
+  "concept_sha256": {
+    "里克·阿斯特利_被钓到了_三维卡通人物设定手板_主姿势与三视图.png": "73177e56c983e2ad3e573aa0a50529c7f7148f2846b51c81fb06b206d46d2c69"
+  },
+  "sha256": {
+    "Astley.blend": "b491ec42be0b8bd12f02aa621b228a9fdc870b156cea92cf4acfb26a5604f024",
+    "Astley.glb": "775ad5c5c86902dad0c5a560a08ca17eb68e5d76952f8aa280ae7ab4c57568e4",
+    "Astley_Studio.png": "b29c39fb5ef3e90837fe6a27979655d1de01d3657a30229de6fe8da1b6f442eb",
+    "Astley_Views.png": "73ed3e91e20c09007ff3153a0b5beedbcac66b45741688e5c07c1ef7957a8dc1",
+    "Astley_Detail.png": "599bb20a210c9d58cc2ecc86afd893adb3074e3b6062571bfeb424a24a29b170",
+    "sculpt.py": "7931a24b7055556d0b78dfedc008f75ead81d0404912bf8ac3979725320dd0e5",
+    "verify.py": "e6b42ef10d495c72fb3cb1916eabc8731baf571506d18debbc825553d40fc316"
+  },
+  "grille_mesh": true,
+  "zero_area_triangles": 0,
+  "previews": {
+    "Astley_Studio.png": [
+      990,
+      1434
+    ],
+    "Astley_Views.png": [
+      1584,
+      1382
+    ],
+    "Astley_Detail.png": [
+      1000,
+      1072
+    ]
+  },
+  "contact_native": {
+    "Right_coat": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 74.2358
+    },
+    "Left_coat": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 68.0968
+    },
+    "hands": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 197.1611
+    },
+    "coat_trousers": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 5.507
+    },
+    "coat_shirting": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 6.2244
+    },
+    "mic_Loafer": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 126.0251
+    },
+    "mic_Sleeve": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 229.7157
+    },
+    "mic_Head": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 338.9048
+    },
+    "mic_X_gap": {
+      "gap_mm": 122.468,
+      "intersecting_pairs": 0
+    },
+    "mic_Camera_gap": {
+      "gap_mm": 123.063,
+      "intersecting_pairs": 0
+    },
+    "support_min_mm": {
+      "Loafer | Right": 0.0,
+      "Loafer | Left": 0.0,
+      "Mic | weight": 0.0
+    },
+    "both_hands_connected": true,
+    "non_adjacent_hand_surface_pairs": {
+      "Right": 0,
+      "Left": 0
+    }
+  },
+  "contact_glb": {
+    "Right_coat": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 74.2358
+    },
+    "Left_coat": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 68.0968
+    },
+    "hands": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 197.1611
+    },
+    "coat_trousers": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 5.507
+    },
+    "coat_shirting": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 6.2244
+    },
+    "mic_Loafer": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 126.0251
+    },
+    "mic_Sleeve": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 229.7157
+    },
+    "mic_Head": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 338.9048
+    },
+    "mic_X_gap": {
+      "gap_mm": 122.468,
+      "intersecting_pairs": 0
+    },
+    "mic_Camera_gap": {
+      "gap_mm": 123.063,
+      "intersecting_pairs": 0
+    },
+    "support_min_mm": {
+      "Loafer | Right": 0.0,
+      "Loafer | Left": 0.0,
+      "Mic | weight": 0.0
+    },
+    "both_hands_connected": true,
+    "non_adjacent_hand_surface_pairs": {
+      "Right": 0,
+      "Left": 0
+    }
+  },
+  "mesh_checks": {
+    "Head | planes, cheeks and nose": {
+      "triangles": 50108,
+      "distinct_positions_micron_grid": 25056,
+      "materials": {
+        "Peaches and cream": 50108
+      },
+      "area_m2": 0.1510914,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Nose | alae and cupid bow": {
+      "triangles": 732,
+      "distinct_positions_micron_grid": 378,
+      "materials": {
+        "Warm occlusion": 272,
+        "Smile crease": 188,
+        "Warm eyelid": 272
+      },
+      "area_m2": 0.0005171,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Lips | closed rising corners": {
+      "triangles": 2824,
+      "distinct_positions_micron_grid": 1489,
+      "materials": {
+        "Vermilion": 864,
+        "Rosewood": 864,
+        "Warm occlusion": 908,
+        "Smile crease": 188
+      },
+      "area_m2": 0.0019386,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Eyes | right": {
+      "triangles": 6984,
+      "distinct_positions_micron_grid": 3697,
+      "materials": {
+        "Cornea": 1296,
+        "Iris rim": 728,
+        "Blue-grey": 728,
+        "Pupil": 728,
+        "Glint": 376,
+        "Warm eyelid": 726,
+        "Biscuit": 590,
+        "Sepia": 590,
+        "Smile crease": 230,
+        "Sienna": 458,
+        "Auburn": 534
+      },
+      "area_m2": 0.0048622,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Ears | -1": {
+      "triangles": 3150,
+      "distinct_positions_micron_grid": 1587,
+      "materials": {
+        "Biscuit": 2118,
+        "Earlobes": 516,
+        "Smile crease": 516
+      },
+      "area_m2": 0.0110374,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Eyes | left": {
+      "triangles": 6984,
+      "distinct_positions_micron_grid": 3697,
+      "materials": {
+        "Cornea": 1296,
+        "Iris rim": 728,
+        "Blue-grey": 728,
+        "Pupil": 728,
+        "Glint": 376,
+        "Warm eyelid": 726,
+        "Biscuit": 590,
+        "Sepia": 590,
+        "Smile crease": 230,
+        "Sienna": 458,
+        "Auburn": 534
+      },
+      "area_m2": 0.0049562,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Ears | 1": {
+      "triangles": 3150,
+      "distinct_positions_micron_grid": 1587,
+      "materials": {
+        "Biscuit": 2118,
+        "Earlobes": 516,
+        "Smile crease": 516
+      },
+      "area_m2": 0.0110374,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Coiffure | brushed undercut": {
+      "triangles": 4476,
+      "distinct_positions_micron_grid": 2240,
+      "materials": {
+        "Auburn": 3836,
+        "Cinnamon shadow": 640
+      },
+      "area_m2": 0.1547346,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Wave | brushed temples": {
+      "triangles": 23144,
+      "distinct_positions_micron_grid": 11708,
+      "materials": {
+        "Auburn": 11112,
+        "Chestnut": 5040,
+        "Cinnamon shadow": 4016,
+        "Copper": 2976
+      },
+      "area_m2": 0.2160982,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Wave | nape and crown": {
+      "triangles": 8384,
+      "distinct_positions_micron_grid": 4248,
+      "materials": {
+        "Cinnamon shadow": 1780,
+        "Auburn": 3908,
+        "Chestnut": 2696
+      },
+      "area_m2": 0.4081321,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Wave | sculpted pompadour": {
+      "triangles": 22896,
+      "distinct_positions_micron_grid": 11592,
+      "materials": {
+        "Auburn": 9112,
+        "Cinnamon shadow": 4808,
+        "Copper": 3792,
+        "Chestnut": 5184
+      },
+      "area_m2": 0.2102858,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Neck | throat": {
+      "triangles": 2012,
+      "distinct_positions_micron_grid": 1008,
+      "materials": {
+        "Biscuit": 2012
+      },
+      "area_m2": 0.0976994,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Polo | woven stripes": {
+      "triangles": 5200,
+      "distinct_positions_micron_grid": 2652,
+      "materials": {
+        "Ink stripe": 1872,
+        "Cream piqué": 3328
+      },
+      "area_m2": 0.3518238,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Polo | placket and point collar": {
+      "triangles": 3688,
+      "distinct_positions_micron_grid": 1876,
+      "materials": {
+        "Twill seam": 400,
+        "Shell buttons": 1280,
+        "Warm occlusion": 736,
+        "Cream piqué": 1272
+      },
+      "area_m2": 0.0240626,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Blazer | canvas and vents": {
+      "triangles": 27504,
+      "distinct_positions_micron_grid": 13760,
+      "materials": {
+        "Midnight herringbone": 12628,
+        "Lining": 12964,
+        "Blue seam": 1912
+      },
+      "area_m2": 1.4754953,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Blazer | notch, roll and fell": {
+      "triangles": 10184,
+      "distinct_positions_micron_grid": 5138,
+      "materials": {
+        "Notched lapels": 4264,
+        "Blue seam": 1436,
+        "Lining": 3028,
+        "Horn": 640,
+        "Warm occlusion": 368,
+        "Brushed brass": 448
+      },
+      "area_m2": 0.1555439,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Sleeve | Right": {
+      "triangles": 5246,
+      "distinct_positions_micron_grid": 2663,
+      "materials": {
+        "Midnight herringbone": 4320,
+        "Lining": 288,
+        "Blue seam": 514,
+        "Cream piqué": 124
+      },
+      "area_m2": 0.2113104,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Buttons | Right": {
+      "triangles": 1488,
+      "distinct_positions_micron_grid": 750,
+      "materials": {
+        "Horn": 888,
+        "Brushed brass": 600
+      },
+      "area_m2": 0.0026821,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Hand | Right": {
+      "triangles": 25316,
+      "distinct_positions_micron_grid": 12660,
+      "materials": {
+        "Biscuit": 25316
+      },
+      "area_m2": 0.0447026,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Knuckle lines | Right": {
+      "triangles": 1282,
+      "distinct_positions_micron_grid": 657,
+      "materials": {
+        "Warm eyelid": 224,
+        "Smile crease": 702,
+        "Shell": 356
+      },
+      "area_m2": 0.0013435,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Sleeve | Left": {
+      "triangles": 5246,
+      "distinct_positions_micron_grid": 2663,
+      "materials": {
+        "Midnight herringbone": 4320,
+        "Lining": 288,
+        "Blue seam": 514,
+        "Cream piqué": 124
+      },
+      "area_m2": 0.2013258,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Buttons | Left": {
+      "triangles": 1488,
+      "distinct_positions_micron_grid": 750,
+      "materials": {
+        "Horn": 888,
+        "Brushed brass": 600
+      },
+      "area_m2": 0.002682,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Hand | Left": {
+      "triangles": 21616,
+      "distinct_positions_micron_grid": 10810,
+      "materials": {
+        "Biscuit": 21616
+      },
+      "area_m2": 0.0376563,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Knuckle lines | Left": {
+      "triangles": 1282,
+      "distinct_positions_micron_grid": 657,
+      "materials": {
+        "Warm eyelid": 224,
+        "Smile crease": 702,
+        "Shell": 356
+      },
+      "area_m2": 0.0010721,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Trouser | waistband and seat": {
+      "triangles": 2348,
+      "distinct_positions_micron_grid": 1176,
+      "materials": {
+        "Worsted": 2348
+      },
+      "area_m2": 0.2558857,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Belt | burnished brass": {
+      "triangles": 2646,
+      "distinct_positions_micron_grid": 1337,
+      "materials": {
+        "Chestnut calf": 1076,
+        "Burnished saddle": 1272,
+        "Brushed brass": 298
+      },
+      "area_m2": 0.1486428,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Pleats | Right": {
+      "triangles": 10344,
+      "distinct_positions_micron_grid": 5178,
+      "materials": {
+        "Worsted": 9496,
+        "Twill seam": 848
+      },
+      "area_m2": 0.5365123,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Socks | Right": {
+      "triangles": 636,
+      "distinct_positions_micron_grid": 320,
+      "materials": {
+        "Stocking": 636
+      },
+      "area_m2": 0.0407426,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Pleats | Left": {
+      "triangles": 10344,
+      "distinct_positions_micron_grid": 5178,
+      "materials": {
+        "Worsted": 9496,
+        "Twill seam": 848
+      },
+      "area_m2": 0.535394,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Socks | Left": {
+      "triangles": 636,
+      "distinct_positions_micron_grid": 320,
+      "materials": {
+        "Stocking": 636
+      },
+      "area_m2": 0.0407426,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Trouser | fly": {
+      "triangles": 290,
+      "distinct_positions_micron_grid": 147,
+      "materials": {
+        "Twill seam": 290
+      },
+      "area_m2": 0.0018243,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Loafer | Right": {
+      "triangles": 5866,
+      "distinct_positions_micron_grid": 2992,
+      "materials": {
+        "Stacked leather": 1168,
+        "Welt": 1200,
+        "Chestnut calf": 1820,
+        "Burnished saddle": 1678
+      },
+      "area_m2": 0.2292436,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Loafer | Left": {
+      "triangles": 5866,
+      "distinct_positions_micron_grid": 2992,
+      "materials": {
+        "Stacked leather": 1168,
+        "Welt": 1200,
+        "Chestnut calf": 1820,
+        "Burnished saddle": 1678
+      },
+      "area_m2": 0.2292436,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Mic | weight": {
+      "triangles": 6278,
+      "distinct_positions_micron_grid": 3155,
+      "materials": {
+        "Acoustic felt": 380,
+        "Satin nickel": 1916,
+        "Polished grille": 3300,
+        "Steel gauze": 682
+      },
+      "area_m2": 0.2358267,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Mic | telescoping tube": {
+      "triangles": 7602,
+      "distinct_positions_micron_grid": 3833,
+      "materials": {
+        "Satin nickel": 1972,
+        "Polished grille": 4418,
+        "Acoustic felt": 516,
+        "Steel gauze": 696
+      },
+      "area_m2": 0.1164814,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Mic | mount": {
+      "triangles": 316,
+      "distinct_positions_micron_grid": 160,
+      "materials": {
+        "Polished grille": 316
+      },
+      "area_m2": 0.0054571,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Mic | black capsule": {
+      "triangles": 2900,
+      "distinct_positions_micron_grid": 1452,
+      "materials": {
+        "Acoustic felt": 2900
+      },
+      "area_m2": 0.0364217,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Mic | fine woven screen": {
+      "triangles": 10274,
+      "distinct_positions_micron_grid": 5275,
+      "materials": {
+        "Steel gauze": 10274
+      },
+      "area_m2": 0.0162177,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Mic | grille louvres": {
+      "triangles": 11200,
+      "distinct_positions_micron_grid": 6000,
+      "materials": {
+        "Polished grille": 8016,
+        "Satin nickel": 3184
+      },
+      "area_m2": 0.0966101,
+      "triangles_under_1e_minus_15_m2": 0
+    }
+  }
+}

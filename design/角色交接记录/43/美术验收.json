@@ -1,0 +1,25 @@
+{
+  "编号": "43",
+  "姓名": "里克·阿斯特利",
+  "负责人": "主创统筹",
+  "状态": "通过",
+  "验收性质": "内部验收",
+  "用户确认": false,
+  "记录日期": "2026-12-27",
+  "范围": "独立静态手办样稿，仅限所列版本。",
+  "审看依据": "主创统筹审看主图及静态复验。原生和 GLB 报告的主视投影中，立麦底座与双脚间距均为 123.063 毫米。核对交付双格式报告、原生文件数据块和 GLB，雕塑为 39 个网格、40 种材质、321930 个三角面。",
+  "审看图": "art/maquettes/astley/Astley_Studio.png",
+  "校验报告": "art/maquettes/astley/validation.json",
+  "限制": [
+    "三视图为检查体态而隐藏立麦。主视投影间距随视角变化，不代表所有方向的净距。",
+    "GLB 省略原生工程部分程序纹理与棚拍光照。",
+    "内部验收不涵盖用户确认、真人授权、实体打印、绑定、动作或游戏接入。"
+  ],
+  "输入": {
+    "art/maquettes/astley/Astley.blend": "b491ec42be0b8bd12f02aa621b228a9fdc870b156cea92cf4acfb26a5604f024",
+    "art/maquettes/astley/Astley.glb": "775ad5c5c86902dad0c5a560a08ca17eb68e5d76952f8aa280ae7ab4c57568e4",
+    "art/maquettes/astley/Astley_Studio.png": "b29c39fb5ef3e90837fe6a27979655d1de01d3657a30229de6fe8da1b6f442eb",
+    "art/maquettes/astley/Astley_Views.png": "73ed3e91e20c09007ff3153a0b5beedbcac66b45741688e5c07c1ef7957a8dc1",
+    "art/maquettes/astley/Astley_Detail.png": "599bb20a210c9d58cc2ecc86afd893adb3074e3b6062571bfeb424a24a29b170"
+  }
+}

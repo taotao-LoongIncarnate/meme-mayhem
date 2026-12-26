@@ -1,0 +1,25 @@
+{
+  "编号": "14",
+  "姓名": "克里斯蒂亚诺·罗纳尔多",
+  "负责人": "主创统筹",
+  "状态": "通过",
+  "验收性质": "内部验收",
+  "用户确认": false,
+  "记录日期": "2026-12-27",
+  "范围": "独立静态手办样稿，仅限所列版本。",
+  "审看依据": "主创统筹审看主图并确认眼白修正范围。两脚各 11 枚鞋钉。核对交付双格式报告、原生文件数据块和 GLB，雕塑为 39 个网格、30 种材质、507660 个三角面。",
+  "审看图": "art/maquettes/ronaldo/Ronaldo_Studio.png",
+  "校验报告": "art/maquettes/ronaldo/validation.json",
+  "限制": [
+    "最后调整了左眼眼白两个封口面的绕序，制作组对照记录显示顶点位置不变。三张棚拍早于最终模型，未重拍，眼角局部明暗可能略有差异。",
+    "GLB 省略原生工程部分程序纹理与棚拍光照。",
+    "内部验收不涵盖用户确认、真人授权、实体打印、绑定、动作或游戏接入。"
+  ],
+  "输入": {
+    "art/maquettes/ronaldo/Ronaldo.blend": "7882eed94be89242b865bf11dc91a1ef4ac303e61a919059fb1b10e425baadc5",
+    "art/maquettes/ronaldo/Ronaldo.glb": "6982846a0a1eed6ebf5f5465c3c2ceec0f774c461470524fc5fa6a240e1614cd",
+    "art/maquettes/ronaldo/Ronaldo_Studio.png": "eb1c39f7faff40ff7b8d934926b17de6420bdd7ad9ccc9306007ccca9ed97973",
+    "art/maquettes/ronaldo/Ronaldo_Views.png": "686cfec259efc90a5c47834c5192a02e9e7fba4c43a5ac5b46c1edbfc5d8ce09",
+    "art/maquettes/ronaldo/Ronaldo_Detail.png": "cfc2eb29d5a65ee93f852af43aafea1759eb48da6fa8ea30692fcfbfebf3922c"
+  }
+}

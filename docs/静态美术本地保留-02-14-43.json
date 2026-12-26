@@ -1,0 +1,47 @@
+[
+  {
+    "original": "art/maquettes/yu/YuTao.blend",
+    "size": 14353901,
+    "sha256": "de69992fa0042e8d1661662855b4043b8c1cbde4ba61ca201aa38994f62955ee",
+    "reason": "原生工程",
+    "archive": "",
+    "archive_sha256": "",
+    "original_mtime": "2026-12-27T07:08:54+08:00"
+  },
+  {
+    "original": "art/maquettes/ronaldo/Ronaldo.blend",
+    "size": 21477591,
+    "sha256": "7882eed94be89242b865bf11dc91a1ef4ac303e61a919059fb1b10e425baadc5",
+    "reason": "原生工程",
+    "archive": "",
+    "archive_sha256": "",
+    "original_mtime": "2026-12-27T07:16:34+08:00"
+  },
+  {
+    "original": "art/maquettes/astley/Astley.blend",
+    "size": 4215877,
+    "sha256": "b491ec42be0b8bd12f02aa621b228a9fdc870b156cea92cf4acfb26a5604f024",
+    "reason": "原生工程",
+    "archive": "",
+    "archive_sha256": "",
+    "original_mtime": "2026-12-27T07:20:21+08:00"
+  },
+  {
+    "original": "art/maquettes/yu/YuTao_Studio.png",
+    "size": 1866206,
+    "sha256": "770c5229cc601d9a719aff157c6f4a5481059b349e70d8f55065c0e72ed3c458",
+    "reason": "与已纳管预览完全相同",
+    "archive": "art/maquettes/yu/preview/YuTao_Studio.png",
+    "archive_sha256": "770c5229cc601d9a719aff157c6f4a5481059b349e70d8f55065c0e72ed3c458",
+    "original_mtime": "2026-12-27T07:11:02+08:00"
+  },
+  {
+    "original": "art/maquettes/yu/YuTao_Detail.png",
+    "size": 1473147,
+    "sha256": "7b3224c18eddf3e821bc8b5f3a1f6763aa4ba4e4023d4cabd9e16ead33d96a19",
+    "reason": "与已纳管预览完全相同",
+    "archive": "art/maquettes/yu/preview/YuTao_Detail.png",
+    "archive_sha256": "7b3224c18eddf3e821bc8b5f3a1f6763aa4ba4e4023d4cabd9e16ead33d96a19",
+    "original_mtime": "2026-12-27T07:13:40+08:00"
+  }
+]
