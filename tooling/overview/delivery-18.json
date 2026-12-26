@@ -1,0 +1,449 @@
+{
+  "release": "candidate overview-18 / 02, 14, 43, 67",
+  "checked": {
+    "成果总览.html": "3857220f782a96ba5639940ae5f33c2a0b6bb158d5d9257af337861e6c9cb49c",
+    "docs/demo/出招与反制.html": "4ca0b6c6841f66bebe2d62d8a42d2e9e5bf842531595d84403f274c281a5eb45",
+    "docs/demo/Chongqing-Night-Market-SFX.mp4": "a6be8266c7d926edce102bb09902c4d9e9cc597f96d2610d04338df79263d263",
+    "docs/demo/新手战术.md": "bcaa6aafc89f512e823ad029e3a55ef4490025e60d2f0cfc2d8ead2aebbdeefa",
+    "docs/demo/night/README.md": "f7b0d26ff9259dbdd8dcc3b42f153a2e93f4a344ebfae084b95ad52df6300700",
+    "docs/demo/night/selection.csv": "1b5670c31e44e5a060cc5f2546946db58e5dc9d59586343f9175b2852d25ffb3",
+    "docs/demo/night/blocked.png": "b2e6a1afdb69828f81e159989b338913e90434b03869455b087648cef4dd47a3",
+    "docs/demo/night/controls.png": "311259e9979068e4c92cb0633f53d8bcd5e29d83db37d60549e94468ffc1ed52",
+    "docs/demo/night/duel.png": "a16cb2c4a524e641b3bce456ef64f33139baacb1436959f176f86471c062f4b3",
+    "docs/demo/night/finish.png": "b17d3afbf1e0a8b363198f5ec20f32e5fbe49a8708a2f0315a144555898b8ac8",
+    "docs/demo/night/hit.png": "3df616574fa34fd9faa9e7cad26a7c29611e7243a0fc1bb17bc81848fddf56db",
+    "docs/demo/night/ko.png": "9ffc1ee9b8887188ec02823fd451a70d9856515e69aced6e4e35b5ce74b856c2",
+    "docs/demo/night/menu.png": "b75c5d205cd49d32c9aa43d1693c7ed8444cc86c3458e75b86b7b99868421165",
+    "docs/demo/night/practice.png": "fdae736c30b82e04781b7201abced69a206f969b495863fbaecb85bbc01aadf6",
+    "docs/demo/night/result.png": "1e92b52a1fea885ff369b7963cf31a59ec4aa11c3292ffa931f275e04b58b726",
+    "docs/demo/night/settings.png": "46b8934f2cf9959e2d49075986f23bb896ef2527df5788c3041645386c308f7f",
+    "docs/demo/night/step-0126.png": "8809a40da49583448664c1c85293741f3113dd179915cd918e63dd7c8235d70d",
+    "docs/demo/night/step-1102.png": "96a6e8107173b39308381413f19adf46c0b7ab0fddfa0c626419f890f340b6d8",
+    "docs/demo/README.md": "868ca59cdd286b265d511578781215605b649b9757ecf1d1df2f53530cfa33ff"
+  },
+  "local": {
+    "art/maquettes/arato/Arato.blend": {
+      "kind": "Blender",
+      "sha256": "c6781b2c2838dbc7fbb0388f5d40c2b00c9151b7a58c21c7241ecb54c54d9c7d",
+      "bytes": 25710406
+    },
+    "art/maquettes/astley/Astley.blend": {
+      "kind": "Blender",
+      "sha256": "b491ec42be0b8bd12f02aa621b228a9fdc870b156cea92cf4acfb26a5604f024",
+      "bytes": 4215877
+    },
+    "art/maquettes/bolt/Bolt.blend": {
+      "kind": "Blender",
+      "bytes": 22571634,
+      "sha256": "d19a202b49837d9f4e5ac9bce1c1cb7eafc4023488026a59c74f1b6b1a81f9d5"
+    },
+    "art/maquettes/bolt/Bolt_Detail.png": {
+      "kind": "same_pixels",
+      "bytes": 1330518,
+      "sha256": "b022c62fe637c3cc850da5d61496734208a71cb734c128b657fce081bf434fa2",
+      "archive": "art/maquettes/bolt/preview/Bolt_Detail.png",
+      "archive_sha256": "3a72cefcd182428342507386e6d5d6d58cd38d6a64a7320103a007143e37ee43"
+    },
+    "art/maquettes/bolt/Bolt_Studio.png": {
+      "kind": "same_pixels",
+      "bytes": 1837006,
+      "sha256": "37d29235f2c065eda0ad2260ef34d576c44f07303d92f006935df1d1edc9fe77",
+      "archive": "art/maquettes/bolt/preview/Bolt_Studio.png",
+      "archive_sha256": "b3979e63a8e89c79b0719f7408abf41ebbc935c1b5c1128963f6976db2e894f3"
+    },
+    "art/maquettes/curry/Curry.blend": {
+      "kind": "Blender",
+      "bytes": 19185582,
+      "sha256": "22226fd26e522c74b73307f85426b18aa9f9515f249c10a6f275c7cd679bb940"
+    },
+    "art/maquettes/curry/Curry_Detail.png": {
+      "kind": "same_pixels",
+      "bytes": 1682863,
+      "sha256": "494af56e4811bd4195a9ba2bf927b1dff9890f950d94b5bf9c9edb459a802ff8",
+      "archive": "art/maquettes/curry/preview/Curry_Detail.png",
+      "archive_sha256": "949c526b470af26ca745ff7baf8baec63606d8e4c3126d6658ce6c679ab46a36"
+    },
+    "art/maquettes/curry/Curry_Studio.png": {
+      "kind": "same_pixels",
+      "bytes": 1746662,
+      "sha256": "a7b481d3f7e6336f22a3bf3c90a5387748e9986331cac68b10a8835c201ae41a",
+      "archive": "art/maquettes/curry/preview/Curry_Studio.png",
+      "archive_sha256": "da493370804132d9799230d7155a21a3401059e9b720b67c8e109d70dcd4df40"
+    },
+    "art/maquettes/curry/Curry_Views.png": {
+      "kind": "same_pixels",
+      "bytes": 2697385,
+      "sha256": "6a6941e0325da922cbde4e6b19f77b5ada79d0d8d93f0f0372d9a704dccc7c2b",
+      "archive": "art/maquettes/curry/preview/Curry_Views.png",
+      "archive_sha256": "0aaa3c99d064db4750a7e2f8d134326837be0ca6bb9ca9fc24d1404b765458ce"
+    },
+    "art/maquettes/curry/README.md": {
+      "kind": "local_notes",
+      "bytes": 4531,
+      "sha256": "d91cf4932b8666518254a0b36bcf42012454efbddab1203d4b6af0f638405e5d",
+      "archive": "art/maquettes/curry/README.archive.md",
+      "archive_sha256": "dfdcf15887605f597247a559f5a5afe1c2eaeccabb53a09fb3e3a5c5e0502b56"
+    },
+    "art/maquettes/einstein/Einstein.blend": {
+      "kind": "Blender",
+      "bytes": 7214079,
+      "sha256": "956f4040db0291e331c50aaafc206d46d14d3f31b22cd535bb571ca1443a9582"
+    },
+    "art/maquettes/einstein/Einstein_Detail.png": {
+      "kind": "same_pixels",
+      "bytes": 1964128,
+      "sha256": "ef6f95071286a8bf473689687aea0a8930484ae6999157377a0bfd51156167f2",
+      "archive": "art/maquettes/einstein/preview/Einstein_Detail.png",
+      "archive_sha256": "366a33b299bf3f1f5dc0914479b77089ca175d4c561caf5338c4ff47c7f5ab57"
+    },
+    "art/maquettes/einstein/Einstein_Studio.png": {
+      "kind": "same_pixels",
+      "bytes": 1890614,
+      "sha256": "1e56ae77292c421760bfd34c853487e96dfd3b966d408db7144096bda7209831",
+      "archive": "art/maquettes/einstein/preview/Einstein_Studio.png",
+      "archive_sha256": "772292c79bcf09292c52bf9a8dcebf42c19d02d5d8cc75a9c118a1c8e8ca89be"
+    },
+    "art/maquettes/einstein/README.md": {
+      "kind": "local_notes",
+      "bytes": 5351,
+      "sha256": "e0c0b6684ca9c61783676edd013aec7ea85133fc578b9e85386aa651ac3fa00f",
+      "archive": "art/maquettes/einstein/README.archive.md",
+      "archive_sha256": "2ccf308538ac16230200c2c73755d1c84f6cbf17e6846422b3d6a3681e91e2b6"
+    },
+    "art/maquettes/geyou/GeYou.blend": {
+      "kind": "Blender",
+      "bytes": 11009670,
+      "sha256": "266a08579aa5c5dfdfc3ccccb68ecca509399f6f09f1a4a3d56ff7298b64a5f1"
+    },
+    "art/maquettes/geyou/GeYou_Detail.png": {
+      "kind": "same_pixels",
+      "bytes": 1738888,
+      "sha256": "f763797eb772321b5eb8846609e017d4874515d36dd6b7428a1b59ba2f7f4bd0",
+      "archive": "art/maquettes/geyou/preview/GeYou_Detail.png",
+      "archive_sha256": "73e9c82347f5a2174162b12d37f15e0545e86946a6b5b2e6bcba7fb92df5fda5"
+    },
+    "art/maquettes/geyou/GeYou_Studio.png": {
+      "kind": "same_pixels",
+      "bytes": 2385011,
+      "sha256": "a3296ca11c54b8f423bef0e2ca80850593657dbd02cdd28fc9aea0c818db06fd",
+      "archive": "art/maquettes/geyou/preview/GeYou_Studio.png",
+      "archive_sha256": "b6a20dad5f963ae636c3277d195325051919328b9b5d32b90ef0cd48e3033837"
+    },
+    "art/maquettes/geyou/README.md": {
+      "kind": "local_notes",
+      "bytes": 5261,
+      "sha256": "255f8127512eda2dd0ede7ac80ee727f85bcd30301a72e4dcb22c868a02582d2",
+      "archive": "art/maquettes/geyou/README.archive.md",
+      "archive_sha256": "253baf24ea48006895e53d3180ab59aca6402e3470c40e8bcf20a96a06bc1f2d"
+    },
+    "art/maquettes/hyungwon/Hyungwon.blend": {
+      "kind": "Blender",
+      "bytes": 9235390,
+      "sha256": "fdc8e61351f38cd129fcaf71b8e2177dd2c1c7c56d210dc4dc0ba5e258780841"
+    },
+    "art/maquettes/hyungwon/Hyungwon_Detail.png": {
+      "kind": "same_pixels",
+      "bytes": 2111954,
+      "sha256": "dc50c66f6916161a0ac8ef28d9d6ff71a4baa035e7840b633a0fbf364d347fbb",
+      "archive": "art/maquettes/hyungwon/preview/Hyungwon_Detail.png",
+      "archive_sha256": "050661bfda8d3411ca448bec6347f824169493628bd596e8462c720e1e5561c6"
+    },
+    "art/maquettes/hyungwon/Hyungwon_Studio.png": {
+      "kind": "same_pixels",
+      "bytes": 2202760,
+      "sha256": "3b13ae22d5bc0164d8ac4c3860c8d2bf5035f42b369472628b122dc762ed1be6",
+      "archive": "art/maquettes/hyungwon/preview/Hyungwon_Studio.png",
+      "archive_sha256": "fe9a1c1734ed11cad205c8b7e136669e9a1475aee01caa08fc3940c4d7a5f074"
+    },
+    "art/maquettes/hyungwon/README.md": {
+      "kind": "local_notes",
+      "bytes": 5495,
+      "sha256": "1f005cebc9d18e929ad0dc19b0920eb6d7509f526f37f87ffe6324a8a033e56d",
+      "archive": "art/maquettes/hyungwon/README.archive.md",
+      "archive_sha256": "4d11f188b40660c659c5513f71d89b3f4270a3706a0d0917a2dc03b3a4249859"
+    },
+    "art/maquettes/johnson/Johnson.blend": {
+      "kind": "Blender",
+      "bytes": 22883912,
+      "sha256": "a30e8b221fbb71731d5ab5ede2b05b22fba74c12066585d689db35af8de13392"
+    },
+    "art/maquettes/khaby/Back.png": {
+      "kind": "same_bytes",
+      "bytes": 1292291,
+      "sha256": "07d86e749db5a490afdf3abf60ee2462288f8fabe9e91b7b02d312ce98e169b4",
+      "archive": "art/maquettes/khaby/preview/Back.png",
+      "archive_sha256": "07d86e749db5a490afdf3abf60ee2462288f8fabe9e91b7b02d312ce98e169b4"
+    },
+    "art/maquettes/khaby/Front.png": {
+      "kind": "same_bytes",
+      "bytes": 1308649,
+      "sha256": "3215ec032e428cdf0ad546a21ee1c0457ba617fd19eb72c849aeb72e0f79dd7b",
+      "archive": "art/maquettes/khaby/preview/Front.png",
+      "archive_sha256": "3215ec032e428cdf0ad546a21ee1c0457ba617fd19eb72c849aeb72e0f79dd7b"
+    },
+    "art/maquettes/khaby/Khaby.blend": {
+      "kind": "Blender",
+      "bytes": 25062887,
+      "sha256": "17147b8b661b15bd078e5e8feeae48cf5e48fc1e16b680207058c8eb91561a27"
+    },
+    "art/maquettes/khaby/Portrait.png": {
+      "kind": "same_bytes",
+      "bytes": 1600834,
+      "sha256": "915065d4c90321e623703b685e16e5dfab42bb01388dd93c3471ecc83ce3ac2b",
+      "archive": "art/maquettes/khaby/preview/Portrait.png",
+      "archive_sha256": "915065d4c90321e623703b685e16e5dfab42bb01388dd93c3471ecc83ce3ac2b"
+    },
+    "art/maquettes/khaby/Profile.png": {
+      "kind": "same_bytes",
+      "bytes": 1226869,
+      "sha256": "2a48297fb813470d167ec91a475be78d68a2a2e9cac64bcee266d185d25e783b",
+      "archive": "art/maquettes/khaby/preview/Profile.png",
+      "archive_sha256": "2a48297fb813470d167ec91a475be78d68a2a2e9cac64bcee266d185d25e783b"
+    },
+    "art/maquettes/khaby/Studio.png": {
+      "kind": "same_bytes",
+      "bytes": 1816674,
+      "sha256": "f2fde742a52f0eed35646771f3a620e0f0475c6ed4c058b50c9c2d781592f3f7",
+      "archive": "art/maquettes/khaby/preview/Studio.png",
+      "archive_sha256": "f2fde742a52f0eed35646771f3a620e0f0475c6ed4c058b50c9c2d781592f3f7"
+    },
+    "art/maquettes/maroney/Maroney.blend": {
+      "kind": "Blender",
+      "bytes": 7775413,
+      "sha256": "2d513b30213e3929fe71a65f05c67c9f5544a356d263114b2cbbe49307637087"
+    },
+    "art/maquettes/maroney/Maroney_Detail.png": {
+      "kind": "same_pixels",
+      "bytes": 1760940,
+      "sha256": "2a3a605b59407610efa4ad3a9c0cfc7cb4744dc4c6594a48ecd8eae7583f2a1a",
+      "archive": "art/maquettes/maroney/preview/Maroney_Detail.png",
+      "archive_sha256": "83779b6f0ea198d86ce2a59939fb08449fac8f2834e8c37617bed997b7641dc5"
+    },
+    "art/maquettes/maroney/Maroney_Studio.png": {
+      "kind": "same_pixels",
+      "bytes": 1611195,
+      "sha256": "e6295ca4b6609dc9a64776fc11ed333e673e795b6fef805cb10c2bd385a7b38a",
+      "archive": "art/maquettes/maroney/preview/Maroney_Studio.png",
+      "archive_sha256": "e2605aa03ebb6983098c0f1ad5055c3d2e473bb97ce75f24274ad293b442366c"
+    },
+    "art/maquettes/maroney/README.md": {
+      "kind": "local_notes",
+      "bytes": 4878,
+      "sha256": "cc95a0a42256564a55b64555f546f25b2c0f301cb9eef23001d3190c464d799e",
+      "archive": "art/maquettes/maroney/README.archive.md",
+      "archive_sha256": "d76b40995e29ddba6425a66db7b80c45eb7aeebf7455d2d29cc676652c738c0c"
+    },
+    "art/maquettes/nusret/Nusret.blend": {
+      "kind": "Blender",
+      "bytes": 20671212,
+      "sha256": "433b03a93f448de7b04c4cbff69e06c1f223da440c79eff3f97c2c8c38f08451"
+    },
+    "art/maquettes/nusret/Nusret_Detail.png": {
+      "kind": "same_pixels",
+      "bytes": 1593093,
+      "sha256": "05340b6bb059167a0a81c522b24170936fbe357a3694ca528af97dac7b4c87a5",
+      "archive": "art/maquettes/nusret/preview/Nusret_Detail.png",
+      "archive_sha256": "bdd89943a6125d547e9576c8949cc94b58068d83d33478461857dc98288073b1"
+    },
+    "art/maquettes/nusret/Nusret_Studio.png": {
+      "kind": "same_pixels",
+      "bytes": 1563216,
+      "sha256": "95e4d6ce16074173a4fbc83f2ccafd3ae18c93c1314f5d60f508c86664d07ee4",
+      "archive": "art/maquettes/nusret/preview/Nusret_Studio.png",
+      "archive_sha256": "417c648bee827afa76ba03892496c42d1873d7a54fdb1943c01198cbef3412d8"
+    },
+    "art/maquettes/nusret/Nusret_Views.png": {
+      "kind": "same_pixels",
+      "bytes": 2954300,
+      "sha256": "66340472c456b58de3ed802fa895e07119e486ae5d69ad96927171a480de0c6d",
+      "archive": "art/maquettes/nusret/preview/Nusret_Views.png",
+      "archive_sha256": "75574c0240a1ea442cd2757c2e634f02f9bf6d7bb1f29581ce281691603f4df1"
+    },
+    "art/maquettes/nusret/README.md": {
+      "kind": "local_notes",
+      "bytes": 3710,
+      "sha256": "00fe144f9f30f6896a29751043df97c519f106823d6ac01523920147504ee3d2",
+      "archive": "art/maquettes/nusret/README.archive.md",
+      "archive_sha256": "fb2e96e55eae89665950c4977948a1a310320d46be05be490ae70ed4a815ea7d"
+    },
+    "art/maquettes/psy/PSY.blend": {
+      "kind": "Blender",
+      "bytes": 7498916,
+      "sha256": "d77af277f85f3bee0e7fab5b4cc941d54518170e318f5d1b0e48005a0544dd91"
+    },
+    "art/maquettes/psy/PSY_Detail.png": {
+      "kind": "same_pixels",
+      "bytes": 1356816,
+      "sha256": "388340d5708ac75c8349134e81552d57b7580cfe63c9847fde63f1c10057bec4",
+      "archive": "art/maquettes/psy/preview/PSY_Detail.png",
+      "archive_sha256": "befccc52e61c4988b1859ff3349529d2d6f2b166845a21b340c8d78f9a27dc8d"
+    },
+    "art/maquettes/psy/PSY_Studio.png": {
+      "kind": "same_pixels",
+      "bytes": 1563463,
+      "sha256": "491747ee60b3be91b7169989a50cc60e023268fdd57c49e11e07c5c49a924c09",
+      "archive": "art/maquettes/psy/preview/PSY_Studio.png",
+      "archive_sha256": "b332ce672b1b5611bd9a5881242ec798fc2a5c5bd808b5cf82274ef97569f376"
+    },
+    "art/maquettes/psy/README.md": {
+      "kind": "local_notes",
+      "bytes": 4302,
+      "sha256": "d852387948c5f8ee4ad6f95a8bf3c7e8d1c602ea31aab2927244d49645b04603",
+      "archive": "art/maquettes/psy/README.archive.md",
+      "archive_sha256": "873babfc8f340fe6c81caa529a21097bf1209be095229668e04bc0bbf86e4760"
+    },
+    "art/maquettes/ronaldo/Ronaldo.blend": {
+      "kind": "Blender",
+      "sha256": "7882eed94be89242b865bf11dc91a1ef4ac303e61a919059fb1b10e425baadc5",
+      "bytes": 21477591
+    },
+    "art/maquettes/sorrah/Sorrah.blend": {
+      "kind": "Blender",
+      "bytes": 10167116,
+      "sha256": "758ed5112d6158259e4a5ead88c290eec47ae45855b357f53341e60e02bda347"
+    },
+    "art/maquettes/streep/README.md": {
+      "kind": "local_notes",
+      "bytes": 4501,
+      "sha256": "a1bfa9c7964439ad6cd0d015563fd53ae4cbd5db7270b7054dc8dbe5b744c624",
+      "archive": "art/maquettes/streep/README.archive.md",
+      "archive_sha256": "70fcc9f1c1cdd06ed340b81afcfe3c7500375fe01af7075b65a03531142bf742"
+    },
+    "art/maquettes/streep/Streep.blend": {
+      "kind": "Blender",
+      "bytes": 24228574,
+      "sha256": "588eeb472e240d1fd4ae181713a77a2cf981b5868768f0fe8386408d7d534c99"
+    },
+    "art/maquettes/streep/Streep_Detail.png": {
+      "kind": "same_pixels",
+      "bytes": 1681878,
+      "sha256": "fa08e6324f247d641e43a4a849da8b8a7bdbb2c88e1043df21a6117dd79cea8b",
+      "archive": "art/maquettes/streep/preview/Streep_Detail.png",
+      "archive_sha256": "c6a144aaee591cc23195bac3fffa82866e95b0b6e944f6bfc413aa79d9da90d4"
+    },
+    "art/maquettes/streep/Streep_Studio.png": {
+      "kind": "same_pixels",
+      "bytes": 1923816,
+      "sha256": "3a595f97def4e96438ec0d4a341ac150285fb6d409df20a1552d7c1ba1b4a352",
+      "archive": "art/maquettes/streep/preview/Streep_Studio.png",
+      "archive_sha256": "96509c24dc2e59349dd677ef194a2434d7cb6889c599e8697b0bc658252df248"
+    },
+    "art/maquettes/streep/Streep_Views.png": {
+      "kind": "same_pixels",
+      "bytes": 2697926,
+      "sha256": "c399a56865540de36e68dffa5cbb7b7a1df110e39def07aa884d077393226f23",
+      "archive": "art/maquettes/streep/preview/Streep_Views.png",
+      "archive_sha256": "2f0e08dd7f3c9e2e0ca94758bdf3b5e956d96114c53956fba3b616f5af839361"
+    },
+    "art/maquettes/wang/Back.png": {
+      "kind": "same_pixels",
+      "bytes": 1646883,
+      "sha256": "7514bbb8a1c5efd17cbb06bbabf94823abc00915d42c9dea169a3a8bccb37d93",
+      "archive": "art/maquettes/wang/preview/Back.png",
+      "archive_sha256": "281f64639df421bed2f07cfda266cbd326b7ce285f5a893de40a46e86babbce0"
+    },
+    "art/maquettes/wang/Front.png": {
+      "kind": "same_pixels",
+      "bytes": 2111274,
+      "sha256": "ebcb6fa50475301ba955e6c624c6eb695b192b5f70256efb6e5931c01fe51db3",
+      "archive": "art/maquettes/wang/preview/Front.png",
+      "archive_sha256": "105f26b4668e90befea511159ebbd7c5afd4b5226024b06c8dfdd854223edc2d"
+    },
+    "art/maquettes/wang/Portrait.png": {
+      "kind": "same_pixels",
+      "bytes": 1646845,
+      "sha256": "1dabfd8622d916a7a6b7c9a10edb286603b41429bcf3cc528ecd02041ce95297",
+      "archive": "art/maquettes/wang/preview/Portrait.png",
+      "archive_sha256": "8d914926274ff481ad05519d258314ef4be3283f81ea8955fa651712e84a9cb6"
+    },
+    "art/maquettes/wang/ThreeQuarter.png": {
+      "kind": "same_pixels",
+      "bytes": 1679314,
+      "sha256": "f1273b158494916bd42b38ae03e99e205564d59ba27dfce2596e132bcf6be917",
+      "archive": "art/maquettes/wang/preview/ThreeQuarter.png",
+      "archive_sha256": "02d672c3ad78356c5500fea74aa6840ec8f79454b517c0a6b8e4ae9e0614d2ee"
+    },
+    "art/maquettes/wang/Zhenxiang.blend": {
+      "kind": "Blender",
+      "bytes": 17408005,
+      "sha256": "41dfa61db01f936107bbe93ef68bf2c719df11aa790d7e70ca8fe680fb76cc54"
+    },
+    "art/maquettes/yao/README.md": {
+      "kind": "local_notes",
+      "bytes": 4550,
+      "sha256": "95a4de10acf9f88209b1b0b89ba1e6dd2154261c6ffa83ca67d4b0dc70b1f599",
+      "archive": "art/maquettes/yao/README.archive.md",
+      "archive_sha256": "b8ea7978c2814dc9a12607c9a6637d927cb56a2ed8fddb31887242acb8df9a70"
+    },
+    "art/maquettes/yao/Yao.blend": {
+      "kind": "Blender",
+      "bytes": 20666726,
+      "sha256": "a8b9cfcc4825a62c08907ec81f991b84bccb930d811888cb059b5f1beec924ec"
+    },
+    "art/maquettes/yao/Yao_Detail.png": {
+      "kind": "same_pixels",
+      "bytes": 1945779,
+      "sha256": "f0a44a956058b487b67eba1bc4799b7d050a11c1ca4642e6cc7d58b324f3a95a",
+      "archive": "art/maquettes/yao/preview/Yao_Detail.png",
+      "archive_sha256": "1440388999613a59d07c8d1eb1edb2dbe1c28285c51f6fef9c2979f994f0884d"
+    },
+    "art/maquettes/yao/Yao_Studio.png": {
+      "kind": "same_pixels",
+      "bytes": 1908945,
+      "sha256": "aaf3e319d68b509d47bb8d59d630065687a57fdecbdc017753fd73a853267331",
+      "archive": "art/maquettes/yao/preview/Yao_Studio.png",
+      "archive_sha256": "040a8bfe8ea3391007f627347aa9db2e768114e89fb489cb4be7e481975f6aa2"
+    },
+    "art/maquettes/yao/Yao_Views.png": {
+      "kind": "same_pixels",
+      "bytes": 3008904,
+      "sha256": "cd3fd0b37390f70e9abfd2f347dd2dbc31ce536b10b1cce3e6a365491d0a6af3",
+      "archive": "art/maquettes/yao/preview/Yao_Views.png",
+      "archive_sha256": "a2f66b0163744e0bcacbe2aed95a8b75526d3411e2e8abda20a97b6e84611f4d"
+    },
+    "art/maquettes/yu/YuTao.blend": {
+      "kind": "Blender",
+      "bytes": 14353901,
+      "sha256": "de69992fa0042e8d1661662855b4043b8c1cbde4ba61ca201aa38994f62955ee"
+    },
+    "art/maquettes/yu/YuTao_Detail.png": {
+      "kind": "same_pixels",
+      "bytes": 1473147,
+      "sha256": "7b3224c18eddf3e821bc8b5f3a1f6763aa4ba4e4023d4cabd9e16ead33d96a19",
+      "archive": "art/maquettes/yu/preview/YuTao_Detail.png",
+      "archive_sha256": "fc2141b7243f10a179c6ea9f676e7daaf4ab1c080209dd247c2a443f5baa067f"
+    },
+    "art/maquettes/yu/YuTao_Studio.png": {
+      "kind": "same_pixels",
+      "bytes": 1866206,
+      "sha256": "770c5229cc601d9a719aff157c6f4a5481059b349e70d8f55065c0e72ed3c458",
+      "archive": "art/maquettes/yu/preview/YuTao_Studio.png",
+      "archive_sha256": "81cc90129c40e5df50241235e4faea5f2ab7888378cbcdc152c3e6ac25fe85af"
+    },
+    "dist/Meme-Mayhem-RC-9a0c9e3d/Meme-Mayhem.exe": {
+      "kind": "Win64",
+      "bytes": 116257168,
+      "sha256": "1c9741edcdae13d6e393d78cf2eea1584c1be79f96a6b4e6426b1fbff05f6c35"
+    },
+    "dist/Meme-Mayhem-RC-f0d3fa29/Meme-Mayhem.exe": {
+      "kind": "Win64",
+      "bytes": 116258080,
+      "sha256": "51635092d7c64be0228e7251449eac016ca330abc2d4507e8566f7411344ac9a"
+    },
+    "dist/Meme-Mayhem/Meme-Mayhem.exe": {
+      "kind": "Win64",
+      "bytes": 116190520,
+      "sha256": "420b97faa539e490fb5f721dc1b25b0dd7e6fef4254b62dfa1a97ca678078975"
+    },
+    "dist/rollback/Plus-90fac7e4/Meme-Mayhem.exe": {
+      "kind": "Win64",
+      "bytes": 116188520,
+      "sha256": "90fac7e444dd34a8e82099cb70ed01a8c1edfa729b52fb9e8664b03fa3cd871e"
+    },
+    "dist/rollback/Plus-e810e573/Meme-Mayhem.exe": {
+      "kind": "Win64",
+      "bytes": 116189096,
+      "sha256": "e810e5737e05dc15dd91256ec0b8f2a17ccd3ee7215715a29d4098910a494ac7"
+    }
+  }
+}

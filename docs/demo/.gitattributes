@@ -5,3 +5,6 @@
 # 固定 15 件静态样稿版交付原文的换行。
 /night/selection.csv -text !eol diff merge=text whitespace=cr-at-eol
 /新手战术.md -text !eol diff merge=text whitespace=cr-at-eol
+
+# 统一差异格式的上下文行有一个前导空格，后接 GDScript 原始制表符。
+/RC-f0d3fa29/notes/guide.patch -text !eol diff whitespace=-space-before-tab

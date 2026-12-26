@@ -7,7 +7,7 @@ Compare against a known-good snapshot for deltas. Approval records, not snapshot
 from pathlib import Path
 from lxml import html
 from urllib.parse import urlsplit,unquote
-import json, re, hashlib,struct,zlib,collections
+import json, re, hashlib,struct,zlib,collections,mmap
 import subprocess,sys
 if not __debug__:raise SystemExit("Use Python without -O")
 import argparse
@@ -15,9 +15,10 @@ parser=argparse.ArgumentParser(description=__doc__)
 parser.add_argument('root',type=Path,nargs='?')
 parser.add_argument('--baseline',type=Path)
 parser.add_argument('--snapshot',type=Path)
-parser.add_argument('--locked',action='store_true',help='Require exact overview-15 and delivery-15 records')
-parser.add_argument('--archive',action='store_true',help='With --locked, allow absent local-only originals. Never accept changed bytes.')
+parser.add_argument('--locked',action='store_true',help='Require the approved 18-piece delivery and image lists')
+parser.add_argument('--archive',action='store_true',help='Implies --locked. Report missing local originals, reject changed bytes.')
 args=parser.parse_args()
+if args.archive:args.locked=True
 if args.root:
  root=args.root.resolve(strict=True)
 else:
@@ -34,13 +35,30 @@ from functools import lru_cache
 digest=lru_cache(None)(digest)
 here=Path(__file__).resolve().parent
 skipped=set()
-ledger=read_json(here/'delivery-15.json') if args.locked else {'local':{},'checked':{}}
-if args.archive and not args.locked:parser.error('--archive requires --locked')
+ledger=read_json(here/'delivery-18.json') if args.locked else {'local':{},'checked':{}}
 if args.locked:
  if args.baseline:parser.error('Use --baseline for a delta report or --locked for the archived version')
- args.baseline=here/'overview-15.json'
- assert digest(args.baseline)=='64cc95d43411da4946d236a9df629aabc9b31e3207fbc04668d9bce13e1719fc'
- assert digest(here/'delivery-15.json')=='3cd6bc4bb65f22b77ea7e7ce6a1cc5d102cbbeaa1b7eed6dd4ffcc8b87eacd7d'
+ args.baseline=here/'overview-18.json'
+ assert digest(args.baseline)=='0c54f1b386ff9613eabe52c0f708a109c5730314e3d74d40b7452dbcc3bbe510'
+ assert digest(here/'delivery-18.json')=='3877e7deca4df2eb81cff30c1ec9d168e03dabd3a2e1b9a1c65496588ddeb16c'
+ frozen=root/'candidates/f0d3fa29/game'
+ assert digest(frozen/'visual/overlay.gd')=='95a5579c7788464d9e78bf397c5bc58fc8c7f27111c755d9104f0a1a5add3cd9'
+ assert digest(frozen/'INTERFACE.md')=='ad3203735fa74009b9d4506ceb244dbc8d59c58c5f0c1c3c9f66d5a5bd3fa485'
+ assert digest(root/'docs/demo/RC-f0d3fa29/notes/guide.patch')=='54d89cfd71356ab926b02d8b368de67f2eccce3f785d1c8fc32d984089ca767a'
+ # The handoff kept two pre-refinement preview hashes. Correct only these two
+ # in memory using the signed-off 02 inventory and the pinned image list.
+ inventory=root/'docs/静态美术本地保留-02-14-43.json'
+ assert digest(inventory)=='b9d9f82c00e0a744036f1499f9357ae69f8bd90299010a5fa9c546d3e625c487'
+ originals={r['original']:r for r in read_json(inventory)}
+ locked_images=read_json(args.baseline)['images']
+ for view in ('Studio','Detail'):
+  rel=f'art/maquettes/yu/YuTao_{view}.png'
+  row=originals[rel]
+  info=ledger['local'][rel]
+  assert info['archive']==row['archive'] and info['bytes']==row['size']
+  assert info['sha256']==row['sha256']==row['archive_sha256']==locked_images[row['archive']]
+  info.update(kind='same_bytes',archive_sha256=row['archive_sha256'])
+ print('02 Studio / Detail: verified revised preview hashes against the 02 inventory')
  for rel,h in ledger['checked'].items():
   p=(root/rel).resolve()
   assert p.is_relative_to(root) and p.is_file() and digest(p)==h,rel
@@ -50,11 +68,15 @@ if args.locked:
   if 'archive' in info:
    alt=(root/info['archive']).resolve()
    assert alt.is_relative_to(root) and digest(alt)==info['archive_sha256'],rel
-  if args.archive and not p.exists():
+  if args.archive and not p.exists() and not (root/rel).is_symlink():
    skipped.add(rel)
   else:
    assert p.is_file() and p.stat().st_size==info['bytes'] and digest(p)==info['sha256'],rel
  print('Expected local originals:',len(ledger['local']),'absent in archive:',len(skipped),collections.Counter(ledger['local'][p]['kind'] for p in skipped))
+ if skipped:
+  copies=sum(ledger['local'][p]['kind']=='same_bytes' for p in skipped)
+  print('Restorable from identical previews:',copies,'Require original local files:',len(skipped)-copies)
+  for rel in sorted(skipped):print('Missing',ledger['local'][rel]['kind'],rel)
 
 def local_hash(rel):
  if rel in skipped:return ledger['local'][rel]['sha256']
@@ -65,7 +87,7 @@ def link_available(path):
  if path.is_dir():return True
  if path.exists():return path.is_file() and path.stat().st_size>0
  rel=path.relative_to(root).as_posix()
- return rel in skipped or (rel=='dist/Meme-Mayhem' and 'dist/Meme-Mayhem/Meme-Mayhem.exe' in skipped)
+ return rel in skipped or (rel+'/Meme-Mayhem.exe' in skipped)
 
 source=root/"成果总览.html"
 raw=source.read_text(encoding="utf-8-sig")
@@ -91,7 +113,8 @@ for name,link,field in [(exe,'dir','path'),(candidate,'rcDir','rcPath')]:
  assert page.get_element_by_id(field).get('value')==d.as_posix().replace('/','\\')
  assert page.get_element_by_id(field).get('readonly') is not None
 assert not re.search(r'(?:location(?:\.href)?\s*=|window\.open|\.exe\b[^<]*\.click\(|<form\b|http-equiv=["\x27]refresh)',raw,re.I)
-print('Program records (EXE absent)' if {exe,candidate}&skipped else 'Programs verified:',build[:12],rc['sha256'][:12])
+for rel in (exe,candidate):
+ print('Record only, EXE missing:' if rel in skipped else 'EXE bytes verified:',rel,local_hash(rel))
 roster=html.fromstring((root/'design/人物检索.html').read_text(encoding='utf-8'))
 assert len(roster.xpath('//article'))==100
 links=page.xpath('//@href|//@src|//@poster')
@@ -113,11 +136,19 @@ for f in targets:
    assert fh.read(8)==b'\x89PNG\r\n\x1a\n'
    while True:
     n,typ=struct.unpack('>I4s',fh.read(8))
-    data=fh.read(n)
-    if typ in (b'tEXt',b'iTXt') and 'maquettes' in f.parts:
-     assert not re.search(br'[A-Za-z]:[/\\]',data),f
-    assert struct.unpack('>I',fh.read(4))[0]==zlib.crc32(data,zlib.crc32(typ)),f
+    crc=zlib.crc32(typ)
+    tail=b''
+    while n:
+     data=fh.read(min(n,65536))
+     assert data,f
+     if typ in (b'tEXt',b'iTXt') and 'maquettes' in f.parts:
+      assert not re.search(br'[A-Za-z]:[/\\]',tail+data),f
+      tail=data[-2:]
+     crc=zlib.crc32(data,crc)
+     n-=len(data)
+    assert struct.unpack('>I',fh.read(4))[0]==crc,f
     if typ==b'IEND':break
+   assert not fh.read(1),f
  if f.suffix=='.glb':
   with f.open('rb') as fh:
    sig,v,sz,j,kind=struct.unpack('<4sIII4s',fh.read(20))
@@ -154,14 +185,23 @@ for url in ('docs/demo/出招与反制.html','docs/demo/新手战术.md','design
  assert page.xpath('//a[@href=$u and not(ancestor::*[@hidden])]',u=url),url
 assert len(page.xpath('//noscript//a'))==5 and '#gallery:not([data-ready])' in raw
 checked=previews=0
+config=read_json(root/'design/角色交接配置.json')
 def png_without_text(f):
  with f.open("rb") as stream:
   stream.read(8)
   h=hashlib.sha256()
   while True:
    n,k=struct.unpack('>I4s',stream.read(8))
-   chunk=stream.read(n+4)
-   if k not in (b'tEXt',b'iTXt',b'zTXt'):h.update(k+chunk)
+   if k in (b'tEXt',b'iTXt',b'zTXt'):
+    stream.seek(n+4,1)
+    continue
+   h.update(k)
+   n+=4
+   while n:
+    chunk=stream.read(min(65536,n))
+    assert chunk,f
+    h.update(chunk)
+    n-=len(chunk)
    if k==b'IEND':return h.digest()
 assert page.get_element_by_id('pieceCount').text==str(len(pieces))
 for p in pieces:
@@ -174,6 +214,7 @@ for p in pieces:
  assert len(imgs)>=4 and p.get('data-name') in imgs[0] and '三视图' in imgs[0]
  assert len({a.split('/')[2] for a in hrefs if 'maquettes/' in a})==1
  assert imgs[0] in static_rows[n],(n,imgs[0])
+ assert digest(root/imgs[0])==config[n]['概念基准'],n
  assert sum(l.endswith('.glb') for l in hrefs)==sum(l.endswith('.blend') for l in hrefs)==1
  folder=root/'design/角色交接记录'/n
  audit=read_json(folder/'美术验收.json')
@@ -186,6 +227,8 @@ for p in pieces:
   model=json.loads(f.read(struct.unpack_from('<I',header,12)[0]))
  report=read_json(root/audit['校验报告'])
  stats=report.get('native',report)
+ if 'imported_glb' in report:
+  assert report['static'] and stats==report['imported_glb'],n
  assert (len(model['meshes']),len(model['materials']))==(stats['meshes'],stats['materials']),n
  primitives=[q for mesh in model['meshes'] for q in mesh['primitives']]
  assert all(q.get('mode',4)==4 and not q.get('targets') for q in primitives)
@@ -218,6 +261,13 @@ assert all(k in page.get_element_by_id('rcKeys').text_content() for k in ['F1','
 assert all(t in raw for t in ('历史实机回放','Windows 141','未签名','核显复测已暂停'))
 assert all(t not in raw for t in ('9a0c9e3d','cf7056f9'))
 assert len(page.xpath('//section[@id="demo"]//a[@class="dir"]'))==2
+if args.locked:
+ old_keys=page.get_element_by_id('oldKeys').text_content()
+ new_keys=page.get_element_by_id('rcKeys').text_content()
+ assert all(x in old_keys for x in ('J → J → K','默认接普通重击','按住 5 防御','S＋I'))
+ assert all(x in new_keys for x in ('11 课','誓约 5 课','回响 6 课','末课再按 F5 隐藏','S＋I','S＋K','5 防御'))
+ assert '两个版本都未保证图形稳定' in page.get_element_by_id('demo').text_content()
+ assert len(shown)==18 and not draft_ids
 readme=root/'docs/demo/night/README.md'
 s=readme.read_text(encoding='utf-8')
 urls=re.findall(r'\]\(([^)]+)\)',s)
@@ -225,7 +275,14 @@ assert all(link_available((readme.parent/url).resolve()) for url in urls)
 assert 'f0d3fa29' in s and '420b97fa' in s and 'c29c9302' in s and '3cf6bdc1' in s
 assert not re.search(r'[A-Z]:[\\/]|file://|https?://',s+raw)
 assert all(p in targets for p in readme.parent.glob('*.png'))
-print('说明文件链接',len(urls),'视频与版本隔离检查通过')
+plus=readme.parent.parent/'README.md'
+plus_text=read(plus)
+plus_urls=re.findall(r'\]\(([^)]+)\)',plus_text)
+assert all(link_available((plus.parent/url).resolve()) for url in plus_urls)
+if args.locked:
+ assert all(t in plus_text for t in ('141','J → J → K','未立重击誓言','↓＋5','S＋I'))
+ assert all(t in s for t in ('141','F5','蹲防扫腿','S＋K'))
+print('说明文件链接',len(urls),'+',len(plus_urls),'视频与版本隔离检查通过')
 
 
 assert '@media(min-width:681px) and (max-width:890px)' in raw and '@media(max-width:680px)' in raw and '@media(max-width:400px)' in raw
@@ -289,7 +346,8 @@ import csv
 
 import struct
 def inspect_movie(path):
- data=path.read_bytes()
+ with path.open('rb') as stream:
+  data=mmap.mmap(stream.fileno(),0,access=mmap.ACCESS_READ)
  def u32(i): return struct.unpack_from('>I',data,i)[0]
  def boxes(start,end):
   out=[]
@@ -326,7 +384,7 @@ tracks,data,top,movie=inspect_movie(root/v.get('src'))
 assert tracks['vide']==('avc1',300,20.0,1280,720)
 assert set(tracks)=={'vide','soun'} and tracks['soun'][0]=='mp4a' and abs(tracks['soun'][2]-20)<0.03
 assert not re.search(rb'(?i)([A-Z]:[/\\]+users[/\\]|file:///|\.codex[/\\])',data)
-del data
+data.close()
 selection=list(csv.DictReader(read(readme.parent/'selection.csv').splitlines()))
 chosen={Path(s['建议接入路径']).name:s['SHA256'] for s in selection}
 assert len(selection)==len(chosen)==10
