@@ -1,0 +1,74 @@
+[
+  {
+    "original": "art/maquettes/nusret/Nusret.blend",
+    "size": 20671212,
+    "sha256": "433b03a93f448de7b04c4cbff69e06c1f223da440c79eff3f97c2c8c38f08451",
+    "reason": "原生工程",
+    "archive": "",
+    "archive_sha256": ""
+  },
+  {
+    "original": "art/maquettes/nusret/Nusret_Studio.png",
+    "size": 1563216,
+    "sha256": "95e4d6ce16074173a4fbc83f2ccafd3ae18c93c1314f5d60f508c86664d07ee4",
+    "reason": "PNG 含本机路径",
+    "archive": "art/maquettes/nusret/preview/Nusret_Studio.png",
+    "archive_sha256": "417c648bee827afa76ba03892496c42d1873d7a54fdb1943c01198cbef3412d8"
+  },
+  {
+    "original": "art/maquettes/nusret/Nusret_Views.png",
+    "size": 2954300,
+    "sha256": "66340472c456b58de3ed802fa895e07119e486ae5d69ad96927171a480de0c6d",
+    "reason": "PNG 含本机路径",
+    "archive": "art/maquettes/nusret/preview/Nusret_Views.png",
+    "archive_sha256": "75574c0240a1ea442cd2757c2e634f02f9bf6d7bb1f29581ce281691603f4df1"
+  },
+  {
+    "original": "art/maquettes/nusret/Nusret_Detail.png",
+    "size": 1593093,
+    "sha256": "05340b6bb059167a0a81c522b24170936fbe357a3694ca528af97dac7b4c87a5",
+    "reason": "PNG 含本机路径",
+    "archive": "art/maquettes/nusret/preview/Nusret_Detail.png",
+    "archive_sha256": "bdd89943a6125d547e9576c8949cc94b58068d83d33478461857dc98288073b1"
+  },
+  {
+    "original": "art/maquettes/nusret/README.md",
+    "size": 3710,
+    "sha256": "00fe144f9f30f6896a29751043df97c519f106823d6ac01523920147504ee3d2",
+    "reason": "原件说明含本机路径或引用本机原图",
+    "archive": "art/maquettes/nusret/README.archive.md",
+    "archive_sha256": "fb2e96e55eae89665950c4977948a1a310320d46be05be490ae70ed4a815ea7d"
+  },
+  {
+    "original": "art/maquettes/geyou/GeYou.blend",
+    "size": 11009670,
+    "sha256": "266a08579aa5c5dfdfc3ccccb68ecca509399f6f09f1a4a3d56ff7298b64a5f1",
+    "reason": "原生工程",
+    "archive": "",
+    "archive_sha256": ""
+  },
+  {
+    "original": "art/maquettes/geyou/GeYou_Studio.png",
+    "size": 2385011,
+    "sha256": "a3296ca11c54b8f423bef0e2ca80850593657dbd02cdd28fc9aea0c818db06fd",
+    "reason": "PNG 含本机路径",
+    "archive": "art/maquettes/geyou/preview/GeYou_Studio.png",
+    "archive_sha256": "b6a20dad5f963ae636c3277d195325051919328b9b5d32b90ef0cd48e3033837"
+  },
+  {
+    "original": "art/maquettes/geyou/GeYou_Detail.png",
+    "size": 1738888,
+    "sha256": "f763797eb772321b5eb8846609e017d4874515d36dd6b7428a1b59ba2f7f4bd0",
+    "reason": "PNG 含本机路径",
+    "archive": "art/maquettes/geyou/preview/GeYou_Detail.png",
+    "archive_sha256": "73e9c82347f5a2174162b12d37f15e0545e86946a6b5b2e6bcba7fb92df5fda5"
+  },
+  {
+    "original": "art/maquettes/geyou/README.md",
+    "size": 5261,
+    "sha256": "255f8127512eda2dd0ede7ac80ee727f85bcd30301a72e4dcb22c868a02582d2",
+    "reason": "原件说明含本机路径或引用本机原图",
+    "archive": "art/maquettes/geyou/README.archive.md",
+    "archive_sha256": "253baf24ea48006895e53d3180ab59aca6402e3470c40e8bcf20a96a06bc1f2d"
+  }
+]

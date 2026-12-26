@@ -2,12 +2,25 @@
   "编号": "05",
   "姓名": "努斯雷特·格克切",
   "负责人": "静态雕塑一组",
-  "状态": "已接手",
+  "状态": "已交付",
   "工作区": "主项目",
   "手办目录": "art/maquettes/nusret",
   "手板审看": "撒盐哥 · 独立静态手板审图通过",
   "交接说明": "art/concepts/第六组_努斯雷特·格克切与阿尔伯特·爱因斯坦_静态手板交接.md",
   "输入": {
     "art/concepts/努斯雷特·格克切_撒盐哥_三维卡通人物设定手板_主姿势与三视图.png": "e7d365e535ace9149088a7d66902e7a8fe550bf7024f2487caaf0740053be48b"
+  },
+  "输出": {
+    "art/maquettes/nusret/Nusret.blend": "433b03a93f448de7b04c4cbff69e06c1f223da440c79eff3f97c2c8c38f08451",
+    "art/maquettes/nusret/Nusret.glb": "0d8b975941865987293922b2384b582a7f664d10b2a97cb687b9c0bb1653ffa0",
+    "art/maquettes/nusret/Nusret_Studio.png": "95e4d6ce16074173a4fbc83f2ccafd3ae18c93c1314f5d60f508c86664d07ee4",
+    "art/maquettes/nusret/Nusret_Views.png": "66340472c456b58de3ed802fa895e07119e486ae5d69ad96927171a480de0c6d",
+    "art/maquettes/nusret/Nusret_Detail.png": "05340b6bb059167a0a81c522b24170936fbe357a3694ca528af97dac7b4c87a5"
+  },
+  "配套文件": {
+    "art/maquettes/nusret/sculpt.py": "c02961b5c173143c70aa77fae9452ce75adc2d2c12fc009ee28ad5aacae95cde",
+    "art/maquettes/nusret/verify.py": "952a8e8b5ae2469bf6de11dc5a5be86f697d4e4404c15db763a8c55442d6e253",
+    "art/maquettes/nusret/validation.json": "782d5d03d21e8b90b8e2ac78b2ea728374cf6e033a2cff83dfa0e11353cef2bd",
+    "art/maquettes/nusret/README.md": "00fe144f9f30f6896a29751043df97c519f106823d6ac01523920147504ee3d2"
   }
 }

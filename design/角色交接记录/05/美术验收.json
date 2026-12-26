@@ -1,0 +1,24 @@
+{
+  "编号": "05",
+  "姓名": "努斯雷特·格克切",
+  "负责人": "主创统筹",
+  "状态": "通过",
+  "验收性质": "内部验收",
+  "用户确认": false,
+  "记录日期": "2026-12-27",
+  "范围": "撒盐哥 · 独立静态手办样稿，仅限此次交付版本。",
+  "审看依据": "主创统筹审图通过。核对九件交付、概念手板及交接说明摘要，静态 GLB 含 34 个网格、33 种材质、496918 个三角面，符合原生工程及 GLB 回读报告。未见动画或蒙皮，报告中活动、非线性动画轨道和驱动均为零。",
+  "审看图": "art/maquettes/nusret/Nusret_Views.png",
+  "校验报告": "art/maquettes/nusret/validation.json",
+  "限制": [
+    "176 颗盐晶为悬空静态造型，眼镜为不透明材质，局部接触检查未覆盖所有碰撞或实物支撑。",
+    "内部验收不涵盖用户确认、真人授权、绑定、动作或游戏接入。"
+  ],
+  "输入": {
+    "art/maquettes/nusret/Nusret.blend": "433b03a93f448de7b04c4cbff69e06c1f223da440c79eff3f97c2c8c38f08451",
+    "art/maquettes/nusret/Nusret.glb": "0d8b975941865987293922b2384b582a7f664d10b2a97cb687b9c0bb1653ffa0",
+    "art/maquettes/nusret/Nusret_Studio.png": "95e4d6ce16074173a4fbc83f2ccafd3ae18c93c1314f5d60f508c86664d07ee4",
+    "art/maquettes/nusret/Nusret_Views.png": "66340472c456b58de3ed802fa895e07119e486ae5d69ad96927171a480de0c6d",
+    "art/maquettes/nusret/Nusret_Detail.png": "05340b6bb059167a0a81c522b24170936fbe357a3694ca528af97dac7b4c87a5"
+  }
+}

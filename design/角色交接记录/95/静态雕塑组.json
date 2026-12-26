@@ -2,12 +2,25 @@
   "编号": "95",
   "姓名": "葛优",
   "负责人": "静态雕塑二组",
-  "状态": "已接手",
+  "状态": "已交付",
   "工作区": "工作树 1481",
   "手办目录": "art/maquettes/geyou",
   "手板审看": "葛优躺 · 独立静态手板审图通过",
   "交接说明": "art/concepts/第七组_道恩·强森与葛优_静态手板交接.md",
   "输入": {
     "art/concepts/葛优_葛优躺_三维卡通人物设定手板_主姿势与三视图.png": "2feb6b730f0eea9ea543ae603c4deb24d95b8b844dd2dc313a46260ffd9187ee"
+  },
+  "输出": {
+    "art/maquettes/geyou/GeYou.blend": "266a08579aa5c5dfdfc3ccccb68ecca509399f6f09f1a4a3d56ff7298b64a5f1",
+    "art/maquettes/geyou/GeYou.glb": "9b3d46accc721b6d2b3399315ccd3db84f2f0237b6b7ee1e947761e1fb97f855",
+    "art/maquettes/geyou/GeYou_Studio.png": "a3296ca11c54b8f423bef0e2ca80850593657dbd02cdd28fc9aea0c818db06fd",
+    "art/maquettes/geyou/GeYou_Views.png": "d15e53043fac594e372e101c9f6ca24ad97aa616ff070506e40df4acb4786204",
+    "art/maquettes/geyou/GeYou_Detail.png": "f763797eb772321b5eb8846609e017d4874515d36dd6b7428a1b59ba2f7f4bd0"
+  },
+  "配套文件": {
+    "art/maquettes/geyou/sculpt.py": "9ab8381cbfefd5afefaf066d6280b84dc3d7932f0c3494ff576206d34da5916a",
+    "art/maquettes/geyou/verify.py": "df013388154ba5dd1e374cd879f250fc466d5b9b8923bafbce0a8a8a173dec8a",
+    "art/maquettes/geyou/validation.json": "25705667fc005d2e4d8f678fa1abf3134ea3d4455053d316c981102f5fd684d6",
+    "art/maquettes/geyou/README.md": "255f8127512eda2dd0ede7ac80ee727f85bcd30301a72e4dcb22c868a02582d2"
   }
 }

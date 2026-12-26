@@ -1,0 +1,24 @@
+{
+  "编号": "95",
+  "姓名": "葛优",
+  "负责人": "主创统筹",
+  "状态": "通过",
+  "验收性质": "内部验收",
+  "用户确认": false,
+  "记录日期": "2026-12-27",
+  "范围": "葛优躺 · 独立静态手办样稿，仅限此次交付版本。",
+  "审看依据": "主创统筹审图通过。核对九件交付、概念手板及交接说明摘要，静态 GLB 含 45 个网格、36 种材质、744466 个三角面，符合原生工程及 GLB 回读报告。未见动画或蒙皮，报告中活动、非线性动画轨道和驱动均为零。",
+  "审看图": "art/maquettes/geyou/GeYou_Views.png",
+  "校验报告": "art/maquettes/geyou/validation.json",
+  "限制": [
+    "印花、发束与指节经概括处理，沙发局部嵌合，未验证全部自交、实物承重或可打印性。",
+    "内部验收不涵盖用户确认、真人授权、绑定、动作或游戏接入。"
+  ],
+  "输入": {
+    "art/maquettes/geyou/GeYou.blend": "266a08579aa5c5dfdfc3ccccb68ecca509399f6f09f1a4a3d56ff7298b64a5f1",
+    "art/maquettes/geyou/GeYou.glb": "9b3d46accc721b6d2b3399315ccd3db84f2f0237b6b7ee1e947761e1fb97f855",
+    "art/maquettes/geyou/GeYou_Studio.png": "a3296ca11c54b8f423bef0e2ca80850593657dbd02cdd28fc9aea0c818db06fd",
+    "art/maquettes/geyou/GeYou_Views.png": "d15e53043fac594e372e101c9f6ca24ad97aa616ff070506e40df4acb4786204",
+    "art/maquettes/geyou/GeYou_Detail.png": "f763797eb772321b5eb8846609e017d4874515d36dd6b7428a1b59ba2f7f4bd0"
+  }
+}

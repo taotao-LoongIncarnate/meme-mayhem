@@ -1,0 +1,563 @@
+{
+  "blender": "4.5.18 LTS",
+  "native": {
+    "meshes": 34,
+    "materials": 33,
+    "triangles": 496918,
+    "bounds_m": [
+      [
+        -0.422419,
+        -0.505281,
+        8e-05
+      ],
+      [
+        0.352649,
+        0.13895,
+        1.729615
+      ]
+    ],
+    "size_xyz_m": [
+      0.775068,
+      0.644231,
+      1.729535
+    ]
+  },
+  "imported_glb": {
+    "meshes": 34,
+    "materials": 33,
+    "triangles": 496918,
+    "bounds_m": [
+      [
+        -0.422419,
+        -0.505281,
+        8e-05
+      ],
+      [
+        0.352649,
+        0.13895,
+        1.729615
+      ]
+    ],
+    "size_xyz_m": [
+      0.775068,
+      0.644231,
+      1.729535
+    ]
+  },
+  "static": true,
+  "audio_strips": 0,
+  "actions": 0,
+  "nla_tracks": 0,
+  "drivers": 0,
+  "armatures": 0,
+  "per_object_geometry_and_material_counts_match": true,
+  "concept_sha256": {
+    "努斯雷特·格克切_撒盐哥_三维卡通人物设定手板_主姿势与三视图.png": "e7d365e535ace9149088a7d66902e7a8fe550bf7024f2487caaf0740053be48b"
+  },
+  "sha256": {
+    "Nusret.blend": "433b03a93f448de7b04c4cbff69e06c1f223da440c79eff3f97c2c8c38f08451",
+    "Nusret.glb": "0d8b975941865987293922b2384b582a7f664d10b2a97cb687b9c0bb1653ffa0",
+    "Nusret_Studio.png": "95e4d6ce16074173a4fbc83f2ccafd3ae18c93c1314f5d60f508c86664d07ee4",
+    "Nusret_Views.png": "66340472c456b58de3ed802fa895e07119e486ae5d69ad96927171a480de0c6d",
+    "Nusret_Detail.png": "05340b6bb059167a0a81c522b24170936fbe357a3694ca528af97dac7b4c87a5",
+    "sculpt.py": "c02961b5c173143c70aa77fae9452ce75adc2d2c12fc009ee28ad5aacae95cde",
+    "verify.py": "952a8e8b5ae2469bf6de11dc5a5be86f697d4e4404c15db763a8c55442d6e253"
+  },
+  "opaque_lenses": true,
+  "zero_area_triangles": 0,
+  "previews": {
+    "Nusret_Studio.png": [
+      930,
+      1510
+    ],
+    "Nusret_Views.png": [
+      1950,
+      1300
+    ],
+    "Nusret_Detail.png": [
+      1296,
+      1040
+    ]
+  },
+  "contact_native": {
+    "Right_face": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 69.7765
+    },
+    "Right_eyewear_ears": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 171.2292
+    },
+    "Left_face": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 220.9751
+    },
+    "Left_eyewear_ears": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 215.349
+    },
+    "hands": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 278.4002
+    },
+    "nose_pads": {
+      "intersecting_pairs": 224,
+      "nearest_sample_mm": 0.0069
+    },
+    "temples_ears": {
+      "intersecting_pairs": 56,
+      "nearest_sample_mm": 0.0588
+    },
+    "rims_lenses_face": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 6.4998
+    },
+    "salt_arm": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 2.513
+    },
+    "salt_clothing": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 197.0163
+    },
+    "Right_cuff": {
+      "intersecting_pairs": 481,
+      "nearest_sample_mm": 0.5762
+    },
+    "Left_cuff": {
+      "intersecting_pairs": 457,
+      "nearest_sample_mm": 0.6044
+    },
+    "support_min_mm": {
+      "Right • stacked heel and welt": 0.0804,
+      "Left • stacked heel and welt": 0.0804
+    },
+    "both_hands_connected": true,
+    "non_adjacent_hand_surface_pairs": {
+      "Right": 0,
+      "Left": 0
+    },
+    "crystals": 176,
+    "crystal_self_intersections": 0
+  },
+  "contact_glb": {
+    "Right_face": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 69.7765
+    },
+    "Right_eyewear_ears": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 171.2292
+    },
+    "Left_face": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 220.9751
+    },
+    "Left_eyewear_ears": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 215.349
+    },
+    "hands": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 278.4002
+    },
+    "nose_pads": {
+      "intersecting_pairs": 224,
+      "nearest_sample_mm": 0.0069
+    },
+    "temples_ears": {
+      "intersecting_pairs": 56,
+      "nearest_sample_mm": 0.0588
+    },
+    "rims_lenses_face": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 6.4998
+    },
+    "salt_arm": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 2.513
+    },
+    "salt_clothing": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 197.0163
+    },
+    "Right_cuff": {
+      "intersecting_pairs": 481,
+      "nearest_sample_mm": 0.5762
+    },
+    "Left_cuff": {
+      "intersecting_pairs": 457,
+      "nearest_sample_mm": 0.6044
+    },
+    "support_min_mm": {
+      "Right • stacked heel and welt": 0.0804,
+      "Left • stacked heel and welt": 0.0804
+    },
+    "both_hands_connected": true,
+    "non_adjacent_hand_surface_pairs": {
+      "Right": 0,
+      "Left": 0
+    },
+    "crystals": 176,
+    "crystal_self_intersections": 0
+  },
+  "mesh_checks": {
+    "Face • cheeks and chin": {
+      "triangles": 62616,
+      "distinct_positions_micron_grid": 31310,
+      "materials": {
+        "Ochre and umber": 62616
+      },
+      "area_m2": 0.145321,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Ears • raised helix": {
+      "triangles": 5600,
+      "distinct_positions_micron_grid": 2824,
+      "materials": {
+        "Sun bronze": 3536,
+        "Cheek": 1032,
+        "Soft contour": 1032
+      },
+      "area_m2": 0.0213794,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Nose • nostrils and glabella": {
+      "triangles": 2040,
+      "distinct_positions_micron_grid": 1040,
+      "materials": {
+        "Deep crease": 408,
+        "Soft contour": 944,
+        "Cheek": 688
+      },
+      "area_m2": 0.0012426,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Brows • arch": {
+      "triangles": 3148,
+      "distinct_positions_micron_grid": 1670,
+      "materials": {
+        "Brow": 1032,
+        "Espresso": 736,
+        "Root": 1380
+      },
+      "area_m2": 0.0033535,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Lips • pursed": {
+      "triangles": 2756,
+      "distinct_positions_micron_grid": 1449,
+      "materials": {
+        "Upper lip": 1012,
+        "Lower lip": 1012,
+        "Deep crease": 732
+      },
+      "area_m2": 0.0026906,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Beard • taper and chin": {
+      "triangles": 19588,
+      "distinct_positions_micron_grid": 10408,
+      "materials": {
+        "Moustache": 9788,
+        "Espresso": 3528,
+        "Coffee": 3192,
+        "Temple": 3080
+      },
+      "area_m2": 0.0295394,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Moustache • fine strokes": {
+      "triangles": 4552,
+      "distinct_positions_micron_grid": 2400,
+      "materials": {
+        "Moustache": 2386,
+        "Coffee": 1016,
+        "Espresso": 1150
+      },
+      "area_m2": 0.0064143,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Glasses • rounded rims and bridge": {
+      "triangles": 5324,
+      "distinct_positions_micron_grid": 2680,
+      "materials": {
+        "Bronze": 3364,
+        "Gold": 1960
+      },
+      "area_m2": 0.0059506,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Glasses • nose pads": {
+      "triangles": 1276,
+      "distinct_positions_micron_grid": 646,
+      "materials": {
+        "Gold": 244,
+        "Bronze": 1032
+      },
+      "area_m2": 0.0008349,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Glasses • temples": {
+      "triangles": 996,
+      "distinct_positions_micron_grid": 506,
+      "materials": {
+        "Bronze": 752,
+        "Gold": 244
+      },
+      "area_m2": 0.0044525,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Glasses • lenses": {
+      "triangles": 1432,
+      "distinct_positions_micron_grid": 720,
+      "materials": {
+        "Smoked glass": 1432
+      },
+      "area_m2": 0.0082911,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Coiffure • swept crown": {
+      "triangles": 12756,
+      "distinct_positions_micron_grid": 6662,
+      "materials": {
+        "Espresso": 12084,
+        "Root": 672
+      },
+      "area_m2": 0.1086047,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Coiffure • ribbons of hair": {
+      "triangles": 55800,
+      "distinct_positions_micron_grid": 28200,
+      "materials": {
+        "Espresso": 6216,
+        "Coffee": 20736,
+        "Chestnut": 21792,
+        "Filaments": 7056
+      },
+      "area_m2": 0.4346085,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Tie • black velvet": {
+      "triangles": 764,
+      "distinct_positions_micron_grid": 384,
+      "materials": {
+        "Root": 764
+      },
+      "area_m2": 0.0060739,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Ponytail • low knot": {
+      "triangles": 19196,
+      "distinct_positions_micron_grid": 9712,
+      "materials": {
+        "Espresso": 5108,
+        "Coffee": 5550,
+        "Filaments": 2706,
+        "Chestnut": 5832
+      },
+      "area_m2": 0.1390729,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Right • arm and pinch": {
+      "triangles": 60510,
+      "distinct_positions_micron_grid": 30251,
+      "materials": {
+        "Sun bronze": 60510
+      },
+      "area_m2": 0.2597872,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Right • nail plates and knuckles": {
+      "triangles": 2294,
+      "distinct_positions_micron_grid": 1270,
+      "materials": {
+        "Nail": 810,
+        "Cheek": 1484
+      },
+      "area_m2": 0.0013403,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Left • arm and resting fingers": {
+      "triangles": 46928,
+      "distinct_positions_micron_grid": 23466,
+      "materials": {
+        "Sun bronze": 46928
+      },
+      "area_m2": 0.2035036,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Left • nail plates and knuckles": {
+      "triangles": 2294,
+      "distinct_positions_micron_grid": 1270,
+      "materials": {
+        "Nail": 810,
+        "Cheek": 1484
+      },
+      "area_m2": 0.0012632,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Neck • throat and sternomastoid": {
+      "triangles": 4088,
+      "distinct_positions_micron_grid": 2046,
+      "materials": {
+        "Sun bronze": 4088
+      },
+      "area_m2": 0.1001513,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Shirt • fitted body": {
+      "triangles": 32280,
+      "distinct_positions_micron_grid": 16256,
+      "materials": {
+        "Jersey": 29160,
+        "Collar": 2204,
+        "Thread": 916
+      },
+      "area_m2": 0.4510862,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Shirt • crew collar": {
+      "triangles": 6222,
+      "distinct_positions_micron_grid": 3203,
+      "materials": {
+        "Collar": 5008,
+        "Thread": 1214
+      },
+      "area_m2": 0.0341297,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Right • sleeve and inset rib": {
+      "triangles": 12988,
+      "distinct_positions_micron_grid": 6580,
+      "materials": {
+        "Jersey": 6864,
+        "Collar": 5022,
+        "Thread": 1102
+      },
+      "area_m2": 0.1131101,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Left • sleeve and inset rib": {
+      "triangles": 12988,
+      "distinct_positions_micron_grid": 6580,
+      "materials": {
+        "Jersey": 6864,
+        "Collar": 5022,
+        "Thread": 1102
+      },
+      "area_m2": 0.0728573,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Right • pressed trousers": {
+      "triangles": 28208,
+      "distinct_positions_micron_grid": 14214,
+      "materials": {
+        "Worsteds": 19704,
+        "Welt": 5852,
+        "Trouser topstitch": 2652
+      },
+      "area_m2": 0.4713086,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Left • pressed trousers": {
+      "triangles": 28208,
+      "distinct_positions_micron_grid": 14214,
+      "materials": {
+        "Worsteds": 19704,
+        "Welt": 5852,
+        "Trouser topstitch": 2652
+      },
+      "area_m2": 0.4691642,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Trousers • fly and central seam": {
+      "triangles": 930,
+      "distinct_positions_micron_grid": 469,
+      "materials": {
+        "Welt": 930
+      },
+      "area_m2": 0.0020766,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Belt • saddle leather": {
+      "triangles": 9108,
+      "distinct_positions_micron_grid": 4711,
+      "materials": {
+        "Bridle leather": 4504,
+        "Trouser topstitch": 1972,
+        "Worsteds": 840,
+        "Welt": 1792
+      },
+      "area_m2": 0.1655981,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Belt • frame and tongue": {
+      "triangles": 1148,
+      "distinct_positions_micron_grid": 596,
+      "materials": {
+        "Brushed metal": 676,
+        "Bridle leather": 96,
+        "Welt": 376
+      },
+      "area_m2": 0.0030852,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Right • stacked heel and welt": {
+      "triangles": 8672,
+      "distinct_positions_micron_grid": 4350,
+      "materials": {
+        "Sole": 5592,
+        "Stacked heel": 3080
+      },
+      "area_m2": 0.0900281,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Right • apron and saddle": {
+      "triangles": 13600,
+      "distinct_positions_micron_grid": 6875,
+      "materials": {
+        "Polished black": 7476,
+        "Vamp": 2512,
+        "Stacked heel": 1612,
+        "Cotton lace": 1364,
+        "Sun bronze": 636
+      },
+      "area_m2": 0.1241414,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Left • stacked heel and welt": {
+      "triangles": 8672,
+      "distinct_positions_micron_grid": 4350,
+      "materials": {
+        "Sole": 5592,
+        "Stacked heel": 3080
+      },
+      "area_m2": 0.0900281,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Left • apron and saddle": {
+      "triangles": 13600,
+      "distinct_positions_micron_grid": 6875,
+      "materials": {
+        "Polished black": 7476,
+        "Vamp": 2512,
+        "Stacked heel": 1612,
+        "Cotton lace": 1364,
+        "Sun bronze": 636
+      },
+      "area_m2": 0.1241414,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Salt • suspended crystals": {
+      "triangles": 6336,
+      "distinct_positions_micron_grid": 3520,
+      "materials": {
+        "Halite": 6336
+      },
+      "area_m2": 0.0160843,
+      "triangles_under_1e_minus_15_m2": 0
+    }
+  }
+}

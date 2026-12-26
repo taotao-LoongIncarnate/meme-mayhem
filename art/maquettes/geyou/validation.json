@@ -1,0 +1,116 @@
+{
+  "blender": "4.5.18 LTS",
+  "concept_sha256": {
+    "葛优_葛优躺_三维卡通人物设定手板_主姿势与三视图.png": "2feb6b730f0eea9ea543ae603c4deb24d95b8b844dd2dc313a46260ffd9187ee"
+  },
+  "native": {
+    "meshes": 45,
+    "triangles": 744466,
+    "materials": 36,
+    "bounds_m": [
+      [
+        -0.627994,
+        -0.87082,
+        0.0
+      ],
+      [
+        0.627994,
+        0.51051,
+        1.229956
+      ]
+    ],
+    "sole_contact_z_m": {
+      "right_heel": 0.0,
+      "right_forefoot": 0.0,
+      "left_heel": 0.0,
+      "left_forefoot": 0.0
+    },
+    "chair_feet_on_ground": 4,
+    "sampled_clearance_mm": {
+      "pelvis_seat": 0.369,
+      "back_cushion": 1.231,
+      "left_hand_thigh": 0.572,
+      "right_arm_rest": 0.747
+    },
+    "required_contact_pairs": 20,
+    "tested_separate_pairs": 42,
+    "unexpected_intersections_in_tested_pairs": 0,
+    "attached_nails": 10,
+    "both_hands_closed_connected_euler_2": true,
+    "zero_area_triangles": 0
+  },
+  "imported_glb": {
+    "meshes": 45,
+    "triangles": 744466,
+    "materials": 36,
+    "bounds_m": [
+      [
+        -0.627994,
+        -0.87082,
+        0.0
+      ],
+      [
+        0.627994,
+        0.51051,
+        1.229956
+      ]
+    ],
+    "sole_contact_z_m": {
+      "right_heel": 0.0,
+      "right_forefoot": 0.0,
+      "left_heel": 0.0,
+      "left_forefoot": 0.0
+    },
+    "chair_feet_on_ground": 4,
+    "sampled_clearance_mm": {
+      "pelvis_seat": 0.369,
+      "back_cushion": 1.231,
+      "left_hand_thigh": 0.572,
+      "right_arm_rest": 0.747
+    },
+    "required_contact_pairs": 20,
+    "tested_separate_pairs": 42,
+    "unexpected_intersections_in_tested_pairs": 0,
+    "attached_nails": 10,
+    "both_hands_closed_connected_euler_2": true,
+    "zero_area_triangles": 0
+  },
+  "static": true,
+  "actions": 0,
+  "nla_tracks": 0,
+  "drivers": 0,
+  "armatures": 0,
+  "sequence_strips": 0,
+  "shape_keys": 0,
+  "sounds": 0,
+  "per_object_geometry_and_material_counts_match": true,
+  "pbr_factors_match": true,
+  "raw_glb_indices_and_unit_normals_valid": true,
+  "embedded_floral_tile_px": [
+    512,
+    512
+  ],
+  "sha256": {
+    "GeYou.blend": "266a08579aa5c5dfdfc3ccccb68ecca509399f6f09f1a4a3d56ff7298b64a5f1",
+    "GeYou.glb": "9b3d46accc721b6d2b3399315ccd3db84f2f0237b6b7ee1e947761e1fb97f855",
+    "sculpt.py": "9ab8381cbfefd5afefaf066d6280b84dc3d7932f0c3494ff576206d34da5916a",
+    "verify.py": "df013388154ba5dd1e374cd879f250fc466d5b9b8923bafbce0a8a8a173dec8a",
+    "GeYou_Studio.png": "a3296ca11c54b8f423bef0e2ca80850593657dbd02cdd28fc9aea0c818db06fd",
+    "GeYou_Views.png": "d15e53043fac594e372e101c9f6ca24ad97aa616ff070506e40df4acb4786204",
+    "GeYou_Detail.png": "f763797eb772321b5eb8846609e017d4874515d36dd6b7428a1b59ba2f7f4bd0"
+  },
+  "images_px": {
+    "GeYou_Studio.png": [
+      1584,
+      1360
+    ],
+    "GeYou_Views.png": [
+      2508,
+      768
+    ],
+    "GeYou_Detail.png": [
+      1256,
+      1136
+    ]
+  }
+}

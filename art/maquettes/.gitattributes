@@ -6,3 +6,6 @@ maroney/validation.json -text !eol whitespace=cr-at-eol
 psy/validation.json -text !eol whitespace=cr-at-eol
 streep/validation.json -text !eol whitespace=cr-at-eol
 yao/validation.json -text !eol whitespace=cr-at-eol
+
+nusret/validation.json -text !eol whitespace=cr-at-eol
+geyou/validation.json -text !eol whitespace=cr-at-eol

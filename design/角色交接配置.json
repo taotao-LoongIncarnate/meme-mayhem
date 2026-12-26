@@ -56,6 +56,7 @@
     "手板别名": ["撒盐哥", "努斯雷特·格克切（Nusret Gökçe）"],
     "手办目录": "art/maquettes/nusret",
     "校验报告": "validation.json",
+    "网格数": 34,
     "正式文件": ["Nusret.blend", "Nusret.glb", "Nusret_Studio.png", "Nusret_Views.png", "Nusret_Detail.png"]
   },
   "09": {
@@ -198,6 +199,7 @@
     "手板别名": ["葛优（Ge You）", "Ge You"],
     "手办目录": "art/maquettes/geyou",
     "校验报告": "validation.json",
+    "网格数": 45,
     "正式文件": ["GeYou.blend", "GeYou.glb", "GeYou_Studio.png", "GeYou_Views.png", "GeYou_Detail.png"]
   }
 }
