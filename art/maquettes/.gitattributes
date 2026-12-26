@@ -1,0 +1,8 @@
+# 交接记录按原始报告字节绑定 SHA-256。
+curry/validation.json -text !eol whitespace=cr-at-eol
+einstein/validation.json -text !eol whitespace=cr-at-eol
+hyungwon/validation.json -text !eol whitespace=cr-at-eol
+maroney/validation.json -text !eol whitespace=cr-at-eol
+psy/validation.json -text !eol whitespace=cr-at-eol
+streep/validation.json -text !eol whitespace=cr-at-eol
+yao/validation.json -text !eol whitespace=cr-at-eol

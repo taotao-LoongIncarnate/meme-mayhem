@@ -1,0 +1,132 @@
+{
+  "blender": "4.5.18 LTS",
+  "concept_sha256": {
+    "蔡亨愿_还是喝一口吧_三维卡通人物设定手板_主姿势与三视图.png": "b09aaf736e0343394f0a9c9a7ad7898dd8427e76e15cb1cb6ee3af46bddc9dd0"
+  },
+  "native": {
+    "meshes": 55,
+    "triangles": 694250,
+    "materials": 51,
+    "bounds_m": [
+      [
+        -0.57057,
+        -0.692276,
+        0.0
+      ],
+      [
+        0.313545,
+        0.280232,
+        1.481224
+      ]
+    ],
+    "sole_contact_z_m": {
+      "right_heel": 0.0,
+      "right_forefoot": 0.0,
+      "left_heel": 0.0,
+      "left_forefoot": 0.0
+    },
+    "chair_feet_on_ground": 4,
+    "table_base_z_m": 0,
+    "microphone_table_clearance_mm": {
+      "butt": 0.016,
+      "grille": 0.016
+    },
+    "straw_enters_tea": true,
+    "inspected_mesh_pairs": 81,
+    "intersection_pairs": 0,
+    "sampled_clearance_mm": {
+      "straw_lips": 0.098,
+      "straw_lid": 0.057,
+      "palm_cup": 0.359,
+      "hand_knee": 0.374,
+      "trousers_seat": 0.129,
+      "left_coat_seat": 1.221,
+      "right_coat_seat": 1.221
+    },
+    "attached_nails": 10,
+    "both_hands_closed_connected_euler_2": true,
+    "zero_area_triangles": 0
+  },
+  "imported_glb": {
+    "meshes": 55,
+    "triangles": 694250,
+    "materials": 51,
+    "bounds_m": [
+      [
+        -0.57057,
+        -0.692276,
+        0.0
+      ],
+      [
+        0.313545,
+        0.280232,
+        1.481224
+      ]
+    ],
+    "sole_contact_z_m": {
+      "right_heel": 0.0,
+      "right_forefoot": 0.0,
+      "left_heel": 0.0,
+      "left_forefoot": 0.0
+    },
+    "chair_feet_on_ground": 4,
+    "table_base_z_m": 0,
+    "microphone_table_clearance_mm": {
+      "butt": 0.016,
+      "grille": 0.016
+    },
+    "straw_enters_tea": true,
+    "inspected_mesh_pairs": 81,
+    "intersection_pairs": 0,
+    "sampled_clearance_mm": {
+      "straw_lips": 0.098,
+      "straw_lid": 0.057,
+      "palm_cup": 0.359,
+      "hand_knee": 0.374,
+      "trousers_seat": 0.129,
+      "left_coat_seat": 1.221,
+      "right_coat_seat": 1.221
+    },
+    "attached_nails": 10,
+    "both_hands_closed_connected_euler_2": true,
+    "zero_area_triangles": 0
+  },
+  "static": true,
+  "actions": 0,
+  "nla_tracks": 0,
+  "drivers": 0,
+  "armatures": 0,
+  "sequence_strips": 0,
+  "shape_keys": 0,
+  "sounds": 0,
+  "per_object_geometry_and_material_counts_match": true,
+  "pbr_factors_match": true,
+  "raw_glb_indices_and_unit_normals_valid": true,
+  "embedded_tweed_px": [
+    384,
+    384
+  ],
+  "sha256": {
+    "Hyungwon.blend": "fdc8e61351f38cd129fcaf71b8e2177dd2c1c7c56d210dc4dc0ba5e258780841",
+    "Hyungwon.glb": "83945d394e315b69d991848b7cf8c2335f08cfa2c2058f0da2658a30bb773ed2",
+    "sculpt.py": "6580476b9062bd86a54c0d2b97fb7278e5cf5010bd9a69819b24916ef5af1ee5",
+    "verify.py": "ba42694cc9bc04c6763c95cdf8c63088b8c0134dc393d49cc60a1d778a213596",
+    "Hyungwon_Studio.png": "3b13ae22d5bc0164d8ac4c3860c8d2bf5035f42b369472628b122dc762ed1be6",
+    "Hyungwon_Views.png": "49124ec87e961d386e61abcb4a6a01080341179e5dd2c811582108b18d57380e",
+    "Hyungwon_Detail.png": "dc50c66f6916161a0ac8ef28d9d6ff71a4baa035e7840b633a0fbf364d347fbb"
+  },
+  "images_px": {
+    "Hyungwon_Studio.png": [
+      1216,
+      1760
+    ],
+    "Hyungwon_Views.png": [
+      2190,
+      1000
+    ],
+    "Hyungwon_Detail.png": [
+      1328,
+      1440
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "blender": "4.5.18 LTS",
+  "concept_sha256": {
+    "麦凯拉·马罗尼_不为所动_三维卡通人物设定手板_主姿势与三视图.png": "287d4705d107e21c4acecf79a288e850bd7db16ff5ad3621d34c1b39b8eca5de"
+  },
+  "native": {
+    "meshes": 42,
+    "triangles": 580142,
+    "materials": 48,
+    "bounds_m": [
+      [
+        -0.204629,
+        -0.263577,
+        0.0
+      ],
+      [
+        0.248516,
+        0.208672,
+        1.638527
+      ]
+    ],
+    "sole_contact_z_m": {
+      "right_heel": 0.0,
+      "right_forefoot": 0.0,
+      "left_heel": 0.0,
+      "left_forefoot": 0.0
+    },
+    "flower_to_chin_vertical_mm": 128.07,
+    "inspected_mesh_pairs": 101,
+    "intersection_pairs": 0,
+    "sampled_clearance_mm": {
+      "grip_stems": 0.434,
+      "palm_elbow": 0.706,
+      "forearms": 0.794,
+      "medal_sleeve": 0.977
+    },
+    "attached_nail_and_knuckle_components": 16,
+    "ribbon_mount_vertex_to_surface_mm": 0.013,
+    "ribbon_mount_triangles_touch": true,
+    "zero_area_triangles": 0
+  },
+  "imported_glb": {
+    "meshes": 42,
+    "triangles": 580142,
+    "materials": 48,
+    "bounds_m": [
+      [
+        -0.204629,
+        -0.263577,
+        0.0
+      ],
+      [
+        0.248516,
+        0.208672,
+        1.638527
+      ]
+    ],
+    "sole_contact_z_m": {
+      "right_heel": 0.0,
+      "right_forefoot": 0.0,
+      "left_heel": 0.0,
+      "left_forefoot": 0.0
+    },
+    "flower_to_chin_vertical_mm": 128.07,
+    "inspected_mesh_pairs": 101,
+    "intersection_pairs": 0,
+    "sampled_clearance_mm": {
+      "grip_stems": 0.434,
+      "palm_elbow": 0.706,
+      "forearms": 0.794,
+      "medal_sleeve": 0.977
+    },
+    "attached_nail_and_knuckle_components": 16,
+    "ribbon_mount_vertex_to_surface_mm": 0.013,
+    "ribbon_mount_triangles_touch": true,
+    "zero_area_triangles": 0
+  },
+  "static": true,
+  "actions": 0,
+  "nla_tracks": 0,
+  "drivers": 0,
+  "armatures": 0,
+  "sequence_strips": 0,
+  "shape_keys": 0,
+  "sounds": 0,
+  "per_object_geometry_and_material_counts_match": true,
+  "pbr_factors_match": true,
+  "raw_glb_indices_and_unit_normals_valid": true,
+  "sha256": {
+    "Maroney.blend": "2d513b30213e3929fe71a65f05c67c9f5544a356d263114b2cbbe49307637087",
+    "Maroney.glb": "23c31c3ee006c24d83fd658172862cda03bffe4df10aad23e00a714d62b12419",
+    "sculpt.py": "0a699d69853a0c89a068b4e9bf2a1a1f200ed9083844e9886c962e7cb972aaca",
+    "verify.py": "17d69c4056a12197e5f3216f18dddc3b26bcc3ce370d55a8d3e089731b94bac8",
+    "Maroney_Studio.png": "e6295ca4b6609dc9a64776fc11ed333e673e795b6fef805cb10c2bd385a7b38a",
+    "Maroney_Views.png": "36507c16e6aac987e7755e0d6e4a3b3558088d8d3482800d85b993cbd1a5eee6",
+    "Maroney_Detail.png": "2a3a605b59407610efa4ad3a9c0cfc7cb4744dc4c6594a48ecd8eae7583f2a1a"
+  },
+  "images_px": {
+    "Maroney_Studio.png": [
+      944,
+      1760
+    ],
+    "Maroney_Views.png": [
+      1512,
+      1000
+    ],
+    "Maroney_Detail.png": [
+      1184,
+      1416
+    ]
+  }
+}

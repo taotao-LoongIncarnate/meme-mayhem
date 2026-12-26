@@ -1,0 +1,250 @@
+[
+  {
+    "original": "art/maquettes/yao/Yao.blend",
+    "size": 20666726,
+    "sha256": "a8b9cfcc4825a62c08907ec81f991b84bccb930d811888cb059b5f1beec924ec",
+    "reason": "原生工程",
+    "archive": "",
+    "archive_sha256": ""
+  },
+  {
+    "original": "art/maquettes/yao/Yao_Studio.png",
+    "size": 1908945,
+    "sha256": "aaf3e319d68b509d47bb8d59d630065687a57fdecbdc017753fd73a853267331",
+    "reason": "PNG 含本机路径",
+    "archive": "art/maquettes/yao/preview/Yao_Studio.png",
+    "archive_sha256": "040a8bfe8ea3391007f627347aa9db2e768114e89fb489cb4be7e481975f6aa2"
+  },
+  {
+    "original": "art/maquettes/yao/Yao_Views.png",
+    "size": 3008904,
+    "sha256": "cd3fd0b37390f70e9abfd2f347dd2dbc31ce536b10b1cce3e6a365491d0a6af3",
+    "reason": "PNG 含本机路径",
+    "archive": "art/maquettes/yao/preview/Yao_Views.png",
+    "archive_sha256": "a2f66b0163744e0bcacbe2aed95a8b75526d3411e2e8abda20a97b6e84611f4d"
+  },
+  {
+    "original": "art/maquettes/yao/Yao_Detail.png",
+    "size": 1945779,
+    "sha256": "f0a44a956058b487b67eba1bc4799b7d050a11c1ca4642e6cc7d58b324f3a95a",
+    "reason": "PNG 含本机路径",
+    "archive": "art/maquettes/yao/preview/Yao_Detail.png",
+    "archive_sha256": "1440388999613a59d07c8d1eb1edb2dbe1c28285c51f6fef9c2979f994f0884d"
+  },
+  {
+    "original": "art/maquettes/yao/README.md",
+    "size": 4550,
+    "sha256": "95a4de10acf9f88209b1b0b89ba1e6dd2154261c6ffa83ca67d4b0dc70b1f599",
+    "reason": "说明含本机路径",
+    "archive": "art/maquettes/yao/README.archive.md",
+    "archive_sha256": "b8ea7978c2814dc9a12607c9a6637d927cb56a2ed8fddb31887242acb8df9a70"
+  },
+  {
+    "original": "art/maquettes/curry/Curry.blend",
+    "size": 19185582,
+    "sha256": "22226fd26e522c74b73307f85426b18aa9f9515f249c10a6f275c7cd679bb940",
+    "reason": "原生工程",
+    "archive": "",
+    "archive_sha256": ""
+  },
+  {
+    "original": "art/maquettes/curry/Curry_Studio.png",
+    "size": 1746662,
+    "sha256": "a7b481d3f7e6336f22a3bf3c90a5387748e9986331cac68b10a8835c201ae41a",
+    "reason": "PNG 含本机路径",
+    "archive": "art/maquettes/curry/preview/Curry_Studio.png",
+    "archive_sha256": "da493370804132d9799230d7155a21a3401059e9b720b67c8e109d70dcd4df40"
+  },
+  {
+    "original": "art/maquettes/curry/Curry_Views.png",
+    "size": 2697385,
+    "sha256": "6a6941e0325da922cbde4e6b19f77b5ada79d0d8d93f0f0372d9a704dccc7c2b",
+    "reason": "PNG 含本机路径",
+    "archive": "art/maquettes/curry/preview/Curry_Views.png",
+    "archive_sha256": "0aaa3c99d064db4750a7e2f8d134326837be0ca6bb9ca9fc24d1404b765458ce"
+  },
+  {
+    "original": "art/maquettes/curry/Curry_Detail.png",
+    "size": 1682863,
+    "sha256": "494af56e4811bd4195a9ba2bf927b1dff9890f950d94b5bf9c9edb459a802ff8",
+    "reason": "PNG 含本机路径",
+    "archive": "art/maquettes/curry/preview/Curry_Detail.png",
+    "archive_sha256": "949c526b470af26ca745ff7baf8baec63606d8e4c3126d6658ce6c679ab46a36"
+  },
+  {
+    "original": "art/maquettes/curry/README.md",
+    "size": 4531,
+    "sha256": "d91cf4932b8666518254a0b36bcf42012454efbddab1203d4b6af0f638405e5d",
+    "reason": "说明含本机路径",
+    "archive": "art/maquettes/curry/README.archive.md",
+    "archive_sha256": "dfdcf15887605f597247a559f5a5afe1c2eaeccabb53a09fb3e3a5c5e0502b56"
+  },
+  {
+    "original": "art/maquettes/maroney/Maroney.blend",
+    "size": 7775413,
+    "sha256": "2d513b30213e3929fe71a65f05c67c9f5544a356d263114b2cbbe49307637087",
+    "reason": "原生工程",
+    "archive": "",
+    "archive_sha256": ""
+  },
+  {
+    "original": "art/maquettes/maroney/Maroney_Studio.png",
+    "size": 1611195,
+    "sha256": "e6295ca4b6609dc9a64776fc11ed333e673e795b6fef805cb10c2bd385a7b38a",
+    "reason": "PNG 含本机路径",
+    "archive": "art/maquettes/maroney/preview/Maroney_Studio.png",
+    "archive_sha256": "e2605aa03ebb6983098c0f1ad5055c3d2e473bb97ce75f24274ad293b442366c"
+  },
+  {
+    "original": "art/maquettes/maroney/Maroney_Detail.png",
+    "size": 1760940,
+    "sha256": "2a3a605b59407610efa4ad3a9c0cfc7cb4744dc4c6594a48ecd8eae7583f2a1a",
+    "reason": "PNG 含本机路径",
+    "archive": "art/maquettes/maroney/preview/Maroney_Detail.png",
+    "archive_sha256": "83779b6f0ea198d86ce2a59939fb08449fac8f2834e8c37617bed997b7641dc5"
+  },
+  {
+    "original": "art/maquettes/maroney/README.md",
+    "size": 4878,
+    "sha256": "cc95a0a42256564a55b64555f546f25b2c0f301cb9eef23001d3190c464d799e",
+    "reason": "说明含本机路径",
+    "archive": "art/maquettes/maroney/README.archive.md",
+    "archive_sha256": "d76b40995e29ddba6425a66db7b80c45eb7aeebf7455d2d29cc676652c738c0c"
+  },
+  {
+    "original": "art/maquettes/streep/Streep.blend",
+    "size": 24228574,
+    "sha256": "588eeb472e240d1fd4ae181713a77a2cf981b5868768f0fe8386408d7d534c99",
+    "reason": "原生工程",
+    "archive": "",
+    "archive_sha256": ""
+  },
+  {
+    "original": "art/maquettes/streep/Streep_Studio.png",
+    "size": 1923816,
+    "sha256": "3a595f97def4e96438ec0d4a341ac150285fb6d409df20a1552d7c1ba1b4a352",
+    "reason": "PNG 含本机路径",
+    "archive": "art/maquettes/streep/preview/Streep_Studio.png",
+    "archive_sha256": "96509c24dc2e59349dd677ef194a2434d7cb6889c599e8697b0bc658252df248"
+  },
+  {
+    "original": "art/maquettes/streep/Streep_Views.png",
+    "size": 2697926,
+    "sha256": "c399a56865540de36e68dffa5cbb7b7a1df110e39def07aa884d077393226f23",
+    "reason": "PNG 含本机路径",
+    "archive": "art/maquettes/streep/preview/Streep_Views.png",
+    "archive_sha256": "2f0e08dd7f3c9e2e0ca94758bdf3b5e956d96114c53956fba3b616f5af839361"
+  },
+  {
+    "original": "art/maquettes/streep/Streep_Detail.png",
+    "size": 1681878,
+    "sha256": "fa08e6324f247d641e43a4a849da8b8a7bdbb2c88e1043df21a6117dd79cea8b",
+    "reason": "PNG 含本机路径",
+    "archive": "art/maquettes/streep/preview/Streep_Detail.png",
+    "archive_sha256": "c6a144aaee591cc23195bac3fffa82866e95b0b6e944f6bfc413aa79d9da90d4"
+  },
+  {
+    "original": "art/maquettes/streep/README.md",
+    "size": 4501,
+    "sha256": "a1bfa9c7964439ad6cd0d015563fd53ae4cbd5db7270b7054dc8dbe5b744c624",
+    "reason": "说明含本机路径",
+    "archive": "art/maquettes/streep/README.archive.md",
+    "archive_sha256": "70fcc9f1c1cdd06ed340b81afcfe3c7500375fe01af7075b65a03531142bf742"
+  },
+  {
+    "original": "art/maquettes/psy/PSY.blend",
+    "size": 7498916,
+    "sha256": "d77af277f85f3bee0e7fab5b4cc941d54518170e318f5d1b0e48005a0544dd91",
+    "reason": "原生工程",
+    "archive": "",
+    "archive_sha256": ""
+  },
+  {
+    "original": "art/maquettes/psy/PSY_Studio.png",
+    "size": 1563463,
+    "sha256": "491747ee60b3be91b7169989a50cc60e023268fdd57c49e11e07c5c49a924c09",
+    "reason": "PNG 含本机路径",
+    "archive": "art/maquettes/psy/preview/PSY_Studio.png",
+    "archive_sha256": "b332ce672b1b5611bd9a5881242ec798fc2a5c5bd808b5cf82274ef97569f376"
+  },
+  {
+    "original": "art/maquettes/psy/PSY_Detail.png",
+    "size": 1356816,
+    "sha256": "388340d5708ac75c8349134e81552d57b7580cfe63c9847fde63f1c10057bec4",
+    "reason": "PNG 含本机路径",
+    "archive": "art/maquettes/psy/preview/PSY_Detail.png",
+    "archive_sha256": "befccc52e61c4988b1859ff3349529d2d6f2b166845a21b340c8d78f9a27dc8d"
+  },
+  {
+    "original": "art/maquettes/psy/README.md",
+    "size": 4302,
+    "sha256": "d852387948c5f8ee4ad6f95a8bf3c7e8d1c602ea31aab2927244d49645b04603",
+    "reason": "说明含本机路径",
+    "archive": "art/maquettes/psy/README.archive.md",
+    "archive_sha256": "873babfc8f340fe6c81caa529a21097bf1209be095229668e04bc0bbf86e4760"
+  },
+  {
+    "original": "art/maquettes/hyungwon/Hyungwon.blend",
+    "size": 9235390,
+    "sha256": "fdc8e61351f38cd129fcaf71b8e2177dd2c1c7c56d210dc4dc0ba5e258780841",
+    "reason": "原生工程",
+    "archive": "",
+    "archive_sha256": ""
+  },
+  {
+    "original": "art/maquettes/hyungwon/Hyungwon_Studio.png",
+    "size": 2202760,
+    "sha256": "3b13ae22d5bc0164d8ac4c3860c8d2bf5035f42b369472628b122dc762ed1be6",
+    "reason": "PNG 含本机路径",
+    "archive": "art/maquettes/hyungwon/preview/Hyungwon_Studio.png",
+    "archive_sha256": "fe9a1c1734ed11cad205c8b7e136669e9a1475aee01caa08fc3940c4d7a5f074"
+  },
+  {
+    "original": "art/maquettes/hyungwon/Hyungwon_Detail.png",
+    "size": 2111954,
+    "sha256": "dc50c66f6916161a0ac8ef28d9d6ff71a4baa035e7840b633a0fbf364d347fbb",
+    "reason": "PNG 含本机路径",
+    "archive": "art/maquettes/hyungwon/preview/Hyungwon_Detail.png",
+    "archive_sha256": "050661bfda8d3411ca448bec6347f824169493628bd596e8462c720e1e5561c6"
+  },
+  {
+    "original": "art/maquettes/hyungwon/README.md",
+    "size": 5495,
+    "sha256": "1f005cebc9d18e929ad0dc19b0920eb6d7509f526f37f87ffe6324a8a033e56d",
+    "reason": "说明含本机路径",
+    "archive": "art/maquettes/hyungwon/README.archive.md",
+    "archive_sha256": "4d11f188b40660c659c5513f71d89b3f4270a3706a0d0917a2dc03b3a4249859"
+  },
+  {
+    "original": "art/maquettes/einstein/Einstein.blend",
+    "size": 7214079,
+    "sha256": "956f4040db0291e331c50aaafc206d46d14d3f31b22cd535bb571ca1443a9582",
+    "reason": "原生工程",
+    "archive": "",
+    "archive_sha256": ""
+  },
+  {
+    "original": "art/maquettes/einstein/Einstein_Studio.png",
+    "size": 1890614,
+    "sha256": "1e56ae77292c421760bfd34c853487e96dfd3b966d408db7144096bda7209831",
+    "reason": "PNG 含本机路径",
+    "archive": "art/maquettes/einstein/preview/Einstein_Studio.png",
+    "archive_sha256": "772292c79bcf09292c52bf9a8dcebf42c19d02d5d8cc75a9c118a1c8e8ca89be"
+  },
+  {
+    "original": "art/maquettes/einstein/Einstein_Detail.png",
+    "size": 1964128,
+    "sha256": "ef6f95071286a8bf473689687aea0a8930484ae6999157377a0bfd51156167f2",
+    "reason": "PNG 含本机路径",
+    "archive": "art/maquettes/einstein/preview/Einstein_Detail.png",
+    "archive_sha256": "366a33b299bf3f1f5dc0914479b77089ca175d4c561caf5338c4ff47c7f5ab57"
+  },
+  {
+    "original": "art/maquettes/einstein/README.md",
+    "size": 5351,
+    "sha256": "e0c0b6684ca9c61783676edd013aec7ea85133fc578b9e85386aa651ac3fa00f",
+    "reason": "说明含本机路径",
+    "archive": "art/maquettes/einstein/README.archive.md",
+    "archive_sha256": "2ccf308538ac16230200c2c73755d1c84f6cbf17e6846422b3d6a3681e91e2b6"
+  }
+]

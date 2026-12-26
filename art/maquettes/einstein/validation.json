@@ -1,0 +1,104 @@
+{
+  "blender": "4.5.18 LTS",
+  "concept_sha256": {
+    "阿尔伯特·爱因斯坦_拍照偏要吐舌_三维卡通人物设定手板_主姿势与三视图.png": "60c6af5eb81aee7402ea429d9064efff4aaff2c208c9c06ce6a9f4b11aad1ef4"
+  },
+  "native": {
+    "meshes": 61,
+    "triangles": 585798,
+    "materials": 38,
+    "bounds_m": [
+      [
+        -0.369879,
+        -0.327143,
+        0.0
+      ],
+      [
+        0.347993,
+        0.193074,
+        1.667302
+      ]
+    ],
+    "sole_contact_z_m": {
+      "right_heel": 0.0,
+      "right_forefoot": 0.0,
+      "left_heel": 0.0,
+      "left_forefoot": 0.0
+    },
+    "lip_tongue_connected": true,
+    "required_contact_pairs": 12,
+    "tested_separate_pairs": 22,
+    "unexpected_intersections_in_tested_pairs": 0,
+    "attached_nails": 10,
+    "both_hands_closed_connected_euler_2": true,
+    "zero_area_triangles": 0
+  },
+  "imported_glb": {
+    "meshes": 61,
+    "triangles": 585798,
+    "materials": 38,
+    "bounds_m": [
+      [
+        -0.369879,
+        -0.327143,
+        0.0
+      ],
+      [
+        0.347993,
+        0.193074,
+        1.667302
+      ]
+    ],
+    "sole_contact_z_m": {
+      "right_heel": 0.0,
+      "right_forefoot": 0.0,
+      "left_heel": 0.0,
+      "left_forefoot": 0.0
+    },
+    "lip_tongue_connected": true,
+    "required_contact_pairs": 12,
+    "tested_separate_pairs": 22,
+    "unexpected_intersections_in_tested_pairs": 0,
+    "attached_nails": 10,
+    "both_hands_closed_connected_euler_2": true,
+    "zero_area_triangles": 0
+  },
+  "static": true,
+  "actions": 0,
+  "nla_tracks": 0,
+  "drivers": 0,
+  "armatures": 0,
+  "sequence_strips": 0,
+  "shape_keys": 0,
+  "sounds": 0,
+  "per_object_geometry_and_material_counts_match": true,
+  "pbr_factors_match": true,
+  "raw_glb_indices_and_unit_normals_valid": true,
+  "embedded_tweed_px": [
+    384,
+    384
+  ],
+  "sha256": {
+    "Einstein.blend": "956f4040db0291e331c50aaafc206d46d14d3f31b22cd535bb571ca1443a9582",
+    "Einstein.glb": "48122ae7a00269b3d078d2702dbc6195e181668f1dfe78748eaa8465bc0d356c",
+    "sculpt.py": "5101003f10336c64b2094d39504ea60922943dcbfd545a9c4f2913fd2b102e71",
+    "verify.py": "a9c3f6e92496ec2e24edc32162b636ee32a95e2715523345e84226e9f25c78e9",
+    "Einstein_Studio.png": "1e56ae77292c421760bfd34c853487e96dfd3b966d408db7144096bda7209831",
+    "Einstein_Views.png": "2a2a6e8096a348d2f15c5b44d4c5f401f9a8ccc6851f21e9abf34025a79e4f72",
+    "Einstein_Detail.png": "ef6f95071286a8bf473689687aea0a8930484ae6999157377a0bfd51156167f2"
+  },
+  "images_px": {
+    "Einstein_Studio.png": [
+      992,
+      1696
+    ],
+    "Einstein_Views.png": [
+      1548,
+      1000
+    ],
+    "Einstein_Detail.png": [
+      1176,
+      1300
+    ]
+  }
+}

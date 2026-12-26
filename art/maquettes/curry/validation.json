@@ -1,0 +1,566 @@
+{
+  "blender": "4.5.18 LTS",
+  "native": {
+    "meshes": 42,
+    "materials": 26,
+    "triangles": 482915,
+    "bounds_m": [
+      [
+        -0.445833,
+        -0.292172,
+        9.8e-05
+      ],
+      [
+        0.208211,
+        0.108954,
+        1.887186
+      ]
+    ],
+    "size_xyz_m": [
+      0.654043,
+      0.401125,
+      1.887088
+    ]
+  },
+  "imported_glb": {
+    "meshes": 42,
+    "materials": 26,
+    "triangles": 482915,
+    "bounds_m": [
+      [
+        -0.445833,
+        -0.292172,
+        9.8e-05
+      ],
+      [
+        0.208211,
+        0.108954,
+        1.887186
+      ]
+    ],
+    "size_xyz_m": [
+      0.654043,
+      0.401125,
+      1.887088
+    ]
+  },
+  "static": true,
+  "audio_strips": 0,
+  "actions": 0,
+  "nla_tracks": 0,
+  "drivers": 0,
+  "armatures": 0,
+  "per_object_geometry_and_material_counts_match": true,
+  "concept_sha256": {
+    "斯蒂芬·库里_晚安_三维卡通人物设定手板_主姿势与三视图.png": "922169d297c29b012e3b2c27c0d5d88fa41df64f81deb63c4c959efd06c63367"
+  },
+  "sha256": {
+    "Curry.blend": "22226fd26e522c74b73307f85426b18aa9f9515f249c10a6f275c7cd679bb940",
+    "Curry.glb": "0f81bbb558aa8acaef12ed6eeef9b4cae5dad0b6bfcdec753c5a889f4d8c9853",
+    "Curry_Studio.png": "a7b481d3f7e6336f22a3bf3c90a5387748e9986331cac68b10a8835c201ae41a",
+    "Curry_Views.png": "6a6941e0325da922cbde4e6b19f77b5ada79d0d8d93f0f0372d9a704dccc7c2b",
+    "Curry_Detail.png": "494af56e4811bd4195a9ba2bf927b1dff9890f950d94b5bf9c9edb459a802ff8",
+    "sculpt.py": "c483dec073483740ad626bf983ee751a333d03e6b49e9b33717dd6b92e15207b",
+    "verify.py": "37111eea282f1fb2af3008656989dcc47569fa27225021a94f46f721718df86a"
+  },
+  "previews": {
+    "Curry_Studio.png": [
+      968,
+      1540
+    ],
+    "Curry_Views.png": [
+      1760,
+      1254
+    ],
+    "Curry_Detail.png": [
+      1184,
+      1110
+    ]
+  },
+  "nape_vertex_color": true,
+  "contact_native": {
+    "Left_head_intersecting_triangle_pairs": 0,
+    "right_cheek_to_left_hand_sample_min_mm": 0.0777,
+    "witness_world_m": [
+      -0.16366,
+      -0.170887,
+      1.680377
+    ],
+    "Right_head_intersecting_triangle_pairs": 0,
+    "opposite_limb_intersecting_triangle_pairs": 0,
+    "hands_sample_min_mm": 0.4323,
+    "sock_-1_fabric_first_rays": 6048,
+    "sock_1_fabric_first_rays": 6048
+  },
+  "contact_glb": {
+    "Left_head_intersecting_triangle_pairs": 0,
+    "right_cheek_to_left_hand_sample_min_mm": 0.0777,
+    "witness_world_m": [
+      -0.16366,
+      -0.170887,
+      1.680377
+    ],
+    "Right_head_intersecting_triangle_pairs": 0,
+    "opposite_limb_intersecting_triangle_pairs": 0,
+    "hands_sample_min_mm": 0.4323,
+    "sock_-1_fabric_first_rays": 6048,
+    "sock_1_fabric_first_rays": 6048
+  },
+  "mesh_checks": {
+    "Face • cheek and chin planes": {
+      "triangles": 50460,
+      "distinct_positions_micron_grid": 25232,
+      "materials": {
+        "Caramel": 50460
+      },
+      "area_m2": 0.1759544,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Ears • raised helix": {
+      "triangles": 5600,
+      "distinct_positions_micron_grid": 2824,
+      "materials": {
+        "Caramel": 3536,
+        "Cheek": 1032,
+        "Soft contour": 1032
+      },
+      "area_m2": 0.0261085,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Resting eyelids and lashes": {
+      "triangles": 5696,
+      "distinct_positions_micron_grid": 2917,
+      "materials": {
+        "Caramel": 1880,
+        "Lash": 928,
+        "Cheek": 1256,
+        "Soft contour": 1224,
+        "Deep crease": 408
+      },
+      "area_m2": 0.0063466,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Brows • tapered": {
+      "triangles": 2896,
+      "distinct_positions_micron_grid": 1540,
+      "materials": {
+        "Coffee": 872,
+        "Soft black": 2024
+      },
+      "area_m2": 0.0045972,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Smile • compressed lip contours": {
+      "triangles": 2992,
+      "distinct_positions_micron_grid": 1549,
+      "materials": {
+        "Upper lip": 990,
+        "Lower lip": 990,
+        "Deep crease": 1012
+      },
+      "area_m2": 0.0040353,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Crop • faded sides": {
+      "triangles": 10560,
+      "distinct_positions_micron_grid": 5390,
+      "materials": {
+        "Temple": 3520,
+        "Coffee": 3520,
+        "Soft black": 3520
+      },
+      "area_m2": 0.0889462,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Crop • nape gradient": {
+      "triangles": 1540,
+      "distinct_positions_micron_grid": 858,
+      "materials": {
+        "Nape • graduated fade": 1540
+      },
+      "area_m2": 0.005067,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Crop • short coiled waves": {
+      "triangles": 86394,
+      "distinct_positions_micron_grid": 45815,
+      "materials": {
+        "Temple": 7920,
+        "Coffee": 31020,
+        "Soft black": 47454
+      },
+      "area_m2": 0.2784364,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Beard • taper and chin": {
+      "triangles": 21844,
+      "distinct_positions_micron_grid": 11648,
+      "materials": {
+        "Beard": 9300,
+        "Temple": 4760,
+        "Coffee": 3640,
+        "Soft black": 4144
+      },
+      "area_m2": 0.0531148,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Moustache • fine strokes": {
+      "triangles": 4056,
+      "distinct_positions_micron_grid": 2152,
+      "materials": {
+        "Beard": 1798,
+        "Soft black": 920,
+        "Coffee": 1338
+      },
+      "area_m2": 0.004461,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Left • thumb and pad": {
+      "triangles": 1126,
+      "distinct_positions_micron_grid": 583,
+      "materials": {
+        "Caramel": 982,
+        "Nail": 144
+      },
+      "area_m2": 0.0094972,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Left • index": {
+      "triangles": 2082,
+      "distinct_positions_micron_grid": 1070,
+      "materials": {
+        "Caramel": 1616,
+        "Nail": 162,
+        "Cheek": 304
+      },
+      "area_m2": 0.0071677,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Left • middle": {
+      "triangles": 2082,
+      "distinct_positions_micron_grid": 1070,
+      "materials": {
+        "Caramel": 1616,
+        "Nail": 162,
+        "Cheek": 304
+      },
+      "area_m2": 0.0080134,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Left • ring": {
+      "triangles": 2082,
+      "distinct_positions_micron_grid": 1070,
+      "materials": {
+        "Caramel": 1616,
+        "Nail": 162,
+        "Cheek": 304
+      },
+      "area_m2": 0.0070094,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Left • little": {
+      "triangles": 2082,
+      "distinct_positions_micron_grid": 1070,
+      "materials": {
+        "Caramel": 1616,
+        "Nail": 162,
+        "Cheek": 304
+      },
+      "area_m2": 0.0049093,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Right • thumb and pad": {
+      "triangles": 1126,
+      "distinct_positions_micron_grid": 583,
+      "materials": {
+        "Caramel": 982,
+        "Nail": 144
+      },
+      "area_m2": 0.0094972,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Right • index": {
+      "triangles": 2082,
+      "distinct_positions_micron_grid": 1070,
+      "materials": {
+        "Caramel": 1616,
+        "Nail": 162,
+        "Cheek": 304
+      },
+      "area_m2": 0.0074151,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Right • middle": {
+      "triangles": 2082,
+      "distinct_positions_micron_grid": 1070,
+      "materials": {
+        "Caramel": 1616,
+        "Nail": 162,
+        "Cheek": 304
+      },
+      "area_m2": 0.0082614,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Right • ring": {
+      "triangles": 2082,
+      "distinct_positions_micron_grid": 1070,
+      "materials": {
+        "Caramel": 1616,
+        "Nail": 162,
+        "Cheek": 304
+      },
+      "area_m2": 0.0072425,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Right • little": {
+      "triangles": 2082,
+      "distinct_positions_micron_grid": 1070,
+      "materials": {
+        "Caramel": 1616,
+        "Nail": 162,
+        "Cheek": 304
+      },
+      "area_m2": 0.0051127,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Right • deltoid through wrist": {
+      "triangles": 51696,
+      "distinct_positions_micron_grid": 25850,
+      "materials": {
+        "Caramel": 51696
+      },
+      "area_m2": 0.2289059,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Left • deltoid through wrist": {
+      "triangles": 58992,
+      "distinct_positions_micron_grid": 29498,
+      "materials": {
+        "Caramel": 58992
+      },
+      "area_m2": 0.2547865,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Neck": {
+      "triangles": 2284,
+      "distinct_positions_micron_grid": 1144,
+      "materials": {
+        "Caramel": 2284
+      },
+      "area_m2": 0.1154934,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Athletic jersey": {
+      "triangles": 24592,
+      "distinct_positions_micron_grid": 12534,
+      "materials": {
+        "Midnight mesh": 24592
+      },
+      "area_m2": 0.3646264,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "V neck • double rolled edge": {
+      "triangles": 7224,
+      "distinct_positions_micron_grid": 3716,
+      "materials": {
+        "Midnight mesh": 1600,
+        "Scarlet": 3414,
+        "Seam": 2210
+      },
+      "area_m2": 0.0501531,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Armhole and flank -1": {
+      "triangles": 6410,
+      "distinct_positions_micron_grid": 3395,
+      "materials": {
+        "Piping": 960,
+        "Scarlet": 4210,
+        "Twill lettering": 1240
+      },
+      "area_m2": 0.0405438,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Armhole and flank 1": {
+      "triangles": 6410,
+      "distinct_positions_micron_grid": 3395,
+      "materials": {
+        "Piping": 960,
+        "Scarlet": 4210,
+        "Twill lettering": 1240
+      },
+      "area_m2": 0.0448255,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "USA • front": {
+      "triangles": 3272,
+      "distinct_positions_micron_grid": 1895,
+      "materials": {
+        "Twill lettering": 788,
+        "Scarlet": 2484
+      },
+      "area_m2": 0.0275515,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Four • chest": {
+      "triangles": 2782,
+      "distinct_positions_micron_grid": 1458,
+      "materials": {
+        "Twill lettering": 518,
+        "Scarlet": 2264
+      },
+      "area_m2": 0.0140392,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "CURRY • back arc": {
+      "triangles": 400,
+      "distinct_positions_micron_grid": 334,
+      "materials": {
+        "Twill lettering": 400
+      },
+      "area_m2": 0.0047603,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Four • back": {
+      "triangles": 3407,
+      "distinct_positions_micron_grid": 1800,
+      "materials": {
+        "Twill lettering": 1143,
+        "Scarlet": 2264
+      },
+      "area_m2": 0.0237162,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Waistband • elastic welt": {
+      "triangles": 4772,
+      "distinct_positions_micron_grid": 2608,
+      "materials": {
+        "Elastic": 1396,
+        "Seam": 1648,
+        "Flatlock": 1728
+      },
+      "area_m2": 0.1488133,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Shorts • -1": {
+      "triangles": 14272,
+      "distinct_positions_micron_grid": 7369,
+      "materials": {
+        "Midnight mesh": 9408,
+        "Seam": 1400,
+        "Twill lettering": 1512,
+        "Scarlet": 820,
+        "Crimson insert": 1132
+      },
+      "area_m2": 0.2784442,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Shorts • 1": {
+      "triangles": 12928,
+      "distinct_positions_micron_grid": 6697,
+      "materials": {
+        "Midnight mesh": 8064,
+        "Seam": 1400,
+        "Twill lettering": 1512,
+        "Scarlet": 820,
+        "Crimson insert": 1132
+      },
+      "area_m2": 0.285666,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Leg • -1": {
+      "triangles": 15628,
+      "distinct_positions_micron_grid": 7926,
+      "materials": {
+        "Caramel": 1676,
+        "Stretch knit": 6860,
+        "Seam": 4980,
+        "Flatlock": 1728,
+        "Elastic": 384
+      },
+      "area_m2": 0.3723907,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Leg • 1": {
+      "triangles": 15628,
+      "distinct_positions_micron_grid": 7926,
+      "materials": {
+        "Caramel": 1676,
+        "Stretch knit": 6860,
+        "Seam": 4980,
+        "Flatlock": 1728,
+        "Elastic": 384
+      },
+      "area_m2": 0.3676542,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Foam platform • -1": {
+      "triangles": 3970,
+      "distinct_positions_micron_grid": 1991,
+      "materials": {
+        "Tread": 892,
+        "Foam": 2172,
+        "Piping": 906
+      },
+      "area_m2": 0.1685076,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Uppers • -1": {
+      "triangles": 10858,
+      "distinct_positions_micron_grid": 5681,
+      "materials": {
+        "Leather": 6156,
+        "Navy insert": 3326,
+        "Crimson insert": 1072,
+        "Piping": 304
+      },
+      "area_m2": 0.1824252,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Laces • -1": {
+      "triangles": 5808,
+      "distinct_positions_micron_grid": 2980,
+      "materials": {
+        "Piping": 1464,
+        "Navy insert": 1104,
+        "Twill lettering": 3240
+      },
+      "area_m2": 0.0395245,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Foam platform • 1": {
+      "triangles": 3970,
+      "distinct_positions_micron_grid": 1991,
+      "materials": {
+        "Tread": 892,
+        "Foam": 2172,
+        "Piping": 906
+      },
+      "area_m2": 0.1685076,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Uppers • 1": {
+      "triangles": 10858,
+      "distinct_positions_micron_grid": 5681,
+      "materials": {
+        "Leather": 6156,
+        "Navy insert": 3326,
+        "Crimson insert": 1072,
+        "Piping": 304
+      },
+      "area_m2": 0.1824252,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Laces • 1": {
+      "triangles": 5808,
+      "distinct_positions_micron_grid": 2980,
+      "materials": {
+        "Piping": 1464,
+        "Navy insert": 1104,
+        "Twill lettering": 3240
+      },
+      "area_m2": 0.0395245,
+      "triangles_under_1e_minus_15_m2": 0
+    }
+  }
+}

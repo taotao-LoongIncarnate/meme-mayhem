@@ -1,0 +1,646 @@
+{
+  "blender": "4.5.18 LTS",
+  "native": {
+    "meshes": 44,
+    "materials": 38,
+    "triangles": 611192,
+    "bounds_m": [
+      [
+        -0.272356,
+        -0.437339,
+        8.8e-05
+      ],
+      [
+        0.274593,
+        0.305125,
+        1.347076
+      ]
+    ],
+    "size_xyz_m": [
+      0.546949,
+      0.742464,
+      1.346988
+    ]
+  },
+  "imported_glb": {
+    "meshes": 44,
+    "materials": 38,
+    "triangles": 611192,
+    "bounds_m": [
+      [
+        -0.272356,
+        -0.437339,
+        8.8e-05
+      ],
+      [
+        0.274593,
+        0.305125,
+        1.347076
+      ]
+    ],
+    "size_xyz_m": [
+      0.546949,
+      0.742464,
+      1.346988
+    ]
+  },
+  "static": true,
+  "audio_strips": 0,
+  "actions": 0,
+  "nla_tracks": 0,
+  "drivers": 0,
+  "armatures": 0,
+  "per_object_geometry_and_material_counts_match": true,
+  "concept_sha256": {
+    "梅丽尔·斯特里普_台下接句_三维卡通人物设定手板_主姿势与三视图.png": "91936272306beaa44785cab151a764991520b9410b638be890f48f13d3947022"
+  },
+  "sha256": {
+    "Streep.blend": "588eeb472e240d1fd4ae181713a77a2cf981b5868768f0fe8386408d7d534c99",
+    "Streep.glb": "5f8eabab8291ac0f855e27b34d30733bf628d5cf9e6bbd6a7c64c862365b532a",
+    "Streep_Studio.png": "3a595f97def4e96438ec0d4a341ac150285fb6d409df20a1552d7c1ba1b4a352",
+    "Streep_Views.png": "c399a56865540de36e68dffa5cbb7b7a1df110e39def07aa884d077393226f23",
+    "Streep_Detail.png": "fa08e6324f247d641e43a4a849da8b8a7bdbb2c88e1043df21a6117dd79cea8b",
+    "sculpt.py": "7d6277702a686a6d872b7182c7663fac93aa9466eb4528a49113263daa00eb3e",
+    "verify.py": "5393ef44c697931e315d26294320ec4132145b0b7549a4ace8535ce87a0cecee"
+  },
+  "lens_blend": true,
+  "zero_area_triangles": 0,
+  "previews": {
+    "Streep_Studio.png": [
+      1060,
+      1536
+    ],
+    "Streep_Views.png": [
+      1950,
+      1110
+    ],
+    "Streep_Detail.png": [
+      1152,
+      1190
+    ]
+  },
+  "contact_native": {
+    "Right_face": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 0.4052
+    },
+    "Right_eyewear_ears_drops": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 3.0012
+    },
+    "Left_face": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 0.4051
+    },
+    "Left_eyewear_ears_drops": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 2.9797
+    },
+    "hands": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 36.9053
+    },
+    "nose_pads": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 0.241
+    },
+    "temples_ears": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 0.7433
+    },
+    "rims_lenses_face": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 4.2121
+    },
+    "earrings_hair": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 42.7896
+    },
+    "legs_skirt": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 15.5158
+    },
+    "chair_skirt": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 0.6901
+    },
+    "support_min_mm": {
+      "Chair • foot -1 -1": 0.0882,
+      "Chair • foot -1 1": 0.0882,
+      "Chair • foot 1 -1": 0.0882,
+      "Chair • foot 1 1": 0.0882,
+      "Right • sole and heel": 0.0882,
+      "Left • sole and heel": 0.0882
+    },
+    "both_hands_connected": true,
+    "non_adjacent_hand_surface_pairs": {
+      "Right": 0,
+      "Left": 0
+    },
+    "non_adjacent_skirt_surface_pairs": 0
+  },
+  "contact_glb": {
+    "Right_face": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 0.4052
+    },
+    "Right_eyewear_ears_drops": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 3.0012
+    },
+    "Left_face": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 0.4051
+    },
+    "Left_eyewear_ears_drops": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 2.9797
+    },
+    "hands": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 36.9053
+    },
+    "nose_pads": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 0.241
+    },
+    "temples_ears": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 0.7433
+    },
+    "rims_lenses_face": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 4.2121
+    },
+    "earrings_hair": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 42.7896
+    },
+    "legs_skirt": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 15.5158
+    },
+    "chair_skirt": {
+      "intersecting_pairs": 0,
+      "nearest_sample_mm": 0.6901
+    },
+    "support_min_mm": {
+      "Chair • foot -1 -1": 0.0882,
+      "Chair • foot -1 1": 0.0882,
+      "Chair • foot 1 -1": 0.0882,
+      "Chair • foot 1 1": 0.0882,
+      "Right • sole and heel": 0.0882,
+      "Left • sole and heel": 0.0882
+    },
+    "both_hands_connected": true,
+    "non_adjacent_hand_surface_pairs": {
+      "Right": 0,
+      "Left": 0
+    },
+    "non_adjacent_skirt_surface_pairs": 0
+  },
+  "mesh_checks": {
+    "Face • cheeks and chin": {
+      "triangles": 62616,
+      "distinct_positions_micron_grid": 31310,
+      "materials": {
+        "Cream and rose": 62616
+      },
+      "area_m2": 0.1598307,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Ears • raised helix": {
+      "triangles": 5600,
+      "distinct_positions_micron_grid": 2824,
+      "materials": {
+        "Caramel": 3536,
+        "Cheek": 1032,
+        "Soft contour": 1032
+      },
+      "area_m2": 0.0205876,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Eyes • swept lids and lashes": {
+      "triangles": 9980,
+      "distinct_positions_micron_grid": 5316,
+      "materials": {
+        "Sclera": 1536,
+        "Caramel": 1792,
+        "Soft contour": 2544,
+        "Lash": 1444,
+        "Cheek": 2256,
+        "Deep crease": 408
+      },
+      "area_m2": 0.0064612,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Eyes • blue grey iris and pupils": {
+      "triangles": 3176,
+      "distinct_positions_micron_grid": 1940,
+      "materials": {
+        "Limbal": 1224,
+        "Grey blue": 672,
+        "Pupil": 672,
+        "Catchlight": 608
+      },
+      "area_m2": 0.0007245,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Brows • arch": {
+      "triangles": 3148,
+      "distinct_positions_micron_grid": 1670,
+      "materials": {
+        "Brow": 1032,
+        "Soft black": 736,
+        "Root": 1380
+      },
+      "area_m2": 0.0021696,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Cheer • open lips and oral cavity": {
+      "triangles": 7508,
+      "distinct_positions_micron_grid": 4008,
+      "materials": {
+        "Mouth": 4340,
+        "Upper lip": 1342,
+        "Lower lip": 1342,
+        "Deep crease": 280,
+        "Cheek": 204
+      },
+      "area_m2": 0.0066717,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Cheer • individual enamel": {
+      "triangles": 2960,
+      "distinct_positions_micron_grid": 1500,
+      "materials": {
+        "Ivory": 1184,
+        "Molars": 1776
+      },
+      "area_m2": 0.0023819,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Cheer • tongue": {
+      "triangles": 720,
+      "distinct_positions_micron_grid": 407,
+      "materials": {
+        "Tongue": 720
+      },
+      "area_m2": 0.0010493,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Glasses • rounded rims and bridge": {
+      "triangles": 6376,
+      "distinct_positions_micron_grid": 3246,
+      "materials": {
+        "Acetate": 4040,
+        "Tortoise": 2024,
+        "Gold": 312
+      },
+      "area_m2": 0.0105476,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Glasses • nose pads": {
+      "triangles": 244,
+      "distinct_positions_micron_grid": 126,
+      "materials": {
+        "Acetate": 244
+      },
+      "area_m2": 0.0003605,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Glasses • temples": {
+      "triangles": 996,
+      "distinct_positions_micron_grid": 506,
+      "materials": {
+        "Acetate": 752,
+        "Gold": 244
+      },
+      "area_m2": 0.0067367,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Glasses • lenses": {
+      "triangles": 2160,
+      "distinct_positions_micron_grid": 1200,
+      "materials": {
+        "Optical": 2160
+      },
+      "area_m2": 0.0055874,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Gold drops • ear ornaments": {
+      "triangles": 792,
+      "distinct_positions_micron_grid": 408,
+      "materials": {
+        "Gold": 764,
+        "Champagne": 28
+      },
+      "area_m2": 0.0034466,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Coiffure • swept crown": {
+      "triangles": 12756,
+      "distinct_positions_micron_grid": 6662,
+      "materials": {
+        "Soft black": 12084,
+        "Root": 672
+      },
+      "area_m2": 0.1198641,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Coiffure • ribbons of hair": {
+      "triangles": 55800,
+      "distinct_positions_micron_grid": 28200,
+      "materials": {
+        "Coffee": 20508,
+        "Honey": 23796,
+        "Straw": 7056,
+        "Soft black": 4440
+      },
+      "area_m2": 0.5923144,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Tie • black velvet": {
+      "triangles": 764,
+      "distinct_positions_micron_grid": 384,
+      "materials": {
+        "Fell stitch": 764
+      },
+      "area_m2": 0.008747,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Ponytail • low knot": {
+      "triangles": 26468,
+      "distinct_positions_micron_grid": 13396,
+      "materials": {
+        "Soft black": 5108,
+        "Coffee": 8676,
+        "Honey": 9732,
+        "Straw": 2952
+      },
+      "area_m2": 0.5299351,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Right • palm and fingers": {
+      "triangles": 92892,
+      "distinct_positions_micron_grid": 46448,
+      "materials": {
+        "Caramel": 92892
+      },
+      "area_m2": 0.0694467,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Right • nails and skin creases": {
+      "triangles": 2890,
+      "distinct_positions_micron_grid": 1580,
+      "materials": {
+        "Nail": 810,
+        "Cheek": 2080
+      },
+      "area_m2": 0.0013148,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Left • palm and fingers": {
+      "triangles": 91896,
+      "distinct_positions_micron_grid": 45948,
+      "materials": {
+        "Caramel": 91896
+      },
+      "area_m2": 0.0689216,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Left • nails and skin creases": {
+      "triangles": 2890,
+      "distinct_positions_micron_grid": 1580,
+      "materials": {
+        "Nail": 810,
+        "Cheek": 2080
+      },
+      "area_m2": 0.0013077,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Neck • collarbones": {
+      "triangles": 4892,
+      "distinct_positions_micron_grid": 2448,
+      "materials": {
+        "Caramel": 4892
+      },
+      "area_m2": 0.1530182,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Dress • fitted bodice": {
+      "triangles": 33280,
+      "distinct_positions_micron_grid": 16860,
+      "materials": {
+        "Jet crepe": 33280
+      },
+      "area_m2": 0.3072457,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Dress • surplice neckline": {
+      "triangles": 8128,
+      "distinct_positions_micron_grid": 4228,
+      "materials": {
+        "Silk edge": 5888,
+        "Jet crepe": 1440,
+        "Fell stitch": 800
+      },
+      "area_m2": 0.0438084,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Dress • gathered sash": {
+      "triangles": 6776,
+      "distinct_positions_micron_grid": 3522,
+      "materials": {
+        "Jet crepe": 3640,
+        "Fell stitch": 3136
+      },
+      "area_m2": 0.0468244,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Brooch • faceted lozenge": {
+      "triangles": 28,
+      "distinct_positions_micron_grid": 16,
+      "materials": {
+        "Gold": 22,
+        "Champagne": 6
+      },
+      "area_m2": 0.0025653,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Right • draped sleeve": {
+      "triangles": 34500,
+      "distinct_positions_micron_grid": 17252,
+      "materials": {
+        "Jet crepe": 34500
+      },
+      "area_m2": 0.1614249,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Right • sleeve edge": {
+      "triangles": 2142,
+      "distinct_positions_micron_grid": 1134,
+      "materials": {
+        "Silk edge": 1426,
+        "Fell stitch": 716
+      },
+      "area_m2": 0.0050881,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Left • draped sleeve": {
+      "triangles": 34140,
+      "distinct_positions_micron_grid": 17072,
+      "materials": {
+        "Jet crepe": 34140
+      },
+      "area_m2": 0.1611683,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Left • sleeve edge": {
+      "triangles": 2142,
+      "distinct_positions_micron_grid": 1134,
+      "materials": {
+        "Silk edge": 1426,
+        "Fell stitch": 716
+      },
+      "area_m2": 0.0050881,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Dress • cascades from the clasp": {
+      "triangles": 30888,
+      "distinct_positions_micron_grid": 15600,
+      "materials": {
+        "Jet crepe": 30888
+      },
+      "area_m2": 0.6647101,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Dress • folded hem": {
+      "triangles": 5634,
+      "distinct_positions_micron_grid": 2977,
+      "materials": {
+        "Jet crepe": 1560,
+        "Silk edge": 2194,
+        "Fell stitch": 1880
+      },
+      "area_m2": 0.0229721,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Chair • seat cushion": {
+      "triangles": 7984,
+      "distinct_positions_micron_grid": 3998,
+      "materials": {
+        "Heather": 5276,
+        "Piping": 2708
+      },
+      "area_m2": 0.5749891,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Chair • upholstered back": {
+      "triangles": 6746,
+      "distinct_positions_micron_grid": 3377,
+      "materials": {
+        "Heather": 6064,
+        "Piping": 682
+      },
+      "area_m2": 0.3991468,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Chair • foot -1 -1": {
+      "triangles": 1140,
+      "distinct_positions_micron_grid": 572,
+      "materials": {
+        "Walnut": 1140
+      },
+      "area_m2": 0.0427308,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Chair • foot -1 1": {
+      "triangles": 1140,
+      "distinct_positions_micron_grid": 572,
+      "materials": {
+        "Walnut": 1140
+      },
+      "area_m2": 0.0427308,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Chair • foot 1 -1": {
+      "triangles": 1140,
+      "distinct_positions_micron_grid": 572,
+      "materials": {
+        "Walnut": 1140
+      },
+      "area_m2": 0.0427308,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Chair • foot 1 1": {
+      "triangles": 1140,
+      "distinct_positions_micron_grid": 572,
+      "materials": {
+        "Walnut": 1140
+      },
+      "area_m2": 0.0427308,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Right • legs and feet": {
+      "triangles": 5976,
+      "distinct_positions_micron_grid": 2990,
+      "materials": {
+        "Caramel": 5976
+      },
+      "area_m2": 0.142624,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Right • sole and heel": {
+      "triangles": 6038,
+      "distinct_positions_micron_grid": 3245,
+      "materials": {
+        "Heel": 2736,
+        "Calfskin": 1596,
+        "Welt": 1706
+      },
+      "area_m2": 0.0550015,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Right • satin pump": {
+      "triangles": 6346,
+      "distinct_positions_micron_grid": 3263,
+      "materials": {
+        "Calfskin": 5466,
+        "Heel": 880
+      },
+      "area_m2": 0.0272154,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Left • legs and feet": {
+      "triangles": 5976,
+      "distinct_positions_micron_grid": 2990,
+      "materials": {
+        "Caramel": 5976
+      },
+      "area_m2": 0.1426746,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Left • sole and heel": {
+      "triangles": 6038,
+      "distinct_positions_micron_grid": 3245,
+      "materials": {
+        "Heel": 2736,
+        "Calfskin": 1596,
+        "Welt": 1706
+      },
+      "area_m2": 0.0550015,
+      "triangles_under_1e_minus_15_m2": 0
+    },
+    "Left • satin pump": {
+      "triangles": 6346,
+      "distinct_positions_micron_grid": 3263,
+      "materials": {
+        "Calfskin": 5466,
+        "Heel": 880
+      },
+      "area_m2": 0.0272154,
+      "triangles_under_1e_minus_15_m2": 0
+    }
+  }
+}
