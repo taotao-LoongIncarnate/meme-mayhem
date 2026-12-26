@@ -1,0 +1,25 @@
+{
+  "编号": "67",
+  "姓名": "安德拉什·阿拉托",
+  "负责人": "主创统筹",
+  "状态": "通过",
+  "验收性质": "内部验收",
+  "用户确认": false,
+  "记录日期": "2026-12-27",
+  "范围": "独立静态手办样稿，仅限所列版本。",
+  "审看依据": "主创统筹审看交付图。交叉核对原生文件数据块、GLB 和双格式回读报告。37 个雕塑网格、39 种材质、603304 个三角面。格纹内嵌，杯身与把手连通，握杯五指未检出与杯体相交，受检部位未见自交，零面积三角面为零。",
+  "审看图": "art/maquettes/arato/Arato_Studio.png",
+  "校验报告": "art/maquettes/arato/validation.json",
+  "限制": [
+    "卡通造型采用手板站姿。袖口内折与腕部有意嵌合，外层布面未检出穿插。分层造型未验证整体水密性与物理抓握。",
+    "GLB 简化部分原生材质和棚拍效果。",
+    "内部验收不涵盖用户确认、真人授权、实体打印、绑定、动作或游戏接入。"
+  ],
+  "输入": {
+    "art/maquettes/arato/Arato.blend": "c6781b2c2838dbc7fbb0388f5d40c2b00c9151b7a58c21c7241ecb54c54d9c7d",
+    "art/maquettes/arato/Arato.glb": "76a67567bb34563107fa983063a816f5fb2f7d8f614c36d0348157f1f71644bc",
+    "art/maquettes/arato/Arato_Studio.png": "da35fdcff9a077b9a0cf1e97436101f6ce6354cd5cf23d7745776f30b7b5d407",
+    "art/maquettes/arato/Arato_Views.png": "ee80efecc1b5443cdad9b865cba9d835169fcc9319d6fd90b86576ebada0a1c7",
+    "art/maquettes/arato/Arato_Detail.png": "580bb4b7c5f72d5eb19447b661f88d634f3b555a2666d2f149dc04a2e90a3db3"
+  }
+}

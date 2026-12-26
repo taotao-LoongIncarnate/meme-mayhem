@@ -202,6 +202,7 @@
     "手板别名": ["安德拉什·阿拉托（András Arató）", "András Arató"],
     "手办目录": "art/maquettes/arato",
     "校验报告": "validation.json",
+    "网格数": 37,
     "正式文件": ["Arato.blend", "Arato.glb", "Arato_Studio.png", "Arato_Views.png", "Arato_Detail.png"]
   },
   "69": {

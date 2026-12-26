@@ -2,12 +2,25 @@
   "编号": "67",
   "姓名": "安德拉什·阿拉托",
   "负责人": "静态雕塑一组",
-  "状态": "已接手",
+  "状态": "已交付",
   "工作区": "主项目",
   "手办目录": "art/maquettes/arato",
   "手板审看": "强颜欢笑哈罗德 · 独立静态手板审图通过",
   "交接说明": "art/concepts/第八组_安德拉什·阿拉托与雷娜塔·索拉_静态手板交接.md",
   "输入": {
     "art/concepts/安德拉什·阿拉托_强颜欢笑哈罗德_三维卡通人物设定手板_主姿势与三视图.png": "5b493e43e94037fc16231616bae16eb09f654a52c3ecfa316beb1cff1b451fa5"
+  },
+  "输出": {
+    "art/maquettes/arato/Arato.blend": "c6781b2c2838dbc7fbb0388f5d40c2b00c9151b7a58c21c7241ecb54c54d9c7d",
+    "art/maquettes/arato/Arato.glb": "76a67567bb34563107fa983063a816f5fb2f7d8f614c36d0348157f1f71644bc",
+    "art/maquettes/arato/Arato_Studio.png": "da35fdcff9a077b9a0cf1e97436101f6ce6354cd5cf23d7745776f30b7b5d407",
+    "art/maquettes/arato/Arato_Views.png": "ee80efecc1b5443cdad9b865cba9d835169fcc9319d6fd90b86576ebada0a1c7",
+    "art/maquettes/arato/Arato_Detail.png": "580bb4b7c5f72d5eb19447b661f88d634f3b555a2666d2f149dc04a2e90a3db3"
+  },
+  "配套文件": {
+    "art/maquettes/arato/README.md": "016f08ccc3162daf90a93c6657cb8dc234dd1213ebca8a30482b00dbf6f0f745",
+    "art/maquettes/arato/sculpt.py": "5391030e24ecd1bec702a1c80a5f2ffcce800777f1ad76c48ae09d0ff850d032",
+    "art/maquettes/arato/verify.py": "b6e75a9a34e32008c836712c3ba097b50dcbb88482fd30ec08ec0da0284888cf",
+    "art/maquettes/arato/validation.json": "16a06c0946ee07179f4d6a5f8ec9fbeb0a9eeffac0b1c14918abf841869e0dbd"
   }
 }
