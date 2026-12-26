@@ -1,0 +1,57 @@
+* text=auto
+
+# 项目文本统一使用 LF，Windows 批处理使用 CRLF。
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.py text eol=lf
+*.ps1 text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.godot text eol=lf
+*.gd text eol=lf
+*.gdshader text eol=lf
+*.gdshaderinc text eol=lf
+*.tscn text eol=lf
+*.tres text eol=lf
+*.uid text eol=lf
+*.import text eol=lf
+*.cfg text eol=lf
+*.gltf text eol=lf
+*.svg text eol=lf
+
+# 模型和绑定报告校验原始字节，保留生成时的换行及文本差异视图。
+pipeline_demo/model/joints.json -text !eol diff merge=text
+
+# 原始二进制资产不做换行转换、文本比较或文本合并。
+*.blend binary
+*.glb binary
+*.bin binary
+*.fbx binary
+*.res binary
+*.scn binary
+*.pck binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.tga binary
+*.exr binary
+*.psd binary
+*.kra binary
+*.gif binary
+*.wav binary
+*.ogg binary
+*.mp3 binary
+*.mp4 binary
+*.webm binary
+*.ttf binary
+*.otf binary
+*.zip binary
+*.exe binary

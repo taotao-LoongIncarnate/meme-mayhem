@@ -1,0 +1,36 @@
+# Godot 4 本地缓存与导出凭据。保留 .uid、资源导入设置及导出预设。
+.godot/
+export_credentials.cfg
+
+# Blender 自动备份与崩溃恢复文件。保留 .blend 和交付用的 GLB。
+*.blend[0-9]
+*.blend[0-9][0-9]
+*.blend[0-9][0-9][0-9]
+*.blend@
+*.crash.txt
+
+# Python 环境、字节码与测试缓存
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# 各环节运行副本、临时导出与仓库根目录的本机工具
+.runs/
+.exports/
+/.local/
+
+# 私有环境变量与系统杂项
+.env
+.env.*
+!.env.example
+!.env.sample
+.DS_Store
+Thumbs.db
+Desktop.ini
+*~
