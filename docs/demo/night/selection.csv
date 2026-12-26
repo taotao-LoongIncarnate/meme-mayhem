@@ -1,0 +1,11 @@
+﻿源图,建议接入路径,建议图注,SHA256
+png/01_menu.png,docs/demo/menu.png,首次启动，默认单人对战，CPU 卡片说明角色机制,b75c5d205cd49d32c9aa43d1693c7ed8444cc86c3458e75b86b7b99868421165
+png/02_controls.png,docs/demo/controls.png,F1 操作入门，双人键位及练习快捷键,311259e9979068e4c92cb0633f53d8bcd5e29d83db37d60549e94468ffc1ed52
+png/05_settings.png,docs/demo/settings.png,F4 默认设置和流畅档，未保存任何改动,46b8934f2cf9959e2d49075986f23bb896ef2527df5788c3041645386c308f7f
+png/09_confirm.png,docs/demo/practice.png,F5 命中确认，轻击接重击，2 连击实扣 16,fdae736c30b82e04781b7201abced69a206f969b495863fbaecb85bbc01aadf6
+png/23_demo_block.png,docs/demo/blocked.png,F3 回响演示，2P 用 5 挡住第九击，削血 2 点,b2e6a1afdb69828f81e159989b338913e90434b03869455b087648cef4dd47a3
+png/26_duel.png,docs/demo/duel.png,本地双人首回合开场，山城夜市全景与战斗界面,a16cb2c4a524e641b3bce456ef64f33139baacb1436959f176f86471c062f4b3
+png/27_combo.png,docs/demo/hit.png,誓约轻轻重三连击，首回合 85 比 80,3df616574fa34fd9faa9e7cad26a7c29611e7243a0fc1bb17bc81848fddf56db
+png/33_final_contact.png,docs/demo/finish.png,决胜回合的重击命中，尚未显示 K.O.,b17d3afbf1e0a8b363198f5ec20f32e5fbe49a8708a2f0315a144555898b8ac8
+png/35_ko_hold.png,docs/demo/ko.png,决胜回合 K.O.，誓约举拳，回响倒地,9ffc1ee9b8887188ec02823fd451a70d9856515e69aced6e4e35b5ce74b856c2
+png/36_result.png,docs/demo/result.png,1P 以 2 比 0 获胜，2P 本场被重击命中 14 次及反制建议,1e92b52a1fea885ff369b7963cf31a59ec4aa11c3292ffa931f275e04b58b726

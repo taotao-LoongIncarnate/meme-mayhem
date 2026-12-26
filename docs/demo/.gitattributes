@@ -1,3 +1,7 @@
 # Keep the independently reproducible UTF-8 HTML identical on Windows.
 /出招与反制.html text eol=lf
 /RC-f0d3fa29/SHA256SUMS text eol=lf
+
+# 固定 15 件静态样稿版交付原文的换行。
+/night/selection.csv -text !eol diff merge=text whitespace=cr-at-eol
+/新手战术.md -text !eol diff merge=text whitespace=cr-at-eol
