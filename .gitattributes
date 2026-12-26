@@ -57,3 +57,6 @@ art/maquettes/yu/sculpt.py -text !eol diff merge=text
 *.otf binary
 *.zip binary
 *.exe binary
+
+# 固定 15 件静态样稿版交付原文的换行。
+/成果总览.html text eol=lf

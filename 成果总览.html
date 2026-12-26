@@ -113,11 +113,11 @@ td:first-child,th:first-child{padding-left:12px;width:42%}
 .sample i{font:italic 21px var(--latin);opacity:.6}.sample b{font-size:17px}
 .art{background:linear-gradient(150deg,#15142b,#282036 67%,#16162b)}
 .art .no{color:var(--gold)}.art .title p{color:var(--soft)}
-.artist{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:22px}
+.artist{display:grid}
 .artist button{display:flex;align-items:center;gap:16px;color:#e8e8f5;text-align:left;border-bottom:3px solid #4f4a67;background:#ffffff0c;padding:10px 14px}
 .artist button:hover{background:#ffffff19}
 .artist button[aria-pressed=true]{border-color:var(--gold);background:#ffcc481a;color:var(--gold)}
-.artist img{height:64px;width:64px;object-fit:cover;object-position:50% 20%;border-radius:50%}
+
 .artist b{font-size:17px}.artist small{display:block;color:#c9c5d7}
 .stage{display:grid;grid-template-columns:1fr 1fr .82fr;gap:12px;align-items:stretch}
 .stage figure{min-width:0}
@@ -150,7 +150,6 @@ body:has(dialog[open]){overflow:hidden}
 @media(max-width:1080px){
  :root{--edge:4vw}.feature{gap:3%;grid-template-columns:35fr 65fr}.inline{gap:16px;margin-top:20px}.inline .btn{padding:11px 16px}
  .totals a{padding-inline:22px}.totals small{font-size:13px}.totals a>svg:first-child{font-size:26px}
- .artist button{padding:9px;gap:9px}.artist img{width:50px;height:50px}.artist b{font-size:15px}
  .sample a{grid-template-columns:30px 6em 1fr 20px;font-size:14px}.sample b{font-size:15px}.library .wrap{gap:4%}
  .notes p{font-size:14px}.files a{padding:6px 9px}
 }
@@ -162,7 +161,6 @@ body:has(dialog[open]){overflow:hidden}
  .lede{grid-column:2;grid-row:2}.inline{grid-column:2;grid-row:3;margin-top:10px}
  .caption{margin-top:12px}.thumbs button{width:68px}.totals a{padding-inline:14px;gap:10px}.totals a>svg:last-child{display:none}
  .learn{grid-template-columns:1fr;gap:24px}.how{gap:20px}.how h3{font-size:17px}.how p{font-size:14px}
- .artist img{display:none}.artist button{padding:12px;justify-content:center;text-align:center}
  .stage{grid-template-columns:1fr 1fr}.notes{grid-column:1/-1;padding:10px 0 0;display:grid;grid-template-columns:1fr 1.35fr;gap:0 24px}
  .notes .detail{grid-column:1;grid-row:1/5;margin:0}.notes .detail img{max-height:230px;aspect-ratio:auto;object-fit:contain}.notes h3,.notes p,.notes .textlink,.files{grid-column:2}
  .notes .textlink{margin-bottom:12px}.library .wrap{grid-template-columns:1fr;gap:30px}.library p{max-width:40em;margin:10px 0 18px}
@@ -179,43 +177,315 @@ body:has(dialog[open]){overflow:hidden}
  .learn{padding-top:24px}.learn h3{font-size:20px}td,th{padding:9px 3px;font-size:13px}td:first-child,th:first-child{padding-left:6px;width:39%}
  .move{padding:13px}.key{font-size:13px;gap:5px}.move p,.hint{font-size:13px}
  .sample a{grid-template-columns:28px 1fr 20px;gap:2px 6px;padding:13px 0}.sample span{grid-column:2}.sample svg{grid-column:3;grid-row:1/3}.sample b{font-size:16px}
- .artist{grid-template-columns:1fr 1fr;gap:7px;margin-bottom:12px}.artist button{padding:8px;justify-content:flex-start;text-align:left}.artist img{display:block;width:40px;height:40px}.artist b{font-size:13px}.artist small{font-size:11px}
  .stage{gap:7px}.stage figcaption{font-size:12px}.stage figcaption b{margin-right:5px;font-size:14px}.zoom span{bottom:6px;right:6px;width:27px;height:27px;font-size:14px}
  .notes{gap:0 12px;grid-template-columns:2fr 3fr}.notes h3{font-size:21px}.notes .detail img{max-height:190px}.notes p{font-size:13px;margin:5px 0 9px}.notes .textlink{font-size:13px;margin-bottom:0}.files{grid-column:1/-1;margin-top:13px}.files a{font-size:13px}
  .foot{font-size:13px;gap:12px}.foot div{gap:8px 14px}.stageHeader{gap:9px;font-size:12px}
 }
-@media(max-width:370px){.artist img{display:none}.artist button{justify-content:center;text-align:center}.figmeta span{font-size:9px}.thumbs button{width:9vw}.totals small{font-size:10px}.key{gap:4px}.key small{min-width:3em}}
+
 .under{text-decoration:underline;text-underline-offset:3px;font-weight:700} .intro{min-width:0}
 .sample b{white-space:nowrap}
 @media(min-width:681px){.sample a{grid-template-columns:34px 8.4em 1fr 22px}}
 @media(min-width:891px){.notes .detail{max-width:260px;background:transparent}.notes{padding-left:clamp(10px,1.5vw,25px)}.files{gap:7px}.files a{padding:5px 9px}}
 @media(min-width:891px) and (max-width:1110px){.notes .detail{max-width:182px}.notes h3{font-size:22px}.notes p{margin:7px 0 12px}.notes .textlink{margin-bottom:12px}.files a{font-size:13px;padding:4px 6px}}
+/* 发行标记、创意库和静态展厅 */
+.build{color:#544d63;letter-spacing:.04em;font:600 14px Consolas,monospace;text-decoration:underline;text-underline-offset:3px}
+.build:hover{color:#8c270e}
+.perf{border-top:1px solid var(--line);margin-top:22px;padding-top:14px}
+.audit{margin-top:22px;border-top:1px solid #9e7210;padding-top:15px;font-size:14px}
+.audit p{margin:6px 0 0;max-width:42em;line-height:1.65}
+.library .wrap>div,.notes,.artist button,.artist span,.how>div,.learn>div,.how,.files,.stage>*{min-width:0}
+.artist{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.artist button{padding:9px 10px;gap:10px;min-height:66px}
+
+.artist b{font-size:16px;display:block;line-height:1.45}
+.artist small{font-size:12px;line-height:1.45;margin-top:3px}
+.rail{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 0 16px;text-align:center}
+.rail button,.stageHeader button,.stageHeader a{font-size:14px;line-height:1.4;padding:9px 14px;border:1px solid #6a6386;min-height:42px;flex-shrink:0}
+.rail button:hover,.stageHeader a:hover,.stageHeader button:hover{color:var(--gold);border-color:var(--gold)}
+.rail strong{font-size:17px;line-height:1.55;color:var(--gold)}
+.piece:not([hidden]){display:contents}
+.piece[hidden]{display:none}
+#studio{object-fit:contain;background:#261e2d}
+.notes .detail{background:transparent}
+.files .preview{color:#92ebee;border-color:#40828b}
+.files a:hover{color:var(--gold);border-color:var(--gold)}
+.fine{color:var(--soft);margin-top:15px}
+.fine+.fine{margin-top:3px}
+#viewer{width:min(96vw,1500px);max-height:97vh;max-height:97dvh;overflow:auto}
+#viewer[open]{display:flex;flex-direction:column}
+#viewer .stageHeader{background:#19192f;gap:12px;padding:8px 14px}
+#viewerTitle{min-width:0;line-height:1.4;overflow-wrap:anywhere}
+#viewer .rail{padding:8px 14px;background:#19192f;font-weight:bold}
+#viewer .stageHeader,#viewer .rail{flex:none}
+#viewer img{width:100%;height:auto;max-width:100%;max-height:calc(96vh - 128px);max-height:calc(96dvh - 128px);object-fit:contain;min-height:0}
+#position{color:var(--gold);font:18px Consolas,monospace}
+.files a:focus-visible{outline-offset:1px}
+#gallery :focus-visible,.screen :focus-visible,#viewer :focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+@media(min-width:681px) and (max-width:890px){
+ .artist button{padding:8px 4px;gap:5px;flex-direction:column;text-align:center}
+
+ .artist b{font-size:15px}
+}
+@media(min-width:891px){
+ .stage{align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.9fr)}
+ .notes .textlink{margin-bottom:12px}
+ .notes .detail{max-width:235px}
+ .notes .detail img{object-position:left center;max-height:210px}
+}
+@media(min-width:891px) and (max-width:1110px){
+ .notes .detail img{max-height:160px}
+ .files{gap:5px}
+}
+@media(min-width:681px) and (max-width:890px){
+ .totals b{font-size:15px}.totals small{font-size:12px}
+ .notes .detail{grid-row:1/5}
+}
+@media(max-width:680px){
+ .artist{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ .artist button{padding:8px;gap:6px;min-height:63px;justify-content:flex-start;text-align:left}
+
+ .artist b{font-size:14px}
+ .artist small{font-size:12px}
+ .rail{gap:6px;padding:0 0 14px}.rail strong{font-size:14px}
+ .rail button,.stageHeader button,.stageHeader a{padding:7px 9px;min-height:40px;font-size:13px}
+ .stage{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .notes{grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:center}
+ .notes .detail{grid-row:1/4;margin:0}
+ .notes h3{font-size:19px}.notes p{font-size:14px}
+ .files{gap:7px}.files a{font-size:13px;padding:7px 9px}
+ #viewer .stageHeader,#viewer .rail{gap:6px;padding:6px 8px}
+ #viewer img{max-height:calc(96vh - 144px);max-height:calc(96dvh - 144px)}
+ .caption{flex-wrap:wrap;gap:5px 10px}
+ .thumbs{flex:1 0 100%;justify-content:space-between;gap:6px}
+ .thumbs button{width:calc((100% - 24px)/5)}
+ .figmeta{width:100%;display:flex;gap:5px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+ .figmeta button{font-size:14px;margin:0;text-align:left;padding:5px 0}.figmeta span{font-size:12px}
+ .totals b{font-size:13px}.totals small{font-size:11px}
+ .library .audit p{font-size:14px;margin:6px 0 0}
+ .key{font-size:14px;gap:4px}
+}
+@media(max-width:400px){
+ :root{--edge:14px}
+ .artist button{justify-content:center;text-align:center}
+ .rail button{padding-inline:7px}.rail strong{font-size:13px}
+ .stage figcaption{font-size:12px}
+ .key small{min-width:3em}
+ .kicker{font-size:11px}.inline{gap:12px}.inline .btn{padding:11px 12px;gap:9px;font-size:15px}
+ .key kbd{min-width:1.68em}
+ h1{font-size:9.5vw}
+ .totals a{padding-inline:2px}.totals small{line-height:1.5}
+}
+
+/* 实机回放、操作预览、留存版 */
+nav i{color:var(--gold);font:700 .87em Consolas,monospace;margin-right:.45em}
+.caution{grid-column:1/-1;color:var(--soft);font-size:14px;border-left:3px solid var(--red);padding-left:12px;margin-top:22px}
+.caution a,.reelHelp a{color:var(--gold);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.reel{min-width:0}
+.reelLabel,.reelHelp,.replayStills{display:flex;align-items:center;justify-content:space-between;gap:6px 14px;flex-wrap:wrap}
+.reelLabel{margin-bottom:10px;color:var(--soft);font-size:13px}
+.reelLabel b{color:var(--gold);font-size:16px}
+.reelFrame{outline:1px solid #5a526e;box-shadow:0 14px 40px #0004}
+.reel video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#070719}
+.coach{display:grid;grid-template-columns:auto minmax(0,1fr);gap:1px 10px;align-items:baseline;padding:9px 12px;background:#191933;border-left:3px solid var(--cyan);font-size:15px;line-height:1.6}
+.coach b{font-size:.9em;color:var(--gold)}.coach b:first-child{color:var(--cyan)}
+.rates{display:flex;gap:3px}
+.rates button{font-size:14px;min-height:40px;padding:5px 14px;border:1px solid #74708f}
+.rates button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--ink);font-weight:bold}
+.cuebar button[aria-current=true]{border-color:var(--gold);background:#413450}
+.cuebar button[aria-current=true] b{color:var(--gold)}
+.cuebar{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;margin-top:12px}
+.cuebar button{padding:6px 2px;background:#282843;border-bottom:2px solid #494965;font-size:14px;line-height:1.5;min-height:46px}
+.cuebar b{display:block;font:700 14px/1.4 Consolas,monospace;color:var(--cyan)}
+.cuebar button:hover,.cuebar button:focus-visible{background:#3d3857;border-color:var(--cyan)}
+.reelHelp,#replayInfo{margin-top:7px;font-size:13px;line-height:1.55;color:var(--soft)}
+.reelHelp{font-size:14px;color:white}
+.manuals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.manuals a{background:var(--ink);color:white;padding:20px 24px;border-left:5px solid var(--gold)}
+.manuals a+a{border-color:var(--cyan)}
+.manuals a:hover{background:#322d48}
+.manuals strong{display:block;font-size:21px;color:var(--gold);margin-bottom:4px}
+.manuals a+a strong{color:var(--cyan)}
+.replayStills{justify-content:flex-start;gap:6px 25px;padding:14px 0;margin-top:8px;border-bottom:1px solid var(--line);font-size:15px}
+.replayPic,.lessons p a{font-weight:bold;color:#8f3017;text-decoration:underline;text-underline-offset:4px}
+.lessons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 22px;margin-top:18px}
+.lessons img{aspect-ratio:16/9;object-fit:contain;background:var(--ink)}
+.lessons h3{margin:9px 0 2px;font-size:18px}
+.lessons h3 span{color:#98301a}
+.lessons p{font-size:15px;color:#4f4c60}
+.lessons article>a{display:block}
+.lessonPic:hover,.replayPic:hover{color:#9c230f}
+.lessonPic:hover img{outline:3px solid var(--red)}
+.history{margin-top:24px}
+.history summary{cursor:pointer;font-weight:700;padding:10px 0}
+.history .screen{background:var(--ink);max-width:880px;padding:14px;margin:10px auto 0}
+.history .figmeta button{color:var(--paper)}
+@media(max-width:890px){
+ .lessons{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .feature{gap:20px;padding-block:24px}
+ .caution{margin-top:14px}
+}
+@media(max-width:680px){
+ nav a{padding:7px 0}nav i{margin-right:4px}
+ .feature{gap:12px;padding-block:20px}
+ .reel{order:2}.lede{order:3}.inline{order:4}.caution{order:1;margin:0;font-size:13px}
+ .reelLabel{gap:2px 8px;font-size:12px;margin-bottom:7px}.reelLabel b{font-size:14px}
+ .coach{font-size:14px;padding:7px 8px;column-gap:7px}
+ .rates button{padding:5px 10px;min-height:44px}
+ .reelHelp{column-gap:6px}
+ .cuebar{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:8px}
+ .cuebar button{padding:4px 0;font-size:13px}.cuebar b{font-size:13px}
+ .reelHelp{font-size:13px}.reelHelp a,.replayPic{padding:6px 0}
+ .manuals{grid-template-columns:1fr;gap:8px}.manuals a{font-size:14px;padding:14px}.manuals strong{font-size:18px}
+ .lessons{gap:20px 12px}.lessons h3{font-size:16px}.lessons p{font-size:14px}
+ .history .screen{padding:8px}
+}
+@media(max-width:540px){.lessons{grid-template-columns:1fr}.replayStills{display:grid;gap:3px}}
+@media(max-width:360px){.coach{font-size:13px;padding-inline:6px;column-gap:5px}.rates button{padding-inline:8px}nav i{display:none}.reelLabel{font-size:11px}}
+
+/* 不为选人按钮下载整幅棚拍，只对当前展示的三张图设置地址。 */
+.artist i{font:italic 700 22px/1.15 Consolas,monospace;letter-spacing:-.06em;color:var(--cyan);width:1.6em;flex:none;text-align:center}
+.artist button[aria-pressed=true] i{color:var(--gold)}
+.artist b,.artist small{overflow-wrap:anywhere}
+@media(max-width:890px){.artist i{font-size:15px}}
+@media(max-width:680px){
+ .artist button{gap:2px;padding:7px 5px;flex-direction:column;justify-content:center;text-align:center}
+ .artist i{font-size:13px;width:auto}
+}
+#gallery[data-ready] .fallbackName{display:none}
+#gallery:not([data-ready]) :is(.artist,.rail,.stage figure,.detail,.interactive){display:none}
+#gallery:not([data-ready]) :is(.stage,.notes,.piece){display:block}
+#gallery:not([data-ready]) .piece{padding:20px 0;border-bottom:1px solid #494965}
+.fallbackName{color:var(--gold)}
+.history noscript .files a{color:var(--ink);border-color:var(--ink)}
+
+/* 本地程序只链接文件夹。 */
+#demo{padding-block:38px 28px;margin:34px 0;border-block:1px solid var(--line)}
+#demo .title{margin-bottom:18px}
+.editions,.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.buildCard{border:1px solid var(--line);border-top:4px solid #584c73;background:white;display:flex;flex-direction:column;min-width:0;padding:clamp(15px,1.7vw,24px);gap:10px}
+#candidate{border-top-color:#d4412f}
+.buildCard h3,.quick h3{font-size:21px;line-height:1.4}
+.buildCard code,.quick code{font:700 .88em Consolas,monospace;color:#55476c}
+.buildCard p,.steps,.seats,.buildLinks,.dir{font-size:15px}
+.buildCard p{color:#484758}
+.dir{color:#813125;margin-top:auto;padding-top:3px;overflow-wrap:anywhere;font-family:Consolas,monospace}
+.dir,.buildLinks a{text-decoration:underline;text-underline-offset:4px;font-weight:700}
+.buildLinks{display:flex;gap:6px 15px;flex-wrap:wrap}
+.buildLinks a:hover,.dir:hover{color:#a42f17}
+.editions .hint{margin:0}
+.editions .copy{padding-inline:13px;white-space:nowrap}
+.editions .pathbar{gap:8px}
+.editions input{padding-inline:9px;font-size:13px;width:100%}
+.quick{padding:22px 0;margin:22px 0 8px;border-block:1px solid var(--line)}
+.steps{grid-template-columns:repeat(3,minmax(0,1fr));margin:14px 0;gap:18px}
+.steps b{display:block;margin-bottom:3px;color:#923221}
+.seats{padding:12px 16px;background:#ece8df;line-height:1.9}
+.seats b{font:700 16px Consolas,monospace;color:#833219}
+#oldKeys>summary{padding:12px 0;font-weight:bold;cursor:pointer}
+summary:focus-visible{outline:3px solid #3182ff;outline-offset:3px}
+#oldKeys .how{padding-top:14px}
+#demo .perf{margin-top:10px}
+.samplesTitle{font-size:22px}
+.drafts{padding:18px 0;margin-top:25px;border-block:1px solid #62597b}
+.drafts h3{color:var(--gold);font-size:18px}
+.drafts p{color:var(--soft);margin:4px 0 12px;font-size:14px}
+.drafts .files a{display:inline-flex;align-items:center;min-height:44px;padding:8px 12px;overflow-wrap:anywhere}
+@media(max-width:890px){
+ .editions .pathbar{flex-direction:column}
+ .steps{grid-template-columns:1fr;gap:12px}
+ .steps b{display:inline;margin-right:10px}
+ .editions .copy{min-height:44px}
+}
+@media(max-width:680px){
+ #demo{margin:25px 0;padding-block:26px 20px}
+ .editions{grid-template-columns:1fr}
+ .buildCard p,.steps,.seats,.buildLinks,.dir{font-size:14px}
+ .seats{padding:10px}
+ .buildCard h3,.quick h3{font-size:18px}
+ .drafts .files a{width:100%;white-space:normal}
+ .reelLabel span{font-size:11px}
+}
 </style>
+<noscript><style>.coach,.rates,.cuebar,#cueStatus,.copy,.history .screen{display:none}.reelHelp{justify-content:flex-end}.pathbar input{width:100%}</style></noscript>
 </head><body id="top">
 <svg width="0" height="0" aria-hidden="true" style="position:absolute;width:0;height:0"><defs><symbol id="i-up" viewBox="0 0 24 24"><path d="M5 12l7-7 7 7M12 6v14"/></symbol><symbol id="i-right" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19h14V5"/></symbol><symbol id="i-ext" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol><symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></symbol><symbol id="i-pad" viewBox="0 0 24 24"><path d="M6 5h12c3 0 4 9 4 12s-3 3-5 0l-2-2H9l-2 2c-2 3-5 3-5 0S3 5 6 5ZM6 10h4m-2-2v4m8-1h.1M18 9h.1"/></symbol><symbol id="i-cards" viewBox="0 0 24 24"><path d="M9 3h12v15H9zM6 6 2 7l3 15 12-2M12 7h6m-6 4h4"/></symbol><symbol id="i-box" viewBox="0 0 24 24"><path d="M12 2 2 7.5V17l10 5 10-5V7.5L12 2Zm0 20V12L2 7m10 5 10-5M7 5l10 5"/></symbol><symbol id="i-copy" viewBox="0 0 24 24"><path d="M8 8h12v13H8zM4 16H3V3h12v1"/></symbol><symbol id="i-ppl" viewBox="0 0 24 24"><path d="M5 7a3 3 0 1 1 6 0 3 3 0 1 1-6 0ZM2 20v-2a6 5 0 0 1 12 0v2M16 4a3 3 0 1 1 0 6m1 3a6 5 0 0 1 5 5v2"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M20 12 5 3v18Z"/></symbol><symbol id="i-key" viewBox="0 0 24 24"><path d="M2 5h20v14H2zM6 10h.1m3.9 0h.1m3.9 0h.1m3.9 0h.1M8 15h8"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q6-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol></defs></svg>
 <header><div class="wrap top">
 <a class="brand" href="#top" aria-label="全明星大乱斗，返回顶部"><svg viewBox="0 0 52 36" aria-hidden="true"><path d="M0 31 12 5h10L10 31z" fill="#ff604a"/><path d="M14 31 26 5h8l4 8L43 5h9L40 31h-9l-4-9-4 9z"/></svg>全明星<b>大乱斗</b></a>
-<nav aria-label="页内导航"><a href="#demo">试玩指南</a><a href="#library">人物创意</a><a href="#gallery">手办展厅</a><a href="#docs">项目资料<svg aria-hidden="true"><use href="#i-down"/></svg></a></nav></div></header>
-<main><section class="hero" aria-label="山城夜市试玩版"><div class="wrap feature">
+<nav aria-label="页内导航"><a href="#watch"><i>01</i>看实机</a><a href="#moves"><i>02</i>查操作</a><a href="#library"><i>03</i>看角色</a><a href="#demo">找程序</a></nav></div></header>
+<main>
+<section id="watch" class="hero" aria-label="山城夜市实机回放"><div class="wrap feature">
 <div class="intro"><div class="kicker">重庆 · 屋顶夜市　/　1V1 格斗</div>
 <h1>山城夜市<span>PLUS</span></h1>
-<p class="lede">轻轨穿楼而过，屋顶擂台开打。用<span class="orange">誓约</span>立誓后反击，或用<span class="blue">回响</span>把第九击留到最后一秒。</p>
-<div class="inline"><a class="btn" href="#demo"><svg aria-hidden="true"><use href="#i-pad"/></svg> 开始试玩 <svg aria-hidden="true"><use href="#i-down"/></svg></a><a class="textlink" href="design/人物检索.html">查阅人物卡 <svg aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
-<figure class="screen"><button id="focusShot" class="shot" aria-label="放大当前实机截图"><img id="mainShot" src="docs/demo/duel.png" alt="橙红誓约与蓝白回响在李子坝夜市对峙" width="1280" height="720"></button>
-<figcaption class="caption"><div class="thumbs" aria-label="选择实机截图"><button type="button" aria-label="屋顶对决" title="屋顶对决" aria-pressed="true" data-name="屋顶对决"><img src="docs/demo/duel.png" alt="橙红誓约与蓝白回响在李子坝夜市对峙"></button><button type="button" aria-label="主菜单" title="主菜单" aria-pressed="false" data-name="主菜单"><img src="docs/demo/menu.png" alt="对战与练习模式选择"></button><button type="button" aria-label="推掌命中" title="推掌命中" aria-pressed="false" data-name="推掌命中"><img src="docs/demo/hit.png" alt="机械测试机近身命中的闪光"></button><button type="button" aria-label="第九击被挡" title="第九击被挡" aria-pressed="false" data-name="第九击被挡"><img src="docs/demo/blocked.png" alt="第九击触发格挡时的反馈"></button><button type="button" aria-label="回合结算" title="回合结算" aria-pressed="false" data-name="回合结算"><img src="docs/demo/result.png" alt="胜负结算与换边重赛菜单"></button></div>
-<div class="figmeta"><button id="bigShot"><strong id="shotTitle" aria-live="polite">屋顶对决</strong> <svg aria-hidden="true"><use href="#i-expand"/></svg></button><span>补键修正前的 Plus 实机截图</span></div></figcaption>
-</figure></div></section>
+<p class="lede"><span class="orange">誓约</span>立誓不用重击，又反悔打出一掌。<span class="blue">回响</span>打完八击，第九击偏要等一等。</p>
+<div class="inline"><a class="btn" href="docs/demo/出招与反制.html"><svg aria-hidden="true"><use href="#i-book"/></svg> 查招式与反制 <svg aria-hidden="true"><use href="#i-ext"/></svg></a><a class="textlink" href="#gallery">翻静态手办 <svg aria-hidden="true"><use href="#i-down"/></svg></a></div>
+<p class="caution">先看回放，可切半速。本机收到 Windows 141 显示超时报告，原因未明，核显复测已暂停。<a href="#demo">找候选包与留存版</a></p>
+</div>
+<figure class="reel">
+<div class="reelLabel"><b>01　历史实机回放</b><span>20 秒　·　游戏音效　·　c29c9302</span></div>
+<div class="reelFrame"><video id="replay" controls playsinline preload="none" width="1280" height="720" poster="docs/demo/night/step-0126.png" src="docs/demo/Chongqing-Night-Market-SFX.mp4" aria-label="两台机械测试机的二十秒实机回放" aria-describedby="coach replayInfo">浏览器无法播放时，可通过下方链接查看 MP4 文件。</video></div>
+<figcaption>
+<div class="coach" id="coach" role="group" aria-label="对局观察和可尝试的应对">
+<b>这局</b><span id="inMatch">橙色是誓约，蓝色是回响。</span>
+<b>试试</b><span id="tryNext">滑盘会回来，按住 I 防两次。</span></div>
+<div class="cuebar" aria-label="定位回放时间，使用播放器控制播放" role="group">
+<button type="button" data-frame="20" data-time="1.33" title="立下不用重击的誓言"><b>01.33</b>立誓</button>
+<button type="button" data-frame="66" data-time="4.4" title="反悔，推掌命中"><b>04.40</b>推掌</button>
+<button type="button" data-frame="103" data-time="6.87" title="回响先留招，再揭盖"><b>06.87</b>留招</button>
+<button type="button" data-frame="187" data-time="12.47" title="先打八击，再延迟释放第九击"><b>12.47</b>八连击</button>
+<button type="button" data-frame="218" data-time="14.53" title="第九击揭盖，随后被挡"><b>14.53</b>第九击</button>
+<button type="button" data-frame="251" data-time="16.73" title="立下不防御的誓言，随后反悔精准防御并反打"><b>16.73</b>防反</button>
+</div>
+<div class="reelHelp"><div class="rates" role="group" aria-label="回放速度"><button type="button" data-rate="0.5" aria-pressed="false">半速</button><button type="button" data-rate="1" aria-pressed="true">正常</button></div><span id="cueStatus" role="status">点时间定位</span><a href="docs/demo/Chongqing-Night-Market-SFX.mp4" download>保存 MP4 ↓</a></div>
+<p id="replayInfo">站防按住防御键，1P 用 I，2P 用 5。720p，每 4 个逻辑步取 1 帧，成片 15 fps，不代表实机帧率。画面保留“静音 M”，声音按同一局的真实事件离线混合，使用游戏原有程序化音效。</p>
+</figcaption></figure>
+</div></section>
 <div class="strip"><div class="wrap totals">
-<a href="#demo" style="--tone:var(--red)"><svg aria-hidden="true"><use href="#i-pad"/></svg><div><b><i>2</i>台机械测试机</b><small>可玩 · 誓约与回响</small></div><svg aria-hidden="true"><use href="#i-down"/></svg></a>
-<a href="#library" style="--tone:var(--gold)"><svg aria-hidden="true"><use href="#i-cards"/></svg><div><b><i>100</i>位人物创意</b><small>文字 · 梗与攻防提案</small></div><svg aria-hidden="true"><use href="#i-down"/></svg></a>
-<a href="#gallery" style="--tone:var(--cyan)"><svg aria-hidden="true"><use href="#i-box"/></svg><div><b><i>4</i>件静态手办</b><small>美术 · 独立展示</small></div><svg aria-hidden="true"><use href="#i-down"/></svg></a>
+<a href="#moves" style="--tone:var(--red)"><svg aria-hidden="true"><use href="#i-pad"/></svg><div><b><i>2</i>台机械测试机</b><small>可玩 · 誓约与回响</small></div><svg aria-hidden="true"><use href="#i-down"/></svg></a>
+<a href="#library" style="--tone:var(--gold)"><svg aria-hidden="true"><use href="#i-cards"/></svg><div><b><i>100</i>位人物创意</b><small>文字设定 · 可检索</small></div><svg aria-hidden="true"><use href="#i-down"/></svg></a>
+<a href="#gallery" style="--tone:var(--cyan)"><svg aria-hidden="true"><use href="#i-box"/></svg><div><b><i id="pieceCount">15</i>件静态手办</b><small>仅供浏览 · 未接入</small></div><svg aria-hidden="true"><use href="#i-down"/></svg></a>
 </div></div>
-<section class="light" id="demo"><div class="wrap pad">
-<div class="title"><div><div class="no">01　/　PLAY</div><h2>试玩指南</h2></div><a class="textlink" href="docs/demo/README.md">完整启动与键位指南 <svg aria-hidden="true"><use href="#i-ext"/></svg></a></div>
-<div class="start"><div class="tags"><b>在资源管理器中启动</b><span class="tag">Windows 64 位　·　Plus 渲染修正版</span></div>
-<div class="pathbar"><input readonly aria-label="游戏程序的本地路径" id="path" value="dist&#92;Meme-Mayhem&#92;Meme-Mayhem.exe" spellcheck="false"><button class="copy" id="copy"><svg aria-hidden="true"><use href="#i-copy"/></svg> 复制程序路径</button></div>
+<section class="light" id="moves"><div class="wrap pad">
+<div class="title"><div><div class="no">02　/　查操作</div><h2>轻击打中再接重击，被挡就停</h2>
+<p>招表与战术来自 3cf6bdc1，招表已在新候选 f0d3fa29 复验。<a class="under" href="#demo">查看两版程序和对应键位</a></p></div>
+<a class="textlink" href="docs/demo/night/README.md">版本与素材说明 ↗</a></div>
+<noscript><p>互动招表需要 JavaScript。可直接打开新手战术、实机图及下方的两版指南。</p></noscript>
+<div class="manuals">
+<a href="docs/demo/出招与反制.html"><strong>出招与反制　↗</strong><span>59 条，含 11 条连段。可切换 1P、2P、朝向和手柄。按 / 搜索。J K 表示先后按，D＋L＋I 表示同时按，搜 D 只匹配单独按 D 的步骤。</span></a>
+<a href="docs/demo/新手战术.md"><strong>新手战术　↗</strong><span>按 J 试探，命中接 K，被挡就按住 I。站防跳攻，S＋I 蹲防扫腿。打开 Markdown 原文。</span></a>
+</div>
+<section id="demo" aria-labelledby="programs">
+<div class="title"><div><div class="no">本机文件　/　Windows 64 位</div><h2 id="programs">两版程序，分别留存</h2>
+<p>本机核显复测暂停，两个版本都未保证图形稳定。请先<a href="#watch" class="under">看回放</a>，暂不在这台电脑上试跑。</p></div></div>
+<div class="editions">
+<article class="buildCard" id="candidate">
+<h3>新候选　<code>f0d3fa29</code></h3>
+<p>含 11 节练习、设置和赛后反制建议。仅通过无头验收，未签名，核显整场验证未完成。</p>
+<a class="dir" id="rcDir" href="dist/Meme-Mayhem-RC-f0d3fa29/">dist/Meme-Mayhem-RC-f0d3fa29/ ↗</a>
+<div class="pathbar"><input readonly aria-label="新候选所在的文件夹" id="rcPath" value="dist&#92;Meme-Mayhem-RC-f0d3fa29" spellcheck="false"><button type="button" class="copy" id="rcCopy" aria-label="复制新候选文件夹路径"><svg aria-hidden="true"><use href="#i-copy"/></svg>复制目录</button></div>
+<div class="hint" id="rcFeedback" role="status" hidden></div>
+<div class="buildLinks"><a href="candidates/f0d3fa29/game/CONTROLS.md">候选版操作手册 ↗</a><a href="docs/demo/RC-f0d3fa29/README.md">验收说明 ↗</a><a href="docs/demo/RC-f0d3fa29/verification.json">核验记录 ↗</a></div>
+</article>
+<article class="buildCard" id="retained">
+<h3>留存版　<code>420b97fa</code></h3>
+<p>此前通过一次验收的 Plus 渲染修正版。仍保留原文件，键位和练习方式见旧版指南。</p>
+<a class="dir" id="dir" href="dist/Meme-Mayhem/">dist/Meme-Mayhem/ ↗</a>
+<div class="pathbar"><input readonly aria-label="留存版所在的文件夹" id="path" value="dist&#92;Meme-Mayhem" spellcheck="false"><button type="button" class="copy" id="copy" aria-label="复制留存版文件夹路径"><svg aria-hidden="true"><use href="#i-copy"/></svg>复制目录</button></div>
 <div class="hint" id="feedback" role="status" hidden></div>
-<p class="hint">按 <kbd>Win</kbd> + <kbd>E</kbd> 打开资源管理器，把路径粘贴到地址栏，按 <kbd>Enter</kbd> 运行。本机已有程序可直接启动。仅有源码时请看<a class="under" href="game/TESTING.md">构建说明</a>。</p></div>
+<div class="buildLinks"><a href="docs/demo/README.md">旧版指南 ↗</a><a href="docs/demo/Plus-渲染核验清单.json">核验清单 ↗</a><a href="game/TESTING.md">构建说明 ↗</a></div>
+</article>
+</div>
+<p class="hint">只定位文件时，复制目录到资源管理器地址栏即可。也可从总览所在文件夹进入上方相对目录。两版文件都叫 <code>Meme-Mayhem.exe</code>，请按目录区分。获准恢复图形验证后，双击对应的 EXE 即可，无需安装 Godot。</p>
+<div class="quick" id="rcKeys">
+<h3>新候选入门　<code>f0d3fa29</code></h3>
+<div class="steps">
+<p><b>选模式</b>主菜单按 <kbd>Enter</kbd> 单人开战。首行按 ← 或 → 改双人，<kbd>Tab</kbd> 换机体。</p>
+<p><b>先练一招</b><kbd>F3</kbd> 看演示，左右选机体，<kbd>Enter</kbd> 接管，<kbd>F5</kbd> 换课。先练轻击命中接重击。</p>
+<p><b>查招与暂停</b><kbd>F1</kbd> 看招表，<kbd>F4</kbd> 打开设置，<kbd>Esc</kbd> 暂停或继续。等页面切换后再按下一键。</p>
+</div>
+<p class="seats"><b>1P</b>　A / D 左右，W 跳，S 蹲　·　J 轻击，K 重击，L 技能，I 防御<br><b>2P</b>　← / → 左右，↑ 跳，↓ 蹲　·　1 轻击，2 重击，3 技能，5 防御</p>
+<p class="hint">前指向对手，换边后方向反过来。按住防御挡跳攻，下＋防御挡扫腿。练习使用 1P 键位。<a class="under" href="docs/demo/出招与反制.html">切换朝向和手柄查招 ↗</a></p>
+</div>
+<details id="oldKeys"><summary>留存版 420b97fa　·　展开旧版键位、连段与历史截图</summary>
 <div class="how"><div><h3><svg aria-hidden="true"><use href="#i-play"/></svg> 先看演示</h3><p>主菜单按 <kbd>F3</kbd>，用 <kbd>←</kbd> <kbd>→</kbd> 切换招式。按 <kbd>Enter</kbd> 接管当前测试机，进入满气练习。</p></div>
 <div><h3><svg aria-hidden="true"><use href="#i-pad"/></svg> 单人对战</h3><p>默认新手难度。按 <kbd>Tab</kbd> 对调测试机，按 <kbd>Enter</kbd> 开战。每回合 75 秒，先赢两回合获胜。</p></div>
 <div><h3><svg aria-hidden="true"><use href="#i-ppl"/></svg> 同键盘双人</h3><p>在“开始对战”一行按 <kbd>←</kbd> <kbd>→</kbd> 切到“本地双人”，再按 <kbd>Enter</kbd>。2P 可用数字行或小键盘。</p></div></div>
@@ -233,98 +503,483 @@ body:has(dialog[open]){overflow:hidden}
 <div class="key"><small>上挑</small><kbd>J</kbd> → <kbd>J</kbd> → <kbd>J</kbd> → <kbd>K</kbd></div><div class="key"><small>接浮空</small><kbd>J</kbd> → <kbd>K</kbd> → <kbd>S</kbd> + <kbd>L</kbd></div>
 <p>满气近身按 K + L。看到 8/9 后，五秒内按 L 放第九击。对手可以跳开或防住。</p></div>
 <p class="hint">先用站立靶看命中闪光，再换格挡靶练停手。打空或被挡就别急着接下一招。</p></div></div>
-</div></section>
-<section id="library" class="library"><div class="wrap"><div><div class="no">02　/　ROSTER</div><h2>100 位人物创意</h2><p>誓约的“反悔”取自王境泽的真香梗，回响的“留招”来自俞涛的九转大肠。人物卡收录梗的出处与玩法提案，试玩版只开放两台机械测试机。</p><a class="btn" href="design/人物检索.html"><svg aria-hidden="true"><use href="#i-cards"/></svg> 检索全部人物 <svg aria-hidden="true"><use href="#i-ext"/></svg></a></div>
+<details class="history"><summary>历史画面 · 补键修正前的 Plus 实机图（5 张）</summary><noscript><div class="files"><a href="docs/demo/duel.png">屋顶对决</a> <a href="docs/demo/menu.png">主菜单</a> <a href="docs/demo/hit.png">推掌命中</a> <a href="docs/demo/blocked.png">第九击被挡</a> <a href="docs/demo/result.png">回合结算</a></div></noscript>
+<figure class="screen"><button id="focusShot" class="shot" aria-label="放大当前实机截图"><img loading="lazy" id="mainShot" src="docs/demo/duel.png" alt="橙红誓约与蓝白回响在李子坝夜市对峙" width="1280" height="720"></button>
+<figcaption class="caption"><div class="thumbs" role="group" aria-label="实机截图，左右键切换，回车放大"><button type="button" aria-label="屋顶对决" title="屋顶对决" aria-pressed="true" data-name="屋顶对决"><img loading="lazy" src="docs/demo/duel.png" alt="橙红誓约与蓝白回响在李子坝夜市对峙"></button><button type="button" aria-label="主菜单" title="主菜单" aria-pressed="false" data-name="主菜单"><img loading="lazy" src="docs/demo/menu.png" alt="对战与练习模式选择"></button><button type="button" aria-label="推掌命中" title="推掌命中" aria-pressed="false" data-name="推掌命中"><img loading="lazy" src="docs/demo/hit.png" alt="机械测试机近身命中的闪光"></button><button type="button" aria-label="第九击被挡" title="第九击被挡" aria-pressed="false" data-name="第九击被挡"><img loading="lazy" src="docs/demo/blocked.png" alt="第九击触发格挡时的反馈"></button><button type="button" aria-label="回合结算" title="回合结算" aria-pressed="false" data-name="回合结算"><img loading="lazy" src="docs/demo/result.png" alt="胜负结算与换边重赛菜单"></button></div>
+<div class="figmeta"><button id="bigShot"><strong id="shotTitle" aria-live="polite">屋顶对决</strong> <svg aria-hidden="true"><use href="#i-expand"/></svg></button><span id="shotVersion">补键修正前的 Plus 实机截图</span></div></figcaption>
+</figure></details>
+</details>
+<p class="hint perf">两版均保留垂直同步和 60 FPS 上限，实际帧率待验证。<a href="docs/demo/核显超时诊断.md" class="under">查看核显记录 ↗</a></p>
+</section>
+<h3 class="samplesTitle">历史实机图</h3>
+<div class="replayStills"><b>回放定格 · c29c9302</b><a class="replayPic" href="docs/demo/night/step-0126.png" data-title="02.07 秒 · 准备反悔 · c29c9302">02.07 秒　准备反悔 ↗</a><a class="replayPic" href="docs/demo/night/step-1102.png" data-title="18.33 秒 · 精准防御后反打 · c29c9302">18.33 秒　防住后反打 ↗</a></div>
+<p class="hint">下方教学图来自 3cf6bdc1。回放和教学图均早于本次候选。点击放大，按 ← → 翻图，Esc 返回。</p>
+<div class="lessons">
+<article><a class="lessonPic" href="docs/demo/night/menu.png" data-title="开局选人 · 3cf6bdc1"><img loading="lazy" src="docs/demo/night/menu.png" alt="开局选人的实机画面"><h3>开局选人 <span aria-hidden="true">↗</span></h3></a><p>先看两台测试机的机制。默认单人对战，按 Enter 挑战电脑。</p></article>
+<article><a class="lessonPic" href="docs/demo/night/controls.png" data-title="F1　对照键位 · 3cf6bdc1"><img loading="lazy" src="docs/demo/night/controls.png" alt="F1　对照键位的实机画面"><h3>F1　对照键位 <span aria-hidden="true">↗</span></h3></a><p>1P 用 WASD 移动，J、K、L、I 对应轻击、重击、技能、防御。2P 用方向键和 1、2、3、5。</p></article>
+<article><a class="lessonPic" href="docs/demo/night/blocked.png" data-title="F3　看第九击 · 3cf6bdc1"><img loading="lazy" src="docs/demo/night/blocked.png" alt="F3　看第九击的实机画面"><h3>F3　看第九击 <span aria-hidden="true">↗</span></h3></a><p>主菜单按 F3，左右选演示。图中 2P 按住 5 防住第九击，只扣 2 点。按 Enter 接手练习。</p></article>
+<article><a class="lessonPic" href="docs/demo/night/settings.png" data-title="F4　查看设置 · 3cf6bdc1"><img loading="lazy" src="docs/demo/night/settings.png" alt="F4　查看设置的实机画面"><h3>F4　查看设置 <span aria-hidden="true">↗</span></h3></a><p>图中为默认流畅档。保留垂直同步和 60 FPS 上限。</p></article>
+<article><a class="lessonPic" href="docs/demo/night/practice.png" data-title="F5　练命中确认 · 3cf6bdc1"><img loading="lazy" src="docs/demo/night/practice.png" alt="F5　练命中确认的实机画面"><h3>F5　练命中确认 <span aria-hidden="true">↗</span></h3></a><p>练习中按 F5 切到「命中确认」。轻击命中再接重击，图中两击打掉 16 点。</p></article>
+<article><a class="lessonPic" href="docs/demo/night/duel.png" data-title="双人开局 · 3cf6bdc1"><img loading="lazy" src="docs/demo/night/duel.png" alt="双人开局的实机画面"><h3>双人开局 <span aria-hidden="true">↗</span></h3></a><p>前后以对手为准。换边后，朝对手走的方向也要换。</p></article>
+<article><a class="lessonPic" href="docs/demo/night/hit.png" data-title="誓约的三连击 · 3cf6bdc1"><img loading="lazy" src="docs/demo/night/hit.png" alt="誓约的三连击的实机画面"><h3>誓约的三连击 <span aria-hidden="true">↗</span></h3></a><p>贴近后松开方向，依次按 J → J → K。第一拳被挡就停手。</p></article>
+<article><a class="lessonPic" href="docs/demo/night/ko.png" data-title="决胜一击 · 3cf6bdc1"><img loading="lazy" src="docs/demo/night/ko.png" alt="决胜一击的实机画面"><h3>决胜一击 <span aria-hidden="true">↗</span></h3></a><p>重击命中后，誓约举拳，回响倒地。<a class="lessonPic" href="docs/demo/night/finish.png" data-title="K.O. 前的重击接触瞬间 · 3cf6bdc1">对照命中瞬间 ↗</a></p></article>
+<article><a class="lessonPic" href="docs/demo/night/result.png" data-title="赛后看反制 · 3cf6bdc1"><img loading="lazy" src="docs/demo/night/result.png" alt="赛后看反制的实机画面"><h3>赛后看反制 <span aria-hidden="true">↗</span></h3></a><p>这局 2P 吃了 14 次重击。看结算建议，再去练习里试「挡后反打」。</p></article>
+</div></div></section>
+<section id="library" class="library"><div class="wrap"><div><div class="no">03　/　ROSTER</div><h2>100 位人物创意</h2><p>誓约的“反悔”取自王境泽的真香梗，回响的“留招”来自俞涛的九转大肠。试玩版可操作的只有这两台机械测试机。</p><p>100 张文字卡仅供浏览，可按姓名、梗和招式检索。每张都把公开出处和原创玩法分开写。</p><a class="btn" href="design/人物检索.html"><svg aria-hidden="true"><use href="#i-cards"/></svg> 检索全部人物 <svg aria-hidden="true"><use href="#i-ext"/></svg></a><div class="audit"><a class="under" href="design/首批核验.md">四轮资料核对记录 ↗</a><p>98 人有可读正文或资料条目。82 号据媒体转述，93 号据央视节目说明。人物卡可离线读，外部出处需联网。</p></div></div>
 <div class="sample"><a href="design/人物检索.html#fighter-01"><i>01</i><b>王境泽</b><span>什么时候违背誓言，换来一次强化？</span><svg aria-hidden="true"><use href="#i-ext"/></svg></a><a href="design/人物检索.html#fighter-02"><i>02</i><b>俞涛</b><span>第九击一直不出，对手敢先动吗？</span><svg aria-hidden="true"><use href="#i-ext"/></svg></a><a href="design/人物检索.html#fighter-03"><i>03</i><b>卡比·拉梅</b><span>一招截断花哨连段，遇到单拳怎么办？</span><svg aria-hidden="true"><use href="#i-ext"/></svg></a><a href="design/人物检索.html#fighter-04"><i>04</i><b>尤塞恩·博尔特</b><span>回头笑一下，还能赶上对手的落点吗？</span><svg aria-hidden="true"><use href="#i-ext"/></svg></a></div></div></section>
-<section class="art" id="gallery"><div class="wrap pad">
-<div class="title"><div><div class="no">03　/　STUDIO</div><h2>从概念手板到静态雕塑</h2><p>前四张人物卡各有一件独立的数字手办，仅供静态观赏，未接入对战。选择人物，再点图查看完整原图。</p></div></div>
-<div class="artist" aria-label="选择手办"><button aria-pressed="true" data-index="0"><img src="art/maquettes/wang/preview/Front.png" alt="" loading="lazy"><span><b>王境泽</b><small>真香</small></span></button><button aria-pressed="false" data-index="1"><img src="art/maquettes/yu/preview/YuTao_Studio.png" alt="" loading="lazy"><span><b>俞涛</b><small>九转大肠</small></span></button><button aria-pressed="false" data-index="2"><img src="art/maquettes/khaby/preview/Studio.png" alt="" loading="lazy"><span><b>卡比·拉梅</b><small>有这么复杂吗？</small></span></button><button aria-pressed="false" data-index="3"><img src="art/maquettes/bolt/preview/Bolt_Studio.png" alt="" loading="lazy"><span><b>尤塞恩·博尔特</b><small>回头一笑</small></span></button></div>
-<div id="pair" aria-live="polite"></div>
-<template id="piece-0"><div class="stage">
-<figure><button class="zoom" aria-label="放大王境泽概念手板主姿势与三视图"><img id="drawing" src="art/concepts/王境泽_真香_三维卡通人物设定手板_主姿势与三视图.png" alt="王境泽概念手板主姿势与三视图"><span><svg aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption><b>A</b> 概念手板 · 主姿势</figcaption></figure>
-<figure><button class="zoom" aria-label="放大王境泽静态手办全身渲染"><img id="studio" src="art/maquettes/wang/preview/Front.png" alt="王境泽静态手办全身渲染"><span><svg aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption><b>B</b> 静态手办 · 棚拍</figcaption></figure>
-<div class="notes"><button class="zoom detail" aria-label="放大王境泽手办细节"><img id="detail" src="art/maquettes/wang/preview/Portrait.png" alt="王境泽手办细节"><span><svg aria-hidden="true"><use href="#i-expand"/></svg></span></button>
-<h3>碗沿与筷尖</h3><p>看筷子夹住的那口饭，再看端碗的手指和青花纹样。手办选用张口尝饭的瞬间。</p><a class="textlink" href="design/人物检索.html#fighter-01">王境泽的玩法卡 <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
-<div class="files"><a href="art/maquettes/wang/preview/ThreeQuarter.png" class="preview">斜侧面 <svg aria-hidden="true"><use href="#i-expand"/></svg></a><a href="art/maquettes/wang/preview/Back.png" class="preview">背面 <svg aria-hidden="true"><use href="#i-expand"/></svg></a>
-<a href="art/maquettes/wang/">源文件目录 <svg aria-hidden="true"><use href="#i-down"/></svg></a><a href="art/maquettes/wang/Zhenxiang.glb" download>GLB <svg aria-hidden="true"><use href="#i-down"/></svg></a><a href="art/maquettes/wang/README.md">手办说明 <svg aria-hidden="true"><use href="#i-ext"/></svg></a></div>
-</div></div></template><template id="piece-1"><div class="stage">
-<figure><button class="zoom" aria-label="放大俞涛概念手板主姿势与三视图"><img id="drawing" src="art/concepts/俞涛_九转大肠_三维卡通人物设定手板_主姿势与三视图.png" alt="俞涛概念手板主姿势与三视图"><span><svg aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption><b>A</b> 概念手板 · 主姿势</figcaption></figure>
-<figure><button class="zoom" aria-label="放大俞涛静态手办全身渲染"><img id="studio" src="art/maquettes/yu/preview/YuTao_Studio.png" alt="俞涛静态手办全身渲染"><span><svg aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption><b>B</b> 静态手办 · 棚拍</figcaption></figure>
-<div class="notes"><button class="zoom detail" aria-label="放大俞涛手办细节"><img id="detail" src="art/maquettes/yu/preview/YuTao_Detail.png" alt="俞涛手办细节"><span><svg aria-hidden="true"><use href="#i-expand"/></svg></span></button>
-<h3>向观众倾斜的盘子</h3><p>双手把盘子向前托起，盘中五个肠卷各自成形。近景里能看到卷心、酱汁和香菜。</p><a class="textlink" href="design/人物检索.html#fighter-02">俞涛的玩法卡 <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
-<div class="files"><a href="art/maquettes/yu/YuTao_Views.png" class="preview">四视图 <svg aria-hidden="true"><use href="#i-expand"/></svg></a>
-<a href="art/maquettes/yu/">源文件目录 <svg aria-hidden="true"><use href="#i-down"/></svg></a><a href="art/maquettes/yu/YuTao.glb" download>GLB <svg aria-hidden="true"><use href="#i-down"/></svg></a><a href="art/maquettes/yu/README.md">手办说明 <svg aria-hidden="true"><use href="#i-ext"/></svg></a></div>
-</div></div></template><template id="piece-2"><div class="stage">
-<figure><button class="zoom" aria-label="放大卡比·拉梅概念手板主姿势与三视图"><img id="drawing" src="art/concepts/卡比·拉梅_有这么复杂吗_三维卡通人物设定手板_主姿势与三视图.png" alt="卡比·拉梅概念手板主姿势与三视图"><span><svg aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption><b>A</b> 概念手板 · 主姿势</figcaption></figure>
-<figure><button class="zoom" aria-label="放大卡比·拉梅静态手办全身渲染"><img id="studio" src="art/maquettes/khaby/preview/Studio.png" alt="卡比·拉梅静态手办全身渲染"><span><svg aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption><b>B</b> 静态手办 · 棚拍</figcaption></figure>
-<div class="notes"><button class="zoom detail" aria-label="放大卡比·拉梅手办细节"><img id="detail" src="art/maquettes/khaby/preview/Portrait.png" alt="卡比·拉梅手办细节"><span><svg aria-hidden="true"><use href="#i-expand"/></svg></span></button>
-<h3>先看手，再看眉毛</h3><p>两只手掌朝上，双眉一高一低。比较手板与雕塑的掌心角度、肩线和紫色连帽衫褶皱。</p><a class="textlink" href="design/人物检索.html#fighter-03">卡比·拉梅的玩法卡 <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
-<div class="files"><a href="art/maquettes/khaby/preview/Front.png" class="preview">正面 <svg aria-hidden="true"><use href="#i-expand"/></svg></a><a href="art/maquettes/khaby/preview/Profile.png" class="preview">侧面 <svg aria-hidden="true"><use href="#i-expand"/></svg></a><a href="art/maquettes/khaby/preview/Back.png" class="preview">背面 <svg aria-hidden="true"><use href="#i-expand"/></svg></a>
-<a href="art/maquettes/khaby/">源文件目录 <svg aria-hidden="true"><use href="#i-down"/></svg></a><a href="art/maquettes/khaby/Khaby.glb" download>GLB <svg aria-hidden="true"><use href="#i-down"/></svg></a><a href="art/maquettes/khaby/README.md">手办说明 <svg aria-hidden="true"><use href="#i-ext"/></svg></a></div>
-</div></div></template><template id="piece-3"><div class="stage">
-<figure><button class="zoom" aria-label="放大尤塞恩·博尔特概念手板主姿势与三视图"><img id="drawing" src="art/concepts/尤塞恩·博尔特_回头一笑_三维卡通人物设定手板_主姿势与三视图.png" alt="尤塞恩·博尔特概念手板主姿势与三视图"><span><svg aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption><b>A</b> 概念手板 · 主姿势</figcaption></figure>
-<figure><button class="zoom" aria-label="放大尤塞恩·博尔特静态手办全身渲染"><img id="studio" src="art/maquettes/bolt/preview/Bolt_Studio.png" alt="尤塞恩·博尔特静态手办全身渲染"><span><svg aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption><b>B</b> 静态手办 · 棚拍</figcaption></figure>
-<div class="notes"><button class="zoom detail" aria-label="放大尤塞恩·博尔特手办细节"><img id="detail" src="art/maquettes/bolt/preview/Bolt_Detail.png" alt="尤塞恩·博尔特手办细节"><span><svg aria-hidden="true"><use href="#i-expand"/></svg></span></button>
-<h3>往前跑，向后看</h3><p>前膝抬起，后脚前掌着地。雕塑采用手板左侧的跨步姿势，右侧直立三视图用于核对比例和服装。</p><a class="textlink" href="design/人物检索.html#fighter-04">尤塞恩·博尔特的玩法卡 <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
-<div class="files"><a href="art/maquettes/bolt/Bolt_Views.png" class="preview">三视图 <svg aria-hidden="true"><use href="#i-expand"/></svg></a>
-<a href="art/maquettes/bolt/">源文件目录 <svg aria-hidden="true"><use href="#i-down"/></svg></a><a href="art/maquettes/bolt/Bolt.glb" download>GLB <svg aria-hidden="true"><use href="#i-down"/></svg></a><a href="art/maquettes/bolt/README.md">手办说明 <svg aria-hidden="true"><use href="#i-ext"/></svg></a></div>
-</div></div></template>
-<p class="hint" style="color:#bcb9d0;margin-top:20px">BLEND 原件仅在本机源文件目录保存，仓库提供 GLB 静态模型与制作脚本。不同查看器的材质和光照可能与棚拍图有差异。</p></div></section></main>
+<section class="art" id="gallery" aria-label="静态手办展厅"><div class="wrap pad">
+<div class="title"><div><div class="no">03　/　STUDIO</div><h2>从概念手板到静态雕塑</h2>
+<p><span id="boardCount">18</span> 张独立概念手板中，已有 <span id="sculptureCount">15</span> 件制成静态手办并通过内部验收。均未接入对战。<span class="interactive">左图取自概念手板，右图是模型棚拍。点开看原图，按左右键翻看，按 Esc 返回。</span></p></div></div>
+<noscript><p>下方按人物列出手板、棚拍、近景、三视图及模型，点击文件名即可打开。</p></noscript>
+<div class="artist" id="artists" role="group" aria-label="选择手办，方向键切换，回车看棚拍"></div>
+<div class="rail"><button id="piecePrev" aria-label="上一件手办">← 上一件</button><strong id="pieceTitle" aria-live="polite" aria-atomic="true"></strong><button id="pieceNext" aria-label="下一件手办">下一件 →</button></div>
+<div id="pair" class="stage">
+<figure><button type="button" class="zoom"><img id="drawing" loading="lazy" decoding="async" alt=""><span><svg aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption><b>A</b>概念手板 · 主姿势</figcaption></figure>
+<figure><button type="button" class="zoom"><img id="studio" loading="lazy" decoding="async" alt=""><span><svg aria-hidden="true"><use href="#i-expand"/></svg></span></button><figcaption><b>B</b>静态手办 · 棚拍</figcaption></figure>
+<div class="notes">
+<button type="button" class="zoom detail"><img id="detail" loading="lazy" decoding="async" alt=""><span><svg aria-hidden="true"><use href="#i-expand"/></svg></span></button>
+<!-- 展厅清单。每件只维护一个 article。data-num 对应检索号，crop 取手板主姿势，ratio 为展示宽高比。
+     前三条 preview 依次为完整设定图、棚拍和近景。后续可加任意视角。按钮、计数和翻页从清单生成。 -->
+<article class="piece" data-num="01" data-name="王境泽" data-meme="真香" data-crop="8.7%" data-ratio="2/3">
+<h3><span class="fallbackName">01 · 王境泽　</span>碗沿与筷尖</h3><p>看筷子夹住的那口饭，再看端碗的手指和青花纹样。手办选用张口尝饭的瞬间。</p>
+<a class="textlink" href="design/人物检索.html#fighter-01">王境泽的玩法卡 <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+<div class="files">
+<a class="preview" href="art/concepts/王境泽_真香_三维卡通人物设定手板_主姿势与三视图.png">概念图与三视图</a>
+<a class="preview" href="art/maquettes/wang/preview/Front.png">棚拍全身</a>
+<a class="preview" href="art/maquettes/wang/preview/Portrait.png">局部近景</a>
+<a class="preview" href="art/maquettes/wang/preview/ThreeQuarter.png">斜侧面</a>
+<a class="preview" href="art/maquettes/wang/preview/Back.png">斜背面</a>
+<a href="art/maquettes/wang/Zhenxiang.glb" download>GLB ↓</a>
+<a href="art/maquettes/wang/Zhenxiang.blend" download>BLEND ↓</a>
+<a href="art/maquettes/wang/README.md">手办说明</a>
+<a href="art/maquettes/wang/">源文件目录</a>
+</div></article>
+<article class="piece" data-num="02" data-name="俞涛" data-meme="九转大肠" data-crop="2.4%" data-ratio=".642">
+<h3><span class="fallbackName">02 · 俞涛　</span>向观众倾斜的盘子</h3><p>双手把盘子向前托起，盘中五个肠卷各自成形。近景里能看到卷心、酱汁和香菜。</p>
+<a class="textlink" href="design/人物检索.html#fighter-02">俞涛的玩法卡 <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+<div class="files">
+<a class="preview" href="art/concepts/俞涛_九转大肠_三维卡通人物设定手板_主姿势与三视图.png">概念图与三视图</a>
+<a class="preview" href="art/maquettes/yu/preview/YuTao_Studio.png">棚拍全身</a>
+<a class="preview" href="art/maquettes/yu/preview/YuTao_Detail.png">局部近景</a>
+<a class="preview" href="art/maquettes/yu/YuTao_Views.png">手办四视图</a>
+<a href="art/maquettes/yu/YuTao.glb" download>GLB ↓</a>
+<a href="art/maquettes/yu/YuTao.blend" download>BLEND ↓</a>
+<a href="art/maquettes/yu/README.md">手办说明</a>
+<a href="art/maquettes/yu/">源文件目录</a>
+</div></article>
+<article class="piece" data-num="03" data-name="卡比·拉梅" data-meme="有这么复杂吗？" data-crop="4.1%" data-ratio="2/3">
+<h3><span class="fallbackName">03 · 卡比·拉梅　</span>先看手，再看眉毛</h3><p>两只手掌朝上，双眉一高一低。本次精修了手腕到指尖的颜色过渡。点开近景，对照掌心和手指。</p>
+<a class="textlink" href="design/人物检索.html#fighter-03">卡比·拉梅的玩法卡 <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+<div class="files">
+<a class="preview" href="art/concepts/卡比·拉梅_有这么复杂吗_三维卡通人物设定手板_主姿势与三视图.png">概念图与三视图</a>
+<a class="preview" href="art/maquettes/khaby/preview/Studio.png">棚拍全身</a>
+<a class="preview" href="art/maquettes/khaby/preview/Portrait.png">局部近景</a>
+<a class="preview" href="art/maquettes/khaby/preview/Front.png">正面</a>
+<a class="preview" href="art/maquettes/khaby/preview/Profile.png">侧面</a>
+<a class="preview" href="art/maquettes/khaby/preview/Back.png">背面</a>
+<a href="art/maquettes/khaby/Khaby.glb" download>GLB ↓</a>
+<a href="art/maquettes/khaby/Khaby.blend" download>BLEND ↓</a>
+<a href="art/maquettes/khaby/README.md">手办说明</a>
+<a href="art/maquettes/khaby/">源文件目录</a>
+</div></article>
+<article class="piece" data-num="04" data-name="尤塞恩·博尔特" data-meme="回头一笑" data-crop="1.3%" data-ratio=".75">
+<h3><span class="fallbackName">04 · 尤塞恩·博尔特　</span>往前跑，向后看</h3><p>前膝抬起，后脚前掌着地。雕塑采用手板左侧的跨步姿势，右侧直立三视图用于核对比例和服装。</p>
+<a class="textlink" href="design/人物检索.html#fighter-04">尤塞恩·博尔特的玩法卡 <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+<div class="files">
+<a class="preview" href="art/concepts/尤塞恩·博尔特_回头一笑_三维卡通人物设定手板_主姿势与三视图.png">概念图与三视图</a>
+<a class="preview" href="art/maquettes/bolt/preview/Bolt_Studio.png">棚拍全身</a>
+<a class="preview" href="art/maquettes/bolt/preview/Bolt_Detail.png">局部近景</a>
+<a class="preview" href="art/maquettes/bolt/Bolt_Views.png">手办三视图</a>
+<a href="art/maquettes/bolt/Bolt.glb" download>GLB ↓</a>
+<a href="art/maquettes/bolt/Bolt.blend" download>BLEND ↓</a>
+<a href="art/maquettes/bolt/README.md">手办说明</a>
+<a href="art/maquettes/bolt/">源文件目录</a>
+</div></article>
+<article class="piece" data-num="16" data-name="斯蒂芬·库里" data-meme="晚安" data-crop="0%" data-ratio=".63">
+<h3><span class="fallbackName">16 · 斯蒂芬·库里　</span>掌背贴着脸颊</h3><p>双手合拢，头向右歪。近看右颊和手背的接触，再看三视图里左腿如何承重、右膝如何弯曲。</p>
+<a class="textlink" href="design/人物检索.html#fighter-16">斯蒂芬·库里的玩法卡 <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+<div class="files">
+<a class="preview" href="art/concepts/斯蒂芬·库里_晚安_三维卡通人物设定手板_主姿势与三视图.png">概念图与三视图</a>
+<a class="preview" href="art/maquettes/curry/preview/Curry_Studio.png">棚拍全身</a>
+<a class="preview" href="art/maquettes/curry/preview/Curry_Detail.png">局部近景</a>
+<a class="preview" href="art/maquettes/curry/preview/Curry_Views.png">手办三视图</a>
+<a href="art/maquettes/curry/Curry.glb" download>GLB ↓</a>
+<a href="art/maquettes/curry/Curry.blend" download>BLEND ↓</a>
+<a href="art/maquettes/curry/README.md">手办说明</a>
+<a href="art/maquettes/curry/">源文件目录</a>
+</div></article>
+<article class="piece" data-num="41" data-name="朴载相" data-alias="PSY" data-meme="骑马舞" data-crop="3.6%" data-ratio=".65">
+<h3><span class="fallbackName">41 · 朴载相　</span>交腕，单脚撑地</h3><p>右拳压在左拳上方，抬起右脚。近景从另一侧看墨镜下的笑纹，以及交叠的袖口和领结。</p>
+<a class="textlink" href="design/人物检索.html#fighter-41">朴载相的玩法卡 <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+<div class="files">
+<a class="preview" href="art/concepts/朴载相_骑马舞_三维卡通人物设定手板_主姿势与三视图.png">概念图与三视图</a>
+<a class="preview" href="art/maquettes/psy/preview/PSY_Studio.png">棚拍全身</a>
+<a class="preview" href="art/maquettes/psy/preview/PSY_Detail.png">局部近景</a>
+<a class="preview" href="art/maquettes/psy/PSY_Views.png">手办三视图</a>
+<a href="art/maquettes/psy/PSY.glb" download>GLB ↓</a>
+<a href="art/maquettes/psy/PSY.blend" download>BLEND ↓</a>
+<a href="art/maquettes/psy/README.md">手办说明</a>
+<a href="art/maquettes/psy/">源文件目录</a>
+</div></article>
+<article class="piece" data-num="12" data-name="姚明" data-meme="发布会大笑" data-crop="0.3%" data-ratio=".633">
+<h3><span class="fallbackName">12 · 姚明　</span>从眯眼笑到扶腹</h3><p>看抬起的下巴和一高一低的嘴角，再看右手扶腹、左臂放松的姿势。笑容来自赛后发布会，全身站姿是依据手板补出的设计。</p>
+<a class="textlink" href="design/人物检索.html#fighter-12">姚明的玩法卡 <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+<div class="files">
+<a class="preview" href="art/concepts/姚明_发布会大笑_三维卡通人物设定手板_主姿势与三视图.png">概念图与三视图</a>
+<a class="preview" href="art/maquettes/yao/preview/Yao_Studio.png">棚拍全身</a>
+<a class="preview" href="art/maquettes/yao/preview/Yao_Detail.png">局部近景</a>
+<a class="preview" href="art/maquettes/yao/preview/Yao_Views.png">手办三视图</a>
+<a href="art/maquettes/yao/Yao.glb" download>GLB ↓</a>
+<a href="art/maquettes/yao/Yao.blend" download>BLEND ↓</a>
+<a href="art/maquettes/yao/README.md">手办说明</a>
+<a href="art/maquettes/yao/">源文件目录</a>
+</div></article>
+<article class="piece" data-num="19" data-name="麦凯拉·马罗尼" data-meme="不为所动" data-crop="4%" data-ratio=".537">
+<h3><span class="fallbackName">19 · 麦凯拉·马罗尼　</span>嘴角偏向一侧</h3><p>近看抿起的嘴角和微微上提的面颊。转到侧面，可以看清左手托着右臂，右手握住花束，银牌垂在胸前。</p>
+<a class="textlink" href="design/人物检索.html#fighter-19">麦凯拉·马罗尼的玩法卡 <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+<div class="files">
+<a class="preview" href="art/concepts/麦凯拉·马罗尼_不为所动_三维卡通人物设定手板_主姿势与三视图.png">概念图与三视图</a>
+<a class="preview" href="art/maquettes/maroney/preview/Maroney_Studio.png">棚拍全身</a>
+<a class="preview" href="art/maquettes/maroney/preview/Maroney_Detail.png">局部近景</a>
+<a class="preview" href="art/maquettes/maroney/Maroney_Views.png">手办三视图</a>
+<a href="art/maquettes/maroney/Maroney.glb" download>GLB ↓</a>
+<a href="art/maquettes/maroney/Maroney.blend" download>BLEND ↓</a>
+<a href="art/maquettes/maroney/README.md">手办说明</a>
+<a href="art/maquettes/maroney/">源文件目录</a>
+</div></article>
+<article class="piece" data-num="55" data-name="蔡亨愿" data-meme="还是喝一口吧" data-crop="0%" data-ratio=".691">
+<h3><span class="fallbackName">55 · 蔡亨愿　</span>话筒搁在一边</h3><p>左手举起冰茶，右手搭在膝上，眼睛看向一侧。近景里看手指怎样绕住杯身，三视图里看话筒、座椅和双脚的位置。</p>
+<a class="textlink" href="design/人物检索.html#fighter-55">蔡亨愿的玩法卡 <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+<div class="files">
+<a class="preview" href="art/concepts/蔡亨愿_还是喝一口吧_三维卡通人物设定手板_主姿势与三视图.png">概念图与三视图</a>
+<a class="preview" href="art/maquettes/hyungwon/preview/Hyungwon_Studio.png">棚拍全身</a>
+<a class="preview" href="art/maquettes/hyungwon/preview/Hyungwon_Detail.png">局部近景</a>
+<a class="preview" href="art/maquettes/hyungwon/Hyungwon_Views.png">手办三视图</a>
+<a href="art/maquettes/hyungwon/Hyungwon.glb" download>GLB ↓</a>
+<a href="art/maquettes/hyungwon/Hyungwon.blend" download>BLEND ↓</a>
+<a href="art/maquettes/hyungwon/README.md">手办说明</a>
+<a href="art/maquettes/hyungwon/">源文件目录</a>
+</div></article>
+<article class="piece" data-num="30" data-name="梅丽尔·斯特里普" data-meme="台下接句" data-crop="0%" data-ratio=".646">
+<h3><span class="fallbackName">30 · 梅丽尔·斯特里普　</span>双手拢成小喇叭</h3><p>她坐在椅子上，身体前倾，抬眼喝彩。近景看眼镜后面的视线和拢在嘴边的双手，侧面看肩膀离开椅背的距离。</p>
+<a class="textlink" href="design/人物检索.html#fighter-30">梅丽尔·斯特里普的玩法卡 <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+<div class="files">
+<a class="preview" href="art/concepts/梅丽尔·斯特里普_台下接句_三维卡通人物设定手板_主姿势与三视图.png">概念图与三视图</a>
+<a class="preview" href="art/maquettes/streep/preview/Streep_Studio.png">棚拍全身</a>
+<a class="preview" href="art/maquettes/streep/preview/Streep_Detail.png">局部近景</a>
+<a class="preview" href="art/maquettes/streep/preview/Streep_Views.png">手办三视图</a>
+<a href="art/maquettes/streep/Streep.glb" download>GLB ↓</a>
+<a href="art/maquettes/streep/Streep.blend" download>BLEND ↓</a>
+<a href="art/maquettes/streep/README.md">手办说明</a>
+<a href="art/maquettes/streep/">源文件目录</a>
+</div></article>
+<article class="piece" data-num="61" data-name="阿尔伯特·爱因斯坦" data-meme="拍照偏要吐舌" data-crop="0%" data-ratio=".629">
+<h3><span class="fallbackName">61 · 阿尔伯特·爱因斯坦　</span>白胡子下的舌尖</h3><p>抬眉，直视镜头，舌尖从白胡子下探出来。手办把照片里的坐姿改成微微前倾的站姿，连侧面也保留了吐舌的表情。</p>
+<a class="textlink" href="design/人物检索.html#fighter-61">阿尔伯特·爱因斯坦的玩法卡 <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+<div class="files">
+<a class="preview" href="art/concepts/阿尔伯特·爱因斯坦_拍照偏要吐舌_三维卡通人物设定手板_主姿势与三视图.png">概念图与三视图</a>
+<a class="preview" href="art/maquettes/einstein/preview/Einstein_Studio.png">棚拍全身</a>
+<a class="preview" href="art/maquettes/einstein/preview/Einstein_Detail.png">局部近景</a>
+<a class="preview" href="art/maquettes/einstein/Einstein_Views.png">手办三视图</a>
+<a href="art/maquettes/einstein/Einstein.glb" download>GLB ↓</a>
+<a href="art/maquettes/einstein/Einstein.blend" download>BLEND ↓</a>
+<a href="art/maquettes/einstein/README.md">手办说明</a>
+<a href="art/maquettes/einstein/">源文件目录</a>
+</div></article>
+<article class="piece" data-num="05" data-name="努斯雷特·格克切" data-meme="撒盐哥" data-crop="0%" data-ratio=".594">
+<h3><span class="fallbackName">05 · 努斯雷特·格克切　</span>手腕一弯，盐从肘尖落下</h3><p>抬起右肘，手腕拱起，指尖朝下。顺着圆框眼镜下的视线，找找盐晶从手指到肘尖的斜线。</p>
+<a class="textlink" href="design/人物检索.html#fighter-05">努斯雷特·格克切的玩法卡 <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+<div class="files">
+<a class="preview" href="art/concepts/努斯雷特·格克切_撒盐哥_三维卡通人物设定手板_主姿势与三视图.png">概念图与三视图</a>
+<a class="preview" href="art/maquettes/nusret/preview/Nusret_Studio.png">棚拍全身</a>
+<a class="preview" href="art/maquettes/nusret/preview/Nusret_Detail.png">局部近景</a>
+<a class="preview" href="art/maquettes/nusret/preview/Nusret_Views.png">手办三视图</a>
+<a href="art/maquettes/nusret/Nusret.glb" download>GLB ↓</a>
+<a href="art/maquettes/nusret/Nusret.blend" download>BLEND ↓</a>
+<a href="art/maquettes/nusret/README.md">手办说明</a>
+<a href="art/maquettes/nusret/">源文件目录</a>
+</div></article>
+<article class="piece" data-num="95" data-name="葛优" data-meme="葛优躺" data-crop="0%" data-ratio=".888">
+<h3><span class="fallbackName">95 · 葛优　</span>整个人滑进沙发里</h3><p>眼皮半垂，嘴唇微张，右臂搭在扶手上。侧面最能看清这个坐姿，腰往前滑，肩背却陷进了靠垫。</p>
+<a class="textlink" href="design/人物检索.html#fighter-95">葛优的玩法卡 <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+<div class="files">
+<a class="preview" href="art/concepts/葛优_葛优躺_三维卡通人物设定手板_主姿势与三视图.png">概念图与三视图</a>
+<a class="preview" href="art/maquettes/geyou/preview/GeYou_Studio.png">棚拍全身</a>
+<a class="preview" href="art/maquettes/geyou/preview/GeYou_Detail.png">局部近景</a>
+<a class="preview" href="art/maquettes/geyou/GeYou_Views.png">手办三视图</a>
+<a href="art/maquettes/geyou/GeYou.glb" download>GLB ↓</a>
+<a href="art/maquettes/geyou/GeYou.blend" download>BLEND ↓</a>
+<a href="art/maquettes/geyou/README.md">手办说明</a>
+<a href="art/maquettes/geyou/">源文件目录</a>
+</div></article>
+<article class="piece" data-num="09" data-name="道恩·强森" data-meme="挑眉" data-crop="0%" data-ratio=".629">
+<h3><span class="fallbackName">09 · 道恩·强森　</span>一边挑眉，一边眯眼</h3><p>双手叉腰，重心偏到一侧。看近景里画面右侧的眉峰和额纹，再比较两只眼睑张开的幅度。</p>
+<a class="textlink" href="design/人物检索.html#fighter-09">道恩·强森的玩法卡 <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+<div class="files">
+<a class="preview" href="art/concepts/道恩·强森_挑眉_三维卡通人物设定手板_主姿势与三视图.png">概念图与三视图</a>
+<a class="preview" href="art/maquettes/johnson/Johnson_Studio.png">棚拍全身</a>
+<a class="preview" href="art/maquettes/johnson/Johnson_Detail.png">局部近景</a>
+<a class="preview" href="art/maquettes/johnson/Johnson_Views.png">手办三视图</a>
+<a href="art/maquettes/johnson/Johnson.glb" download>GLB ↓</a>
+<a href="art/maquettes/johnson/Johnson.blend" download>BLEND ↓</a>
+<a href="art/maquettes/johnson/README.md">手办说明</a>
+<a href="art/maquettes/johnson/">源文件目录</a>
+</div></article>
+<article class="piece" data-num="69" data-name="雷娜塔·索拉" data-meme="数学女士" data-crop="0%" data-ratio=".690">
+<h3><span class="fallbackName">69 · 雷娜塔·索拉　</span>这道题怎么算</h3><p>她皱着眉向右上方看，嘴唇微张。困惑的神态来自表演，左边的透明几何板取意于网友后来配的数学题。</p>
+<a class="textlink" href="design/人物检索.html#fighter-69">雷娜塔·索拉的玩法卡 <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+<div class="files">
+<a class="preview" href="art/concepts/雷娜塔·索拉_数学女士_三维卡通人物设定手板_主姿势与三视图.png">概念图与三视图</a>
+<a class="preview" href="art/maquettes/sorrah/Sorrah_Studio.png">棚拍全身</a>
+<a class="preview" href="art/maquettes/sorrah/Sorrah_Detail.png">局部近景</a>
+<a class="preview" href="art/maquettes/sorrah/Sorrah_Views.png">手办三视图</a>
+<a href="art/maquettes/sorrah/Sorrah.glb" download>GLB ↓</a>
+<a href="art/maquettes/sorrah/Sorrah.blend" download>BLEND ↓</a>
+<a href="art/maquettes/sorrah/README.md">手办说明</a>
+<a href="art/maquettes/sorrah/">源文件目录</a>
+</div></article>
+</div></div>
+<p class="hint fine interactive">用 Tab 选中人物栏后，按 ← → 换人，↑ ↓ 换行，Enter 看棚拍。王境泽另附斜侧与斜背图，俞涛另附四视图。每张完整概念图都含三视图。</p>
+<aside class="drafts" id="concepts"><h3>仅有概念手板</h3><p>以下人物暂未收录手办，点击查看完整设定图。</p><div class="files">
+<a class="draftPic" data-num="14" data-title="14 · 克里斯蒂亚诺·罗纳尔多 · Siuuu（仅概念手板）" href="art/concepts/克里斯蒂亚诺·罗纳尔多_Siuuu_三维卡通人物设定手板_主姿势与三视图.png">14　克里斯蒂亚诺·罗纳尔多 · Siuuu ↗</a>
+<a class="draftPic" data-num="43" data-title="43 · 里克·阿斯特利 · 被钓到了（仅概念手板）" href="art/concepts/里克·阿斯特利_被钓到了_三维卡通人物设定手板_主姿势与三视图.png">43　里克·阿斯特利 · 被钓到了 ↗</a>
+<a class="draftPic" data-num="67" data-title="67 · 安德拉什·阿拉托 · 强颜欢笑哈罗德（仅概念手板）" href="art/concepts/安德拉什·阿拉托_强颜欢笑哈罗德_三维卡通人物设定手板_主姿势与三视图.png">67　安德拉什·阿拉托 · 强颜欢笑哈罗德 ↗</a>
+</div></aside>
+<p class="hint fine">GLB 是静态模型，BLEND 是本机可编辑源文件。不同查看器的材质与光照可能和棚拍图有差异。人物原型授权待洽。</p></div></section>
+</main>
 <footer id="docs"><div class="wrap foot"><b>项目资料</b><div>
 <a href="README.md">项目说明<svg aria-hidden="true"><use href="#i-ext"/></svg></a><a href="design/人物索引.md">人物索引<svg aria-hidden="true"><use href="#i-ext"/></svg></a><a href="design/角色交接看板.md">角色交接看板<svg aria-hidden="true"><use href="#i-ext"/></svg></a><a href="design/格斗系统研究与验收.md">格斗系统研究与验收<svg aria-hidden="true"><use href="#i-ext"/></svg></a><a href="design/首批核验.md">创意库核验<svg aria-hidden="true"><use href="#i-ext"/></svg></a></div>
 <a href="#top">返回顶部 <svg aria-hidden="true"><use href="#i-up"/></svg></a></div></footer>
-<dialog id="viewer" aria-labelledby="viewerTitle"><div class="stageHeader"><span id="viewerTitle"></span><a target="_blank" rel="noopener" id="full">原图 <svg aria-hidden="true"><use href="#i-ext"/></svg></a><button id="closeViewer" autofocus>关闭 <svg aria-hidden="true"><use href="#i-x"/></svg></button></div><img id="big" alt=""></dialog>
+<dialog id="viewer" aria-labelledby="viewerTitle"><div class="stageHeader">
+<span id="viewerTitle" aria-live="polite"></span><a target="_blank" rel="noopener" id="full">原图 <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+<button id="closeViewer" autofocus>关闭 <svg aria-hidden="true"><use href="#i-x"/></svg></button></div>
+<img id="big" alt="">
+<div class="rail"><button id="imagePrev" aria-label="上一张图">← 上一张</button><span id="position"></span><button id="imageNext" aria-label="下一张图">下一张 →</button></div>
+</dialog>
 <script>
+'use strict';
 const $=id=>document.getElementById(id);
-const shot=$('mainShot'), dialog=$('viewer'), path=$('path');
-const tabs=Array.from(document.querySelectorAll('.artist button'));
-const thumbs=Array.from(document.querySelectorAll('.thumbs button'));
-function expand(src,alt){
-  $('viewerTitle').textContent=alt;
-  $('big').alt=alt;
-  $('big').src=src;
-  $('full').href=src;
-  dialog.showModal();
-}
-function enlarge(img){expand(img.getAttribute('src'),img.alt)}
-$('focusShot').onclick=$('bigShot').onclick=()=>enlarge(shot);
-$('closeViewer').onclick=()=>dialog.close();
-dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
-dialog.addEventListener('close',()=>$('big').removeAttribute('src'));
-thumbs.forEach(btn=>btn.onclick=()=>{
-  thumbs.forEach(b=>b.setAttribute('aria-pressed',b===btn));
-  const pic=btn.querySelector('img');
-  shot.src=pic.getAttribute('src');
-  shot.alt=pic.alt;
-  $('shotTitle').textContent=btn.dataset.name;
+const shot=$('mainShot'), dialog=$('viewer');
+const pieces=[...document.querySelectorAll('.piece')];
+const thumbs=[...document.querySelectorAll('.thumbs button')];
+const shots=thumbs.map(b=>{const img=b.querySelector('img');return {
+  src:img.getAttribute('src'),alt:img.alt,title:b.dataset.name+' · '+$('shotVersion').textContent
+}});
+const sets=pieces.map(p=>[...p.querySelectorAll('.preview')].map(a=>{
+  const title=p.dataset.name+' · '+a.textContent;
+  return {src:a.getAttribute('href'),title,alt:title+'（'+p.dataset.meme+'）'};
+}));
+const tabs=pieces.map((p,i)=>{
+  const button=document.createElement('button'), badge=document.createElement('i');
+  const label=document.createElement('span'), name=document.createElement('b'), theme=document.createElement('small');
+  button.type='button';button.dataset.index=i;
+  button.setAttribute('aria-controls','pair');
+  name.textContent=p.dataset.name;
+  theme.textContent=(p.dataset.alias?p.dataset.alias+' · ':'')+p.dataset.meme;
+  badge.textContent=p.dataset.num;
+  label.append(name,theme);button.append(badge,label);$('artists').append(button);
+  return button;
 });
+$('pieceCount').textContent=$('sculptureCount').textContent=pieces.length;
+$('boardCount').textContent=pieces.length+document.querySelectorAll('.draftPic').length;
+let still=0,person=0,album=[],frame=0;
+const wrapIndex=(i,n)=>(i+n)%n;
+function mark(buttons,index){
+  buttons.forEach((b,j)=>{b.setAttribute('aria-pressed',String(j===index));b.tabIndex=j===index?0:-1});
+}
+function showShot(i){
+  still=wrapIndex(i,shots.length);mark(thumbs,still);
+  const item=shots[still];
+  shot.src=item.src;shot.alt=item.alt;
+  $('shotTitle').textContent=thumbs[still].dataset.name;
+  $('focusShot').setAttribute('aria-label','放大实机图 · '+item.title);
+}
 function select(i){
-  tabs.forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
-  $('pair').replaceChildren($('piece-'+i).content.cloneNode(true));
-  $('pair').style.setProperty('--crop',['8.7%','2.4%','4.1%','1.3%'][i]);
-  $('pair').style.setProperty('--portrait',['2/3','.642','2/3','.75'][i]);
-  $('pair').querySelectorAll('.zoom').forEach(b=>b.onclick=()=>enlarge(b.querySelector('img')));
-  $('pair').querySelectorAll('.preview').forEach(a=>a.onclick=e=>{
-    if(e.ctrlKey||e.metaKey||e.shiftKey)return;
-    e.preventDefault();
-    expand(a.getAttribute('href'),tabs[i].querySelector('b').textContent+' · '+a.textContent.trim());
+  person=wrapIndex(i,pieces.length);mark(tabs,person);
+  pieces.forEach((p,j)=>p.hidden=person!==j);
+  const item=pieces[person].dataset;
+  $('pieceTitle').textContent=item.num+'　'+item.name+' · '+item.meme;
+  $('pair').style.setProperty('--crop',item.crop);
+  $('pair').style.setProperty('--portrait',item.ratio);
+  ['drawing','studio','detail'].forEach((id,k)=>{
+    const img=$(id), photo=sets[person][k];
+    img.alt=photo.alt;img.src=photo.src;
+    img.parentElement.setAttribute('aria-label','放大'+photo.title);
+    img.parentElement.onclick=()=>openAlbum(sets[person],k);
   });
 }
-tabs.forEach((btn,i)=>btn.onclick=()=>select(i));
-select(0);
-if(location.protocol==='file:'){
-  const exe=new URL('dist/Meme-Mayhem/Meme-Mayhem.exe',location.href);
-  const local=decodeURIComponent(exe.pathname);
-  path.value=exe.host?('\\\\'+exe.host+local.replaceAll('/','\\')):/^\/[A-Za-z]:\//.test(local)?local.slice(1).replaceAll('/','\\'):local;
+function turn(i){
+  frame=wrapIndex(i,album.length);
+  const image=album[frame];
+  $('viewerTitle').textContent=image.title;
+  $('big').alt=image.alt;$('big').src=image.src;
+  $('full').href=image.src;$('position').textContent=(frame+1)+' / '+album.length;
+  if(album===shots)showShot(frame);
 }
-path.onclick=()=>path.select();
-$('copy').onclick=async()=>{
-  let done=false;
-  try{await navigator.clipboard.writeText(path.value);done=true}catch{
-    path.focus();path.select();
-    try{done=document.execCommand('copy')}catch{}
+function openAlbum(images,i){
+  album=images;turn(i);
+  dialog.showModal();
+}
+function navigate(e,index,count,apply){
+  if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
+  const keys={ArrowLeft:index-1,ArrowRight:index+1,Home:0,End:count-1};
+  if(!Object.prototype.hasOwnProperty.call(keys,e.key))return;
+  e.preventDefault();
+  apply(wrapIndex(keys[e.key],count));
+}
+function bindPicker(buttons,choose,expand){
+  buttons.forEach((b,i)=>{
+    b.onclick=()=>choose(i);
+    b.onkeydown=e=>{
+      if(e.key==='Enter'){e.preventDefault();expand(i);return}
+      if(buttons===tabs && (e.key==='ArrowUp'||e.key==='ArrowDown') &&
+         !e.altKey&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey){
+        e.preventDefault();
+        const cols=getComputedStyle($('artists')).gridTemplateColumns.split(' ').length;
+        const last=buttons.length-1;
+        const j=e.key==='ArrowUp' ? (i<cols?i:i-cols) :
+          (Math.floor(i/cols)===Math.floor(last/cols)?i:Math.min(last,i+cols));
+        choose(j);buttons[j].focus();return;
+      }
+      navigate(e,i,buttons.length,j=>{choose(j);buttons[j].focus()});
+    };
+  });
+}
+bindPicker(thumbs,showShot,i=>openAlbum(shots,i));
+bindPicker(tabs,select,i=>{select(i);openAlbum(sets[i],1)});
+$('focusShot').onclick=$('bigShot').onclick=()=>openAlbum(shots,still);
+$('focusShot').onkeydown=$('bigShot').onkeydown=e=>navigate(e,still,shots.length,showShot);
+$('piecePrev').onclick=()=>select(person-1);
+$('pieceNext').onclick=()=>select(person+1);
+$('piecePrev').onkeydown=$('pieceNext').onkeydown=e=>navigate(e,person,pieces.length,select);
+pieces.forEach((p,i)=>p.querySelectorAll('.preview').forEach((a,j)=>{
+  a.onclick=e=>{
+    if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+    e.preventDefault();openAlbum(sets[i],j);
+  };
+}));
+$('imagePrev').onclick=()=>turn(frame-1);
+$('imageNext').onclick=()=>turn(frame+1);
+dialog.onkeydown=e=>navigate(e,frame,album.length,turn);
+$('closeViewer').onclick=()=>dialog.close();
+dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
+dialog.addEventListener('close',()=>{
+  $('big').removeAttribute('src');
+  if(album===shots&&thumbs.includes(document.activeElement))thumbs[still].focus();
+});
+function bindPhotos(selector){
+  const links=[...document.querySelectorAll(selector)];
+  const photos=links.map(a=>({src:a.getAttribute('href'),title:a.dataset.title,alt:a.dataset.title}));
+  links.forEach((a,i)=>a.onclick=e=>{
+    if(e.ctrlKey||e.metaKey||e.altKey||e.shiftKey||!dialog.showModal)return;
+    e.preventDefault();openAlbum(photos,i);
+  });
+}
+bindPhotos('.lessonPic');
+bindPhotos('.draftPic');
+bindPhotos('.replayPic');
+const replay=$('replay'),statusLine=$('cueStatus');
+const cueButtons=[...document.querySelectorAll('.cuebar button')];
+const rates=[...document.querySelectorAll('.rates button')];
+// 第 i 帧在 i/15 秒显示第 4i+2 步。按第一个已采到该动作的画面分段。
+const tips=[
+  [0,'橙色是誓约，蓝色是回响。','滑盘会回来，按住 I 防两次。'],
+  [20,'誓约立誓不用重击。','滑盘会回来，按住 I 防两次。'],
+  [31,'誓约挡住滑盘，盘还会回来。','继续按住 I，别急着还手。'],
+  [41,'滑盘来回都被挡住，没掉血。','两次都挡完再松开 I。'],
+  [66,'看誓约怎样反悔出推掌。','回响可按住 5，提前站防。'],
+  [70,'推掌没被挡，回响掉了 21 点。','回响可按住 5，提前站防。'],
+  [101,'回响的轻击打中了。','小心下一招，按住 I 防守。'],
+  [103,'回响轻击命中，存下末击。','停手也可能再打，按住 I。'],
+  [122,'存下的末击打中，誓约掉 13 点。','看对手留招，先别松防。'],
+  [148,'回响按住 5，挡住了重击。','贴得近，能动时松防点 1。'],
+  [154,'回响松防点 1，打中收招的誓约。','贴得近，能动时松防点 1。'],
+  [167,'回响又用轻击起手。','先挡第一拳，别急着抢攻。'],
+  [171,'回响轻击接上挑，誓约浮空。','先挡第一拳，别急着抢攻。'],
+  [187,'回响开大，先看前八击。','提前按住 I，挡住第一击。'],
+  [201,'八击打完，第九击还存着。','趁空当按住 I，等最后一下。'],
+  [218,'回响另按 3，才放出第九击。','八击后有空当，按住 I 能挡。'],
+  [223,'第九击被挡，誓约只掉 2 点。','八击后有空当，按住 I 能挡。'],
+  [251,'誓约按 S＋L 立誓不防御。','松开两键，快挨打时点 I。'],
+  [271,'誓约点 I，准备精准防御。','先立誓再点防，按早有破绽。'],
+  [272,'精准防御接住上挑，自动还手。','普通格挡后，要自己出拳。'],
+  [275,'精准防御自动反打，扣 17 点。','普通格挡后，要自己出拳。']
+];
+let pendingCue=null,lastTip=null,activeCue=null;
+function updateGuide(){
+  const frame=Math.floor((replay.currentTime||0)*15+1e-6);
+  let tip=tips[0],active=null;
+  for(const t of tips){if(frame<t[0])break;tip=t}
+  for(const b of cueButtons){if(frame<Number(b.dataset.frame))break;active=b}
+  if(active!==activeCue){
+    if(activeCue)activeCue.removeAttribute('aria-current');
+    if(active)active.setAttribute('aria-current','true');
+    activeCue=active;
   }
-  $('feedback').hidden=false;
-  $('feedback').textContent=done?'路径已复制，请粘贴到资源管理器地址栏。':'路径已选中，请按 Ctrl + C 复制。';
-};
+  if(tip===lastTip)return;
+  $('inMatch').textContent=tip[1];
+  $('tryNext').textContent=tip[2];
+  lastTip=tip;
+}
+function syncRate(){
+  for(const b of rates)b.setAttribute('aria-pressed',String(Number(b.dataset.rate)===replay.playbackRate));
+}
+rates.forEach(b=>b.onclick=()=>{
+  try{
+    const rate=Number(b.dataset.rate);
+    replay.playbackRate=rate;
+    replay.defaultPlaybackRate=rate;
+    syncRate();
+  }catch{statusLine.textContent='请用播放器调速。'}
+});
+replay.addEventListener('ratechange',syncRate);
+for(const evt of ['timeupdate','seeking','seeked','pause','play','ended','loadeddata']){
+  replay.addEventListener(evt,updateGuide);
+}
+function seekCue(button){
+  // 显示时间保留两位小数，跳转使用帧号，避免落在前一帧。
+  replay.currentTime=Number(button.dataset.frame)/15;
+  updateGuide();
+  statusLine.textContent='点时间定位';
+}
+replay.addEventListener('loadedmetadata',()=>{
+  if(pendingCue){seekCue(pendingCue);pendingCue=null}
+  syncRate();updateGuide();
+});
+replay.addEventListener('error',()=>{
+  pendingCue=null;
+  statusLine.textContent='读取失败，可保存 MP4 在本地查看。';
+});
+cueButtons.forEach(button=>{
+  button.onclick=()=>{
+    if(replay.readyState>=1){pendingCue=null;seekCue(button);return}
+    const first=pendingCue===null;
+    pendingCue=button;
+    statusLine.textContent='读取中…';
+    if(first)replay.load();
+  };
+});
+updateGuide();
+showShot(0);select(0);
+$('gallery').setAttribute('data-ready','true');
+function bindFolder(link,input,button,feedback){
+  if(location.protocol==='file:'){
+    const folder=new URL(link.getAttribute('href'),location.href);
+    const local=decodeURIComponent(folder.pathname).replace(/\/$/,'');
+    input.value=folder.host?('\\\\'+folder.host+local.replaceAll('/','\\')):
+      /^\/[A-Za-z]:\//.test(local)?local.slice(1).replaceAll('/','\\'):local;
+  }
+  input.onclick=()=>input.select();
+  button.onclick=async()=>{
+    let done=false;
+    try{await navigator.clipboard.writeText(input.value);done=true}catch{
+      input.focus();input.select();
+      try{done=document.execCommand('copy')}catch{}
+    }
+    feedback.hidden=false;
+    feedback.textContent=done?'目录已复制，可粘贴到资源管理器地址栏。':'目录已选中，请按 Ctrl + C 复制。';
+  };
+}
+bindFolder($('rcDir'),$('rcPath'),$('rcCopy'),$('rcFeedback'));
+bindFolder($('dir'),$('path'),$('copy'),$('feedback'));
 </script></body></html>
