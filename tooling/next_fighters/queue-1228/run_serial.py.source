@@ -1,0 +1,1042 @@
+"""Windows single-slot queue. Call the same absolute script in every worktree."""
+import ctypes as c
+from ctypes import wintypes as w
+import os
+import hashlib
+import json
+from functools import lru_cache
+import re
+from pathlib import Path
+import subprocess
+import sys
+import time
+
+ROOT = Path(__file__).resolve().parent / ".serial"
+# Minimum free RAM and remaining commit, in MiB. Keep opaque launchers conservative.
+LIMITS = {"headless":(1792,1536), "import":(2304,2048),
+          "fighter":(2816,2560), "blender":(3584,3072),
+          "qemu":(4096,3584), "other":(4096,3584),
+          "readback":(1792,1536), "geometry":(2304,2048), "geobatch":(2560,2304),
+          "geoscan":(2816,2560), "sections":(2112,1856)}
+LEGACY=(4096,3584)
+NEST = "NEXT_FIGHTERS_SERIAL_ACTIVE"
+K = c.WinDLL("kernel32", use_last_error=True)
+K.CreateFileW.argtypes = [w.LPCWSTR, w.DWORD, w.DWORD, c.c_void_p, w.DWORD, w.DWORD, w.HANDLE]
+K.CreateFileW.restype = w.HANDLE
+K.CloseHandle.argtypes = [w.HANDLE]
+
+class Performance(c.Structure):
+    _fields_ = [('cb',w.DWORD)] + [(name,c.c_size_t) for name in
+        'commit limit peak ram available cache kernel paged nonpaged page'.split()] + [
+        ('handles',w.DWORD),('processes',w.DWORD),('threads',w.DWORD)]
+
+get_perf = c.WinDLL("psapi",use_last_error=True).GetPerformanceInfo
+get_perf.argtypes = [c.POINTER(Performance),w.DWORD]
+
+def memory():
+    p = Performance()
+    p.cb = c.sizeof(p)
+    if not get_perf(c.byref(p),p.cb):
+        raise c.WinError(c.get_last_error())
+    return p.available*p.page//1048576, (p.limit-p.commit)*p.page//1048576
+
+def log(s):
+    print("[serial] "+s, file=sys.stderr, flush=True)
+
+def claim(path):
+    # No sharing, CREATE_NEW, DELETE_ON_CLOSE. The last handle closes even
+    # after an abnormal exit. No stale PID probing or lock stealing.
+    h = K.CreateFileW(str(path),0xC0010000,0,None,1,0x04000000,None)
+    if h == w.HANDLE(-1).value:
+        err = c.get_last_error()
+        if err in (32,80,183) or (err == 5 and path.exists()):
+            return None
+        raise c.WinError(err)
+    return h
+
+def launch(args, handles, single_cpu=False, stage=None):
+    # Pass both handles to the direct child. If the launcher dies, the
+    # child still holds its slot. Do not change cwd, stdio or user paths.
+    info = subprocess.STARTUPINFO()
+    info.lpAttributeList = {"handle_list": handles}
+    try:
+        for h in handles:
+            os.set_handle_inheritable(h,True)
+        env={**os.environ,NEST:"1"}
+        if single_cpu:
+            for name in ("OPENBLAS_NUM_THREADS","MKL_NUM_THREADS","OMP_NUM_THREADS","NUMEXPR_NUM_THREADS","BLIS_NUM_THREADS"):
+                env[name]="1"
+        if stage and Path(args[0]).name.lower() in ('python','python.exe'):
+            approved_argv=[str(MAIN_PY),*args[1:]]
+            env.pop('PYTHONOPTIMIZE',None)
+            env.pop('PYTHONPATH',None)
+            env.pop('PYTHONHOME',None)
+        else:approved_argv=args
+        child = subprocess.Popen(approved_argv, startupinfo=info, close_fds=True,env=env)
+    finally:
+        for h in handles:
+            os.set_handle_inheritable(h,False)
+    try:
+        result=child.wait()
+    except KeyboardInterrupt:
+        # Console CTRL_C is delivered to the foreground group. Never free
+        # the inherited slot early if the child handles the signal itself.
+        result=child.wait()
+    try:
+        record_peak(child,args,stage)
+    except (OSError,ValueError,AttributeError) as exc:
+        log(f"peak unavailable: {exc}")
+    if stage and stage[0]=='boltcarve' and result==0:
+        try:
+            verified=wrist_hashes()
+            with wrist_receipt().open('x',encoding='ascii') as f:f.write(verified)
+            log('verified boltcarve receipt for readback, slices and photos')
+        except (OSError,ValueError,TypeError,KeyError,RuntimeError) as exc:
+            log(f"wrist receipt failed, recheck required: {exc}")
+    if stage and stage[0]=='boltnative' and result==0:
+        try:issue_receipt()
+        except (OSError,ValueError,TypeError,KeyError,RuntimeError) as exc:
+            log(f"boltnative receipt failed, pack requires recheck: {exc}")
+    return result
+
+
+class Counters(c.Structure):
+    _fields_ = [('cb',w.DWORD),('faults',w.DWORD)] + [(key,c.c_size_t) for key in
+        'max_ws ws max_paged paged max_nonpaged nonpaged pagefile peak_private'.split()]
+
+def signature(strings):
+    return hashlib.sha256('\0'.join(strings).encode("utf-8","surrogatepass")).hexdigest()[:24]
+
+def history(args):
+    scripts=[Path(a).name.lower() for a in args if a.lower().endswith(('.gd','.py','.blend'))]
+    key=signature([Path(args[0]).name.lower(),*scripts])
+    return ROOT.parent/'.peaks'/key
+
+def record_peak(child,args,stage=None):
+    p=Counters()
+    p.cb=c.sizeof(p)
+    query=K.K32GetProcessMemoryInfo
+    query.argtypes=[w.HANDLE,c.POINTER(Counters),w.DWORD]
+    if not query(int(child._handle),c.byref(p),p.cb):
+        raise c.WinError(c.get_last_error())
+    ws,private=[(x+1048575)//1048576 for x in (p.max_ws,p.peak_private)]
+    log(f"exit={child.returncode} direct_peak_ws={ws}MiB direct_peak_commit={private}MiB")
+    path=history(args)
+    peak=max(ws,private)
+    if stage:
+        for p in stage_paths(stage):save_max(p,peak)
+        log(f"stage={stage[0]} instance={stage[1]} measured={peak}MiB")
+    if peak>512:save_max(path,peak)
+
+# Only reviewed entry points with bounded local data may use CPU inspection budgets.
+# Unrecognised options, files, revisions and indirect launchers remain "other".
+TOOLS=Path(__file__).resolve().parent
+PROJECT=TOOLS.parents[2]
+FACE=PROJECT/'art/maquette_refinements/face_audit/inspect_faces.py'
+TRIAL=PROJECT/'.runs/next_fighters/skill-trial/trial.py'
+REVIEW=PROJECT/'tooling/skills/fighter-sculpt-review/scripts/review.py'
+GLB=TOOLS/'glb_readback.py'
+PINS={FACE:'38062fb342187c6e84ce9bf184e1e5480ecf4fcd56cc4aac9587e6434d9baec3',
+      TRIAL:'5dad6503b60dfe08242a4ce689a83e5566c2c2d7217f7e84f9fb4c73ca5e7f5d',
+      REVIEW:'fdc3263a2278c2dc1ebf66b4e2487b60e0b7900f9cd9a0dcfd9b0381819dfa2f',
+      GLB:'9314d5c81408f3273c045cc6f93a4afe3009f37ea32a9d4410d47d11e11e8d6a'}
+# Strictly scoped exceptions for the reviewed geometry checks. No general
+# --light switch. Avoid repeated multi-MiB reads by caching unchanged inputs.
+CONTACT=PROJECT/'.runs/next_fighters/motion/contact_fix/geometry.py'
+LIGHT=PROJECT.parents[2]/'.codex/worktrees/393f'/PROJECT.name/'next_fighters_ui/finish_v3/checks/lighting.py'
+LIGHT_SOURCE=LIGHT.with_name('source.py')
+DIAG14=PROJECT/'art/maquette_refinements/14/v4/diagnose.py'
+GAME02=PROJECT/'candidates/eab22801/game'
+PINS.update({
+    CONTACT:'fd64d085ada8bbd59b3b99fff73adbad599891b572482ae9ae45e06ec2657d5b',
+    LIGHT:'d17d87bf97ade3c57806f36f37a97d67b9ab7f83fc27d5ca2eff127d4e9b4d1b',
+    LIGHT_SOURCE:'4a143b2657fd3e8d660d7b61b5398c68f927706fbdeb1b1b8943cbf1cbced0b9',
+    DIAG14:'29e87e095bf992451f55c663dddc3166c17a769460e3e8ceccd85cb56273523a',
+})
+@lru_cache(maxsize=128)
+def _input_hash(path, metadata):
+    with path.open('rb') as f:
+        digest=hashlib.sha256()
+        for block in iter(lambda:f.read(262144),b''):
+            digest.update(block)
+        return digest.hexdigest()
+
+def pinned_input(path, expected):
+    try:
+        st=path.stat()
+        return 0<st.st_size<=16*1048576 and _input_hash(path,(st.st_size,st.st_mtime_ns,st.st_ctime_ns,st.st_ino))==expected
+    except OSError:
+        return False
+
+def geometry_case(path, mode):
+    if path==CONTACT and len(mode)==1 and mode[0] in ('before','after','v1'):
+        src=CONTACT.parent/'.new'
+        prefix=mode[0]+'.tsv.'
+        frames=('7ba51b80fc73508ea52403513874a7d4de275e59d2d74c819ae8fb2038e8de48' if mode[0]=='before'
+                else '921f405a377d4e25f9218b088ba6c295723665b20ed8c119771df00a47185565')
+        if (pinned_input(src/(prefix+'mesh'),'81d1ccf37a68acdd194ed57165bf07b5f9bf1e4a07b74f40e83a9ffdc765de1d')
+            and pinned_input(src/(prefix+'jsonl'),frames)):
+            return 'geobatch'
+    if path==LIGHT and len(mode)==1 and Path(mode[0]).resolve()==GAME02 and reviewed(LIGHT_SOURCE):
+        evidence=LIGHT.parent.parent/'evidence'
+        small=[evidence/'pose.json',evidence/'records.jsonl',LIGHT.parent.parent/'visual/fighter_surface.gdshader',
+               GAME02/'visual/fighter_material.gd',GAME02/'visual/fighter_surface.gdshader']
+        if (all(p.is_file() and p.stat().st_size<=131072 for p in small)
+            and pinned_input(GAME02/'fighters/oath.glb','65610c876e5c0e489269d95d767ad1dac0d265d51d2b0fd368ee5fddf57cfc04')
+            and pinned_input(GAME02/'fighters/echo.glb','d887dacd58e6b92e5db7802a4678099d12308bb25353e607af1bd0b98ced1a8d')):
+            return 'geometry'
+    if path==DIAG14 and not mode and reviewed(REVIEW):
+        if (pinned_input(DIAG14.parent.parent/'v3/Ronaldo.glb','3fffc1b615c99c7dd15304761176dec042ef94f2dcf44d9d5f9bedb61ff08263')
+            and pinned_input(DIAG14.parent/'Ronaldo.glb','f8cf3291bd8605023054ab4bac2431864fa8395d9432dc82e4023937beb7d1cc')):
+            return 'geobatch'
+    return 'other'
+
+# Versioned CPU review. The registry can approve only the fixed local script,
+# fixed modes and bounded model inputs, never arbitrary commands or budgets.
+EXERCISE=PROJECT/'.runs/next_fighters/skill-forward-art/v2/exercise.py'
+AUDIT14=DIAG14.with_name('audit.py')
+PINS.update({EXERCISE:'2c5ea8b6bab50cee8ede52953b5daaf2f5991632c80b06f6b0c3b41120e1db9c',
+             AUDIT14:'3777bab81029348457e9928787e46d52dbbdfe887c19dcf5059d37eef64969c9'})
+
+def registry():
+    p=TOOLS/'review_versions.json'
+    try:
+        if p.stat().st_size<=32768:
+            data=json.loads(p.read_bytes())
+            if (isinstance(data,dict) and isinstance(data.get('scripts'),dict)
+                and isinstance(data.get('models'),list) and isinstance(data.get('traces',[]),list)):
+                return data
+    except (OSError,ValueError,RecursionError):
+        pass
+    return {'scripts':{},'models':[]}
+
+def script_hash(path):
+    if path in PINS and path.is_file() and path.stat().st_size<131072:
+        return hashlib.sha256(path.read_bytes()).hexdigest()
+    return '-'
+
+def review_modes():
+    sha=script_hash(REVIEW)
+    if sha==PINS[REVIEW]:return sha,['library','pair']
+    approved=registry()['scripts'].get(sha) if len(sha)==64 else None
+    allowed=('library','pair','contact','exercise')
+    return sha,([s for s in allowed if s in approved] if isinstance(approved,list) else [])
+
+def project_path(path):
+    if path.is_relative_to(PROJECT):return True
+    worktrees=PROJECT.parents[2]/'.codex/worktrees'
+    return any(path.is_relative_to(worktrees/wt/PROJECT.name/'art/playable') for wt in ('8e98','6a40'))
+
+def local_input(p,suffixes,limit):
+    path=Path(p).resolve()
+    if (not project_path(path) or path.suffix.lower() not in suffixes
+        or not path.is_file() or not 0<path.stat().st_size<=limit):
+        raise ValueError('input_path_or_size')
+    return path
+
+def pair_kind(mode):
+    # Explicit grammar, no argparse abbreviations, positional arguments or
+    # duplicate overrides. Do not import or execute the reviewed script.
+    opts={}
+    pairs=[]
+    i=0
+    while i<len(mode):
+        k=mode[i]
+        i+=1
+        if k in opts:raise ValueError('duplicate_option')
+        if k in ('--list','--preflight','--contact-only','--extra-views'):
+            opts[k]=True
+            continue
+        if k=='--samples':
+            start=i
+            while i<len(mode) and not mode[i].startswith('-'):i+=1
+            if start==i:raise ValueError('samples')
+            opts[k]=mode[start:i]
+            continue
+        if k not in ('--before','--after','--art','--out','--poses','--poses-before','--actor',
+                     '--skin','--skin-after','--size','--detail','--detail-m','--contact'):
+            raise ValueError('unknown_option')
+        count=2 if k=='--contact' else 1
+        vals=mode[i:i+count]
+        if len(vals)!=count or any(not v or v.startswith('-') for v in vals):
+            raise ValueError('missing_value')
+        if count==2:pairs.append(vals)
+        else:opts[k]=vals[0]
+        i+=count
+    listing=opts.get('--list')
+    scan=opts.get('--contact-only')
+    preview=opts.get('--preflight')
+    samples=opts.get('--samples',[])
+    if (not opts.get('--before') or (listing and (preview or scan or pairs)) or
+        (not listing and (not opts.get('--after') or not opts.get('--art') or
+                          not (preview or opts.get('--out')) or bool(opts.get('--poses'))!=bool(samples))) or
+        ('--poses-before' in opts and not listing and '--poses' not in opts) or
+        (scan and (not pairs or any(k in opts for k in ('--detail','--skin','--skin-after'))))):
+        raise ValueError('inconsistent_options')
+    if (not 144<=int(opts.get('--size',240))<=480 or not 0<float(opts.get('--detail-m',.45))<=10 or
+        len(pairs)>4 or len(samples)>(96 if scan else 16) or (1+len(samples))*len(pairs)>192 or
+        len(samples)!=len(set(samples)) or any(len(v)>80 for v in samples) or
+        any(len(v)>256 for pair in pairs for v in pair)):
+        raise ValueError('review_bounds')
+    _,modes=review_modes()
+    if 'pair' not in modes or (pairs and 'contact' not in modes):
+        raise ValueError('review_version')
+    approved=registry()
+    for key in ('--poses','--poses-before'):
+        if key in opts:
+            trace=local_input(opts[key],('.json',),8*1048576)
+            st=trace.stat()
+            if st.st_size>2*1048576:
+                digest=_input_hash(trace,(st.st_size,st.st_mtime_ns,st.st_ctime_ns,st.st_ino))
+                if digest not in approved.get('traces',[]):raise ValueError('unknown_trace_'+digest)
+    if '--art' in opts:local_input(opts['--art'],('.png','.jpg','.jpeg'),8*1048576)
+    if '--out' in opts and not project_path(Path(opts['--out']).resolve()):
+        raise ValueError('output_path')
+    models=approved['models']
+    for key in ('--before','--after'):
+        if key in opts:
+            model=local_input(opts[key],('.glb',),12*1048576)
+            st=model.stat()
+            digest=_input_hash(model,(st.st_size,st.st_mtime_ns,st.st_ctime_ns,st.st_ino))
+            if digest not in models:raise ValueError('unknown_model_'+digest)
+    if listing or preview:return 'geometry'
+    if (len(samples)+1)*len(pairs)>64:return 'geoscan'
+    return 'geobatch'
+
+def exercise_ready():
+    fix=CONTACT.parent
+    art=PROJECT/'art/playable'
+    return (Path.cwd().resolve()==PROJECT and 'exercise' in review_modes()[1] and
+            all(pinned_input(p,h) for p,h in (
+            (art/'echo/echo.glb','d887dacd58e6b92e5db7802a4678099d12308bb25353e607af1bd0b98ced1a8d'),
+            (art/'concepts/echo.png','cdf9fb04d033696aa3de6431a5e83aef233927eade91dbfbd25da60edbc72bb7'),
+            (art/'echo/live_motion.json','c2cff2bf95fcafb317d416be68bf236fe35bab3d29b80171c3b0ef5593a67016'),
+            (art/'oath/inputs/run-20261227-150655-629317/poses.json','b52c9405832e6c0c99038b9ca43bede68a5086800e77cbfe0e9fc8f3469fcb65'),
+            (fix/'fighter_motion.gd','38e88d29bcf0f296c27eefbc0344bcbe94683d701c8fc9205388f3a94e9ec22b'),
+            (fix/'live_motion.json','93cfdc0bbd23b05ba36041c545a29f24371bf686034c8e3d6895161303dc469a'),
+            (fix/'old_motion.json','74851dc3c7e353fa6de2d56147c089b0a3f0aed5328ced2e51b27ff949bbf13d'))))
+
+def audit_ready(mode):
+    d=AUDIT14.parent
+    after=d/'studies/final' if mode else d
+    return (reviewed(REVIEW)
+            and pinned_input(d.parent/'v3/Ronaldo.glb','3fffc1b615c99c7dd15304761176dec042ef94f2dcf44d9d5f9bedb61ff08263')
+            and pinned_input(d/'first/Ronaldo.glb','f8cf3291bd8605023054ab4bac2431864fa8395d9432dc82e4023937beb7d1cc')
+            and pinned_input(after/'Ronaldo.glb','27ca69d089a5b64d9ecf7e4758f093840e708d197a193d3bdd6c420b4311159b'))
+
+def reviewed(path):
+    if path==REVIEW:return 'library' in review_modes()[1]
+    return path in PINS and script_hash(path)==PINS[path]
+
+# Seven fixed geometry snapshots, sequential section probe only. The largest
+# input is 32,182,328 bytes. Nothing else (including rendering) gets this tier.
+PLATE_PROBE=PROJECT/'art/playable/review/pro_reference/process/plates.py'
+PINS[PLATE_PROBE]='292b084b2d8765f2c540b189fa7a5386da9c3ef656b41d14dd01c16ff0dae6e0'
+MUSEUM_VIEWS=TOOLS.parent/'pro_reference/hands/views.py'
+PINS[MUSEUM_VIEWS]='556fb4d605400613ebc0a8037958fa8a14aa00a898f9e0a9b808a23b99d15b60'
+MUSEUM_FILES={
+    'rodin':('0d04d12de48d4c808da65463b871ea02.glb','847f6f01b3f5abb3b44695d73d15701e6a97023e3329811949eb9661853dda48'),
+    'cast':('ec71cf1b0cc347719118cce04a14aea0.glb','c7ed3a248051f7cd421c3e33dbeaf9f1e2cc1e658e555397b287c607bf56cb31'),
+}
+NUMPY_PLATES=PLATE_PROBE.with_name('geometry.py')
+PINS[NUMPY_PLATES]='d50378c6075702bd7390002bd108080bf2c4ab4dd0edf00a57ca6a9180f4292d'
+BOLT_OLD=PROJECT/'art/maquette_refinements/04_hands/visual.py'
+PINS[BOLT_OLD]='1100247f7a6807d076d4c5ddc03320abf46edc349f012c451e94e4c0394f387a'
+PROBE_INPUTS={
+    'art/maquette_refinements/face_audit/04/ready/Bolt.glb':'3a026064f8b492985c38f777cae15f3d67bb2e17e903b71079e21e220eb57f26',
+    'art/maquette_refinements/14/v4/Ronaldo.glb':'27ca69d089a5b64d9ecf7e4758f093840e708d197a193d3bdd6c420b4311159b',
+    'art/playable/echo/echo.glb':'d887dacd58e6b92e5db7802a4678099d12308bb25353e607af1bd0b98ced1a8d',
+    'art/playable/oath/oath.glb':'65610c876e5c0e489269d95d767ad1dac0d265d51d2b0fd368ee5fddf57cfc04',
+}
+for role,hashes in {
+    'rain':('6a59cae831511d330d6ad8784358ebb2b41addfd8a37e3127e30d0deebfca7f0',
+            'cdd16037d65f4cef22e8df68d5a0d27a887819ecc2ecdf1365dc9118d8914e8d',
+            'd02e83925a98b6406744dbaac88fc8ef086d297b7058103ddb3c748d15845716'),
+    'snow-tiled':('f8a6d6709815cf4718af9177b273ff01612fb0fd82c76dd707dd59aa354c729d',
+            'ef2f742946c76df06e5a93aff4ae71b18bfef6bf1f6bfbfa2ac335f310735ae0',
+            'fab469295f6d743a19f0f5608c44b14bde82b0aaa8b8f242c886b4c267ff35d5'),
+    'ellie':('02bb24ff593a77ac19ae7083034ddd62fab0b089a161ead3d5eed38c6d8dba10',
+            '9458a71df687aa9ddfa6a6fb1ca7f24b0a04a9dc9d4f624e368b9240804403bd',
+            'e894c411f3db184e6e1abf9c7b4f2e430aaeb339ce22701f74392451fb2a72f4')
+}.items():
+    for filename,pin in zip(('assembly.npz','meta.json','receipt.json'),hashes):
+        PROBE_INPUTS[f'.runs/next_fighters/skill-forward-art/pro-reference/{role}/{filename}']=pin
+
+def probe_ready(only_bolt=False):
+    try:
+        inputs=PROBE_INPUTS
+        if only_bolt:
+            name='art/maquette_refinements/face_audit/04/ready/Bolt.glb'
+            inputs={name:PROBE_INPUTS[name]}
+        for filename,pin in inputs.items():
+            p=PROJECT/filename
+            st=p.stat()
+            if not p.is_file() or not 0<st.st_size<=32*1048576:return False
+            if _input_hash(p,(st.st_size,st.st_mtime_ns,st.st_ctime_ns,st.st_ino))!=pin:return False
+        return True
+    except OSError:
+        return False
+
+REVIEW_KINDS=('readback','geometry','geobatch','geoscan','sections')
+
+def python_entry(args):
+    rest=args[1:]
+    while rest:
+        if rest[0] in ('-B','-I','-u','-E','-s','-Xutf8'):rest=rest[1:]
+        elif rest[:2]==['-X','utf8']:rest=rest[2:]
+        else:break
+    if not rest or rest[0].startswith('-') or not rest[0].lower().endswith('.py'):
+        return None,[]
+    return Path(rest[0]).resolve(),rest[1:]
+
+def python_kind(args):
+    path,mode=python_entry(args)
+    if path==REVIEW:
+        try:return pair_kind(mode)
+        except (ValueError,OSError,OverflowError,RuntimeError):return 'other'
+    if path==EXERCISE and not mode and reviewed(path) and exercise_ready():return 'geoscan'
+    if path==AUDIT14 and mode in ([],['--stage']) and reviewed(path) and audit_ready(mode):return 'geobatch'
+    if path==TOOLS/'probe_headless.py' and not mode:return 'import'
+    if not reviewed(path):return 'other'
+    if path==MUSEUM_VIEWS and len(mode)==2 and mode[0] in MUSEUM_FILES and mode[1] in ('angles','plate'):
+        filename,pin=MUSEUM_FILES[mode[0]]
+        if pinned_input(path.parent/filename,pin):return 'readback'
+    if path==BOLT_OLD and mode==['old'] and probe_ready(only_bolt=True):
+        return 'readback'
+    if (path==NUMPY_PLATES and len(mode)==2 and mode[0]=='--' and Path.cwd().resolve()==PROJECT
+        and mode[1] in ('drafthand','draftbody','hand','body') and probe_ready()):
+        # CPU ndarray batches. 320px draft, 816px full, 1024px wire + edge sort.
+        return {'hand':'geobatch','body':'geometry'}.get(mode[1],'sections')
+    if path==PLATE_PROBE and mode==['probe'] and Path.cwd().resolve()==PROJECT and probe_ready():
+        return 'sections'
+    if path in (CONTACT,LIGHT,DIAG14):return geometry_case(path,mode)
+    if path==GLB and len(mode)==1 and Path(mode[0]).suffix.lower()=='.glb':
+        return 'readback'
+    if path==FACE:
+        if mode==['source']:return 'readback'
+        if 1<=len(mode)<=6 and all(re.fullmatch('[0-9]{2}',v) for v in mode):
+            return 'geometry' if len(mode)==1 else 'geobatch'
+    if path==TRIAL and reviewed(REVIEW):
+        if mode==['setup']:return 'geometry'
+        if len(mode)==2 and mode[0] in ('echo','oath') and mode[1] in ('fault','trim','motion','identity'):
+            return 'geobatch'
+    return 'other'
+
+
+# Explicitly approved stages only. A basename is not a stage identity. All
+# normal callers still use the legacy history and its existing conservative floor.
+FIST=TOOLS.parent/'pro_fist'
+SNOW_ROOT=TOOLS.parent/'pro_reference/Snow v4.3'
+OATH_DIR=PROJECT.parents[2]/'.codex/worktrees/8e98'/PROJECT.name/'art/playable/oath_v11'
+BL531=TOOLS/'blender-5.3.1-windows-x64/blender.exe'
+BL4518=PROJECT.parents[2]/'AppData/Local/Programs/Blender Foundation/blender-4.5.18-windows-x64/blender.exe'
+ECHO12=PROJECT.parents[2]/'.codex/worktrees/6a40'/PROJECT.name/'art/playable/echo_v12'
+OATH12=OATH_DIR.with_name('oath_v12')
+BOLT_DIR=BOLT_OLD.parent
+MAIN_PY=PROJECT.parents[2]/'Miniconda3/python.exe'
+BOLT_DEPENDENCIES={
+    BOLT_DIR/'fingers.py':'3d783827c332cf18ad027447a8d66af621c269cd945c499ea4ed6422139bee2a',
+    BOLT_OLD:PINS[BOLT_OLD],
+}
+ARM14=PROJECT/'art/maquette_refinements/14/v5'
+STAGE_FILES={
+    'cage14':{
+        BL4518:'8959b9801e03f57181df777b851119c82259820bc765e43754bffb0468b4254f',
+        ARM14/'control.py':'7a61c0190647db60d999195963f47a8f667c0d48fdf2f1660ff3df0cc1e7f27e',
+    },
+    'draft14':{
+        BL4518:'8959b9801e03f57181df777b851119c82259820bc765e43754bffb0468b4254f',
+        ARM14/'sculpt.py':'6c37d0db17b0d62887d32f361195da062b6b432f84ae41736bd462ff9a6a8442',
+        ARM14.parent/'v4/Ronaldo.glb':'27ca69d089a5b64d9ecf7e4758f093840e708d197a193d3bdd6c420b4311159b',
+        ARM14.parent/'v4/Ronaldo.blend':'3942e76f92b109af5011b22aa64e60834925cab4b52557c9b3e6857fa0d3d91d',
+        ARM14.parent/'v4/validation.json':'30ba477beac12c6aef34d666627e1f2f86ddd33dc4436c66f769046dc01d1cdd',
+    },
+    'echohand':{
+        MAIN_PY:'4e5a83fcdcd12bcb9ae4dc98c5405effe35dc5ac10d89982c6a6a3646493f88a',
+        ECHO12/'hand_stage.py':'3884549c9f547bf1213847b1457af0253668c5b8a95d7516c4903efd7469e253',
+        ECHO12/'profile_unit.py':'d0c01c432026a8ce6e964ef0f176f54010faac895aa5c9ec685c584b28cb6562',
+        ECHO12/'palm.py':'5f87c654cb77b187bf6da4118e132136bbb25ed77b59b156d423267bb627f39c',
+        ECHO12/'echo.py':'062c6695e68a2d6e01a17bcdf238865529643dc9a83ec58233e0bd47c77784b5',
+        ECHO12/'kit.py':'82f9f13292a428e24617c2aaae9102b94bb1e20b0492c8468542378515a13e27',
+        TOOLS.parent/'rig/fighter_rig.py':'f6ebaa6648a1809c5e7b072ed22ea9c82c1f072742fd9c53af004f31f0e3e351',
+    },
+    'oathhand':{
+        BL4518:'8959b9801e03f57181df777b851119c82259820bc765e43754bffb0468b4254f',
+        OATH12/'hand_revision.py':'d9f0a2ca742493f8faa4a56428ba72028166149f02e0f28c33e419a200aa625a',
+        OATH12/'make.py':'655abcf56259e32bd50af492590753143d2ee0cae0e284729a9b6adead72eca5',
+        OATH12/'gear.py':'916db8873b8662a18b7ae0d9da3f8c04ac7b4eaec38c5aaee1ebfb3b06c4bdfb',
+        OATH12/'gauntlet.py':'06628fc8f9c09c658a0c0b34c276017ac0e84a2207dea9a7ab05ca26ee284c7b',
+        OATH12/'mitt_form.py':'6d51faeb93338ac48cf3419894ad01d6928ddca8928722860d92c3545fff300f',
+        OATH12/'finish.py':'6b5a874e31ba6ea52ba838ccbc4ebb677a03f45fbb3c7f499887af8248473ba4',
+        OATH12/'game.py':'0ce24b73efc0f542f5e5ddb9c175bebba116fee2ba9950accb2c0d9abd063c90',
+        OATH12/'inputs/fighter_rig.py':'f6ebaa6648a1809c5e7b072ed22ea9c82c1f072742fd9c53af004f31f0e3e351',
+        OATH_DIR/'oath.blend':'16dfb045892299a13c2abd52565ae58cf56a59fafac4040b9128125e35842ca4',
+    },
+    'bolthand':{
+        MAIN_PY:'4e5a83fcdcd12bcb9ae4dc98c5405effe35dc5ac10d89982c6a6a3646493f88a',
+        BOLT_DIR/'study_hand.py':'1e66053ca8210ca19f1fa8f0f2ff8451f767a453bfe248b752f5d11af3371afc',
+        **BOLT_DEPENDENCIES,
+    },
+    'boltpack':{
+        MAIN_PY:'4e5a83fcdcd12bcb9ae4dc98c5405effe35dc5ac10d89982c6a6a3646493f88a',
+        BOLT_DIR/'pack.py':'2efcfbe979c6b440497ebe2615151ddbfd183c28ec82d58529f2311cbe38f5f7',
+        BOLT_DIR.parent/'face_audit/04/final/Bolt.glb':'da06c83a8aa1f14aeffd4c71bf941731c6f67cd5413b74c7a8ffc1c4125bb7c4',
+        BOLT_OLD:PINS[BOLT_OLD],
+    },
+    'boltnative':{
+        BL4518:'8959b9801e03f57181df777b851119c82259820bc765e43754bffb0468b4254f',
+        BOLT_DIR/'join_native.py':'d9c6f33f0233c4c50e37124c4526e80bb533781e92a0929730d2fa802df87fc5',
+        BOLT_DIR/'sculpt.py':'45e70e747f59ae25d2467db4e85982b2603fa775c97ba120bf3d5d17c68a4bb1',
+        BOLT_DIR.parent/'face_audit/04/final/Bolt.blend':'6bcbea8ba4c5e5e9546de23f388f54abbf969d54514a8b96103147cc8c7261f5',
+        **BOLT_DEPENDENCIES,
+    },
+    'snowfist':{
+        BL531:'ec3f3c8b219a91de7bd6afe48d2e5dd46ce2b4e39d057b9ce6a39ba6a2df6820',
+        FIST/'job.py':'425526c0d280c6145f37b12e811079e2d2aedb0b861b1d836705ecdefac17858',
+        FIST/'read_fist.py':'09242f2ba1635ebfcd71651a4d68736d60e934450b89549ade4669bfbc75a29b',
+        SNOW_ROOT/'snow_v4.3.blend':'65fa84021fce4dff4d149a6b1c4a6e133f2c3c3dd3dfdcf37c54a1a745b05701',
+    },
+    'oathclay':{
+        BL4518:'8959b9801e03f57181df777b851119c82259820bc765e43754bffb0468b4254f',
+        OATH_DIR/'audit.py':'6c9d2dc68fdba416758524b2b7a4572bd5135bc20eaf63f9115c3c83bba98df9',
+        OATH_DIR/'inputs/fighter_rig.py':'f6ebaa6648a1809c5e7b072ed22ea9c82c1f072742fd9c53af004f31f0e3e351',
+        OATH_DIR/'oath.glb':'d295dc1783dea563e79d9a889ccc8e637962d5a26dc324dd8bb784707b922de0',
+    },
+}
+STAGE_FILES['model14']={**STAGE_FILES['draft14'],
+    ARM14/'publish.py':'170c926c874546190f08dad1e421bd8a00bef1c6fb1210a68a4c60c2f1cd54dd'}
+STAGE_FILES['echoasset']={
+    BL4518:STAGE_FILES['oathhand'][BL4518],
+    **{p:h for p,h in STAGE_FILES['echohand'].items() if p.name in ('echo.py','kit.py','palm.py','fighter_rig.py')},
+    ECHO12/'portrait.py':'3f1144b71e4246cc7623e3411e47231d28557bb26a0a16aca5ae7f38235e89e7',
+    ECHO12/'cut.py':'28eb4a4e2b805c8ee854e000f22d15bf6940b57acf226827b0eed19865de1ca5',
+    ECHO12/'hair.py':'11c52e2ae73f37bfe6989b4d7cf3029cc42c63ccc5de7a5673f5e0395c6419bf',
+    ECHO12/'tailor.py':'a958a2dcc92676b171dd6220cf74311a283706c86091b6e7b934329109f89da3',
+    ECHO12/'stance.py':'7c72b6ce4a7379e7f427616a22660c1fa3c0ea850613b8f496022088a79eeeec',
+    ECHO12/'studio.py':'38d3c3d63727e325f4421eb51ae953347c94dabcdfc7fdd904e690e5064a893e'}
+ECHO_ASSET_ARGS=['-b','-t','2','--factory-startup','--disable-autoexec','--python-exit-code','1','-P','echo.py','--','asset']
+WRIST=BOLT_DIR/'wrist'
+BOLT_COMMON={BL4518:STAGE_FILES['boltnative'][BL4518],
+             BOLT_DIR/'sculpt.py':STAGE_FILES['boltnative'][BOLT_DIR/'sculpt.py'],**BOLT_DEPENDENCIES}
+STAGE_FILES.update({
+    'boltcarve':{**BOLT_COMMON,
+        BOLT_DIR/'carve.py':'21371f783c278c19876b98a5e3f6247184ffae1f19a11e98dcd70552c7da88b3',
+        BOLT_DIR/'Bolt.blend':'42c302178ed6711dc31c32f8af8e5f6131bf87724f24f06191dc6314ac317274',
+        BOLT_DIR/'Bolt.glb':'c2ec4eef8381482082e56d7a66c70c88dd4db3f82e1e2c34ceed02a2cd1ba334'},
+    'boltreadback':{**BOLT_COMMON,
+        BOLT_DIR/'readback.py':'3d16a1267b388e822cb555f5504c6f6dd68ad7283bef7219e3ce35b357482928',
+        BOLT_DIR.parent/'face_audit/04/final/Bolt.glb':'da06c83a8aa1f14aeffd4c71bf941731c6f67cd5413b74c7a8ffc1c4125bb7c4',
+        BOLT_DIR.parent/'face_audit/04/final/Bolt.blend':'6bcbea8ba4c5e5e9546de23f388f54abbf969d54514a8b96103147cc8c7261f5'},
+    'boltslices':{**BOLT_COMMON,
+        BOLT_DIR/'slices.py':'44af0477df74474ff5eb853a8f4e78cbaff4c9851f2c7371144f663eb028644a',
+        BOLT_DIR/'cuts.py':'42ac8195d87009238bbee287d987cba63aa3e7acd5c5b59c7d4e9bc094d924f1',
+        BOLT_DIR.parent/'face_audit/04/ready/Bolt.glb':'3a026064f8b492985c38f777cae15f3d67bb2e17e903b71079e21e220eb57f26'},
+    'boltphotos':{**BOLT_COMMON,
+        BOLT_DIR/'photos.py':'614eafae43d82908092a9d2fa0bbfe9e49c20aacc51c9e4f7851b546fc103f8b',
+        BOLT_DIR.parent/'face_audit/04/ready/Bolt.blend':'330cf04d43241fbbf82065b92493270d8eb2ab7faf00cd42ae6c5bb540b6a4c2'},
+})
+WRIST_OUT={
+    'carve':['native_stream.tmp.blend','Bolt.glb','Bolt.blend','wrist.json'],
+    'readback':['validation.json'],
+    'slices':[f'{k}_{s}.png' for k in ('clay','cross','long','digit') for s in 'LR']
+             +['same_web.png','same_lead.png','same_trail.png'],
+    'photos':['Studio.png']+[f'{k}_{s}.png' for k in ('palm','dorsal') for s in ('rejected','candidate')],
+}
+def wrist_hashes():
+    report=WRIST/'wrist.json'
+    if report.stat().st_size>32768:raise ValueError('oversize wrist report')
+    hashes=[stage_digest(p) for p in (report,WRIST/'Bolt.blend',WRIST/'Bolt.glb')]
+    data=json.loads(report.read_bytes())
+    if hashes[1:]!=[data['blend'],data['glb']]:raise ValueError('wrist hash mismatch')
+    for side,n in (('L',154404),('R',214370)):
+        r=data[side]
+        if (r['arm_triangles']!=n or r['inward_after'] or not r['min_after']>.75 or
+            r['disjoint_face_intersections'] or r['unpaired_edges'] or r['zero_area'] or r['euler']!=2):
+            raise ValueError('wrist validation failed')
+    return ' '.join(hashes)
+
+def wrist_receipt():
+    return ROOT.parent/'.peaks/stages/boltcarve.sha256'
+
+OATH_SHOTS={
+    'pbr':('mitt clasp crest seam-282','relax ordinary nail dorsum','ulna radial braced-282 palm'),
+    'clay':('clasp crest dorsum ulna','radial heel relax ordinary','mitt seam-282 nail'),
+}
+for _tone in OATH_SHOTS:
+    for _version,_base in (('v11',OATH_DIR),('v12',OATH12)):
+        STAGE_FILES['oath'+_tone+_version]={
+            BL4518:STAGE_FILES['oathhand'][BL4518],
+            OATH12/'audit.py':'7a3d16e24d6e96adee9ad802c21a1b4099e518d7947a16e0d0dac5ff1316c0f6',
+            OATH12/'hand_views.py':'74bd77f97fb93681b5a1f5b1c034a07a9e2be4290ba99b5fd7e2bc3f193a7c90',
+            OATH12/'framing.py':'2256d28ad138e1ff4a2e0ab3772e2f497341297ad227ccb2f815c397c0f404ec',
+            OATH12/'inputs/fighter_rig.py':STAGE_FILES['oathhand'][OATH12/'inputs/fighter_rig.py'],
+            OATH12/'inputs/v11-trace.json':'b88815bf92d617d1899b9b1a872963403019f370d045ede4af512c2f08370d4e',
+            _base/'oath.glb':('97c598228d99802befd2da2b48bb77d9e789fcff5ce2bfb5bf906096ae3855d3'
+                              if _version=='v12' else STAGE_FILES['oathclay'][OATH_DIR/'oath.glb']),
+        }
+SNOW_TEXTURES='4ea1fc1315253af6df920956d33e5f588081cb22e0f9a2d137f5b8b1321f1ebd'
+# High-water seeds in MiB. 549 MiB measured Snow read plus projection
+# allowance. Oath uses the previous same four clay closeups (707/820).
+STAGE_SEEDS={'model14':896,'echoasset':768,'boltcarve':896,'boltreadback':1088,'boltslices':896,'boltphotos':1575,'cage14':640,'draft14':1575,'boltpack':880,'echohand':410,'oathhand':672,'snowfist':672,'oathclay':820,'bolthand':410,'boltnative':960}
+
+for _version in ('v11','v12'):
+    STAGE_SEEDS['oathpbr'+_version]=1072
+    STAGE_SEEDS['oathclay'+_version]=928
+
+def stage_digest(path):
+    if path.resolve()!=path or not path.is_file():raise ValueError('unexpected dependency path')
+    st=path.stat()
+    if not 0<st.st_size<=512*1048576:raise ValueError('dependency size')
+    return _input_hash(path,(st.st_size,st.st_mtime_ns,st.st_ctime_ns,st.st_ino))
+
+def bolt_outputs():
+    folder=BOLT_DIR/'study'
+    report=folder/'native.json'
+    if report.stat().st_size>16384:raise ValueError('oversize receipt')
+    hashes=[stage_digest(report),stage_digest(BOLT_DIR/'Bolt.blend')]
+    data=json.loads(report.read_bytes())
+    if data['blend']!=hashes[1]:raise ValueError('native blend mismatch')
+    for side in ('L','R'):
+        entry=data[side]
+        path=folder/f'arm_{side}.npz'
+        if not (path.stat().st_size<14000000 and 0<entry['arm_triangles']<350000
+                and entry['euler']==2 and entry['unpaired_edges']==entry['zero_area']==entry['disjoint_face_intersections']==0):
+            raise ValueError('invalid mesh report')
+        hashes.append(stage_digest(path))
+        if hashes[-1]!=entry['sha256']:raise ValueError('arm mismatch')
+    return hashes
+
+def receipt():
+    return ROOT.parent/'.peaks/stages/boltnative.sha256'
+
+def issue_receipt():
+    hashes=bolt_outputs()
+    path=receipt()
+    path.parent.mkdir(parents=True,exist_ok=True)
+    with path.open('x',encoding='ascii') as f:f.write(' '.join(hashes))
+    log('verified boltnative receipt for boltpack')
+
+def isolated_read(dirpath,plan):
+    if plan and dirpath==PROJECT:return True
+    if dirpath.parent!=FIST or not re.fullmatch(r'read-\d{8}-\d{6}-\d{6}',dirpath.name):return False
+    if (dirpath/'study.json').exists() or any(dirpath.glob('*.png')):return False
+    if plan:return True
+    for k in ('APPDATA','LOCALAPPDATA','USERPROFILE','HOME','TEMP','TMP','BLENDER_USER_CONFIG',
+              'BLENDER_USER_RESOURCES','BLENDER_USER_EXTENSIONS','BLENDER_USER_SCRIPTS','BLENDER_USER_DATAFILES'):
+        if not os.getenv(k) or Path(os.environ[k]).resolve()!=dirpath/k:return False
+    return True
+
+# A numeric study uses a fresh folder with only the pinned local programs.
+# Never execute or import a program to discover its inputs.
+TRIAL_ROOT=TOOLS/'hand_trials'
+TRIAL_BASE={'echoasset':ECHO12,'bolthand':BOLT_DIR,'echohand':ECHO12,'oathhand':OATH12}
+SHAPES={
+    'fingers.py':[
+        (b'        rise=np.array([1.15,2.4,.9,-2.25]) if L else np.array([-.35,1.80,.2,-3.25])',0.6),
+        (b'        yoff=np.array([-.5,.4,.2,-1.15]) if L else np.array([-.5,.32,.21,-.9])',0.4)],
+    'palm.py':[
+        (b'   x=r*wid+2.1*sin(pi*h)',0.6),
+        (b'    if left:p.z-=2.1*sin(pi*d)',0.6),
+        (b'    else:p.y-=2.1*sin(pi*d)',0.6)],
+    'mitt_form.py':[
+        (b'    bounds=[104,51,-2,-52,-96]',3.0),
+        (b'    stages=[-4,1,2,-8,-25]',3.0)],
+}
+
+def shape_ok(name,data,expected):
+    # Only replace complete matched lines. Require identical bytes outside
+    # the numeric fields (including newlines), array lengths and control flow.
+    if name not in SHAPES or len(data)>65536:return False
+    num=rb'-?(?:0|[1-9][0-9]{0,2})(?:\.[0-9]{1,4})?|-?\.[0-9]{1,4}'
+    for line,tolerance in SHAPES[name]:
+        pieces=re.split(b'('+num+b')',line)
+        rx=b'(?m)^'+b''.join(re.escape(v) if i%2==0 else b'('+num+b')'
+                              for i,v in enumerate(pieces))+rb'(?=\r?$)'
+        matches=list(re.finditer(rx,data))
+        if len(matches)!=1:return False
+        match=matches[0]
+        if any(abs(float(x)-float(y))>tolerance+1e-9 for x,y in zip(match.groups(),pieces[1::2])):return False
+        data=data[:match.start()]+line+data[match.end():]
+    return hashlib.sha256(data).hexdigest()==expected
+
+def accepted_pins(src,digest):
+    if src==ECHO12/'palm.py':
+        return (digest,'3519fabe66e09317e22db22708d2b30a2f5271c9f20901c4fdfc1e6eb5626d51',
+                 'ce0942b9587b7674537aa620ad3ba24845d3e644302e1600ac12df1c9af742f3')
+    return (digest,)
+
+def trial_files(family,cwd):
+    base=TRIAL_BASE[family]
+    for p,digest in STAGE_FILES[family].items():
+        if p.is_relative_to(base):
+            dest=cwd/p.relative_to(base)
+        elif p==OATH_DIR/'oath.blend':
+            dest=cwd.parent/'oath_v11/oath.blend'
+        else:dest=p
+        yield p,dest,digest
+
+def trial_stage(cwd,exe,tokens):
+    family=cwd.parent.name
+    if (family not in TRIAL_BASE or not re.fullmatch(r'exp-[a-z0-9]{1,20}',cwd.name)
+            or cwd!=TRIAL_ROOT/family/cwd.name or cwd.resolve()!=cwd):return None
+    if family=='echoasset':
+        if exe!=BL4518 or tokens!=ECHO_ASSET_ARGS:return None
+        mode='asset'
+    elif family=='oathhand':
+        if exe!=BL4518 or tokens!=['-b','-t','3','--factory-startup','--offline-mode',
+             '--disable-autoexec','--python-exit-code','1','-P','hand_revision.py']:return None
+        mode='17+18'
+    else:
+        if exe!=MAIN_PY or tokens[:5]!=['-E','-s','-B','-X','utf8']:return None
+        if family=='echohand':
+            if tokens[5:]!=['hand_stage.py']:return None
+            mode='both'
+        else:
+            if len(tokens)!=7 or tokens[5]!='study_hand.py' or tokens[6] not in ('L','R'):return None
+            mode=tokens[6]
+    allowed=set()
+    hashes=[]
+    for src,dest,digest in trial_files(family,cwd):
+        if dest.is_relative_to(cwd):
+            allowed.add(dest)
+            if dest.parent!=cwd:allowed.add(dest.parent)
+        actual=stage_digest(dest)
+        approved=accepted_pins(src,digest)
+        if actual not in approved:
+            if not dest.is_relative_to(cwd) or dest.stat().st_size>65536:return None
+            if not any(shape_ok(dest.name,dest.read_bytes(),d) for d in approved):return None
+        hashes.append(actual)
+    if set(cwd.iterdir())!={p for p in allowed if p.parent==cwd}:return None
+    if family=='oathhand' and set((cwd/'inputs').iterdir())!={cwd/'inputs/fighter_rig.py'}:return None
+    return family,signature([family,mode,*hashes,''])
+
+def identify_stage(args,plan=False):
+    """No imports from worktrees, no execution. Return None on any mismatch."""
+    if Path(args[0]).name.lower() not in ('blender.exe','python.exe','python'):return None
+    try:
+        cwd=Path.cwd().resolve()
+        exe=Path(args[0])
+        if args[0].lower() in ('python','python.exe'):
+            import shutil
+            exe=Path(shutil.which(args[0]) or '.')
+        if not exe.is_absolute() or exe.resolve()!=exe:return None
+        tokens=args[1:]
+        if cwd.is_relative_to(TRIAL_ROOT):return trial_stage(cwd,exe,tokens)
+        if (exe==BL4518 and cwd==PROJECT and len(tokens)==12 and tokens[:9]==[
+                '-b','--factory-startup','-t','2','--disable-autoexec','--offline-mode','--python-exit-code','1','-P']
+                and tokens[10]=='--' and tokens[11] in ('cage','draft','model')):
+            mode=tokens[11]
+            family=mode+'14'
+            entry,out={'cage':('control.py','proof/cage.json'),'draft':('sculpt.py','proof/draft.png'),
+                       'model':('publish.py','Ronaldo.blend')}[mode]
+            if Path(tokens[9]).resolve()!=ARM14/entry:return None
+            dst=ARM14/'proof'
+            if dst.resolve()!=dst or os.path.lexists(ARM14/out):return None
+        elif exe==BL4518 and cwd==ECHO12 and tokens==ECHO_ASSET_ARGS:
+            if any(os.path.lexists(cwd/n) for n in ('echo.blend','echo.glb','twill.png')):return None
+            family,mode='echoasset','asset'
+        elif (exe==BL4518 and cwd==BOLT_DIR and len(tokens) in (11,12)
+              and tokens[:5]==['-b','-t','2','--factory-startup','--disable-autoexec']
+              and tokens[5:-6] in ([],['--offline-mode']) and tokens[-6:-3]==['--python-exit-code','1','-P']
+              and tokens[-1] in WRIST_OUT and tokens[-3:-1]==[tokens[-1]+'.py','--']):
+            step=tokens[-1]
+            family,mode='bolt'+step,step
+            if WRIST.resolve()!=WRIST or any(os.path.lexists(WRIST/n) for n in WRIST_OUT[step]):return None
+            if step=='carve':
+                if os.path.lexists(wrist_receipt()):return None
+            else:
+                path=wrist_receipt()
+                if path.resolve()!=path or path.stat().st_size!=194:return None
+                verified=wrist_hashes()
+                if path.read_text('ascii')!=verified:return None
+                mode+=signature([verified])
+        elif exe==MAIN_PY and cwd==ECHO12 and tokens==['-B','-X','utf8','hand_stage.py']:
+            dst=ECHO12/'local_hand'
+            if dst.resolve()!=dst or (dst.exists() and any(dst.iterdir())):return None
+            family,mode='echohand','both'
+        elif exe==BL4518 and cwd==OATH12 and tokens==['-b','-t','3','--factory-startup',
+              '--offline-mode','--disable-autoexec','--python-exit-code','1','-P','hand_revision.py']:
+            if any(os.path.lexists(cwd/n) for n in ('oath.glb','oath.blend')):return None
+            family,mode='oathhand','17+18'
+        elif (exe==MAIN_PY and cwd in (PROJECT,BOLT_DIR) and len(tokens)>=2
+              and tokens[:-2] in (['-B'],['-B','-X','utf8']) and tokens[-1] in ('L','R')
+              and Path(tokens[-2]).resolve()==BOLT_DIR/'study_hand.py'):
+            family='bolthand'
+            mode=tokens[-1]
+            dst=BOLT_DIR/'study'
+            if dst.resolve()!=dst or any((dst/('Study_'+mode+ext)).exists() for ext in ('.png','.glb')):return None
+        elif exe==MAIN_PY and cwd==BOLT_DIR and tokens==['-B','-X','utf8','pack.py','pack']:
+            if any(os.path.lexists(cwd/n) for n in ('Bolt.glb','clay_L.png','clay_R.png')):return None
+            if receipt().stat().st_size!=259 or receipt().resolve()!=receipt():return None
+            hashes=bolt_outputs()
+            if receipt().read_text('ascii')!=' '.join(hashes):return None
+            family,mode='boltpack',signature(hashes)
+        elif (exe==BL4518 and cwd in (PROJECT,BOLT_DIR) and len(tokens) in (11,12)
+              and tokens[:5]==['-b','-t','2','--factory-startup','--disable-autoexec']
+              and tokens[5:-6] in ([],['--offline-mode']) and tokens[-6:-3]==['--python-exit-code','1','-P']
+              and Path(tokens[-3]).resolve()==BOLT_DIR/'join_native.py' and tokens[-2:]==['--','native']):
+            family='boltnative'
+            mode='native'
+            dst=BOLT_DIR/'study'
+            if dst.resolve()!=dst or (BOLT_DIR/'Bolt.blend').exists() or any((dst/n).exists() for n in
+                   ('arm_L.npz','arm_R.npz','native_stream.tmp.blend','native.json')):return None
+        elif exe==BL531 and tokens[:-1]==['--background','--factory-startup','--disable-autoexec',
+                '--offline-mode','--threads','2','--python-exit-code','9','--python'] and (
+                Path(tokens[-1])==FIST/'read_fist.py' and isolated_read(cwd,plan)):
+            family='snowfist'
+            mode='static'
+            h=hashlib.sha256()
+            textures=sorted((SNOW_ROOT/'textures').glob('*.png'))
+            if len(textures)!=33:return None
+            for p in textures:h.update(p.name.encode()+b'\0'+bytes.fromhex(stage_digest(p)))
+            if h.hexdigest()!=SNOW_TEXTURES:return None
+        elif (exe==BL4518 and cwd==OATH12 and 14<=len(tokens)<=17 and
+              tokens[:9]==['-b','-t','3','--factory-startup','--disable-autoexec',
+                            '--offline-mode','--python-exit-code','1','-P']
+              and Path(tokens[9]).resolve()==OATH12/'audit.py' and tokens[10]=='--'
+              and tokens[11] in ('v11','v12') and tokens[12] in OATH_SHOTS):
+            version,tone,*shots=tokens[11:]
+            if not any(shots==group.split() or (len(shots)==1 and shots[0] in group.split())
+                       for group in OATH_SHOTS[tone]):return None
+            dst=OATH12/'review'/version
+            if dst.resolve()!=dst or any(os.path.lexists(dst/f'{tone}-{s}.png') or
+                ('-' in s and os.path.lexists(dst/(s+'.json'))) for s in shots):return None
+            family,mode='oath'+tone+version,','.join(shots)
+        elif (exe==BL4518 and cwd==OATH_DIR and tokens[:8]==['-b','-t','3','--factory-startup',
+              '--disable-autoexec','--offline-mode','--python-exit-code','1'] and len(tokens)>=14
+              and tokens[8]=='-P' and Path(tokens[9]).resolve()==OATH_DIR/'audit.py'
+              and tokens[10:13]==['--','v11','clay']):
+            shots=tokens[13:]
+            valid=['face','profile','left','right']
+            if shots!=valid and not (len(shots)==1 and shots[0] in valid):return None
+            dst=OATH_DIR/'review/v11'
+            if dst.resolve()!=dst or any((dst/f'clay-{s}.png').exists() for s in shots):return None
+            family='oathclay'
+            mode=','.join(shots)
+        else:return None
+        pins=STAGE_FILES[family]
+        actual=[]
+        for p,expected in pins.items():
+            digest=stage_digest(p)
+            if digest not in accepted_pins(p,expected):return None
+            actual.append(digest)
+        return family,signature([family,mode,*actual,SNOW_TEXTURES if family=='snowfist' else ''])
+    except (OSError,ValueError,RuntimeError,KeyError,TypeError):
+        return None
+
+def stage_paths(stage):
+    family,instance=stage
+    folder=ROOT.parent/'.peaks'/'stages'
+    return folder/family,folder/(family+'-'+instance)
+
+def stage_gate(stage):
+    family,instance=stage
+    peak=max(STAGE_SEEDS[family],int(os.getenv('NEXT_FIGHTERS_PEAK_MIB','0')),
+             *(int(p.read_text()) if p.is_file() else 0 for p in stage_paths(stage)))
+    budget=(5*peak+3)//4
+    return family,2 if family.startswith('bolt') or family.endswith('14') else 0,budget+1280,budget+1024
+
+def stage_or_default(args,stage):
+    if stage is None:return profile(args)
+    if stage!=identify_stage(args):raise ValueError('approved stage changed; no child started')
+    return stage_gate(stage)
+
+def save_max(path,peak):
+    if not path.exists() or peak>int(path.read_text()):
+        path.parent.mkdir(exist_ok=True,parents=True)
+        tmp=path.with_name(path.name+'.tmp')
+        tmp.write_text(str(peak))
+        tmp.replace(path)
+
+def profile(args):
+    exe=Path(args[0]).stem.lower()
+    flags=[a.lower() for a in args[1:]]
+    context=' '.join([str(Path.cwd()).lower(),*flags]).replace('\\','/')
+    static=any(x in context for x in ('maquette','sculpt.py','statue','静态','手办','rebuild.py','pro_reference/hands/views.py'))
+    playing=any(x in context for x in ('playable','oath','echo','next_fighters','make.py','motion','rig/'))
+    kind='other'
+    if exe.startswith('godot') or exe=='meme-mayhem':
+        engine=flags[:flags.index('--')] if '--' in flags else flags
+        if '--headless' not in engine or '--disable-vsync' in engine or '--write-movie' in engine:
+            raise ValueError('only headless Godot with project frame safeguards allowed')
+        kind='import' if any(x in engine for x in ('--editor','-e','--import','--export-release','--export-debug')) else 'headless'
+    elif exe=='blender':
+        engine=flags[:flags.index('--')] if '--' in flags else flags
+        if not set(engine).intersection(('-b','--background')):
+            raise ValueError('Blender requires background CPU execution')
+        kind='fighter' if playing and not static else 'blender'
+    elif exe.startswith('qemu'):
+        kind='qemu'
+    elif re.fullmatch(r'python(?:3(?:\.\d+)?)?',exe):
+        kind=python_kind(args)
+    free,commit=LIMITS[kind]
+    if kind=='qemu':
+        for i,arg in enumerate(flags):
+            if arg=='-m' or arg.startswith('-m='):
+                spec=(flags[i+1] if i+1<len(flags) else '') if arg=='-m' else arg[3:]
+                match=re.fullmatch(r'(?:size=)?(\d+)([mg]?)(?:,.*)?',spec)
+                if not match: raise ValueError('unknown QEMU memory size')
+                size=int(match[1])*(1024 if match[2]=='g' else 1)
+                free,commit=max(free,size+2048),max(commit,size+1792)
+    path=history(args)
+    peak=max(int(os.getenv("NEXT_FIGHTERS_PEAK_MIB","0")),int(path.read_text()) if path.exists() else 0)
+    if peak:
+        budget=(peak*5+3)//4
+        free,commit=max(free,budget+1280),max(commit,budget+1024)
+    priority=2 if static else (0 if playing or kind in ('headless','import') else 1)
+    return kind,priority,free,commit
+
+def fits(mem,gate):
+    return mem[0]>=gate[0] and mem[1]>=gate[1]
+
+def tickets(mem):
+    now=time.time_ns()
+    rows=[]
+    for p in ROOT.glob('*.v2'):
+        stamp,pid,kind,prio,ram,commit=p.stem.split('-')
+        age=max(0,(now-int(stamp))//10**9)
+        gate=int(ram),int(commit)
+        # Eligible entries gain one priority tier every two minutes.
+        rank=(not fits(mem,gate),max(0,int(prio)-age//120),stamp,pid)
+        rows.append((rank,p.name,int(pid),kind,age,gate))
+    return sorted(rows)
+
+def status():
+    mem=memory()
+    old=sorted(ROOT.glob('*.job'))
+    rows=tickets(mem)
+    running={int(p.stem) for p in ROOT.glob("*.running") if p.stem.isdigit()}
+    print(f"free/commit_left={mem[0]}/{mem[1]}MiB lock_present={(ROOT/'active.lock').exists()} legacy={len(old)} v2={len(rows)}")
+    for p in old:
+        print(f"legacy pid={int(p.stem.split('-')[-1])} need=4096/3584")
+    for rank,_,pid,kind,age,gate in rows:
+        state="running" if pid in running else "queued_or_pre_v2_marker"
+        print(f"v2 pid={pid} {state} {kind} age={age}s need={gate[0]}/{gate[1]} fits={not rank[0]}")
+    return 0
+
+def main():
+    if sys.argv[1:]==['--status']: return status()
+    if len(sys.argv)>3 and sys.argv[1:3]==["--plan","--"]:
+        stage=identify_stage(sys.argv[3:],plan=True)
+        if stage:
+            kind,priority,ram,commit=stage_gate(stage)
+            default=profile(sys.argv[3:])
+            print(f"approved_stage={kind} instance={stage[1]} requires=--require-review ordinary_need={default[2]}/{default[3]}")
+        else:kind,priority,ram,commit=profile(sys.argv[3:])
+        mem=memory()
+        print(f"plan_only kind={kind} priority={priority} need={ram}/{commit} free/commit_left={mem[0]}/{mem[1]} fits={fits(mem,(ram,commit))}")
+        path,mode=python_entry(sys.argv[3:])
+        if path in (REVIEW,TRIAL,DIAG14,EXERCISE,AUDIT14):
+            sha,modes=review_modes()
+            print(f"entry_sha256={script_hash(path)} review_sha256={sha} approved={','.join(modes) or 'none'}")
+            if kind=='other':
+                why='check_entry_version_mode_inputs_and_cwd'
+                if not path.is_file():why='missing_entry'
+                elif script_hash(path)!=PINS[path]:why='entry_version'
+                elif not modes:why='review_version'
+                if path==REVIEW and path.is_file():
+                    try:pair_kind(mode)
+                    except (ValueError,OSError,OverflowError,RuntimeError) as exc:why=str(exc)
+                print(f"review_recheck={why}")
+        return 0
+    require_review=sys.argv[1:3]==['--require-review','--']
+    if len(sys.argv)<(4 if require_review else 3) or not (require_review or sys.argv[1]=="--"):
+        log("usage: python run_serial.py [--plan | --require-review] -- PROGRAM [ARG ...] | --status")
+        return 125
+    if os.environ.get(NEST):
+        log("nested queue call refused")
+        return 125
+    timeout=int(os.environ.get("NEXT_FIGHTERS_WAIT_SEC","3600"))
+    if not 1<=timeout<=86400:
+        raise ValueError("NEXT_FIGHTERS_WAIT_SEC must be 1..86400")
+    args=sys.argv[3:] if require_review else sys.argv[2:]
+    stage=identify_stage(args) if require_review else None
+    kind,prio,ram,commit=stage_or_default(args,stage)
+    if require_review and not stage and kind not in REVIEW_KINDS:
+        log("review not approved, use --plan -- to recheck; no ticket or child")
+        return 125
+    ROOT.mkdir(exist_ok=True)
+    dedup=['reviewed-stage',stage[0]] if stage else [os.path.normcase(os.getcwd()),*args]
+    unique=claim(ROOT/(signature(dedup)+'.once'))
+    if unique is None:
+        log("duplicate cwd and argv already queued or running, no child started")
+        return 125
+    start=time.monotonic()
+    name=f"{time.time_ns():020d}-{os.getpid():08d}-{kind}-{prio}-{ram}-{commit}.v2"
+    ticket=None
+    last=-100.
+    grace=None
+    try:
+        ticket=claim(ROOT/name)
+        if ticket is None: raise RuntimeError("ticket conflict")
+        while True:
+            elapsed=time.monotonic()-start
+            if elapsed>=timeout:
+                log("wait timeout, no child started")
+                return 125
+            checked,_,r,cmt=stage_or_default(args,stage)
+            if require_review and checked!=kind:
+                log("review changed, no child started")
+                return 125
+            if r>ram or cmt>commit:
+                ram,commit=max(r,ram),max(cmt,commit)
+                updated=f"{name.rsplit('-',2)[0]}-{ram}-{commit}.v2"
+                other=claim(ROOT/updated)
+                if other is None: raise RuntimeError("updated ticket conflict")
+                K.CloseHandle(ticket)
+                ticket,name=other,updated
+            mem=memory()
+            rows=tickets(mem)
+            if not any(row[1]==name for row in rows):raise RuntimeError("queue directory changed")
+            first=rows[0]
+            delay=1.
+            if not first[0][0] and first[1]==name and not (ROOT/"active.lock").exists():
+                if fits(mem,LEGACY) and any(ROOT.glob("*.job")) and grace is None and timeout-elapsed>6:
+                    grace=elapsed+5
+                if grace is None or elapsed>=grace or not fits(mem,LEGACY):
+                    slot=claim(ROOT/"active.lock")
+                    if slot is not None:
+                        try:
+                            # Check again under the one common v1/v2 lock.
+                            time.sleep(.25)
+                            mem=memory()
+                            if stage:_input_hash.cache_clear()
+                            checked,_,r,cmt=stage_or_default(args,stage)
+                            if require_review and checked!=kind:
+                                log("review changed, no child started")
+                                return 125
+                            if stage:mem=memory()
+                            if fits(mem,(max(r,ram),max(cmt,commit))) and tickets(mem)[0][1]==name and time.monotonic()-start<timeout:
+                                log(f"start pid={os.getpid()} {kind} waited={elapsed:.1f}s free={mem[0]}MiB commit_headroom={mem[1]}MiB need={r}/{cmt}")
+                                marker=claim(ROOT/f"{os.getpid()}.running")
+                                if marker is None:raise RuntimeError("running marker conflict")
+                                try:
+                                    handles=[unique,ticket,slot,marker]
+                                    if stage:
+                                        return launch(args,handles,single_cpu=True,stage=stage)
+                                    if kind in REVIEW_KINDS:
+                                        return launch(args,handles,single_cpu=True)
+                                    return launch(args,handles)
+                                finally:
+                                    K.CloseHandle(marker)
+                        finally:
+                            K.CloseHandle(slot)
+            if elapsed-last>=30:
+                log(f"waiting pid={os.getpid()} {kind} {elapsed:.0f}s free/commit_left={mem[0]}/{mem[1]}MiB need={ram}/{commit} v2={len(rows)}")
+                last=elapsed
+            if not fits(mem,(ram,commit)):delay=3.
+            time.sleep(min(delay,max(0.,timeout-(time.monotonic()-start))))
+    finally:
+        if ticket is not None:K.CloseHandle(ticket)
+        K.CloseHandle(unique)
+
+if __name__=="__main__":
+    try:
+        code=main()
+    except FileNotFoundError as exc:
+        log(str(exc)); code=127
+    except (ValueError,OSError,RuntimeError) as exc:
+        log(str(exc)); code=125
+    except KeyboardInterrupt:
+        code=130
+    raise SystemExit(code)
