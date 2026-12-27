@@ -1,0 +1,257 @@
+"""Windows single-slot queue. Call the same absolute script in every worktree."""
+import ctypes as c
+from ctypes import wintypes as w
+import os
+import hashlib
+import re
+from pathlib import Path
+import subprocess
+import sys
+import time
+
+ROOT = Path(__file__).resolve().parent / ".serial"
+# Minimum free RAM and remaining commit, in MiB. Keep opaque launchers conservative.
+LIMITS = {"headless":(1792,1536), "import":(2304,2048),
+          "fighter":(2816,2560), "blender":(3584,3072),
+          "qemu":(4096,3584), "other":(4096,3584)}
+LEGACY=(4096,3584)
+NEST = "NEXT_FIGHTERS_SERIAL_ACTIVE"
+K = c.WinDLL("kernel32", use_last_error=True)
+K.CreateFileW.argtypes = [w.LPCWSTR, w.DWORD, w.DWORD, c.c_void_p, w.DWORD, w.DWORD, w.HANDLE]
+K.CreateFileW.restype = w.HANDLE
+K.CloseHandle.argtypes = [w.HANDLE]
+
+class Performance(c.Structure):
+    _fields_ = [('cb',w.DWORD)] + [(name,c.c_size_t) for name in
+        'commit limit peak ram available cache kernel paged nonpaged page'.split()] + [
+        ('handles',w.DWORD),('processes',w.DWORD),('threads',w.DWORD)]
+
+get_perf = c.WinDLL("psapi",use_last_error=True).GetPerformanceInfo
+get_perf.argtypes = [c.POINTER(Performance),w.DWORD]
+
+def memory():
+    p = Performance()
+    p.cb = c.sizeof(p)
+    if not get_perf(c.byref(p),p.cb):
+        raise c.WinError(c.get_last_error())
+    return p.available*p.page//1048576, (p.limit-p.commit)*p.page//1048576
+
+def log(s):
+    print("[serial] "+s, file=sys.stderr, flush=True)
+
+def claim(path):
+    # No sharing, CREATE_NEW, DELETE_ON_CLOSE. The last handle closes even
+    # after an abnormal exit. No stale PID probing or lock stealing.
+    h = K.CreateFileW(str(path),0xC0010000,0,None,1,0x04000000,None)
+    if h == w.HANDLE(-1).value:
+        err = c.get_last_error()
+        if err in (32,80,183) or (err == 5 and path.exists()):
+            return None
+        raise c.WinError(err)
+    return h
+
+def launch(args, handles):
+    # Pass both handles to the direct child. If the launcher dies, the
+    # child still holds its slot. Do not change cwd, stdio or user paths.
+    info = subprocess.STARTUPINFO()
+    info.lpAttributeList = {"handle_list": handles}
+    try:
+        for h in handles:
+            os.set_handle_inheritable(h,True)
+        child = subprocess.Popen(args, startupinfo=info, close_fds=True,
+                                 env={**os.environ,NEST:"1"})
+    finally:
+        for h in handles:
+            os.set_handle_inheritable(h,False)
+    try:
+        result=child.wait()
+    except KeyboardInterrupt:
+        # Console CTRL_C is delivered to the foreground group. Never free
+        # the inherited slot early if the child handles the signal itself.
+        result=child.wait()
+    try:
+        record_peak(child,args)
+    except (OSError,ValueError,AttributeError) as exc:
+        log(f"peak unavailable: {exc}")
+    return result
+
+
+class Counters(c.Structure):
+    _fields_ = [('cb',w.DWORD),('faults',w.DWORD)] + [(key,c.c_size_t) for key in
+        'max_ws ws max_paged paged max_nonpaged nonpaged pagefile peak_private'.split()]
+
+def signature(strings):
+    return hashlib.sha256('\0'.join(strings).encode("utf-8","surrogatepass")).hexdigest()[:24]
+
+def history(args):
+    scripts=[Path(a).name.lower() for a in args if a.lower().endswith(('.gd','.py','.blend'))]
+    key=signature([Path(args[0]).name.lower(),*scripts])
+    return ROOT.parent/'.peaks'/key
+
+def record_peak(child,args):
+    p=Counters()
+    p.cb=c.sizeof(p)
+    query=K.K32GetProcessMemoryInfo
+    query.argtypes=[w.HANDLE,c.POINTER(Counters),w.DWORD]
+    if not query(int(child._handle),c.byref(p),p.cb):
+        raise c.WinError(c.get_last_error())
+    ws,private=[(x+1048575)//1048576 for x in (p.max_ws,p.peak_private)]
+    log(f"exit={child.returncode} direct_peak_ws={ws}MiB direct_peak_commit={private}MiB")
+    path=history(args)
+    peak=max(ws,private)
+    if peak>512 and (not path.exists() or peak>int(path.read_text())):
+        path.parent.mkdir(exist_ok=True)
+        tmp=path.with_suffix(".tmp")
+        tmp.write_text(str(peak))
+        tmp.replace(path)
+
+def profile(args):
+    exe=Path(args[0]).stem.lower()
+    flags=[a.lower() for a in args[1:]]
+    context=' '.join([str(Path.cwd()).lower(),*flags]).replace('\\','/')
+    static=any(x in context for x in ('maquette','sculpt.py','statue','静态','手办','rebuild.py'))
+    playing=any(x in context for x in ('playable','oath','echo','next_fighters','make.py','motion','rig/'))
+    kind='other'
+    if exe.startswith('godot') or exe=='meme-mayhem':
+        engine=flags[:flags.index('--')] if '--' in flags else flags
+        if '--headless' not in engine or '--disable-vsync' in engine or '--write-movie' in engine:
+            raise ValueError('only headless Godot with project frame safeguards allowed')
+        kind='import' if any(x in engine for x in ('--editor','-e','--import','--export-release','--export-debug')) else 'headless'
+    elif exe=='blender':
+        engine=flags[:flags.index('--')] if '--' in flags else flags
+        if not set(engine).intersection(('-b','--background')):
+            raise ValueError('Blender requires background CPU execution')
+        kind='fighter' if playing and not static else 'blender'
+    elif exe.startswith('qemu'):
+        kind='qemu'
+    elif exe.startswith('python') and any(Path(a).name=='probe_headless.py' for a in flags):
+        kind='import'
+    free,commit=LIMITS[kind]
+    if kind=='qemu':
+        for i,arg in enumerate(flags):
+            if arg=='-m' or arg.startswith('-m='):
+                spec=(flags[i+1] if i+1<len(flags) else '') if arg=='-m' else arg[3:]
+                match=re.fullmatch(r'(?:size=)?(\d+)([mg]?)(?:,.*)?',spec)
+                if not match: raise ValueError('unknown QEMU memory size')
+                size=int(match[1])*(1024 if match[2]=='g' else 1)
+                free,commit=max(free,size+2048),max(commit,size+1792)
+    path=history(args)
+    peak=max(int(os.getenv("NEXT_FIGHTERS_PEAK_MIB","0")),int(path.read_text()) if path.exists() else 0)
+    if peak:
+        budget=(peak*5+3)//4
+        free,commit=max(free,budget+1280),max(commit,budget+1024)
+    priority=2 if static else (0 if playing or kind in ('headless','import') else 1)
+    return kind,priority,free,commit
+
+def fits(mem,gate):
+    return mem[0]>=gate[0] and mem[1]>=gate[1]
+
+def tickets(mem):
+    now=time.time_ns()
+    rows=[]
+    for p in ROOT.glob('*.v2'):
+        stamp,pid,kind,prio,ram,commit=p.stem.split('-')
+        age=max(0,(now-int(stamp))//10**9)
+        gate=int(ram),int(commit)
+        # Eligible entries gain one priority tier every two minutes.
+        rank=(not fits(mem,gate),max(0,int(prio)-age//120),stamp,pid)
+        rows.append((rank,p.name,int(pid),kind,age,gate))
+    return sorted(rows)
+
+def status():
+    mem=memory()
+    old=sorted(ROOT.glob('*.job'))
+    rows=tickets(mem)
+    running={int(p.stem) for p in ROOT.glob("*.running") if p.stem.isdigit()}
+    print(f"free/commit_left={mem[0]}/{mem[1]}MiB lock_present={(ROOT/'active.lock').exists()} legacy={len(old)} v2={len(rows)}")
+    for p in old:
+        print(f"legacy pid={int(p.stem.split('-')[-1])} need=4096/3584")
+    for rank,_,pid,kind,age,gate in rows:
+        state="running" if pid in running else "queued_or_pre_v2_marker"
+        print(f"v2 pid={pid} {state} {kind} age={age}s need={gate[0]}/{gate[1]} fits={not rank[0]}")
+    return 0
+
+def main():
+    if sys.argv[1:]==['--status']: return status()
+    if len(sys.argv)<3 or sys.argv[1]!="--":
+        log("usage: python run_serial.py -- PROGRAM [ARG ...] | --status")
+        return 125
+    if os.environ.get(NEST):
+        log("nested queue call refused")
+        return 125
+    timeout=int(os.environ.get("NEXT_FIGHTERS_WAIT_SEC","3600"))
+    if not 1<=timeout<=86400:
+        raise ValueError("NEXT_FIGHTERS_WAIT_SEC must be 1..86400")
+    ROOT.mkdir(exist_ok=True)
+    args=sys.argv[2:]
+    kind,prio,ram,commit=profile(args)
+    unique=claim(ROOT/(signature([os.path.normcase(os.getcwd()),*args])+'.once'))
+    if unique is None:
+        log("duplicate cwd and argv already queued or running, no child started")
+        return 125
+    start=time.monotonic()
+    name=f"{time.time_ns():020d}-{os.getpid():08d}-{kind}-{prio}-{ram}-{commit}.v2"
+    ticket=None
+    last=-100.
+    grace=None
+    try:
+        ticket=claim(ROOT/name)
+        if ticket is None: raise RuntimeError("ticket conflict")
+        while True:
+            elapsed=time.monotonic()-start
+            if elapsed>=timeout:
+                log("wait timeout, no child started")
+                return 125
+            _,_,r,cmt=profile(args)
+            if r>ram or cmt>commit:
+                ram,commit=max(r,ram),max(cmt,commit)
+                updated=f"{name.rsplit('-',2)[0]}-{ram}-{commit}.v2"
+                other=claim(ROOT/updated)
+                if other is None: raise RuntimeError("updated ticket conflict")
+                K.CloseHandle(ticket)
+                ticket,name=other,updated
+            mem=memory()
+            rows=tickets(mem)
+            if not any(row[1]==name for row in rows):raise RuntimeError("queue directory changed")
+            first=rows[0]
+            delay=1.
+            if not first[0][0] and first[1]==name and not (ROOT/"active.lock").exists():
+                if fits(mem,LEGACY) and any(ROOT.glob("*.job")) and grace is None and timeout-elapsed>6:
+                    grace=elapsed+5
+                if grace is None or elapsed>=grace or not fits(mem,LEGACY):
+                    slot=claim(ROOT/"active.lock")
+                    if slot is not None:
+                        try:
+                            # Check again under the one common v1/v2 lock.
+                            time.sleep(.25)
+                            mem=memory()
+                            _,_,r,cmt=profile(args)
+                            if fits(mem,(max(r,ram),max(cmt,commit))) and tickets(mem)[0][1]==name and time.monotonic()-start<timeout:
+                                log(f"start pid={os.getpid()} {kind} waited={elapsed:.1f}s free={mem[0]}MiB commit_headroom={mem[1]}MiB need={r}/{cmt}")
+                                marker=claim(ROOT/f"{os.getpid()}.running")
+                                if marker is None:raise RuntimeError("running marker conflict")
+                                try:
+                                    return launch(args,[unique,ticket,slot,marker])
+                                finally:
+                                    K.CloseHandle(marker)
+                        finally:
+                            K.CloseHandle(slot)
+            if elapsed-last>=30:
+                log(f"waiting pid={os.getpid()} {kind} {elapsed:.0f}s free/commit_left={mem[0]}/{mem[1]}MiB need={ram}/{commit} v2={len(rows)}")
+                last=elapsed
+            if not fits(mem,(ram,commit)):delay=3.
+            time.sleep(min(delay,max(0.,timeout-(time.monotonic()-start))))
+    finally:
+        if ticket is not None:K.CloseHandle(ticket)
+        K.CloseHandle(unique)
+
+if __name__=="__main__":
+    try:
+        code=main()
+    except FileNotFoundError as exc:
+        log(str(exc)); code=127
+    except (ValueError,OSError,RuntimeError) as exc:
+        log(str(exc)); code=125
+    except KeyboardInterrupt:
+        code=130
+    raise SystemExit(code)

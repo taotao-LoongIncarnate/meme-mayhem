@@ -1,0 +1,1139 @@
+{
+  "matched_original_studio": {
+    "camera": [
+      0.987688,
+      0.012669,
+      -0.155921,
+      -1.251476,
+      -0.156434,
+      0.079986,
+      -0.984444,
+      -7.901507,
+      -0.0,
+      0.996715,
+      0.080983,
+      1.57862,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "scale": 2.0628299713134766,
+    "lights": {
+      "Key": [
+        [
+          0.819999,
+          -0.364157,
+          0.441578,
+          2.45,
+          0.572364,
+          0.52171,
+          -0.632628,
+          -3.51,
+          0.0,
+          0.771498,
+          0.636232,
+          4.59,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        320.0,
+        1.9700000286102295,
+        [
+          1.0,
+          0.8399999737739563,
+          0.7200000286102295
+        ]
+      ],
+      "Fill": [
+        [
+          0.83205,
+          0.118722,
+          -0.541846,
+          -2.0,
+          -0.5547,
+          0.178083,
+          -0.812769,
+          -3.0,
+          -0.0,
+          0.976827,
+          0.214029,
+          1.85,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        63.0,
+        2.4800000190734863,
+        [
+          0.8999999761581421,
+          0.9300000071525574,
+          1.0
+        ]
+      ],
+      "Silk": [
+        [
+          -0.586335,
+          0.42738,
+          -0.688155,
+          -2.1,
+          -0.810068,
+          -0.309342,
+          0.498093,
+          1.52,
+          -0.0,
+          0.849502,
+          0.527586,
+          2.67,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        291.0,
+        1.649999976158142,
+        [
+          1.0,
+          0.5400000214576721,
+          0.25999999046325684
+        ]
+      ],
+      "Crown": [
+        [
+          -0.787505,
+          -0.404439,
+          0.465043,
+          1.8,
+          0.616308,
+          -0.516783,
+          0.594222,
+          2.3,
+          -0.0,
+          0.754563,
+          0.656228,
+          3.6,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        160.0,
+        2.359999895095825,
+        [
+          1.0,
+          0.8700000047683716,
+          0.8600000143051147
+        ]
+      ]
+    },
+    "background": [
+      [
+        0.8700000047683716,
+        0.7799999713897705,
+        0.8100000023841858,
+        1.0
+      ],
+      0.14499999582767487
+    ],
+    "agx": [
+      "AgX",
+      "AgX - Medium High Contrast",
+      0.0
+    ],
+    "resolution": [
+      960,
+      1240
+    ],
+    "samples": 5
+  },
+  "embedded_textures": 2,
+  "concept_sha256": {
+    "克里斯蒂亚诺·罗纳尔多_Siuuu_三维卡通人物设定手板_主姿势与三视图.png": "7dfd5b809bfc0886c2801173b671a260951d05f7c75814e1925ed6848c200896"
+  },
+  "blender": "4.5.18 LTS",
+  "native": {
+    "meshes": 39,
+    "materials": 32,
+    "triangles": 594082,
+    "bounds_m": [
+      [
+        -0.5616519,
+        -0.1926302,
+        0.0
+      ],
+      [
+        0.5944422,
+        0.1489391,
+        1.843648
+      ]
+    ]
+  },
+  "imported_glb": {
+    "meshes": 39,
+    "materials": 32,
+    "triangles": 594082,
+    "bounds_m": [
+      [
+        -0.5616519,
+        -0.1926302,
+        0.0
+      ],
+      [
+        0.5944422,
+        0.1489391,
+        1.843648
+      ]
+    ]
+  },
+  "static": true,
+  "per_object_geometry_and_material_counts_match": true,
+  "max_unique_position_error_m": 0.0,
+  "unique_positions_by_mesh_total": 298481,
+  "no_actions_drivers_nla_skins_morphs_sounds": true,
+  "topology": "Closed oriented triangle edges per native and reimported mesh. No exact zero-area triangles. Intersections between overlapping sculpt surfaces not excluded.",
+  "hands": "One connected arm/hand surface plus five distinct distal regions per hand. Separate nail plates.",
+  "contact": "Eleven stud footprints at Z=0 per boot, 14 bottom vertices per stud.",
+  "per_object": {
+    "01.1  Cheek planes and angular mandible": {
+      "triangles": 64868,
+      "materials": {
+        "Complexion": 64868
+      },
+      "bounds": [
+        [
+          -0.09455633163452148,
+          -0.16015784442424774,
+          1.5964958667755127
+        ],
+        [
+          0.09338122606277466,
+          0.0900537446141243,
+          1.8225691318511963
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "01.2  Right ear and concha": {
+      "triangles": 2606,
+      "materials": {
+        "Sunlit terracotta": 1522,
+        "Warm contour": 568,
+        "Crease": 516
+      },
+      "bounds": [
+        [
+          -0.09880761057138443,
+          -0.07051501423120499,
+          1.6529932022094727
+        ],
+        [
+          -0.0651470497250557,
+          -0.037172283977270126,
+          1.7097382545471191
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "01.2  Left ear and concha": {
+      "triangles": 2606,
+      "materials": {
+        "Sunlit terracotta": 1522,
+        "Warm contour": 568,
+        "Crease": 516
+      },
+      "bounds": [
+        [
+          0.07010647654533386,
+          -0.016764633357524872,
+          1.6583954095840454
+        ],
+        [
+          0.10371488332748413,
+          0.016068678349256516,
+          1.7157440185546875
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "01.3  Nasal wings and nares": {
+      "triangles": 1608,
+      "materials": {
+        "Nostril": 1136,
+        "Warm contour": 472
+      },
+      "bounds": [
+        [
+          0.012117368169128895,
+          -0.15135572850704193,
+          1.7104321718215942
+        ],
+        [
+          0.056011512875556946,
+          -0.12524083256721497,
+          1.7218085527420044
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "01.4  Right eye, iris and lids": {
+      "triangles": 11600,
+      "materials": {
+        "Warm ivory": 2236,
+        "Sunlit terracotta": 2728,
+        "Crease": 898,
+        "Espresso": 458,
+        "Warm contour": 300,
+        "Nostril": 1532,
+        "Chocolate": 1532,
+        "Pupil": 1532,
+        "Pinpoint": 384
+      },
+      "bounds": [
+        [
+          -0.056428197771310806,
+          -0.12408454716205597,
+          1.714592456817627
+        ],
+        [
+          0.011925037018954754,
+          -0.08887575566768646,
+          1.7478430271148682
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "01.5  Right angled brow": {
+      "triangles": 7610,
+      "materials": {
+        "Espresso": 5210,
+        "Walnut": 2250,
+        "Crease": 150
+      },
+      "bounds": [
+        [
+          -0.05055071786046028,
+          -0.12135449796915054,
+          1.734437108039856
+        ],
+        [
+          0.022178249433636665,
+          -0.09154951572418213,
+          1.7666373252868652
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "01.4  Left eye, iris and lids": {
+      "triangles": 11600,
+      "materials": {
+        "Warm ivory": 2236,
+        "Sunlit terracotta": 2728,
+        "Crease": 898,
+        "Espresso": 458,
+        "Warm contour": 300,
+        "Nostril": 1532,
+        "Chocolate": 1532,
+        "Pupil": 1532,
+        "Pinpoint": 384
+      },
+      "bounds": [
+        [
+          0.03588626906275749,
+          -0.10222146660089493,
+          1.718727469444275
+        ],
+        [
+          0.08746707439422607,
+          -0.0477314367890358,
+          1.7535793781280518
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "01.5  Left angled brow": {
+      "triangles": 7610,
+      "materials": {
+        "Espresso": 5210,
+        "Walnut": 2250,
+        "Crease": 150
+      },
+      "bounds": [
+        [
+          0.029345043003559113,
+          -0.1171879768371582,
+          1.740249752998352
+        ],
+        [
+          0.07892679423093796,
+          -0.05099970102310181,
+          1.7673274278640747
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "01.6  Oral vault": {
+      "triangles": 8392,
+      "materials": {
+        "Mouth interior": 6860,
+        "Tongue": 1532
+      },
+      "bounds": [
+        [
+          0.0016311773797497153,
+          -0.14204922318458557,
+          1.6414583921432495
+        ],
+        [
+          0.0623541958630085,
+          -0.09947587549686432,
+          1.6967294216156006
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "01.7  Incisors, canines and lower teeth": {
+      "triangles": 4872,
+      "materials": {
+        "Enamel": 4872
+      },
+      "bounds": [
+        [
+          0.009224922396242619,
+          -0.13810721039772034,
+          1.642449140548706
+        ],
+        [
+          0.058192282915115356,
+          -0.11795578896999359,
+          1.699589729309082
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "01.8  Labial roll and compressed commissures": {
+      "triangles": 8424,
+      "materials": {
+        "Vermilion": 3692,
+        "Upper lip": 3692,
+        "Nostril": 300,
+        "Crease": 440,
+        "Warm contour": 300
+      },
+      "bounds": [
+        [
+          -0.014483647421002388,
+          -0.14684492349624634,
+          1.6353651285171509
+        ],
+        [
+          0.0801626667380333,
+          -0.10589653998613358,
+          1.7116318941116333
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "02.1  Taper": {
+      "triangles": 6200,
+      "materials": {
+        "Temple shadow": 6200
+      },
+      "bounds": [
+        [
+          -0.10082604736089706,
+          -0.08525621145963669,
+          1.6184239387512207
+        ],
+        [
+          0.08953607827425003,
+          0.09585811197757721,
+          1.8388561010360718
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "02.2  Hairline and crown": {
+      "triangles": 23456,
+      "materials": {
+        "Espresso": 9404,
+        "Walnut": 14052
+      },
+      "bounds": [
+        [
+          -0.10183234512805939,
+          -0.08387380838394165,
+          1.6237848997116089
+        ],
+        [
+          0.08777331560850143,
+          0.09662723541259766,
+          1.8396127223968506
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "02.3  Swept espresso locks": {
+      "triangles": 64756,
+      "materials": {
+        "Walnut": 38268,
+        "Chestnut": 7200,
+        "Espresso": 19288
+      },
+      "bounds": [
+        [
+          -0.11062426120042801,
+          -0.08625287562608719,
+          1.6568349599838257
+        ],
+        [
+          0.09076488763093948,
+          0.10549560189247131,
+          1.8436479568481445
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "01.9  Throat and sternomastoid": {
+      "triangles": 10300,
+      "materials": {
+        "Sunlit terracotta": 10300
+      },
+      "bounds": [
+        [
+          -0.09405606240034103,
+          -0.07436074316501617,
+          1.4596145153045654
+        ],
+        [
+          0.09536392986774445,
+          0.08546999841928482,
+          1.6631999015808105
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "03.1  Knitted body, draped hem and ribs": {
+      "triangles": 45556,
+      "materials": {
+        "Carmine pique": 42268,
+        "Knit rib": 3288
+      },
+      "bounds": [
+        [
+          -0.21579255163669586,
+          -0.13626554608345032,
+          0.8973007202148438
+        ],
+        [
+          0.22208940982818604,
+          0.1456345170736313,
+          1.5472955703735352
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "03.2  Raglan piping": {
+      "triangles": 2480,
+      "materials": {
+        "Knit rib": 2480
+      },
+      "bounds": [
+        [
+          -0.1887974590063095,
+          -0.06083446741104126,
+          1.3514422178268433
+        ],
+        [
+          0.1975230574607849,
+          -0.047837600111961365,
+          1.5045478343963623
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "03.3  Crew rib and inner binding": {
+      "triangles": 3932,
+      "materials": {
+        "Collar": 1756,
+        "Knit rib": 1088,
+        "Edge piping": 1088
+      },
+      "bounds": [
+        [
+          -0.09813813120126724,
+          -0.07257586717605591,
+          1.4973336458206177
+        ],
+        [
+          0.09869245439767838,
+          0.08762887120246887,
+          1.5511071681976318
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "03.4  White seven | back": {
+      "triangles": 1656,
+      "materials": {
+        "Collar": 1656
+      },
+      "bounds": [
+        [
+          -0.07018308341503143,
+          0.11036801338195801,
+          1.1779143810272217
+        ],
+        [
+          0.07712402939796448,
+          0.1489391028881073,
+          1.4221261739730835
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "04.1  Right sleeve and cuff": {
+      "triangles": 12792,
+      "materials": {
+        "Carmine pique": 8852,
+        "Knit rib": 2166,
+        "Collar": 812,
+        "Edge piping": 962
+      },
+      "bounds": [
+        [
+          -0.3130704164505005,
+          -0.06707321852445602,
+          1.223724365234375
+        ],
+        [
+          -0.07461673021316528,
+          0.10847671329975128,
+          1.500103235244751
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "04.2  Right arm | triceps, elbow and tendons": {
+      "triangles": 66116,
+      "materials": {
+        "Hands and arms": 66116
+      },
+      "bounds": [
+        [
+          -0.5616519451141357,
+          -0.025165263563394547,
+          0.7500526905059814
+        ],
+        [
+          -0.18458318710327148,
+          0.12890303134918213,
+          1.3163580894470215
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0,
+      "finger_regions": 5,
+      "arm_and_hand_components": 1
+    },
+    "04.3  Right hand | nail plates and palmar folds": {
+      "triangles": 1580,
+      "materials": {
+        "Nails": 1580
+      },
+      "bounds": [
+        [
+          -0.557714581489563,
+          0.09032934159040451,
+          0.7561004757881165
+        ],
+        [
+          -0.4128222167491913,
+          0.12234507501125336,
+          0.911357581615448
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "04.1  Left sleeve and cuff": {
+      "triangles": 12792,
+      "materials": {
+        "Carmine pique": 8852,
+        "Knit rib": 2166,
+        "Collar": 812,
+        "Edge piping": 962
+      },
+      "bounds": [
+        [
+          0.07587180286645889,
+          -0.06706627458333969,
+          1.2374464273452759
+        ],
+        [
+          0.3308449387550354,
+          0.10952049493789673,
+          1.5003089904785156
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "04.2  Left arm | triceps, elbow and tendons": {
+      "triangles": 66110,
+      "materials": {
+        "Hands and arms": 66110
+      },
+      "bounds": [
+        [
+          0.1970253437757492,
+          -0.025166817009449005,
+          0.782364547252655
+        ],
+        [
+          0.5944422483444214,
+          0.12719283998012543,
+          1.322670578956604
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0,
+      "finger_regions": 5,
+      "arm_and_hand_components": 1
+    },
+    "04.3  Left hand | nail plates and palmar folds": {
+      "triangles": 1580,
+      "materials": {
+        "Nails": 1580
+      },
+      "bounds": [
+        [
+          0.44513577222824097,
+          0.06349596381187439,
+          0.787810742855072
+        ],
+        [
+          0.5900105237960815,
+          0.08635249733924866,
+          0.9511091113090515
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "05.1  Right shorts | pressed fold and turned hem": {
+      "triangles": 16916,
+      "materials": {
+        "Ivory diagonal": 13344,
+        "Edge piping": 2470,
+        "Collar": 1102
+      },
+      "bounds": [
+        [
+          -0.2658839821815491,
+          -0.1144443079829216,
+          0.6316598057746887
+        ],
+        [
+          0.02660338208079338,
+          0.12786902487277985,
+          0.965364396572113
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "05.2  Black seven | right front": {
+      "triangles": 1656,
+      "materials": {
+        "Black seven": 1656
+      },
+      "bounds": [
+        [
+          -0.19410809874534607,
+          -0.11522774398326874,
+          0.701005220413208
+        ],
+        [
+          -0.12212177366018295,
+          -0.09114637970924377,
+          0.7696505784988403
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "05.1  Left shorts | pressed fold and turned hem": {
+      "triangles": 16916,
+      "materials": {
+        "Ivory diagonal": 13344,
+        "Edge piping": 2470,
+        "Collar": 1102
+      },
+      "bounds": [
+        [
+          0.00759966392070055,
+          -0.1260872781276703,
+          0.6555790901184082
+        ],
+        [
+          0.2942783832550049,
+          0.12449678778648376,
+          0.9712702035903931
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "05.3  Saddle seam": {
+      "triangles": 2096,
+      "materials": {
+        "Ivory twill": 2096
+      },
+      "bounds": [
+        [
+          -0.06676135212182999,
+          -0.08084999769926071,
+          0.8059923052787781
+        ],
+        [
+          0.10099554806947708,
+          0.09561233967542648,
+          0.9563073515892029
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "06.1  Right knee and quadriceps": {
+      "triangles": 9932,
+      "materials": {
+        "Hands and arms": 9932
+      },
+      "bounds": [
+        [
+          -0.3453797996044159,
+          -0.09180132299661636,
+          0.41984233260154724
+        ],
+        [
+          -0.0580577552318573,
+          0.08991977572441101,
+          0.7851350903511047
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "06.2  Right rib knit | black, white, red": {
+      "triangles": 16606,
+      "materials": {
+        "Graphite rib": 13414,
+        "Collar": 1596,
+        "Scarlet jersey": 1596
+      },
+      "bounds": [
+        [
+          -0.44436410069465637,
+          -0.07008892297744751,
+          0.06929999589920044
+        ],
+        [
+          -0.19503523409366608,
+          0.09030146151781082,
+          0.5114461779594421
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "06.1  Left knee and quadriceps": {
+      "triangles": 9932,
+      "materials": {
+        "Hands and arms": 9932
+      },
+      "bounds": [
+        [
+          0.0898217111825943,
+          -0.13793379068374634,
+          0.4247327744960785
+        ],
+        [
+          0.35283157229423523,
+          0.07213094830513,
+          0.795615553855896
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "06.2  Left rib knit | black, white, red": {
+      "triangles": 16606,
+      "materials": {
+        "Graphite rib": 13414,
+        "Collar": 1596,
+        "Scarlet jersey": 1596
+      },
+      "bounds": [
+        [
+          0.20556119084358215,
+          -0.09116730093955994,
+          0.06929999589920044
+        ],
+        [
+          0.4443425238132477,
+          0.07947854697704315,
+          0.5218297243118286
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "07.1  Right boot | cap, instep and heel": {
+      "triangles": 18728,
+      "materials": {
+        "Pearl leather": 8836,
+        "Stud plate": 5372,
+        "Welt": 4520
+      },
+      "bounds": [
+        [
+          -0.5218098163604736,
+          -0.19263015687465668,
+          0.012425378896296024
+        ],
+        [
+          -0.34555783867836,
+          0.07654956728219986,
+          0.13365821540355682
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "07.2  Right boot | laces": {
+      "triangles": 4704,
+      "materials": {
+        "Collar": 2832,
+        "Welt": 1872
+      },
+      "bounds": [
+        [
+          -0.4842020869255066,
+          -0.1170201376080513,
+          0.07294229418039322
+        ],
+        [
+          -0.4007849395275116,
+          -0.017318831756711006,
+          0.1345529705286026
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "07.3  Right boot | eleven studs": {
+      "triangles": 2728,
+      "materials": {
+        "Stud plate": 2728
+      },
+      "bounds": [
+        [
+          -0.5113452672958374,
+          -0.1714560091495514,
+          0.0
+        ],
+        [
+          -0.36107611656188965,
+          0.06713678687810898,
+          0.02507070079445839
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0,
+      "stud_contacts": 11
+    },
+    "07.1  Left boot | cap, instep and heel": {
+      "triangles": 18728,
+      "materials": {
+        "Pearl leather": 8836,
+        "Stud plate": 5372,
+        "Welt": 4520
+      },
+      "bounds": [
+        [
+          0.34555783867836,
+          -0.19263015687465668,
+          0.012425378896296024
+        ],
+        [
+          0.5218098163604736,
+          0.07654956728219986,
+          0.13365821540355682
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "07.2  Left boot | laces": {
+      "triangles": 4704,
+      "materials": {
+        "Collar": 2832,
+        "Welt": 1872
+      },
+      "bounds": [
+        [
+          0.39911893010139465,
+          -0.1170201376080513,
+          0.07294528931379318
+        ],
+        [
+          0.4842020869255066,
+          -0.01806659623980522,
+          0.13455434143543243
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0
+    },
+    "07.3  Left boot | eleven studs": {
+      "triangles": 2728,
+      "materials": {
+        "Stud plate": 2728
+      },
+      "bounds": [
+        [
+          0.35685011744499207,
+          -0.17332297563552856,
+          0.0
+        ],
+        [
+          0.5071192979812622,
+          0.0652698203921318,
+          0.02507070079445839
+        ]
+      ],
+      "zero_area": 0,
+      "nonmanifold_directed": 0,
+      "orientation_mismatches": 0,
+      "stud_contacts": 11
+    }
+  },
+  "images_px": {
+    "Ronaldo_Studio.png": [
+      960,
+      1240
+    ],
+    "Ronaldo_Views.png": [
+      1480,
+      918
+    ],
+    "Ronaldo_Detail.png": [
+      864,
+      752
+    ],
+    "Ronaldo_Hand.png": [
+      575,
+      688
+    ],
+    "Ronaldo_Clay.png": [
+      620,
+      800
+    ],
+    "Compare.png": [
+      1920,
+      1336
+    ],
+    "Reference.png": [
+      1920,
+      1336
+    ],
+    "Ronaldo_Gold.png": [
+      1040,
+      1410
+    ],
+    "Passes.png": [
+      1920,
+      1336
+    ]
+  },
+  "sha256": {
+    "Ronaldo.blend": "e842acf134b85a744353d44270d55a50331d9a6bd4ed2203c08babe119158cf3",
+    "Ronaldo.glb": "3fffc1b615c99c7dd15304761176dec042ef94f2dcf44d9d5f9bedb61ff08263",
+    "Ronaldo_Studio.png": "aa18c4197db334eefc62c0fce9873b64de5f951554ed737ac0c4a3dad2525f51",
+    "Ronaldo_Views.png": "84400eb698db5b76e3bb39b89a9681e7d2393fe04dd6aff4b67c7165b13551db",
+    "Ronaldo_Detail.png": "217b69bec4b260a422df7b25befdf4156e3b31161e2be029f6f926a6572e8fec",
+    "sculpt.py": "a50d1da4aed30deca8eec9bf6c0d596f96159b260278efe3ca7c178b8976c422",
+    "verify.py": "0d5086a0ff9775a6d8488e712ce9c10af9da5e9de57fdd771b2b9b0f7ebb9ba6",
+    "plates.py": "17fdf8bcbdff2b7ac7833600853d97f2e889fe0085b33bfdef6a293693c44b25",
+    "Ronaldo_Hand.png": "4304c9e151cea729073d1a346b0dbb8866bb065f3975552d0b39faba9bdaee15",
+    "Ronaldo_Clay.png": "874bf5e621213ebe543440c5f2ec151c90b218c232eb1bbd7cb567bf7d7cb7f9",
+    "Compare.png": "b35368e80878467c888a090e1fe343bf43d8068482e2005a0d75570385bf906e",
+    "Reference.png": "898a7461d29d6a72d823273dc89e1208fbeb718e072bba426eb0de4549752b20",
+    "Ronaldo_Gold.png": "cb5d1d3cb8be0c4b452edef91df1704bfa8de6e3aa49783fd5de89c74d187553",
+    "layout.ps1": "5a2636ca61f5f656cd9306aed8bd500a23f9e7769dafc3656204632bddbd08f5",
+    "Passes.png": "890950c4d0d69db756f8dccd2d708bc8d6b734f96cb5ce73cec3caa7b2caaf2f"
+  },
+  "cycles": "CPU 2 threads, no GPU denoising",
+  "local_user_paths_found": false
+}

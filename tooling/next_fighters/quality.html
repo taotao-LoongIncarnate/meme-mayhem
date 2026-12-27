@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>角色质量看板 · 第一批美术</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{max-width:1160px;margin:auto;background:#10151c;color:#f3f5fa;font:16px/1.6 "Microsoft YaHei",sans-serif;padding:clamp(16px,4vw,52px)}
+p{margin:5px 0;color:#c4cbd9}h1,h2,h3{margin:0}h1{font-size:clamp(24px,4vw,40px)}h2{margin:32px 0 12px}h3{font-size:21px}
+header,footer,nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}nav{justify-content:flex-start}
+a{color:#a8dfff;text-underline-offset:4px}a:hover,a:focus-visible{color:white}
+section{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+article{border-radius:8px;overflow:hidden;background:#202934}
+article div,aside{padding:18px}img{width:100%;display:block;background:#151c24;object-fit:contain;aspect-ratio:16/9}
+.static img{aspect-ratio:1.65}aside{margin-top:16px;background:#18212b;border-left:4px solid #ffcb80}
+b{color:#92e5c9}strong{color:#ffcb80}footer{border-top:1px solid #485463;margin-top:32px;padding-top:14px}
+small{font-size:14px;color:#a6b8ce} @media(max-width:740px){section{grid-template-columns:1fr}}
+</style>
+<header><h1>角色质量看板</h1><nav><a href="index.html">双角色图集</a><a href="../../成果总览.html">原版总览</a><a href="ARCHIVE.md">归档与恢复</a></nav></header>
+<p>第一批美术交接　·　技术复核与整包验收分别记录。原版总览保留旧机械人形与 18 件静态原档。</p>
+<h2>原创对战角色　<small>2 个造型 · 2 套模型通过 · 新整包待验</small></h2>
+<section>
+<article><a href="../../art/playable/oath/index.html"><img src="../../art/playable/oath/hero.png" alt="誓约快递员单人棚拍"></a>
+<div><h3>誓约 · 快递员</h3><p>左手弹簧拳　/　105,330 三角面　/　65610c87</p><b>模型已接收</b><p>27 个原生网格、6 张打包纹理。复核出拳、归位与左右朝向时还需对齐实际打击帧。</p>
+<nav><a href="../../art/playable/oath/spring.png">弹簧特写</a><a href="../../art/playable/oath/inspection.json">模型测量</a><a href="../../art/playable/oath/oath.glb">GLB</a></nav></div></article>
+<article><a href="../../art/playable/echo/echo_34.png"><img src="../../art/playable/echo/echo_34.png" alt="回响技师展示姿势"></a>
+<div><h3>回响 · 技师</h3><p>右掌左板　/　127,248 三角面　/　d887dacd</p><b>模型已接收</b><p>1 个原生网格、1 张打包织纹。15 组动作采样和 2 个接触时点仅作局部复核。</p>
+<nav><a href="../../art/playable/echo/grip.png">持板特写</a><a href="../../art/playable/echo/audit.json">模型测量</a><a href="../../art/playable/echo/echo.glb">GLB</a></nav></div></article>
+</section>
+<aside><b>两人共用 45 骨，原生工程读回及开发副本 GLB 核对通过。</b>
+<p>两份 GLB 均为单蒙皮网格、7 个材质表面。上图为单人离线预览，原件与相对版的网格、骨名与打包纹理均已复核。</p>
+<strong>双人可用性待整包验证</strong>
+<p>① 常规与最远镜头、反向和强光下的辨识度　② 极限姿势、回正、脚滑和道具穿插　③ 起手、接触、收招、HUD 与特效遮挡　④ 限帧双人帧耗、内存、批次与纹理预算。</p>
+<p>当前未签发新版。Windows 141 原因未明，硬件图形测试暂停。60 帧是上限，性能未验。</p>
+<nav><a href="native-oath-echo.json">工程读回</a><a href="rig/CONTRACT.md">骨架合同</a><a href="../../art/maquette_refinements/14/高标准验收表.md">完整标准</a></nav></aside>
+<h2>静态展示　<small>18 件原档 · 其中 2 件有新精修</small></h2>
+<p>100 份文字卡中 18 位已有手板与独立样稿，原档均为统筹内部验收。精修沿用原编号，仅供静态展示。旧签收记录只对应原档。</p>
+<section class="static">
+<article><a href="../../art/maquette_refinements/02/studies/YuTao_Faces.png"><img src="../../art/maquette_refinements/02/studies/YuTao_Faces.png" alt="俞涛新旧脸部同机位对照"></a>
+<div><h3>02　俞涛 · 第二次精修</h3><p>45 网格　/　38 材质　/　1,195,546 三角面</p><b>静态双格式检查通过</b>
+<p>十指至托盘最近采样距离 0.116–0.171 毫米。手部与指甲检测未发现自交或穿盘。</p>
+<nav><a href="../../art/maquette_refinements/02/studies/YuTao_Reference.png">手板对照</a><a href="../../art/maquette_refinements/02/YuTao_Hands.png">手部</a><a href="../../art/maquette_refinements/02/validation.json">报告</a><a href="../../art/maquette_refinements/02/YuTao.glb">GLB</a></nav></div></article>
+<article><a href="../../art/maquette_refinements/14/v3/Passes.png"><img src="../../art/maquette_refinements/14/v3/Passes.png" alt="罗纳尔多第二轮与第三轮同机位对照"></a>
+<div><h3>14　罗纳尔多 · v3</h3><p>39 网格　/　32 材质　/　594,082 三角面</p><b>静态双格式检查通过</b>
+<p>本轮采用 v3，第二轮仅供回退。双手各五个远端分支，每只鞋 11 个落地钉位，未穷举全身表面相交。</p>
+<nav><a href="../../art/maquette_refinements/14/v3/Reference.png">手板对照</a><a href="../../art/maquette_refinements/14/v3/Ronaldo_Gold.png">定妆</a><a href="../../art/maquette_refinements/14/v3/validation.json">报告</a><a href="../../art/maquette_refinements/14/v3/Ronaldo.glb">GLB</a></nav></div></article>
+</section>
+<footer><small>本页记录本批接收状态。独立美术盲评、标杆签收及用户确认另行记录。</small><nav><a href="../../design/角色交接看板.md">原交接看板</a><a href="archive-v1.json">完整清单</a></nav></footer>
+</html>

@@ -1,0 +1,186 @@
+{
+  "bytes": 6395028,
+  "triangles": 105330,
+  "vertices": 87359,
+  "meshes": 1,
+  "materials": [
+    {
+      "name": "00 Warm",
+      "triangles": 18526,
+      "vertices": 13701,
+      "texture": true,
+      "rough": 0.5899999737739563,
+      "metal": 0
+    },
+    {
+      "name": "04 Enamel",
+      "triangles": 3804,
+      "vertices": 3402,
+      "texture": false,
+      "rough": 0.25999999046325684,
+      "metal": 0
+    },
+    {
+      "name": "06 Stubble",
+      "triangles": 994,
+      "vertices": 693,
+      "texture": true,
+      "rough": 0.6700000166893005,
+      "metal": 0
+    },
+    {
+      "name": "05 Chestnut",
+      "triangles": 21472,
+      "vertices": 16791,
+      "texture": true,
+      "rough": 0.5600000023841858,
+      "metal": 0
+    },
+    {
+      "name": "01 Twill",
+      "triangles": 27336,
+      "vertices": 22139,
+      "texture": true,
+      "rough": 0.7599999904632568,
+      "metal": 0
+    },
+    {
+      "name": "03 Brushed",
+      "triangles": 14576,
+      "vertices": 14462,
+      "texture": true,
+      "rough": 0.3840000033378601,
+      "metal": 0.7400000095367432
+    },
+    {
+      "name": "02 Hide",
+      "triangles": 18622,
+      "vertices": 16171,
+      "texture": true,
+      "rough": 0.4699999988079071,
+      "metal": 0.03500000014901161
+    }
+  ],
+  "bones": 45,
+  "weighted_bones": [
+    "belt_socket",
+    "brow.L",
+    "brow.R",
+    "chest",
+    "clavicle.L",
+    "clavicle.R",
+    "eye.L",
+    "eye.R",
+    "fingers.R",
+    "foot.L",
+    "foot.R",
+    "forearm.L",
+    "forearm.R",
+    "glove.L",
+    "hand.L",
+    "hand.R",
+    "head",
+    "jaw",
+    "lid.L",
+    "lid.R",
+    "neck",
+    "pack_socket",
+    "pelvis",
+    "shin.L",
+    "shin.R",
+    "spine",
+    "thigh.L",
+    "thigh.R",
+    "thumb.R",
+    "toe.L",
+    "toe.R",
+    "upper_arm.L",
+    "upper_arm.R"
+  ],
+  "rest_max_error": 3.1450761071027955e-06,
+  "weight_sum_max_error": 1.1920928955078125e-07,
+  "max_influences": 4,
+  "degenerate": 0,
+  "spring_blended": 1942,
+  "spring_range": [
+    0.009174349717795849,
+    0.9311932921409607
+  ],
+  "bounds": [
+    [
+      -1.1364001035690308,
+      0.0,
+      -0.5750000476837158
+    ],
+    [
+      1.3009473085403442,
+      2.258634567260742,
+      0.3665648400783539
+    ]
+  ],
+  "fist_cap_offset_m": 0.000774103682488203,
+  "glove_rigid_vertices": 3826,
+  "forearm_rigid_vertices": 4757,
+  "trials": [
+    {
+      "extension": 0.0,
+      "min_shift": 0.0,
+      "max_shift": 0.0,
+      "tip": [
+        1.2097285985946655,
+        0.824232280254364,
+        0.08493971824645996
+      ]
+    },
+    {
+      "extension": 0.04,
+      "min_shift": 0.00036690683919005096,
+      "max_shift": 0.03724774718284607,
+      "tip": [
+        1.2396984100341797,
+        0.7985914349555969,
+        0.09159967303276062
+      ]
+    },
+    {
+      "extension": 0.12,
+      "min_shift": 0.0011008850997313857,
+      "max_shift": 0.1117432489991188,
+      "tip": [
+        1.2996381521224976,
+        0.747309684753418,
+        0.10491958260536194
+      ]
+    },
+    {
+      "extension": 0.18,
+      "min_shift": 0.0016513734590262175,
+      "max_shift": 0.16761481761932373,
+      "tip": [
+        1.344592809677124,
+        0.7088484168052673,
+        0.11490951478481293
+      ]
+    },
+    {
+      "extension": 0.24,
+      "min_shift": 0.002201860537752509,
+      "max_shift": 0.22348636388778687,
+      "tip": [
+        1.38954758644104,
+        0.6703871488571167,
+        0.12489944696426392
+      ]
+    },
+    {
+      "extension": 0.0,
+      "min_shift": 0.0,
+      "max_shift": 0.0,
+      "tip": [
+        1.2097285985946655,
+        0.824232280254364,
+        0.08493971824645996
+      ]
+    }
+  ]
+}

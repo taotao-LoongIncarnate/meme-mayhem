@@ -1,0 +1,402 @@
+[
+  {
+    "bound": 27,
+    "file": "5dde9248f16cd44b7a08ac0ad48f396ff62714db5041e3016668723fa1f0b13d",
+    "geometry": "d1a01054a8ac18a16f9eb1b909fa2a35c1a608c176e4394e21f1599146830d37",
+    "images": [
+      {
+        "adjacent": "36ca23a768919a28227794e615d5786d89855b8213033f879a2277455a13d479",
+        "name": "00 Warm grain",
+        "packed": "36ca23a768919a28227794e615d5786d89855b8213033f879a2277455a13d479",
+        "relative": true,
+        "size": [
+          256,
+          256
+        ]
+      },
+      {
+        "adjacent": "c67ebbef3c0d5d8706701b84a651e5ccb941e2284978276c0152440d74036a6e",
+        "name": "01 Twill grain",
+        "packed": "c67ebbef3c0d5d8706701b84a651e5ccb941e2284978276c0152440d74036a6e",
+        "relative": true,
+        "size": [
+          256,
+          256
+        ]
+      },
+      {
+        "adjacent": "9f936c23f9f8c1ed654881dc596154216d5f6e896ee46c0724b5dba2d3b414b3",
+        "name": "02 Hide grain",
+        "packed": "9f936c23f9f8c1ed654881dc596154216d5f6e896ee46c0724b5dba2d3b414b3",
+        "relative": true,
+        "size": [
+          256,
+          256
+        ]
+      },
+      {
+        "adjacent": "f23c0dce05f31f81a96dfdb401a6a55c593cc009d74427c15727fc8eaa4a50ca",
+        "name": "03 Brushed grain",
+        "packed": "f23c0dce05f31f81a96dfdb401a6a55c593cc009d74427c15727fc8eaa4a50ca",
+        "relative": true,
+        "size": [
+          256,
+          256
+        ]
+      },
+      {
+        "adjacent": "aba562eb9e3a1e795c3c8f06e0008fc62a3527c24cbb2f746ec92b9ad24708b8",
+        "name": "05 Chestnut grain",
+        "packed": "aba562eb9e3a1e795c3c8f06e0008fc62a3527c24cbb2f746ec92b9ad24708b8",
+        "relative": true,
+        "size": [
+          256,
+          256
+        ]
+      },
+      {
+        "adjacent": "cd9a08a789c1bad4c52b2d8dd643752118cbca84363caf0afb38833e231f727e",
+        "name": "06 Stubble grain",
+        "packed": "cd9a08a789c1bad4c52b2d8dd643752118cbca84363caf0afb38833e231f727e",
+        "relative": true,
+        "size": [
+          256,
+          256
+        ]
+      }
+    ],
+    "libraries": 0,
+    "materials": 7,
+    "meshes": 27,
+    "rigs": [
+      [
+        "root",
+        "pelvis",
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "jaw",
+        "eye.L",
+        "brow.L",
+        "lid.L",
+        "hair.L",
+        "eye.R",
+        "brow.R",
+        "lid.R",
+        "hair.R",
+        "pack_socket",
+        "clavicle.L",
+        "upper_arm.L",
+        "forearm.L",
+        "hand.L",
+        "fingers.L",
+        "thumb.L",
+        "palm_socket.L",
+        "prop_socket.L",
+        "glove.L",
+        "fist_socket.L",
+        "clavicle.R",
+        "upper_arm.R",
+        "forearm.R",
+        "hand.R",
+        "fingers.R",
+        "thumb.R",
+        "palm_socket.R",
+        "prop_socket.R",
+        "glove.R",
+        "fist_socket.R",
+        "belt_socket",
+        "thigh.L",
+        "shin.L",
+        "foot.L",
+        "toe.L",
+        "thigh.R",
+        "shin.R",
+        "foot.R",
+        "toe.R"
+      ]
+    ],
+    "version": [
+      4,
+      5,
+      18
+    ],
+    "vertices": 54670
+  },
+  {
+    "bound": 1,
+    "file": "8a9d0e136ceae260efcdd6b56e8541094f269fa3a06d1de645d3916d9e945cd1",
+    "geometry": "0c26a27d438057b66b31770ba09b78fc281a2c3eb33297526a3c406f09ed1e59",
+    "images": [
+      {
+        "adjacent": "c7e981a730a01e1c5606c717b9c426ac0210263a5f4fb5e2e1ece6482d4a33fa",
+        "name": "Twill",
+        "packed": "c7e981a730a01e1c5606c717b9c426ac0210263a5f4fb5e2e1ece6482d4a33fa",
+        "relative": true,
+        "size": [
+          256,
+          256
+        ]
+      }
+    ],
+    "libraries": 0,
+    "materials": 7,
+    "meshes": 1,
+    "rigs": [
+      [
+        "root",
+        "pelvis",
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "jaw",
+        "eye.L",
+        "brow.L",
+        "lid.L",
+        "hair.L",
+        "eye.R",
+        "brow.R",
+        "lid.R",
+        "hair.R",
+        "pack_socket",
+        "clavicle.L",
+        "upper_arm.L",
+        "forearm.L",
+        "hand.L",
+        "fingers.L",
+        "thumb.L",
+        "palm_socket.L",
+        "prop_socket.L",
+        "glove.L",
+        "fist_socket.L",
+        "clavicle.R",
+        "upper_arm.R",
+        "forearm.R",
+        "hand.R",
+        "fingers.R",
+        "thumb.R",
+        "palm_socket.R",
+        "prop_socket.R",
+        "glove.R",
+        "fist_socket.R",
+        "belt_socket",
+        "thigh.L",
+        "shin.L",
+        "foot.L",
+        "toe.L",
+        "thigh.R",
+        "shin.R",
+        "foot.R",
+        "toe.R"
+      ]
+    ],
+    "version": [
+      4,
+      5,
+      18
+    ],
+    "vertices": 66004
+  },
+  {
+    "bound": 27,
+    "file": "d3e26c8ab0ff68cd0b6198f1ca709bfa1dcaec308b661f22a7eae9140a13e976",
+    "geometry": "d1a01054a8ac18a16f9eb1b909fa2a35c1a608c176e4394e21f1599146830d37",
+    "images": [
+      {
+        "adjacent": null,
+        "name": "00 Warm grain",
+        "packed": "36ca23a768919a28227794e615d5786d89855b8213033f879a2277455a13d479",
+        "relative": true,
+        "size": [
+          256,
+          256
+        ]
+      },
+      {
+        "adjacent": null,
+        "name": "01 Twill grain",
+        "packed": "c67ebbef3c0d5d8706701b84a651e5ccb941e2284978276c0152440d74036a6e",
+        "relative": true,
+        "size": [
+          256,
+          256
+        ]
+      },
+      {
+        "adjacent": null,
+        "name": "02 Hide grain",
+        "packed": "9f936c23f9f8c1ed654881dc596154216d5f6e896ee46c0724b5dba2d3b414b3",
+        "relative": true,
+        "size": [
+          256,
+          256
+        ]
+      },
+      {
+        "adjacent": null,
+        "name": "03 Brushed grain",
+        "packed": "f23c0dce05f31f81a96dfdb401a6a55c593cc009d74427c15727fc8eaa4a50ca",
+        "relative": true,
+        "size": [
+          256,
+          256
+        ]
+      },
+      {
+        "adjacent": null,
+        "name": "05 Chestnut grain",
+        "packed": "aba562eb9e3a1e795c3c8f06e0008fc62a3527c24cbb2f746ec92b9ad24708b8",
+        "relative": true,
+        "size": [
+          256,
+          256
+        ]
+      },
+      {
+        "adjacent": null,
+        "name": "06 Stubble grain",
+        "packed": "cd9a08a789c1bad4c52b2d8dd643752118cbca84363caf0afb38833e231f727e",
+        "relative": true,
+        "size": [
+          256,
+          256
+        ]
+      }
+    ],
+    "libraries": 0,
+    "materials": 7,
+    "meshes": 27,
+    "rigs": [
+      [
+        "root",
+        "pelvis",
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "jaw",
+        "eye.L",
+        "brow.L",
+        "lid.L",
+        "hair.L",
+        "eye.R",
+        "brow.R",
+        "lid.R",
+        "hair.R",
+        "pack_socket",
+        "clavicle.L",
+        "upper_arm.L",
+        "forearm.L",
+        "hand.L",
+        "fingers.L",
+        "thumb.L",
+        "palm_socket.L",
+        "prop_socket.L",
+        "glove.L",
+        "fist_socket.L",
+        "clavicle.R",
+        "upper_arm.R",
+        "forearm.R",
+        "hand.R",
+        "fingers.R",
+        "thumb.R",
+        "palm_socket.R",
+        "prop_socket.R",
+        "glove.R",
+        "fist_socket.R",
+        "belt_socket",
+        "thigh.L",
+        "shin.L",
+        "foot.L",
+        "toe.L",
+        "thigh.R",
+        "shin.R",
+        "foot.R",
+        "toe.R"
+      ]
+    ],
+    "version": [
+      4,
+      5,
+      18
+    ],
+    "vertices": 54670
+  },
+  {
+    "bound": 1,
+    "file": "f0c5e1d8bb348e1e263a65334ff50838eb5cdaab3bdac85034485892ad020fc8",
+    "geometry": "0c26a27d438057b66b31770ba09b78fc281a2c3eb33297526a3c406f09ed1e59",
+    "images": [
+      {
+        "adjacent": null,
+        "name": "Twill",
+        "packed": "c7e981a730a01e1c5606c717b9c426ac0210263a5f4fb5e2e1ece6482d4a33fa",
+        "relative": true,
+        "size": [
+          256,
+          256
+        ]
+      }
+    ],
+    "libraries": 0,
+    "materials": 7,
+    "meshes": 1,
+    "rigs": [
+      [
+        "root",
+        "pelvis",
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "jaw",
+        "eye.L",
+        "brow.L",
+        "lid.L",
+        "hair.L",
+        "eye.R",
+        "brow.R",
+        "lid.R",
+        "hair.R",
+        "pack_socket",
+        "clavicle.L",
+        "upper_arm.L",
+        "forearm.L",
+        "hand.L",
+        "fingers.L",
+        "thumb.L",
+        "palm_socket.L",
+        "prop_socket.L",
+        "glove.L",
+        "fist_socket.L",
+        "clavicle.R",
+        "upper_arm.R",
+        "forearm.R",
+        "hand.R",
+        "fingers.R",
+        "thumb.R",
+        "palm_socket.R",
+        "prop_socket.R",
+        "glove.R",
+        "fist_socket.R",
+        "belt_socket",
+        "thigh.L",
+        "shin.L",
+        "foot.L",
+        "toe.L",
+        "thigh.R",
+        "shin.R",
+        "foot.R",
+        "toe.R"
+      ]
+    ],
+    "version": [
+      4,
+      5,
+      18
+    ],
+    "vertices": 66004
+  }
+]

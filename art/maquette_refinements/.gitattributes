@@ -1,0 +1,3 @@
+# 已核验的交件按摘要保留原换行。只对列出的封版文件保留源文件末尾空行。
+02/sculpt.py -text !eol diff merge=text whitespace=cr-at-eol,-blank-at-eof
+14/v3/validation.json -text !eol diff merge=text whitespace=cr-at-eol

@@ -1,0 +1,7 @@
+# 已核验的交件按摘要保留原换行。只对列出的封版文件保留源文件末尾空行。
+motion/fighter_motion.gd -text !eol diff merge=text whitespace=cr-at-eol,-blank-at-eof
+rig/echo.json -text !eol diff merge=text whitespace=cr-at-eol
+rig/oath.json -text !eol diff merge=text whitespace=cr-at-eol
+index.html text eol=lf
+quality.html text eol=lf
+tools/run_serial.py.source text eol=lf

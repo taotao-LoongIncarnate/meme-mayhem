@@ -1,0 +1,260 @@
+{
+  "blender": "4.5.18 LTS",
+  "concept_sha256": {
+    "俞涛_九转大肠_三维卡通人物设定手板_主姿势与三视图.png": "2e7a1d309439a67fe600818d5e814542eecf43d699bccceae92490b129aae5b0"
+  },
+  "native": {
+    "meshes": 45,
+    "triangles": 1195546,
+    "materials": 38,
+    "bounds_m": [
+      [
+        -0.375527,
+        -0.709464,
+        0.0
+      ],
+      [
+        0.375533,
+        0.198367,
+        1.704147
+      ]
+    ],
+    "hands": {
+      "-1": {
+        "nails_attached": 5,
+        "sections_with_four_individual_fingers": 3,
+        "section_gaps_mm": {
+          "68": [
+            12.12,
+            9.997,
+            10.932
+          ],
+          "74": [
+            12.566,
+            13.784,
+            8.003
+          ],
+          "81": [
+            10.774,
+            10.072,
+            6.55
+          ]
+        },
+        "nearest_sample_to_dish_mm": {
+          "thumb": 0.168,
+          "index": 0.116,
+          "middle": 0.158,
+          "ring": 0.171,
+          "little": 0.162
+        }
+      },
+      "1": {
+        "nails_attached": 5,
+        "sections_with_four_individual_fingers": 3,
+        "section_gaps_mm": {
+          "68": [
+            12.175,
+            9.855,
+            10.975
+          ],
+          "74": [
+            12.615,
+            13.869,
+            7.938
+          ],
+          "81": [
+            10.751,
+            10.146,
+            6.624
+          ]
+        },
+        "nearest_sample_to_dish_mm": {
+          "thumb": 0.167,
+          "index": 0.12,
+          "middle": 0.158,
+          "ring": 0.17,
+          "little": 0.166
+        }
+      }
+    },
+    "hand_and_nail_intersections_with_dish_and_food": 0,
+    "nonadjacent_self_intersections_in_hand_and_nail_meshes": 0,
+    "both_arms_closed_connected_euler_2": true,
+    "zero_area_hand_triangles": 0,
+    "preexisting_degenerate_counts": {},
+    "zero_area_triangles": 0
+  },
+  "imported_glb": {
+    "meshes": 45,
+    "triangles": 1195546,
+    "materials": 38,
+    "bounds_m": [
+      [
+        -0.375527,
+        -0.709464,
+        0.0
+      ],
+      [
+        0.375533,
+        0.198367,
+        1.704147
+      ]
+    ],
+    "hands": {
+      "-1": {
+        "nails_attached": 5,
+        "sections_with_four_individual_fingers": 3,
+        "section_gaps_mm": {
+          "68": [
+            12.12,
+            9.997,
+            10.932
+          ],
+          "74": [
+            12.566,
+            13.784,
+            8.003
+          ],
+          "81": [
+            10.774,
+            10.072,
+            6.55
+          ]
+        },
+        "nearest_sample_to_dish_mm": {
+          "thumb": 0.168,
+          "index": 0.116,
+          "middle": 0.158,
+          "ring": 0.171,
+          "little": 0.162
+        }
+      },
+      "1": {
+        "nails_attached": 5,
+        "sections_with_four_individual_fingers": 3,
+        "section_gaps_mm": {
+          "68": [
+            12.175,
+            9.855,
+            10.975
+          ],
+          "74": [
+            12.615,
+            13.869,
+            7.938
+          ],
+          "81": [
+            10.751,
+            10.146,
+            6.624
+          ]
+        },
+        "nearest_sample_to_dish_mm": {
+          "thumb": 0.167,
+          "index": 0.12,
+          "middle": 0.158,
+          "ring": 0.17,
+          "little": 0.166
+        }
+      }
+    },
+    "hand_and_nail_intersections_with_dish_and_food": 0,
+    "nonadjacent_self_intersections_in_hand_and_nail_meshes": 0,
+    "both_arms_closed_connected_euler_2": true,
+    "zero_area_hand_triangles": 0,
+    "preexisting_degenerate_counts": {},
+    "zero_area_triangles": 0
+  },
+  "static": true,
+  "actions": 0,
+  "nla_tracks": 0,
+  "drivers": 0,
+  "armatures": 0,
+  "sequence_strips": 0,
+  "shape_keys": 0,
+  "sounds": 0,
+  "per_object_geometry_and_material_counts_match": true,
+  "pbr_factors_match": true,
+  "face_vertex_color_readback": true,
+  "raw_glb_indices_and_unit_normals_valid": true,
+  "host_path_checks": true,
+  "reference_sha256": {
+    "YuTao.blend": "de69992fa0042e8d1661662855b4043b8c1cbde4ba61ca201aa38994f62955ee",
+    "YuTao.glb": "2af9b1e60e13b5bccf180e0a87b1f7af4c180c302844f348afe8e1f3edb9fb10",
+    "sculpt.py": "ab98f33f52a44804ded58ee34ee5e1cf1f9766cc9ee9b83d2be141de2c9891ce",
+    "YuTao_Studio.png": "770c5229cc601d9a719aff157c6f4a5481059b349e70d8f55065c0e72ed3c458",
+    "YuTao_Views.png": "d3e0574fce7c64f7f2ff72ea51e305e68530e0286f020b56b7e7b605a9f48ece",
+    "YuTao_Detail.png": "7b3224c18eddf3e821bc8b5f3a1f6763aa4ba4e4023d4cabd9e16ead33d96a19"
+  },
+  "sha256": {
+    "YuTao.blend": "8ef1300fd4677ea678ce5c7cdb531a53e09a4b21f5b941c33eb46d6a5570a459",
+    "YuTao.glb": "48c2a3f64aca0092d1c13d1716308c2d596042cd477405a94bc3453f9246e3ac",
+    "sculpt.py": "1c814ab15d24776ec0e0b00ecff8e19e9e36ffdc7bf8b46ca532abcfb5bfa1ef",
+    "verify.py": "fa111b83f014ce962eaa8c287355f0ce8dd5851a4864d150808e182060377403",
+    "YuTao_Studio.png": "669fda317d87bf2d1f81da3b2bfbae831514c90ef0aa70a97f36cffe330c0fba",
+    "YuTao_Views.png": "60e55310434c1903f064de7e4628c31bab9d9300d7f0ec7b971f8757843d7b4b",
+    "YuTao_Detail.png": "2f0ac353f2c6ec2edb9c772407dd14704b3d99ef5102fce257e1dd58dcd24e8f",
+    "YuTao_Portrait.png": "06ad92230a346e12a247913ab712609b54c3ec94a04d44d03e0f98215928b1ef",
+    "YuTao_Hands.png": "cf2476674aeae449160258f41f111c621e43125cce71775a41f69b8b5dfef33d",
+    "studies/YuTao_Faces.png": "619cb9a86837a7e4b2f278830cc8d5685de690a7bd083e7eb743d0febde57a4d",
+    "studies/YuTao_Compare.png": "4b4e6d4316e4239efbc3fa018b7a1673ccd4fbf1e51aeb36f7421d102e5e3784",
+    "studies/YuTao_Reference.png": "fe39b2fda33b74d25b11886b9a0cc10c4596f9a4fb8cc6b210e55702c40ffed2",
+    "render.py": "d3bb1e505e41bcd3909b31c3fd110dc4ed05919dff10b4997e2884e9fbdc75a1",
+    "sheets.py": "c3f52d68d0b69d9f0773d4368d2a979490eb1a5b09e3359ca770376010e6e943",
+    "README.md": "9bd3091fd8f9545cfc64977dafbfc2fe49faa03a31f3fb568b6522cb4a2826dc",
+    "rebuild.ps1": "0e7ee95b448a8f0abc238320658db9236a1b65581b8e81eea850b2ac0d4fbb3f"
+  },
+  "original_files_match": true,
+  "object_bounds_mm": {
+    "archived": {
+      "skull_width": 248.129,
+      "skull_height": 344.305,
+      "chin_floor": 1366.017,
+      "lip_depth": 24.672,
+      "hair_width": 353.762,
+      "plate_low_point": 938.282
+    },
+    "revised": {
+      "skull_width": 251.034,
+      "skull_height": 320.997,
+      "chin_floor": 1365.557,
+      "lip_depth": 34.285,
+      "hair_width": 332.741,
+      "plate_low_point": 991.082
+    }
+  },
+  "images_px": {
+    "YuTao_Studio.png": [
+      1080,
+      1728
+    ],
+    "YuTao_Views.png": [
+      2232,
+      1000
+    ],
+    "YuTao_Detail.png": [
+      1160,
+      1160
+    ],
+    "YuTao_Portrait.png": [
+      1845,
+      628
+    ],
+    "YuTao_Hands.png": [
+      1192,
+      928
+    ],
+    "YuTao_Faces.png": [
+      1845,
+      1256
+    ],
+    "YuTao_Compare.png": [
+      2232,
+      2000
+    ],
+    "YuTao_Reference.png": [
+      1838,
+      1724
+    ]
+  }
+}

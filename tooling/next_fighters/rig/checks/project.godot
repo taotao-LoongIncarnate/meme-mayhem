@@ -1,0 +1,8 @@
+config_version=5
+[application]
+config/name="RigOfflineVerification"
+run/max_fps=60
+[display]
+window/vsync/vsync_mode=1
+[rendering]
+renderer/rendering_method="gl_compatibility"

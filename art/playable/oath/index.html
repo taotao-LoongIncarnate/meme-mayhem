@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>誓约 · 快递重拳｜OATH</title>
+<style>
+:root{color-scheme:dark;--ink:#f7f0e8;--orange:#ff963f;--sub:#b9bdc8}
+*{box-sizing:border-box}
+body{margin:auto;padding:1rem 4vw 5rem;max-width:1480px;background:#16191e;color:var(--ink);font:16px/1.65 "Microsoft YaHei",sans-serif}
+header,footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:19px 0;gap:12px}
+header{border-top:5px solid var(--orange)}
+h1{font-size:clamp(27px,4vw,54px);margin:0;line-height:1.25;letter-spacing:.04em}
+h2{margin:3rem 0 .6rem;font-size:1.4rem}
+i{color:var(--orange);font:900 14px/1.5 system-ui;letter-spacing:.18em}
+a{color:var(--orange);text-underline-offset:4px}
+nav{display:flex;flex-wrap:wrap;gap:1rem}
+nav a{border-bottom:1px solid var(--orange);text-decoration:none;font-weight:700}
+figure{margin:0;min-width:0}
+figure img{display:block;width:100%;height:auto;background:#37404f}
+figcaption,p{font-size:14px;color:var(--sub);padding:9px 0;margin:0}
+section{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:12px}
+.triplet{grid-template-columns:1fr .76fr 1fr}
+.triplet img{height:100%;object-fit:contain}
+.triplet figure>a{display:block;aspect-ratio:1/.91}
+.triplet figure:nth-child(2)>a{aspect-ratio:.76/.91}
+footer{margin-top:32px;border-top:1px solid #484e59}
+@media(max-width:730px){section,.triplet{display:block}section figure{margin-bottom:1.2rem}.triplet figure>a,.triplet figure:nth-child(2)>a{aspect-ratio:auto}}
+</style>
+<header><div><i>OATH　 /　 EXPRESS　 /　 v1.0.0</i><h1>誓约 · 快递重拳</h1></div>
+<nav><a href="STABLE.md">版本校验</a><a href="oath.glb">游戏模型 GLB</a><a href="oath.blend">分件工程</a><a href="README.md">交接说明</a><a href="inspection.json">权重检查</a></nav></header>
+<figure><a href="hero.png"><img src="hero.png" alt="英雄镜头的单人复摆"></a><figcaption>英雄镜头　·　使用双人校样同一套誓约骨骼矩阵，独立观察拳面、弹簧和布料。</figcaption></figure>
+<figure><a href="impact.png"><img src="impact.png" alt="左手工业弹簧拳伸展的宽架重拳"></a><figcaption>左手重拳　·　艺术摆姿，弹簧额外伸长 21.4 厘米。所有图片均由同一套蒙皮模型在 Blender Cycles 中离线渲染。</figcaption></figure>
+<h2>静置体型</h2>
+<section class="triplet">
+<figure><a href="front.png"><img src="front.png" alt="正视"></a><figcaption>正面　·　自身左侧位于画面右方</figcaption></figure>
+<figure><a href="side.png"><img src="side.png" alt="右侧视"></a><figcaption>右侧　·　下颌与包裹厚度</figcaption></figure>
+<figure><a href="back.png"><img src="back.png" alt="背视"></a><figcaption>背面　·　货架与捆扎结构</figcaption></figure>
+</section>
+<section>
+<figure><a href="three.png"><img src="three.png" alt="静置斜侧视"></a><figcaption>静置 A 姿</figcaption></figure>
+<figure><a href="punch_34.png"><img src="punch_34.png" alt="重拳三分之四视图"></a><figcaption>格斗三分之四视角</figcaption></figure>
+</section>
+<h2>表情与手部</h2>
+<section>
+<figure><a href="face.png"><img src="face.png" alt="眉眼、牙列和胡须"></a><figcaption>露齿笑　·　<a href="smile.png">正面</a>　<a href="profile.png">侧面</a></figcaption></figure>
+<figure><a href="expression.png"><img src="expression.png" alt="闭眼、抬眉、张口"></a><figcaption>闭眼、抬眉与下颌开合测试</figcaption></figure>
+<figure><a href="spring.png"><img src="spring.png" alt="左拳"></a><figcaption>左手　·　护筒、伸缩弹簧和红色拳套</figcaption></figure>
+<figure><a href="mitt.png"><img src="mitt.png" alt="右手"></a><figcaption>右手　·　半指皮手套与压指拇指</figcaption></figure>
+</section>
+<h2>实战姿势复查</h2>
+<p>取两批 Godot 无头回放中的局部骨骼矩阵，以独立镜头重建单人姿势。这里只检查服装和关节变形。对手、特效和游戏摄像机未参与这些画面。</p>
+<section>
+<figure><a href="replay-282.png"><img src="replay-282.png" alt="首批重拳"></a><figcaption>首批第 282 步　·　出拳</figcaption></figure>
+<figure><a href="replay-894.png"><img src="replay-894.png" alt="首批防守"></a><figcaption>首批第 894 步　·　防守</figcaption></figure>
+<figure><a href="motion-282.png"><img src="motion-282.png" alt="第二批重拳"></a><figcaption>第二批第 282 步　·　出拳</figcaption></figure>
+<figure><a href="motion-894.png"><img src="motion-894.png" alt="第二批防守"></a><figcaption>第二批第 894 步　·　防守</figcaption></figure>
+</section>
+<footer><i>OATH　 /　 FIGHTER RIG V1</i><a href="make.py">建模源码入口</a></footer>
+</html>

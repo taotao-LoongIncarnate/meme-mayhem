@@ -1,0 +1,33 @@
+# 已核验的交件按摘要保留原换行。只对列出的封版文件保留源文件末尾空行。
+echo/STABLE.md -text !eol diff merge=text whitespace=cr-at-eol,-blank-at-eof
+echo/audit.json -text !eol diff merge=text whitespace=cr-at-eol
+echo/audit.py -text !eol diff merge=text whitespace=cr-at-eol,-blank-at-eof
+echo/echo.py -text !eol diff merge=text whitespace=cr-at-eol,-blank-at-eof
+echo/hair.py -text !eol diff merge=text whitespace=cr-at-eol,-blank-at-eof
+echo/inspect_echo.gd -text !eol diff merge=text whitespace=cr-at-eol,-blank-at-eof
+echo/kit.py -text !eol diff merge=text whitespace=cr-at-eol,-blank-at-eof
+echo/package.py -text !eol diff merge=text whitespace=cr-at-eol,-blank-at-eof
+echo/replay.py -text !eol diff merge=text whitespace=cr-at-eol,-blank-at-eof
+echo/stance.py -text !eol diff merge=text whitespace=cr-at-eol,-blank-at-eof
+echo/studio.py -text !eol diff merge=text whitespace=cr-at-eol,-blank-at-eof
+echo/tailor.py -text !eol diff merge=text whitespace=cr-at-eol,-blank-at-eof
+echo/交接.md -text !eol diff merge=text whitespace=cr-at-eol,-blank-at-eof
+oath/README.md -text !eol diff merge=text whitespace=cr-at-eol,-blank-at-eof
+oath/STABLE.md -text !eol diff merge=text whitespace=cr-at-eol,-blank-at-eof
+oath/finish.py -text !eol diff merge=text whitespace=cr-at-eol,-blank-at-eof
+oath/game.py -text !eol diff merge=text whitespace=cr-at-eol
+oath/gear.py -text !eol diff merge=text whitespace=cr-at-eol,-blank-at-eof
+oath/hero_pose.json -text !eol diff merge=text whitespace=cr-at-eol
+oath/index.html -text !eol diff merge=text whitespace=cr-at-eol
+oath/inspection.json -text !eol diff merge=text whitespace=cr-at-eol
+oath/portrait.py -text !eol diff merge=text whitespace=cr-at-eol,-blank-at-eof
+oath/probe/check.gd -text !eol diff merge=text whitespace=cr-at-eol
+oath/probe/project.godot -text !eol diff merge=text whitespace=cr-at-eol
+oath/release.py -text !eol diff merge=text whitespace=cr-at-eol,-blank-at-eof
+oath/render_saved.py -text !eol diff merge=text whitespace=cr-at-eol,-blank-at-eof
+oath/studio.py -text !eol diff merge=text whitespace=cr-at-eol,-blank-at-eof
+oath/tailor.py -text !eol diff merge=text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+oath/tension.py -text !eol diff merge=text whitespace=cr-at-eol,-blank-at-eof
+oath/verify.py -text !eol diff merge=text whitespace=cr-at-eol,-blank-at-eof
+echo/headless.log text eol=lf
+oath/engine.log text eol=lf
