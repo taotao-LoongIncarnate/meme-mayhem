@@ -1,0 +1,3 @@
+[serial] waiting pid=30084 headless 0s free/commit_left=2721/2497MiB need=1792/1536 v2=4
+[serial] start pid=30084 headless waited=16.0s free=2716MiB commit_headroom=2504MiB need=1792/1536
+[serial] exit=0 direct_peak_ws=176MiB direct_peak_commit=135MiB

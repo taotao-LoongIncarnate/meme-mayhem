@@ -1,0 +1,11 @@
+{
+  "start_utc": "2026-12-27T19:28:20.279698+00:00",
+  "limit_s": 2400,
+  "peak_rss_mib": 655.4,
+  "peak_commit_mib": 657.9,
+  "cpu_s": 1355.484,
+  "min_free_mib": 1617,
+  "min_commit_margin_mib": 1441,
+  "exit": 0,
+  "wall_s": 1320.75
+}

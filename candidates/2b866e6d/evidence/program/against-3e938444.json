@@ -1,0 +1,27 @@
+{
+  "steps_sampled": 106,
+  "matching_columns": [
+    "step",
+    "mirror",
+    "oath",
+    "echo",
+    "a_frame",
+    "b_frame",
+    "freeze",
+    "gap"
+  ],
+  "summary_differences": {
+    "camera_full": [
+      "CAMERA cases=38 frames=3894 top=5.71536712185488 bottom=79.1423034598353 meter=10.606543678205 side=19.4707093437771 crosses=5 ok=true",
+      "CAMERA cases=38 frames=3894 top=5.71536712185488 bottom=79.1423584573266 meter=10.606543678205 side=19.4707093437771 crosses=5 ok=true"
+    ],
+    "camera_half": [
+      "CAMERA cases=38 frames=1947 top=6.00921372133516 bottom=80.6636923943894 meter=17.7782385867911 side=21.1645977093975 crosses=5 ok=true",
+      "CAMERA cases=38 frames=1947 top=6.00921372133516 bottom=80.6637462637183 meter=17.7782385867911 side=21.1645977093975 crosses=5 ok=true"
+    ],
+    "camera_extended_half": [
+      "CAMERA cases=46 frames=2332 top=6.00921372133516 bottom=80.6636923943894 meter=3.29203129191308 side=13.0596314816748 crosses=5 ok=true",
+      "CAMERA cases=46 frames=2332 top=6.00921372133516 bottom=80.6637462637183 meter=3.29203129191308 side=13.0596314816748 crosses=5 ok=true"
+    ]
+  }
+}

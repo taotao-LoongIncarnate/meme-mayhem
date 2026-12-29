@@ -1,0 +1,21 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+BOUNDARY seat=1 n=150 tick=171 frame=10 move=throw arm=forearm.L old=(0.394597, 1.344786, -0.28887) now=(0.486977, 1.56988, -0.262146) mm=244.776666164398
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+BOUNDARY seat=1 n=30 tick=34 frame=3 move=light arm=forearm.R old=(0.071314, 1.021029, 0.375135) now=(0.389488, 1.073374, 0.395147) mm=323.071181774139
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+BOUNDARY seat=1 n=31 tick=35 frame=3 move=light arm=forearm.R old=(0.067575, 1.021085, 0.374315) now=(0.376857, 1.073688, 0.393087) mm=314.284294843674
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+BOUNDARY seat=2 n=150 tick=171 frame=10 move=throw arm=forearm.L old=(-0.394597, 1.344786, -0.28887) now=(-0.486977, 1.56988, -0.262146) mm=244.776666164398
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+BOUNDARY seat=2 n=30 tick=34 frame=3 move=light arm=forearm.R old=(-0.071314, 1.021029, 0.375135) now=(-0.389488, 1.073374, 0.395147) mm=323.071181774139
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+BOUNDARY seat=2 n=31 tick=35 frame=3 move=light arm=forearm.R old=(-0.067575, 1.021085, 0.374315) now=(-0.376857, 1.073688, 0.393087) mm=314.284294843674
+BOUNDARY samples=6 errors=0 above_400mm=0

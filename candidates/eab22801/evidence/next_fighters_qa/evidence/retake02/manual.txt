@@ -1,0 +1,22 @@
+source 141 eab22801856c7a8cdaafb219cc49625ebf85996c5d700eefb9b6413a5215c2cc
+source 141 eab22801856c7a8cdaafb219cc49625ebf85996c5d700eefb9b6413a5215c2cc
+import PASS
+source 141 eab22801856c7a8cdaafb219cc49625ebf85996c5d700eefb9b6413a5215c2cc
+verify PASS CONDITIONS 114 MOVEBOOK moves=59 runs=750 turns=375 key_errors=0 failures=0
+moves 59 Counter({'echo': 26, 'oath': 17, 'shared': 16})
+groups Counter({'招牌': 13, '基础': 12, '连段': 11, '强化': 10, '防守': 7, '大招': 6})
+input runs 750 profiles 75 conditions 114
+devices Counter({'key': 300, 'pad': 300, 'numpad': 150}) facing Counter({'1': 375, '-1': 375})
+moves.json SHA256 b74a01f9af15d8e32cc2820875b8e38d1b69705a3cd82c22ee39dd44eacae3da
+controls.json SHA256 475535c31975d44c021de6ff575055bfa50eb8c1eb31f8e0cf5b2e377f3f0e91
+PASSED
+independent PASS Independent checks=85 lessons=11 errors=0 INDEPENDENT PASS
+training PASS TRAINING checks=1440 failures=0
+controls PASS INPUT cases=260 failures=0
+throw PASS THROW_SYMMETRY cases=664 failures=0
+cross PASS CROSS pairs=1242 cases=1340 failures=0
+ninth PASS NINTH cases=360 failures=0
+chords PASS CHORD cases=215 failures=0
+source 141 eab22801856c7a8cdaafb219cc49625ebf85996c5d700eefb9b6413a5215c2cc
+source 141 eab22801856c7a8cdaafb219cc49625ebf85996c5d700eefb9b6413a5215c2cc
+PASS MOVEBOOK eab22801

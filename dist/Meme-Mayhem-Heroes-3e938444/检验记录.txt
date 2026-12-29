@@ -1,0 +1,29 @@
+﻿山城夜市　｜　Windows x64　｜　3e938444
+2026-12-28　Godot 4.8.stable.official.6b1d9928d　Win64 Release　内嵌 PCK
+
+制作范围
+以 517fed6b 原生导入快照为父版，保留时间戳与资源缓存。最终 141 项源码、193 项含缓存的输入，唯一改动为 visual/fighter_motion.gd。
+独立目录执行一次无头发布导出，Dummy 音频，单线程场景，60 FPS 上限。未另行导入。导出退出码 0，工作集峰值 819 MiB，提交峰值 738 MiB。
+导出日志记录了两名角色的导入场景、七张角色纹理、六张环境和界面纹理、动作与材质脚本、V3 着色器、三档中文字体及许可。交付目录不含项目源码和编辑器缓存。
+本记录依据输入与导出日志。未复开、解包或运行成品。对战、手柄、音画和跨机兼容性不在本次制作核验范围。
+
+源码清单 SHA-256　3e9384446756a6a6e65ddd243619e883f957123f6ffc4413e9aa16d57637289b
+含缓存清单 SHA-256　1dab5b09b4c669b32c6c52d05172703da008ce83a39c22c519ef5105c50ab08d
+身份单 SHA-256　2f52e53d6ad0a05de5c968331ac19a953bdc44c41ba928eb8e216d4c8bfef4cd
+父版源码清单 SHA-256　517fed6bc0b063c9fbc529c7c18cf3dc2562b7f2208d7c74378e415cbf059734
+导出日志 SHA-256　39f551a0b09eeac60f91c4dabfe2a2f93ab8fdf1c34cd2c7cac22cc9cbaee57f
+
+关键输入
+406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797  fighters/oath.glb
+30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d  fighters/echo.glb
+3c773bfe27d4967f343e644211b079331ab0db7a733850e8c47fc16cab10977e  visual/fighter_motion.gd
+91a17b9746a2efe24cb5f27a8755464e321d6bf517030db962e9d9575c604cee  visual/fighter_material.gd
+ae2b23afda403f7d218b881077a43e05d71b2011fab2c7d5b5fb9753709ac454  visual/fighter_surface.gdshader
+f4afbbd465d5895ada7bb094669f54e0b20b96208dc3ba381f9f8991aae793af  fonts/NOTICE.txt
+1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9  fonts/OFL.txt
+820b130719e8aced86b427e193d9145aff573999c013f2d338bfac8d4cb5cb0b  export_presets.cfg
+
+引擎及模板
+8c7728414c31641c0ce9411dc0e00f2f06915890d7fbf94e63b6592379ee491c  Godot_v4.8-stable_win64.exe
+582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb  windows_release_x86_64.exe
+807045fc41f3a28a2340e142399b9985c39de764fee3f07dcd682da0596e9abe  windows_release_x86_64_console.exe

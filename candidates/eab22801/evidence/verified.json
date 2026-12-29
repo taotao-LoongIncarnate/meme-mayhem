@@ -1,0 +1,472 @@
+[
+  {
+    "path": "opening.png",
+    "label": "opening",
+    "sha256": "0cf7e7f745cae4ea6257cf738afd27ce309c2158a0c624b3420ba85c5ad51732",
+    "bytes": 1049601,
+    "headless_match": true,
+    "step": {
+      "camera": [
+        0.0,
+        1.73864352703094,
+        4.97550010681152
+      ],
+      "clock": 0,
+      "combo_inputs": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "events": [],
+      "fov": 36.0,
+      "freeze": 0,
+      "lane": "original",
+      "mode": "fight",
+      "name": "opening",
+      "players": [
+        {
+          "attack": "",
+          "face": 1,
+          "frame": 0,
+          "hp": 100,
+          "power": 0,
+          "role": "oath",
+          "state": "idle",
+          "x": -2.05,
+          "y": 0.0
+        },
+        {
+          "attack": "",
+          "face": -1,
+          "frame": 0,
+          "hp": 100,
+          "power": 0,
+          "role": "echo",
+          "state": "idle",
+          "x": 2.05,
+          "y": 0.0
+        }
+      ],
+      "rail_clock": 4.84,
+      "round": 1,
+      "sockets_px": {
+        "echo": {
+          "fist_socket.L": [
+            1187.46,
+            268.41
+          ],
+          "foot.L": [
+            1118.27,
+            540.19
+          ],
+          "foot.R": [
+            1026.1,
+            577.74
+          ],
+          "head": [
+            1078.68,
+            261.72
+          ],
+          "palm_socket.R": [
+            978.76,
+            295.41
+          ],
+          "prop_socket.L": [
+            1186.99,
+            276.73
+          ]
+        },
+        "oath": {
+          "fist_socket.L": [
+            390.61,
+            264.24
+          ],
+          "foot.L": [
+            291.71,
+            545.7
+          ],
+          "foot.R": [
+            98.35,
+            571.43
+          ],
+          "head": [
+            186.09,
+            253.79
+          ],
+          "palm_socket.R": [
+            187.22,
+            371.87
+          ],
+          "prop_socket.L": [
+            360.4,
+            280.88
+          ]
+        }
+      },
+      "step": 64,
+      "wins": [
+        0,
+        0
+      ]
+    },
+    "metrics": {
+      "start_utc": "2026-12-27T12:57:58.130456+00:00",
+      "limit_s": 2400,
+      "peak_rss_mib": 2014.6,
+      "peak_commit_mib": 1591.6,
+      "cpu_s": 525.875,
+      "min_free_mib": 2302,
+      "min_commit_margin_mib": 1399,
+      "exit": 0,
+      "wall_s": 521.485
+    },
+    "guest_exit_ok": true,
+    "inputs_sha256": "02833211ea53a70549b6674b07c0046d10f06093bb6c2a38483b521bc2a38979",
+    "cpu": "Linux Godot 4.8 / Xvfb / llvmpipe 128 bit / 60 FPS cap, vsync requested=1 observed=0",
+    "retake01": {
+      "sha256": "be0616fe20fd9989fa0c4c01f86080cee2c8382c38e25892ccd8394c0407e0a8",
+      "step": {
+        "camera": [
+          0.0,
+          1.73864352703094,
+          4.97550010681152
+        ],
+        "clock": 0,
+        "combo_inputs": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "events": [],
+        "fov": 36.0,
+        "freeze": 0,
+        "lane": "original",
+        "mode": "fight",
+        "name": "opening",
+        "players": [
+          {
+            "attack": "",
+            "face": 1,
+            "frame": 0,
+            "hp": 100,
+            "power": 0,
+            "role": "oath",
+            "state": "idle",
+            "x": -2.05,
+            "y": 0.0
+          },
+          {
+            "attack": "",
+            "face": -1,
+            "frame": 0,
+            "hp": 100,
+            "power": 0,
+            "role": "echo",
+            "state": "idle",
+            "x": 2.05,
+            "y": 0.0
+          }
+        ],
+        "rail_clock": 4.84,
+        "round": 1,
+        "sockets_px": {
+          "echo": {
+            "fist_socket.L": [
+              1135.95,
+              268.73
+            ],
+            "foot.L": [
+              1118.27,
+              540.19
+            ],
+            "foot.R": [
+              1026.1,
+              577.74
+            ],
+            "head": [
+              1077.02,
+              263.09
+            ],
+            "palm_socket.R": [
+              1028.77,
+              300.9
+            ],
+            "prop_socket.L": [
+              1139.03,
+              283.43
+            ]
+          },
+          "oath": {
+            "fist_socket.L": [
+              390.61,
+              264.24
+            ],
+            "foot.L": [
+              291.71,
+              545.7
+            ],
+            "foot.R": [
+              98.35,
+              571.43
+            ],
+            "head": [
+              186.09,
+              253.79
+            ],
+            "palm_socket.R": [
+              187.22,
+              371.87
+            ],
+            "prop_socket.L": [
+              360.4,
+              280.88
+            ]
+          }
+        },
+        "step": 64,
+        "wins": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  {
+    "path": "guard.png",
+    "label": "guard",
+    "sha256": "c01be2774f1892fa02e7d40216e063198ff823191087d65ad8e7d012cfce6ad3",
+    "bytes": 1051759,
+    "headless_match": true,
+    "step": {
+      "camera": [
+        0.215698793530464,
+        1.76720774173737,
+        4.93677139282227
+      ],
+      "clock": 93,
+      "combo_inputs": "e9816ea74acfdcc3f7fa7faffdca6e9fd74516666c7107f52a48eafbeb339a84",
+      "events": [
+        [
+          "swing",
+          0,
+          ""
+        ],
+        [
+          "guard",
+          1,
+          ""
+        ]
+      ],
+      "fov": 36.0,
+      "freeze": 4,
+      "lane": "versus",
+      "mode": "fight",
+      "name": "guard",
+      "players": [
+        {
+          "attack": "break",
+          "face": 1,
+          "frame": 12,
+          "hp": 100,
+          "power": 5,
+          "role": "oath",
+          "state": "break",
+          "x": -0.579999999999999,
+          "y": 0.0
+        },
+        {
+          "attack": "",
+          "face": -1,
+          "frame": 0,
+          "hp": 98,
+          "power": 0,
+          "role": "echo",
+          "state": "block",
+          "x": 1.23,
+          "y": 0.0
+        }
+      ],
+      "rail_clock": 7.45666666666666,
+      "round": 1,
+      "sockets_px": {
+        "echo": {
+          "fist_socket.L": [
+            992.11,
+            310.04
+          ],
+          "foot.L": [
+            908.98,
+            550.07
+          ],
+          "foot.R": [
+            792.32,
+            589.01
+          ],
+          "head": [
+            880.4,
+            306.77
+          ],
+          "palm_socket.R": [
+            775.89,
+            335.02
+          ],
+          "prop_socket.L": [
+            989.7,
+            318.9
+          ]
+        },
+        "oath": {
+          "fist_socket.L": [
+            741.18,
+            344.26
+          ],
+          "foot.L": [
+            551.95,
+            555.89
+          ],
+          "foot.R": [
+            374.29,
+            568.59
+          ],
+          "head": [
+            517.77,
+            283.31
+          ],
+          "palm_socket.R": [
+            583.34,
+            383.67
+          ],
+          "prop_socket.L": [
+            705.82,
+            341.47
+          ]
+        }
+      },
+      "step": 157,
+      "wins": [
+        0,
+        0
+      ]
+    },
+    "metrics": {
+      "start_utc": "2026-12-27T12:57:58.130456+00:00",
+      "limit_s": 2400,
+      "peak_rss_mib": 2014.6,
+      "peak_commit_mib": 1591.6,
+      "cpu_s": 525.875,
+      "min_free_mib": 2302,
+      "min_commit_margin_mib": 1399,
+      "exit": 0,
+      "wall_s": 521.485
+    },
+    "guest_exit_ok": true,
+    "inputs_sha256": "02833211ea53a70549b6674b07c0046d10f06093bb6c2a38483b521bc2a38979",
+    "cpu": "Linux Godot 4.8 / Xvfb / llvmpipe 128 bit / 60 FPS cap, vsync requested=1 observed=0",
+    "retake01": {
+      "sha256": "dff1358c23137339d19ce1aad7e07614192be8e810424eeef89cd55ad5809199",
+      "step": {
+        "camera": [
+          0.215698793530464,
+          1.76720774173737,
+          4.93677139282227
+        ],
+        "clock": 93,
+        "combo_inputs": "e9816ea74acfdcc3f7fa7faffdca6e9fd74516666c7107f52a48eafbeb339a84",
+        "events": [
+          [
+            "swing",
+            0,
+            ""
+          ],
+          [
+            "guard",
+            1,
+            ""
+          ]
+        ],
+        "fov": 36.0,
+        "freeze": 4,
+        "lane": "versus",
+        "mode": "fight",
+        "name": "guard",
+        "players": [
+          {
+            "attack": "break",
+            "face": 1,
+            "frame": 12,
+            "hp": 100,
+            "power": 5,
+            "role": "oath",
+            "state": "break",
+            "x": -0.579999999999999,
+            "y": 0.0
+          },
+          {
+            "attack": "",
+            "face": -1,
+            "frame": 0,
+            "hp": 98,
+            "power": 0,
+            "role": "echo",
+            "state": "block",
+            "x": 1.23,
+            "y": 0.0
+          }
+        ],
+        "rail_clock": 7.45666666666666,
+        "round": 1,
+        "sockets_px": {
+          "echo": {
+            "fist_socket.L": [
+              772.26,
+              276.23
+            ],
+            "foot.L": [
+              908.98,
+              550.07
+            ],
+            "foot.R": [
+              792.32,
+              589.01
+            ],
+            "head": [
+              877.25,
+              308.58
+            ],
+            "palm_socket.R": [
+              841.01,
+              318.42
+            ],
+            "prop_socket.L": [
+              773.0,
+              292.1
+            ]
+          },
+          "oath": {
+            "fist_socket.L": [
+              796.56,
+              344.26
+            ],
+            "foot.L": [
+              551.95,
+              555.89
+            ],
+            "foot.R": [
+              374.29,
+              568.59
+            ],
+            "head": [
+              517.77,
+              283.31
+            ],
+            "palm_socket.R": [
+              583.34,
+              383.67
+            ],
+            "prop_socket.L": [
+              758.02,
+              335.9
+            ]
+          }
+        },
+        "step": 157,
+        "wins": [
+          0,
+          0
+        ]
+      }
+    }
+  }
+]

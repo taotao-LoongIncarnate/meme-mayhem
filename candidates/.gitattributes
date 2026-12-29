@@ -1,3 +1,9 @@
 # Frozen candidate. Preserve source and evidence file bytes, including mixed Windows line endings.
 9a0c9e3d/** -text !eol whitespace=cr-at-eol
 f0d3fa29/** -text !eol whitespace=cr-at-eol
+
+# 双人游戏封存原始字节，包括报告、补丁和程序证据。
+eab22801/** -text !eol whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,-space-before-tab
+3e938444/** -text !eol whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,-space-before-tab
+2b866e6d/** -text !eol whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,-space-before-tab
+ede6484f/** -text !eol whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,-space-before-tab

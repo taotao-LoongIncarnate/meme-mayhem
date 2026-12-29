@@ -1,0 +1,17 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+F5 oath 立誓反悔 L  →  K lost=21 反悔推掌命中，蓄力加成 +9
+F5 oath 命中确认 J 命中  →  K lost=16 确认成功，命中后接重
+F5 oath 连段 01 J  →  J  →  K lost=20 3 连击成功，合计 20 伤害
+F5 oath 连段 02 J  →  K  →  D+L+I lost=28 3 连击成功，合计 28 伤害
+F5 oath 挡后反打 按住 I  →  挡住后  J lost=8 反打成功，轻击抓到重击收招
+F5 echo 留击再放 J  →  L  →  L lost=18 留击释放命中
+F5 echo 命中确认 J 命中  →  K lost=15 确认成功，命中后接重
+F5 echo 连段 01 J  →  J  →  J  →  K lost=21 4 连击成功，合计 21 伤害
+F5 echo 连段 02 J  →  K  →  S+L lost=25 3 连击成功，合计 25 伤害
+F5 echo 挡后反打 按住 I  →  挡住后  J lost=8 反打成功，轻击抓到重击收招
+F5 echo 第九击 K+L  →  八击后  L lost=38 第九击命中
+Independent checks=85 lessons=11 errors=0
+INDEPENDENT PASS

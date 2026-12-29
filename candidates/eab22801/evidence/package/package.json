@@ -1,0 +1,10 @@
+{
+  "sha256": "89abd2c03983b9ddcbc1d27093bcb13f891df9bed3784f840dd8e57cc635f838",
+  "bytes": 123070432,
+  "source": "eab22801856c7a8cdaafb219cc49625ebf85996c5d700eefb9b6413a5215c2cc",
+  "toolchain": {
+    "Godot_v4.8-stable_win64.exe": "8c7728414c31641c0ce9411dc0e00f2f06915890d7fbf94e63b6592379ee491c",
+    "editor_data/export_templates/4.8.stable/windows_release_x86_64.exe": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb",
+    "editor_data/export_templates/4.8.stable/windows_release_x86_64_console.exe": "807045fc41f3a28a2340e142399b9985c39de764fee3f07dcd682da0596e9abe"
+  }
+}

@@ -1,0 +1,12 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+SKIN oath sole=48 arm=24 torso=125
+SKIN echo sole=68 arm=30 torso=131
+ROUND 1 score [1, 0] hp 100/0
+ROUND 1 score [0, 1] hp 0/100
+ROUND 1 score [1, 0] hp 100/0
+ROUND 1 score [0, 1] hp 0/100
+COUNTS 190 154 errors=0 0 0
+TRACE COMPLETE

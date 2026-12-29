@@ -1,0 +1,24 @@
+{
+  "source": "2b866e6d70978f9de056d43542d11a6387bd41737a9a58924aa28e77096f9ab9",
+  "motion": "5414d48c195f79f7c9a03d9d85c72d817430bb0a97d35a7216adabb33df13c01",
+  "models": [
+    "406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797",
+    "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d"
+  ],
+  "files": 20,
+  "actors": 40,
+  "bones": 1800,
+  "max_error": {
+    "inverse": 4.6484066018592785e-07,
+    "skeleton": 1.4634712108829717e-07,
+    "skin": 2.47790275409443e-07,
+    "joint": 0.0,
+    "px": 0.00015819727946109197,
+    "chain": 8.310030708003069e-08,
+    "mirror_m": 0.0,
+    "original_camera": 4.440892098500626e-15,
+    "original_px": 0.004959716796861358
+  },
+  "hero": "584eb5f1424b7411402dc84a18b589b3664271a18c742bc528bef7d1d805c0d9",
+  "capture": "1dd8cc1e24c839505f5ea56703a6b187f3fd8710c51933e8eeedab1fb9349360"
+}

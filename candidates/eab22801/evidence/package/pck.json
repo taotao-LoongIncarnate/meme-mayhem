@@ -1,0 +1,418 @@
+{
+  ".godot/exported/133200997/export-30569b26e8e1da426a5dc3525d5dbf6f-baked.res": [
+    931,
+    "646381ad632cbb444c88f3752f143d371a213c884321e2ca0c2bdce575b99b75"
+  ],
+  ".godot/exported/133200997/export-3070c538c03ee49b7677ff960a3f5195-main.scn": [
+    669,
+    "92da1ab6369e89398d2668ca9d76448a693eb77599875b915b2d8e375618918b"
+  ],
+  ".godot/exported/133200997/export-6a5bfb8f1b4ada27cba5bf6fdd8a284f-panel.scn": [
+    930,
+    "c897915c339916b7cf577b574cd7caf3ea8812b4d063a499440cf1c314e7ac88"
+  ],
+  ".godot/exported/133200997/export-6da635405affb8dae59164ca117b830e-QuayArenaSC-Black.res": [
+    142405,
+    "d47d120168685c2071d9941f54af1c576bf202bbeaf083afa6992ff782b99c96"
+  ],
+  ".godot/exported/133200997/export-a9a706cb492c84a3e004bf70373775f7-QuayArenaSC-Medium.res": [
+    142720,
+    "f0a04647ce0f6d54abff05ecb3d3b1cfecc138acfea4c5b0b7e432c30518cc5a"
+  ],
+  ".godot/exported/133200997/export-bab6eb13998c1d76cbb0c1fb3e7dc228-hud.scn": [
+    1837,
+    "bc1297de145d70ae8f6b4219d15b2c0d3cc1371878387a029b2d50b3ff713c0c"
+  ],
+  ".godot/exported/133200997/export-caba752d4b50e903fecd5f85bf29dfe5-QuayArenaSC-Bold.res": [
+    142542,
+    "1799d4b75baeba79243745125dd571e43b4af26703df3f07ecacb8895143dc4c"
+  ],
+  ".godot/exported/133200997/export-ce734d5f3f93d26ab72dbc2cf232c03f-game_theme.res": [
+    384,
+    "d3479083b3cdc22fefad22568fd6144608857c5f2f6649d936bccd7b0d8b2a16"
+  ],
+  ".godot/exported/133200997/export-ef0edcc10e3c757356788f488da69384-arena.scn": [
+    4724,
+    "cbb99581a4ee81e8d8f355b92f1a994ca5b62cace57690878ce04dbeb74288e6"
+  ],
+  ".godot/global_script_class_cache.cfg": [
+    8,
+    "f61aa7ad3097022d6a9d110ca3f73fa7bb348ec2cf9a6e7c9523574dc75f5a16"
+  ],
+  ".godot/imported/echo.glb-0b4cb2f03dc3cbbe28f94448ebbdc044.scn": [
+    2607100,
+    "d44a5732362ab633b71130317e8e6ff4d4e40b5d10e3f009ee8acc36e2daf421"
+  ],
+  ".godot/imported/echo_Twill.png-bc80ac1800ccfc4528c8773dafeb454e.ctex": [
+    72528,
+    "d7f820b1bdb7d3b59f9c5fbec587deda5f40bb409aeffe7970b3df3d09dc5093"
+  ],
+  ".godot/imported/kitchens.png-8b64025e791b03071025849b99d8c15d.ctex": [
+    3265728,
+    "9962b896120b45f7b557766d4c4991484ca38ea01fbf89b2585703f865f80fe0"
+  ],
+  ".godot/imported/lettering.png-bbaf4b1ebb39f4a5ff5ca2f4bea60cd5.ctex": [
+    553722,
+    "2ce167258851d3e92abbc4bbcbf95cdfc2aec6519b6f4a4f456189df26d73dce"
+  ],
+  ".godot/imported/oath.glb-16b6ba6fec9bea338c366a573137b875.scn": [
+    2979151,
+    "04ca84b7967c68d59b2255c64ff8a87c7f460b0869277de156ed71e3bace77f9"
+  ],
+  ".godot/imported/oath_00 Warm grain.png-6fa9f2bf554a2eba86b13e3a48b043ca.ctex": [
+    50104,
+    "10fa010545046440d8607f03ba875f2ad17a121784b2ca384e33236231cb60a3"
+  ],
+  ".godot/imported/oath_01 Twill grain.png-a177e9219746a5a30d62c080ed6424e5.ctex": [
+    64028,
+    "4f8512a2681c440b4f587abad0a67179e10524a9be796ea355cd5a487d39dd27"
+  ],
+  ".godot/imported/oath_02 Hide grain.png-7e1c4da0194ea6e672393c5aeb3acae6.ctex": [
+    61878,
+    "b4e7edc894999a7a63db44ca72183b300a11c1f04190f9cf9b86c979a87a553e"
+  ],
+  ".godot/imported/oath_03 Brushed grain.png-38d96096f5a964d63c650bae860288cf.ctex": [
+    50074,
+    "3f0b817aa26d1d98e74867c9106e4a45fd2234eae9f10ab37dab7299858e89fb"
+  ],
+  ".godot/imported/oath_05 Chestnut grain.png-2ea837602cd2f98ff8a86628e6786db1.ctex": [
+    52186,
+    "0fa9145e3a0989dc2b0d1ed0c42b43fc8a5ecdf67e65113383dc17bdf5b47c91"
+  ],
+  ".godot/imported/oath_06 Stubble grain.png-1fdf5ac90af8e33858fe616036d0a885.ctex": [
+    61864,
+    "f9889721a7034a5957efbd68dda3054f833196e0079c3ab301dc5efd5e7c865d"
+  ],
+  ".godot/imported/pavement.jpg-421df04a377e569fb8cfae75ec130e0d.ctex": [
+    4197304,
+    "769072ec37fd04daf7e0c63742c761534af982c9ee0abbdea8d42be5b5469a6a"
+  ],
+  ".godot/imported/portraits.png-5bc8a5e75811c9e0cef0c7e07aad7adc.ctex": [
+    341520,
+    "05723e15bb68a558d1e8d2522e71c18d5500fdca44992f055bf350487765131c"
+  ],
+  ".godot/imported/river.png-914169ea9736c00c7871b1321fe2bcd8.ctex": [
+    3215712,
+    "5e2e2ffdba7395f2af37e3847725c7d9d0897b2e28467d70f2ddda35d2568fb6"
+  ],
+  ".godot/imported/wayfinding.png-7cbfc8aa4526769cd13179ea997a42b1.ctex": [
+    262670,
+    "baf4803db5551e7d4f00c42438b4120e9f17350acbcdb1a0e7d74c2397cc3bfc"
+  ],
+  ".godot/uid_cache.bin": [
+    1659,
+    "3a418207e75b722cceb7519968e891ad767c74bd803603e3318cbc1699d6de3f"
+  ],
+  "after_round/recap.gd.remap": [
+    44,
+    "bda6cf1b21c895a222fe6a4be83f980ebc368f35520dab52061a511dadb271a2"
+  ],
+  "after_round/recap.gdc": [
+    2481,
+    "96a6f87c39924b2cd173747f7744199735b6419f2caa645212595856bed3dfc6"
+  ],
+  "combat/brain.gd.remap": [
+    39,
+    "216d720a992ef57ae02478c12af7846dfcc5abf34392c2e17ba8fbc981450634"
+  ],
+  "combat/brain.gdc": [
+    8099,
+    "5968342ba9f4e26f232fa99fb1a7608dcb3b83b33b03ba9ab1c7c146f7762d9c"
+  ],
+  "combat/duel.gd.remap": [
+    38,
+    "89a284ea61a6c0cedc43ef2dd0b01cbd21a45965ff75669adfd062fb03d4a04d"
+  ],
+  "combat/duel.gdc": [
+    17643,
+    "0be5a0e06ff8f054a44563ebdf41d53e8de3ac34750ea6d4f326e87827649b23"
+  ],
+  "fighters/echo.glb.import": [
+    166,
+    "544d2a1065c7b037e33b277bf551c829466fd51bc54e4d8273961552c7f33e8c"
+  ],
+  "fighters/echo_Twill.png.import": [
+    266,
+    "a5edbbeb06cb294530dd67296235aa9814e50c3bdde163e92e40b62a5d1c0e42"
+  ],
+  "fighters/oath.glb.import": [
+    166,
+    "c41d1cd15569f2c89837227633fe9840a72c17e07a3005fb534e909048efe6df"
+  ],
+  "fighters/oath_00 Warm grain.png.import": [
+    274,
+    "9b601993252b4fa82637b71ae776f5e9114a1d26c66744b4fc338c5df2daf46f"
+  ],
+  "fighters/oath_01 Twill grain.png.import": [
+    275,
+    "d17449d4d7df7d0aa569e89e1822a98b114145207965f41c031a432bf4861b16"
+  ],
+  "fighters/oath_02 Hide grain.png.import": [
+    273,
+    "fb8ad0ec4a3954e752c34e2933f9b7e4f919452a5dd54d6abc545dc579d2e48d"
+  ],
+  "fighters/oath_03 Brushed grain.png.import": [
+    277,
+    "cbce5efcb00674ff6bc80ecdc91c23475b3646ff88d52d2b9900f134d83cdb20"
+  ],
+  "fighters/oath_05 Chestnut grain.png.import": [
+    278,
+    "f116d66f26ac8ac5b208cbe7bc3268dbd621a423cc4aeae588a91e25c6875a60"
+  ],
+  "fighters/oath_06 Stubble grain.png.import": [
+    276,
+    "8033ca9f802e6f8827a70bc98e783baa008b235d911b8b6fe13ba10fba418619"
+  ],
+  "fonts/NOTICE.txt": [
+    520,
+    "f4afbbd465d5895ada7bb094669f54e0b20b96208dc3ba381f9f8991aae793af"
+  ],
+  "fonts/OFL.txt": [
+    4388,
+    "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+  ],
+  "fonts/QuayArenaSC-Black.tres.remap": [
+    110,
+    "42d22e41e70ab9ed293d21350f38b50cb63c88906b4d6f810362ef5350d2d234"
+  ],
+  "fonts/QuayArenaSC-Bold.tres.remap": [
+    109,
+    "0a7f967693a5c31384f61d48f7d49cb00f6ba7e962e15a2c03da9c1c2d5eefa0"
+  ],
+  "fonts/QuayArenaSC-Medium.tres.remap": [
+    111,
+    "07d4870b1839d1dd8baa5e605bf4851b3c0c468abbdd0f9c3dd892d8a02cfc0f"
+  ],
+  "fonts/coverage.txt": [
+    1705,
+    "f8fa7e0baf8d00bd9cf8f2d2485c21a5ff06a0414ecbd0d63801f903706e572e"
+  ],
+  "fonts/game_theme.tres.remap": [
+    103,
+    "c25a825e07d943a5333024c78a4887f80d27caec9356d2cb2e837788b042eba5"
+  ],
+  "fonts/ui_fonts.gd.remap": [
+    41,
+    "e3d581000f0fac84989afe6038f4fd31145d4209753ad0b4075b85351ea408bb"
+  ],
+  "fonts/ui_fonts.gdc": [
+    268,
+    "ed332b97b0280bcf36293aa164cc6c893250ef02d981e5036c22dcb846d07d3b"
+  ],
+  "input/local_controls.gd.remap": [
+    47,
+    "e3cc683314bf96529db089953899514e6881d8b2eed26c7fbefe9b6f44a85d53"
+  ],
+  "input/local_controls.gdc": [
+    4862,
+    "81db56ef1577f039a500c67845d45885394f0ff58da79e15b33603809fc130ff"
+  ],
+  "main.gd.remap": [
+    31,
+    "973e0aeab662d1689eadf1dcd3f73cbbb221874786663fb0100c3ad10fb9cd17"
+  ],
+  "main.gdc": [
+    22618,
+    "4b7ea38d3cf8ddd23705132c93e2beeaed1592ad8ce6056d6fc85f7977d81cdf"
+  ],
+  "main.tscn.remap": [
+    97,
+    "d9c97331527c6a3b9104e4fa99f521a20116b428cb40fad052d76a8c7ffd0500"
+  ],
+  "project.binary": [
+    844,
+    "ed01e12ff0d50a776d6d0c1a0be4518e5126dca1fa088191c1311f9260203e22"
+  ],
+  "settings/panel.gd.remap": [
+    41,
+    "cf4977e4743e0531c51c21f5aed732580721edcf1613ee1170deedca5a1300a1"
+  ],
+  "settings/panel.gdc": [
+    12502,
+    "4dd18c1cbb37caeaa9a87a17f71adf33db4e21939aa8052ab1c088f0e0f7db9c"
+  ],
+  "settings/panel.tscn.remap": [
+    98,
+    "87347c26924fa2b8ad0b0c8b3c32b4b37355ec356d1ef7760bcc86c5d58e54f6"
+  ],
+  "settings/preferences.gd.remap": [
+    47,
+    "e89872d3de5da295557c79ef7bb346485bba9ee733f93ea7bd0ae1bb73b0db18"
+  ],
+  "settings/preferences.gdc": [
+    2771,
+    "5d91d649e60dd9732e2eabc0ced73b28d84d0f0c7461b67c021f626ae38bfb1d"
+  ],
+  "stage/arena.tscn.remap": [
+    98,
+    "df42746be9752d24e464a05edab8d72a6e0bdf0eee68de88b547546b4251f738"
+  ],
+  "stage/baked.tres.remap": [
+    98,
+    "361cbda3db53c9fe270301ecd106850d8662ba976b9c7f2d39ab6dd572a4611b"
+  ],
+  "stage/halo.gdshader": [
+    287,
+    "c696ee56ff887c961906f7e37cdff2b09d402334bfdbbe0eb8a8e8686d457168"
+  ],
+  "stage/kitchens.png.import": [
+    196,
+    "feb9097a64e14fca777f20c51894141a5faea1d00c2f7c5ef73719db5d2e3476"
+  ],
+  "stage/lettering.png.import": [
+    198,
+    "7fc497bbd39b01aa7c0c5c5ac504ba54dfa0a3938b0b74f2636e54b2f879a0b2"
+  ],
+  "stage/market.gd.remap": [
+    39,
+    "35c8ab99b58c2be1996439363026480296f304c950d6b088218e00af8eb449a1"
+  ],
+  "stage/market.gdc": [
+    20742,
+    "b24e703b5370a7e68e56e672535a401b7fb5c76c6cb0d1ee1fdc9ab17e9b9d9c"
+  ],
+  "stage/pavement.jpg.import": [
+    197,
+    "15a1d9c451afe27da5cdf9266714f0d447b34d6432b0e6ead8e1009999063524"
+  ],
+  "stage/river.png.import": [
+    194,
+    "4ae01ea723cd1d3def74119b60204d6859c6ce59752453ab14e14c9ed3243655"
+  ],
+  "stage/skyline.gdshader": [
+    909,
+    "0e29effad879347deade8c24621ca54f6892c8bccacb2eaa3c6275c964c19858"
+  ],
+  "stage/steam.gdshader": [
+    328,
+    "2b685b88ef3ff0f704639102d1580892c535129f360c904d206e5039ee36abdb"
+  ],
+  "stage/terrace.gdshader": [
+    3433,
+    "8c6560e51c1970d3472751f46b357f511a4998f4588c5f2fd9317cc91fa03af0"
+  ],
+  "stage/wayfinding.png.import": [
+    198,
+    "33f6d9d8544f5902c0a79b686991b9f03ac56f5f1738702335c5f95894a38cea"
+  ],
+  "training/coach.gd.remap": [
+    41,
+    "035cc6eb1bc37b2910d8e93c680528ca196cb789692ab40dd927bba7821ca60e"
+  ],
+  "training/coach.gdc": [
+    12277,
+    "a5d55d35782263b88f750fde2968fe41ad57e4586e7cfedbac3f8a496e5e6844"
+  ],
+  "training/feedback.gd.remap": [
+    44,
+    "dee45291c14138d6b199390184583a397ed8d97c0ae9b09a96a212c7d9e543c0"
+  ],
+  "training/feedback.gdc": [
+    5408,
+    "03df380fc12cbace984f6f7c8e5f824b293714c6a8549ef1b1fc805e17903b22"
+  ],
+  "ui/hud.gd.remap": [
+    33,
+    "88d7ac2de4efe036b47d8558084e16a055c80820fbeea4767998932a79328fab"
+  ],
+  "ui/hud.gdc": [
+    13751,
+    "d7ea14c7a43719364c86e88d0cbb262c280cfe94ec8cbc3fa7cbc991f9abf845"
+  ],
+  "ui/hud.tscn.remap": [
+    96,
+    "531d629e2e8bbf6fd226f9ae1f543b2bb40287a2e0c21333ca86d2c0c7887f05"
+  ],
+  "ui/portraits.gd.remap": [
+    39,
+    "91b6d8a17d2d7cc4f4f68c437348602c624e7e63eff998ce926ca12511ef86f7"
+  ],
+  "ui/portraits.gdc": [
+    1854,
+    "651962f432ca67a3cd52e98217e04a89d6a407523212f09b6f8d6b8c92472e88"
+  ],
+  "ui/portraits.png.import": [
+    197,
+    "121bc6a4f7e633b5ee415773e5d0adc3c44e1c2aa50dc7e1469be0502d653d48"
+  ],
+  "visual/body.gd.remap": [
+    38,
+    "d2271cf80f8627df3b7c6457bf6be01a4bcec60de75f5dc2f971eafd7cd9529b"
+  ],
+  "visual/body.gdc": [
+    5223,
+    "1bb83ece43ee4622536a5d7b2028f2dfd0f74704f75f46ebb90a4d649e65c972"
+  ],
+  "visual/cast_shadow.gd.remap": [
+    45,
+    "8a434d41ccdb165c8692d4831c676ff7632ff9a0ae9372d4d74a34175b834b9d"
+  ],
+  "visual/cast_shadow.gdc": [
+    2691,
+    "f9a8fc50b5abb3be82262b09cd1d953ebd574967e63ba62417fd33099929854c"
+  ],
+  "visual/cast_shadow.gdshader": [
+    1442,
+    "b8b64555360b503798ed658fca82cd939f63483cbc418d6d15ed57ac825a0135"
+  ],
+  "visual/dojo.gd.remap": [
+    38,
+    "cbd11009ce747566c68e0d5ba56c4dcd2d21805f05f1e8cb262a916ba16fdbb4"
+  ],
+  "visual/dojo.gdc": [
+    4208,
+    "1aef80075c9e8924e3c704f9d97a04ee113bd8c50fcd8857fd1a09d8434b6552"
+  ],
+  "visual/fighter_material.gd.remap": [
+    50,
+    "d5e638471e5599362245913e14d614ff5d29797910a6598023c1b3727c6ed58c"
+  ],
+  "visual/fighter_material.gdc": [
+    3268,
+    "a91f454c67f13285c24382f6c26f2d8cd9b08305b4f4d1d1203dd8f244826fd7"
+  ],
+  "visual/fighter_motion.gd.remap": [
+    48,
+    "88cbb328570950d04ccc7c3429b5d58b541aec9f1a9c2211687c567d561bf8e0"
+  ],
+  "visual/fighter_motion.gdc": [
+    30744,
+    "22376865818a4dc0f20fafb8c191b9635fd962b1b71126da973501428e42946c"
+  ],
+  "visual/fighter_surface.gdshader": [
+    4263,
+    "b73f0b630ceead663a0e39cefbe04932f8cf4ba83b7002eaf2870c942b0e8844"
+  ],
+  "visual/guard_field.gd.remap": [
+    45,
+    "2144ed68ce6f13efe2fd938e68e8ef1baa01185545750b86b98a6a57fe979d1e"
+  ],
+  "visual/guard_field.gdc": [
+    4007,
+    "1b891c52fe697b5ec3066b5022fd1cb705b42fb5ed323e3d37f2ac8a7e971874"
+  ],
+  "visual/overlay.gd.remap": [
+    41,
+    "a234afc97cd7a12851f1ed9b6b3eb39088ef948e4f90530635d2947788b05c80"
+  ],
+  "visual/overlay.gdc": [
+    17119,
+    "12f5b43649cec6aa3a237df1df6055ac91f6eb4a8f72696436fb9afbbb954320"
+  ],
+  "visual/sound.gd.remap": [
+    39,
+    "4396a3174169d8f395736ca4076b4bb60914400fd4dc780e1f3140a56ad93023"
+  ],
+  "visual/sound.gdc": [
+    7081,
+    "bbc84ab5c568ac4280a78e9384db52502a3ad61661a38b125b99cab630d83e8d"
+  ],
+  "visual/sparks.gd.remap": [
+    40,
+    "a263bda62a43debcdfb7ce04078c66d6d22fd2b8bbf27d16d331451ec063c4b3"
+  ],
+  "visual/sparks.gdc": [
+    19445,
+    "4cd4ea78662b1aa0299d0f7d9262a8958a3017c8a3287fab11e533c0df367924"
+  ]
+}

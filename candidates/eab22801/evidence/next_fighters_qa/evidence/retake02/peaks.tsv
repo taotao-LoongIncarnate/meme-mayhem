@@ -1,0 +1,188 @@
+﻿metric	case	role	seat	tick	state	move	frame	face	combo	hp	value	detail
+frozen_max	shared.guard	echo	2	192	air	air	6	-1	0	100	0.0	
+frozen_max	shared.guard	echo	1	192	block		0	1	0	100	0.0	
+frozen_max	shared.catch	echo	1	1034	guard		234	1	0	100	0.0	
+frozen_max	shared.sweep	echo	2	167	hit		0	-1	0	92	0.0	
+frozen_max	oath.super	echo	2	946	idle		289	-1	0	100	0.0	
+frozen_max	shared.counter	echo	1	192	light	light	5	1	1	100	0.0	
+frozen_max	echo.ninth	echo	1	804	ninth	ninth	20	1	1	100	0.0	
+frozen_max	echo.recall	echo	1	246	recall	recall	5	1	2	100	0.0	
+frozen_max	echo.release	echo	1	222	release	release	16	1	1	100	0.0	
+frozen_max	echo.steam	echo	1	187	rise	rise	7	1	1	100	0.0	
+frozen_max	echo.seal	echo	1	170	seal	seal	12	1	1	100	0.0	
+frozen_max	echo.slide	echo	1	233	slide	slide	26	1	1	100	0.0	
+frozen_max	shared.catch	echo	2	1008	super	super	0	-1	0	100	0.0	
+frozen_max	shared.lowguard	echo	2	167	sweep	sweep	9	-1	0	100	0.0	
+frozen_max	shared.throw	echo	1	157	throw	throw	5	1	1	100	0.0	
+frozen_max	shared.counter	echo	2	168	upper	upper	10	-1	0	100	0.0	
+frozen_max	shared.guard	oath	2	192	air	air	6	-1	0	100	0.0	
+frozen_max	shared.guard	oath	1	192	block		0	1	0	100	0.0	
+frozen_max	oath.vow-heavy	oath	1	361	break	break	12	1	1	100	0.0	
+frozen_max	oath.vow-guard	oath	1	348	counter	counter	0	1	0	100	0.0	
+frozen_max	oath.vow-back	oath	1	363	evade	evade	14	1	1	100	0.0	
+frozen_max	shared.catch	oath	1	1008	guard		208	1	0	100	0.0	
+frozen_max	shared.counter	oath	2	169	heavy	heavy	11	-1	0	100	0.0	
+frozen_max	shared.sweep	oath	2	167	hit		0	-1	0	92	0.0	
+frozen_max	echo.super	oath	2	705	idle		48	-1	0	100	0.0	
+frozen_max	shared.counter	oath	1	191	light	light	5	1	1	100	0.0	
+frozen_max	oath.vow-forward	oath	1	358	rush	rush	9	1	1	100	0.0	
+frozen_max	shared.catch	oath	2	1034	super	super	0	-1	0	100	0.0	
+frozen_max	shared.lowguard	oath	2	167	sweep	sweep	9	-1	0	100	0.0	
+frozen_max	shared.throw	oath	1	157	throw	throw	5	1	1	100	0.0	
+impact_anchor_to_weapon_3d	shared.air	echo	1	195	air	air	10	1	1	100	0.14362804800361204	air
+impact_anchor_to_weapon_3d	tip:light	echo	1	37	light	light	5	1	1	100	0.1645429598707442	light
+impact_anchor_to_weapon_3d	echo.ex-seal	echo	1	169	seal	seal	12	1	1	100	0.18090352864610196	seal
+impact_anchor_to_weapon_3d	echo.super	echo	1	757	super	super	39	1	8	100	0.2000492219530075	super
+impact_anchor_to_weapon_3d	tip:sweep	echo	1	36	sweep	sweep	9	1	1	100	0.5620621679931065	sweep
+impact_anchor_to_weapon_3d	tip:throw	echo	1	43	throw	throw	5	1	1	100	0.4081750077181831	throw
+impact_anchor_to_weapon_3d	tip:upper	echo	1	38	upper	upper	10	1	1	100	0.14913280121260003	upper
+impact_anchor_to_weapon_3d	finish	echo	1	702	win		0	1	1	100	0.1056127530439826	light
+impact_anchor_to_weapon_3d	shared.air	oath	1	195	air	air	10	1	1	100	0.09384738711666263	air
+impact_anchor_to_weapon_3d	oath.vow-heavy	oath	1	360	break	break	12	1	1	100	0.07366304947226633	break
+impact_anchor_to_weapon_3d	oath.ex-parry	oath	1	165	counter	counter	3	1	1	100	0.06919634322766027	counter
+impact_anchor_to_weapon_3d	oath.ex-evade	oath	1	171	evade	evade	14	1	1	100	0.06937596500450272	evade
+impact_anchor_to_weapon_3d	shared.light-heavy	oath	1	178	heavy	heavy	11	1	2	100	0.07246231340720431	heavy
+impact_anchor_to_weapon_3d	finish	oath	1	690	light	light	5	1	1	100	0.07407954075486144	light
+impact_anchor_to_weapon_3d	oath.ex-rush	oath	1	166	rush	rush	9	1	1	100	0.08248415265763293	rush
+impact_anchor_to_weapon_3d	oath.super	oath	1	984	super	super	11	1	3	100	0.10711945408827866	super
+impact_anchor_to_weapon_3d	shared.sweep	oath	1	166	sweep	sweep	9	1	1	100	0.4528200365489237	sweep
+impact_anchor_to_weapon_3d	tip:throw	oath	1	43	throw	throw	5	1	1	100	0.3398684863687997	throw
+impact_anchor_to_weapon_3d	finish	oath	1	702	win		0	1	2	100	0.07781030464208051	light
+ko_entry_delta	finish	echo	1	702	win		0	1	1	100	0.06294835503725847	
+ko_entry_delta	finish	oath	1	702	win		0	1	2	100	0.09068926460879868	
+ko_hold	finish	echo	1	703	win		1	1	1	100	0.0	
+ko_hold	finish	oath	1	703	win		1	1	2	100	0.0	
+mirror_max	shared.guard	echo	1	185	air	air	0	1	0	100	0.0	
+mirror_max	echo.bank-light	echo	2	167	bank	bank	0	-1	1	100	0.0	
+mirror_max	shared.guard	echo	2	191	block		0	-1	0	100	0.0	
+mirror_max	shared.duck	echo	2	157	crouch		157	-1	0	100	0.0	
+mirror_max	shared.guard	echo	2	157	guard		157	-1	0	100	0.0	
+mirror_max	finish	echo	1	696	hit		2	1	0	5	1.9539925233402755e-14	
+mirror_max	finish	echo	1	688	idle		18	1	0	10	9.769962616701378e-15	
+mirror_max	shared.jump	echo	2	157	jump		157	-1	0	100	0.0	
+mirror_max	finish	echo	1	702	ko		0	1	0	0	9.769962616701378e-15	
+mirror_max	finish	echo	2	667	light	light	5	-1	2	100	1.021405182655144e-14	
+mirror_max	shared.lowguard	echo	2	157	lowguard		157	-1	0	100	0.0	
+mirror_max	echo.ninth	echo	2	783	ninth	ninth	0	-1	8	100	0.0	
+mirror_max	echo.recall	echo	2	240	recall	recall	0	-1	1	100	0.0	
+mirror_max	echo.release	echo	2	205	release	release	0	-1	1	100	0.0	
+mirror_max	echo.steam	echo	2	179	rise	rise	0	-1	0	100	0.0	
+mirror_max	echo.seal	echo	2	157	seal	seal	0	-1	0	100	0.0	
+mirror_max	echo.slide	echo	2	206	slide	slide	0	-1	0	100	0.0	
+mirror_max	shared.catch	echo	1	1007	super	super	0	1	0	100	0.0	
+mirror_max	shared.lowguard	echo	1	157	sweep	sweep	0	1	0	100	0.0	
+mirror_max	shared.throw	echo	2	151	throw	throw	0	-1	0	100	0.0	
+mirror_max	shared.counter	echo	1	157	upper	upper	0	1	0	100	0.0	
+mirror_max	finish	echo	2	695	walk		19	-1	3	100	9.769962616701378e-15	
+mirror_max	finish	echo	2	702	win		0	-1	1	100	0.0	
+mirror_max	shared.guard	oath	1	185	air	air	0	1	0	100	0.0	
+mirror_max	shared.guard	oath	2	191	block		0	-1	0	100	0.0	
+mirror_max	oath.vow-heavy	oath	2	348	break	break	0	-1	0	100	0.0	
+mirror_max	oath.vow-guard	oath	2	347	counter	counter	0	-1	0	100	0.0	
+mirror_max	shared.duck	oath	2	157	crouch		157	-1	0	100	0.0	
+mirror_max	oath.vow-back	oath	2	348	evade	evade	0	-1	0	100	0.0	
+mirror_max	shared.guard	oath	2	157	guard		157	-1	0	100	0.0	
+mirror_max	shared.counter	oath	1	157	heavy	heavy	0	1	0	100	0.0	
+mirror_max	finish	oath	1	667	hit		0	1	0	6	1.0658141036401503e-14	
+mirror_max	shared.walk	oath	2	218	idle		218	-1	0	100	0.0	
+mirror_max	shared.jump	oath	2	157	jump		157	-1	0	100	0.0	
+mirror_max	finish	oath	1	702	ko		0	1	0	0	0.0	
+mirror_max	finish	oath	2	701	light	light	4	-1	1	100	1.0658141036401503e-14	
+mirror_max	shared.lowguard	oath	2	157	lowguard		157	-1	0	100	0.0	
+mirror_max	oath.vow-guard	oath	2	342	parry	parry	0	-1	0	100	0.0	
+mirror_max	oath.super	oath	2	704	pledge	pledge	0	-1	0	100	0.0	
+mirror_max	oath.vow-forward	oath	2	348	rush	rush	0	-1	0	100	0.0	
+mirror_max	shared.catch	oath	1	1033	super	super	0	1	0	100	0.0	
+mirror_max	shared.lowguard	oath	1	157	sweep	sweep	0	1	0	100	0.0	
+mirror_max	shared.throw	oath	2	151	throw	throw	0	-1	0	100	0.0	
+mirror_max	oath.vow-heavy	oath	2	157	vow	vow	0	-1	0	100	0.0	
+mirror_max	finish	oath	2	683	walk		19	-1	2	100	1.021405182655144e-14	
+mirror_max	finish	oath	2	702	win		0	-1	2	100	1.0658141036401503e-14	
+sample_gap_x	shared.air	echo	1	195	air	air	10	1	1	100	-0.4373645782470703	air
+sample_gap_x	tip:light	echo	1	37	light	light	5	1	1	100	-0.37318027019501	light
+sample_gap_x	echo.seal	echo	1	169	seal	seal	12	1	1	100	-0.5882892608642605	seal
+sample_gap_x	echo.super	echo	1	757	super	super	39	1	8	100	-0.2642407417297399	super
+sample_gap_x	tip:sweep	echo	1	36	sweep	sweep	9	1	1	100	-0.17853665351867987	sweep
+sample_gap_x	tip:throw	echo	1	43	throw	throw	5	1	1	100	-0.39248514175414995	throw
+sample_gap_x	tip:upper	echo	1	38	upper	upper	10	1	1	100	-0.32111179828644	upper
+sample_gap_x	finish	echo	1	702	win		0	1	1	100	-0.4935312271118102	light
+sample_gap_x	shared.air	oath	1	195	air	air	10	1	1	100	-0.52767181396485	air
+sample_gap_x	oath.vow-heavy	oath	1	360	break	break	12	1	1	100	-0.5893406867981001	break
+sample_gap_x	oath.vow-guard	oath	1	356	counter	counter	3	1	1	100	-0.5419049263000506	counter
+sample_gap_x	oath.vow-back	oath	1	362	evade	evade	14	1	1	100	-0.4697251319885307	evade
+sample_gap_x	tip:heavy	oath	1	36	heavy	heavy	11	1	1	100	-0.47756230831145996	heavy
+sample_gap_x	tip:light	oath	1	37	light	light	5	1	1	100	-0.5129634141922002	light
+sample_gap_x	oath.vow-forward	oath	1	357	rush	rush	9	1	1	100	-0.5431203842163104	rush
+sample_gap_x	oath.super	oath	1	977	super	super	11	1	2	100	-0.5700821876525906	super
+sample_gap_x	tip:sweep	oath	1	36	sweep	sweep	9	1	1	100	-0.16720020771026012	sweep
+sample_gap_x	tip:throw	oath	1	43	throw	throw	5	1	1	100	-0.5312016010284399	throw
+sample_gap_x	finish	oath	1	702	win		0	1	2	100	-0.46564817428589045	light
+socket_to_target_x	shared.air	echo	1	195	air	air	10	1	1	100	0.2835826873779297	air
+socket_to_target_x	tip:light	echo	1	37	light	light	5	1	1	100	0.3354518413543701	light
+socket_to_target_x	echo.seal	echo	1	169	seal	seal	12	1	1	100	0.10519075393675958	seal
+socket_to_target_x	echo.combo-super	echo	1	805	super	super	39	1	12	100	0.4597492218017605	super
+socket_to_target_x	shared.sweep	echo	1	166	sweep	sweep	9	1	1	100	0.21058225631713068	sweep
+socket_to_target_x	tip:throw	echo	1	43	throw	throw	5	1	1	100	0.3011646270752	throw
+socket_to_target_x	tip:upper	echo	1	38	upper	upper	10	1	1	100	0.34037220478057995	upper
+socket_to_target_x	finish	echo	1	702	win		0	1	1	100	0.16918182373047053	light
+socket_to_target_x	shared.air	oath	1	195	air	air	10	1	1	100	0.09050941467285067	air
+socket_to_target_x	oath.vow-heavy	oath	1	360	break	break	12	1	1	100	0.10434246063232067	break
+socket_to_target_x	oath.vow-guard	oath	1	356	counter	counter	3	1	1	100	0.09917449951172053	counter
+socket_to_target_x	oath.vow-back	oath	1	362	evade	evade	14	1	1	100	0.09648227691650035	evade
+socket_to_target_x	oath.heavy	oath	1	168	heavy	heavy	11	1	1	100	0.09220361709594993	heavy
+socket_to_target_x	shared.light-heavy	oath	1	162	light	light	5	1	1	100	0.0884718894958505	light
+socket_to_target_x	oath.vow-forward	oath	1	357	rush	rush	9	1	1	100	0.09412050247193005	rush
+socket_to_target_x	oath.super	oath	1	966	super	super	11	1	1	100	0.10434246063232067	super
+socket_to_target_x	tip:sweep	oath	1	36	sweep	sweep	9	1	1	100	0.18851447105407004	sweep
+socket_to_target_x	tip:throw	oath	1	43	throw	throw	5	1	1	100	0.08159792423248002	throw
+socket_to_target_x	finish	oath	1	702	win		0	1	2	100	0.12965440750121981	light
+sole_depth	shared.guard	echo	2	213	air	air	24	-1	0	100	-1.11758708953857e-07	R
+sole_depth	echo.bank-light	echo	1	177	bank	bank	10	1	1	100	3.72529029846191e-08	L
+sole_depth	shared.guard	echo	1	208	block		13	1	0	100	1.49011611938477e-08	L
+sole_depth	shared.duck	echo	1	167	crouch		167	1	0	100	-2.38418579101563e-07	R
+sole_depth	shared.guard	echo	1	157	guard		157	1	0	100	8.19563865661621e-08	L
+sole_depth	shared.sweep	echo	2	190	hit		17	-1	0	92	8.19563865661621e-08	L
+sole_depth	shared.walk	echo	2	264	idle		264	-1	0	100	1.26659870147705e-07	L
+sole_depth	shared.jump	echo	1	157	jump		157	1	0	100	-0.0101544335484505	L
+sole_depth	finish	echo	2	703	ko		1	-1	0	0	-7.45058059692383e-08	R
+sole_depth	shared.duck	echo	2	174	light	light	17	-1	0	100	8.19563865661621e-08	L
+sole_depth	shared.air	echo	2	265	lowguard		63	-1	0	92	-1.49011611938477e-07	R
+sole_depth	echo.ex-ninth	echo	1	891	ninth	ninth	22	1	1	100	9.68575477600098e-08	L
+sole_depth	echo.recall	echo	1	262	recall	recall	15	1	2	100	8.19563865661621e-08	L
+sole_depth	echo.release	echo	1	237	release	release	25	1	1	100	1.26659870147705e-07	L
+sole_depth	echo.ex-steam	echo	1	186	rise	rise	7	1	1	100	1.26659870147705e-07	L
+sole_depth	echo.seal	echo	1	189	seal	seal	25	1	1	100	1.11758708953857e-07	L
+sole_depth	echo.ex-slide	echo	1	216	slide	slide	10	1	0	100	5.21540641784668e-08	L
+sole_depth	shared.catch	echo	2	1007	super	super	0	-1	0	100	2.98023223876953e-08	L
+sole_depth	shared.lowguard	echo	2	186	sweep	sweep	25	-1	0	100	5.96046447753906e-08	L
+sole_depth	shared.throw	echo	1	171	throw	throw	10	1	1	100	8.19563865661621e-08	L
+sole_depth	miss:throw	echo	1	60	upper	upper	16	1	1	100	7.45058059692383e-08	R
+sole_depth	cross:shared.light-heavy	echo	1	13	walk		13	1	0	100	1.49011611938477e-07	L
+sole_depth	finish	echo	1	739	win		37	1	1	100	8.19563865661621e-08	L
+sole_depth	shared.guard	oath	2	212	air	air	23	-1	0	100	-2.89091843796996e-08	R
+sole_depth	shared.guard	oath	1	208	block		13	1	0	100	2.25299373823873e-07	R
+sole_depth	oath.vow-heavy	oath	1	348	break	break	0	1	0	100	3.14704976744906e-07	R
+sole_depth	oath.ex-parry	oath	1	156	counter	counter	0	1	0	100	4.62821617475129e-07	R
+sole_depth	shared.duck	oath	1	157	crouch		157	1	0	100	-3.57627868652344e-07	L
+sole_depth	oath.vow-back	oath	1	390	evade	evade	32	1	1	100	3.13812307695116e-07	R
+sole_depth	shared.throw	oath	2	151	guard		151	-1	0	100	2.7000217528439e-07	R
+sole_depth	shared.light-heavy	oath	1	204	heavy	heavy	30	1	2	100	2.7000217528439e-07	R
+sole_depth	echo.release	oath	2	246	hit		18	-1	0	80	3.30498608036578e-07	R
+sole_depth	shared.jump	oath	2	177	idle		177	-1	0	100	3.59407778205423e-07	R
+sole_depth	shared.jump	oath	1	157	jump		157	1	0	100	-0.0100231915712357	R
+sole_depth	finish	oath	2	702	ko		0	-1	0	0	2.99804042924734e-07	R
+sole_depth	shared.duck	oath	2	172	light	light	15	-1	0	100	2.98911373874944e-07	R
+sole_depth	shared.air	oath	2	166	lowguard		166	-1	0	100	-4.09781932830811e-07	L
+sole_depth	oath.vow-guard	oath	1	344	parry	parry	2	1	0	100	-2.80165011190547e-08	R
+sole_depth	oath.super	oath	1	712	pledge	pledge	8	1	0	100	3.59407778205423e-07	R
+sole_depth	oath.ex-rush	oath	1	201	rush	rush	34	1	1	100	3.27820544043789e-07	R
+sole_depth	oath.super	oath	1	1025	super	super	42	1	3	100	2.98911373874944e-07	R
+sole_depth	shared.lowguard	oath	2	183	sweep	sweep	22	-1	0	100	4.18118816014612e-07	R
+sole_depth	shared.throw	oath	1	178	throw	throw	17	1	1	100	4.18118816014612e-07	R
+sole_depth	oath.vow-heavy	oath	1	165	vow	vow	8	1	0	100	3.59407778205423e-07	R
+sole_depth	cross:shared.light-heavy	oath	1	13	walk		13	1	0	100	4.17226146964822e-07	R
+sole_depth	finish	oath	1	734	win		32	1	2	100	4.47028014605166e-07	R
+support_1mm	shared.walk	echo	1	210	walk		210	1	0	100	0.008200287820602378	L
+support_1mm	shared.back	oath	1	214	walk		214	1	0	100	3.335331271768045e-07	R
+support_step	finish	echo	1	696	walk		20	1	3	100	0.023673707298499637	R
+support_step	shared.walk	oath	1	215	walk		215	1	0	100	0.016580331228466888	R

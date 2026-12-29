@@ -1,0 +1,44 @@
+{
+ "all": 430,
+ "new_mirror": 215,
+ "first_pose": 222,
+ "new_camera": 430,
+ "per_case": {
+  "wall": {
+   "steps": 86,
+   "reference_matrices": 86,
+   "reference_json": 86,
+   "reference_camera": 86,
+   "parent_sim": 86
+  },
+  "free": {
+   "steps": 86,
+   "reference_matrices": 22,
+   "reference_json": 22,
+   "reference_camera": 86,
+   "parent_sim": 86
+  },
+  "loose": {
+   "steps": 86,
+   "reference_matrices": 28,
+   "reference_json": 28,
+   "reference_camera": 86,
+   "parent_sim": 86
+  },
+  "plain": {
+   "steps": 86,
+   "reference_matrices": 86,
+   "reference_json": 86,
+   "reference_camera": 86,
+   "parent_sim": 86
+  },
+  "stand": {
+   "steps": 86,
+   "reference_matrices": 0,
+   "reference_json": 0,
+   "reference_camera": 86,
+   "parent_sim": 86
+  }
+ },
+ "ref_sha_same": 222
+}

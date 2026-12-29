@@ -1,0 +1,39 @@
+{
+  "sha256": "eab22801856c7a8cdaafb219cc49625ebf85996c5d700eefb9b6413a5215c2cc",
+  "file_count": 141,
+  "list_sha256": "36c9a75e5a6c95615a9c883294573dadf7898dc9a6fbe1fb3f20c3dfdc6f8c51",
+  "fonts": {
+    "fonts/.gitattributes": "ae3ab9269bca6b701135ea30fe944a1153d0389c8acacf153d60049ab189b01a",
+    "fonts/coverage.txt": "f8fa7e0baf8d00bd9cf8f2d2485c21a5ff06a0414ecbd0d63801f903706e572e",
+    "fonts/game_theme.tres": "21ed2785fbb4d21262961735752144dda2f88b3633faa724ec8c614d5a204693",
+    "fonts/NOTICE.txt": "f4afbbd465d5895ada7bb094669f54e0b20b96208dc3ba381f9f8991aae793af",
+    "fonts/OFL.txt": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+    "fonts/QuayArenaSC-Black.tres": "2d1b78f2ed515bac01c4017625943762e162fa152bfc656ff5994b24da08be83",
+    "fonts/QuayArenaSC-Bold.tres": "69edd65f242e40ba5076990a6848fc55badbda58b54cf7eaccf4966536d80514",
+    "fonts/QuayArenaSC-Medium.tres": "f9004ffc5e8b575e66102863de11e09ebb0a82e03ecc538226de11b00efc24af",
+    "fonts/ui_fonts.gd": "bd2570b78e97f8fc59fa9b5b90f13f98a11570e31218e78eb85094a8fe50ef20",
+    "fonts/ui_fonts.gd.uid": "c6a298e5c71ebe038e587e38d55a78335fff6f7f5e6d4e11e8e1b7b2849692bb"
+  },
+  "old": "f0d3fa29ca93f572fe39089c9a449bd8fd3cb5986517225e4a942af617828b30",
+  "core_match": {
+    "combat/duel.gd": "aeb06175aa32b83a5041107cbf4693fa6f8d321ff415aae1e746dd70aa041e15",
+    "combat/brain.gd": "8a5c0ef65a40eccdafd7299a4e5392f646ed81cb7cdf26cb9d1ad1d3ce55d271",
+    "input/local_controls.gd": "6216ee1d8491bc0908f01c050dc02c30f24ce997033a3d3d8055681afe91e8f6"
+  },
+  "assets": {
+    "fighters/oath.glb": "65610c876e5c0e489269d95d767ad1dac0d265d51d2b0fd368ee5fddf57cfc04",
+    "fighters/echo.glb": "d887dacd58e6b92e5db7802a4678099d12308bb25353e607af1bd0b98ced1a8d",
+    "visual/fighter_motion.gd": "2feab2cf73e39054d9b36a46d7e6059ee5abc54ca4cf952b27ffc2ddc03b1a0a",
+    "visual/fighter_material.gd": "91a17b9746a2efe24cb5f27a8755464e321d6bf517030db962e9d9575c604cee",
+    "visual/fighter_surface.gdshader": "b73f0b630ceead663a0e39cefbe04932f8cf4ba83b7002eaf2870c942b0e8844"
+  },
+  "frames_sha256": "b4553fc63584f2b82350b1fd0ef4e999512953c4e0723e4379f00301bd495a7d",
+  "kinds": {
+    "guard": 24,
+    "hit": 246
+  },
+  "manual": {
+    "inputs.tsv": "6126a24de2405aa14b41e24f20dfb1761b5140dcb9082c1147cb49f8f1aa5b80",
+    "conditions.tsv": "1ae44214f9a28601c9b1eb89200a5559734e60204eca2d593881d56354ca893d"
+  }
+}

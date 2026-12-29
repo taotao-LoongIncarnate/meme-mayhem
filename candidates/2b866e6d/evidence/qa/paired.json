@@ -1,0 +1,41 @@
+{
+  "counts": {
+    "records": 42940,
+    "freeze": 3616,
+    "old_advance": 6,
+    "old_other": 10,
+    "new_other": 10,
+    "old_cancel": 20,
+    "new_cancel": 6
+  },
+  "fields": [
+    "id",
+    "role",
+    "slot",
+    "actor",
+    "tick",
+    "x",
+    "y",
+    "target_x",
+    "target_y",
+    "state",
+    "move",
+    "frame",
+    "face",
+    "freeze",
+    "held",
+    "combo",
+    "hp",
+    "meter",
+    "stock",
+    "timer",
+    "ex",
+    "lights",
+    "oath",
+    "input",
+    "phase"
+  ],
+  "common": "74cba141f48cea4003704d960326e8396a63467596e17c0cef020099d4a6fad7",
+  "prior": "1f34514c4f179ec4f23dd9d9e6b969afba70b0eea614790d370448d70db1f954",
+  "current": "9aac23bc435740d55f9e1ddc4a62cde1ff25ab1e0261e2e9ef9a6a81acfdc12f"
+}

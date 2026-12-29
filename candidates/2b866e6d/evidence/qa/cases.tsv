@@ -1,0 +1,154 @@
+shared.walk	oath	1	1	key	4.105	0	0	0	1.0	1.0	0	0	0	walk		1
+shared.walk	oath	2	-1	key	4.105	0	0	0	1.0	1.0	0	0	0	walk		1
+shared.walk	echo	1	1	key	4.105	0	0	0	1.0	1.0	0	0	0	walk		1
+shared.walk	echo	2	-1	key	4.105	0	0	0	1.0	1.0	0	0	0	walk		1
+shared.back	oath	1	1	key	4.105	0	0	0	1.0	1.0	0	0	0	walk		1
+shared.back	oath	2	-1	key	4.105	0	0	0	1.0	1.0	0	0	0	walk		1
+shared.back	echo	1	1	key	4.105	0	0	0	1.0	1.0	0	0	0	walk		1
+shared.back	echo	2	-1	key	4.105	0	0	0	1.0	1.0	0	0	0	walk		1
+shared.jump	oath	1	1	key	1.214	0	0	0	1.0	1.0	0	0	0	jump	1Ajump.	1
+shared.jump	oath	2	-1	key	1.214	0	0	0	1.0	1.0	0	0	0	jump	1Ajump.	1
+shared.jump	echo	1	1	key	1.214	0	0	0	1.0	1.0	0	0	0	jump	1Ajump.	1
+shared.jump	echo	2	-1	key	1.214	0	0	0	1.0	1.0	0	0	0	jump	1Ajump.	1
+shared.jump-in	oath	1	1	key	4.105	0	0	0	1.0	1.0	0	0	0	jump	1Ajump.	1
+shared.jump-in	oath	2	-1	key	4.105	0	0	0	1.0	1.0	0	0	0	jump	1Ajump.	1
+shared.jump-in	echo	1	1	key	4.105	0	0	0	1.0	1.0	0	0	0	jump	1Ajump.	1
+shared.jump-in	echo	2	-1	key	4.105	0	0	0	1.0	1.0	0	0	0	jump	1Ajump.	1
+shared.jump-back	oath	1	1	key	4.105	0	0	0	1.0	1.0	0	0	0	jump	1Ajump.	1
+shared.jump-back	oath	2	-1	key	4.105	0	0	0	1.0	1.0	0	0	0	jump	1Ajump.	1
+shared.jump-back	echo	1	1	key	4.105	0	0	0	1.0	1.0	0	0	0	jump	1Ajump.	1
+shared.jump-back	echo	2	-1	key	4.105	0	0	0	1.0	1.0	0	0	0	jump	1Ajump.	1
+shared.duck	oath	1	1	key	1.214	0	0	0	1.0	1.0	0	0	0	crouch	6Bswing.light	1
+shared.duck	oath	2	-1	key	1.214	0	0	0	1.0	1.0	0	0	0	crouch	6Bswing.light	1
+shared.duck	echo	1	1	key	1.214	0	0	0	1.0	1.0	0	0	0	crouch	6Bswing.light	1
+shared.duck	echo	2	-1	key	1.214	0	0	0	1.0	1.0	0	0	0	crouch	6Bswing.light	1
+shared.guard	oath	1	1	key	1.214	0	0	0	1.0	1.13	0	0	0	guard	1Bjump.,35Bswing.air,35Aguard.格挡	1
+shared.guard	oath	2	-1	key	1.214	0	0	0	1.0	1.13	0	0	0	guard	1Bjump.,35Bswing.air,35Aguard.格挡	1
+shared.guard	echo	1	1	key	1.214	0	0	0	1.0	1.13	0	0	0	guard	1Bjump.,35Bswing.air,35Aguard.格挡	1
+shared.guard	echo	2	-1	key	1.214	0	0	0	1.0	1.13	0	0	0	guard	1Bjump.,35Bswing.air,35Aguard.格挡	1
+shared.lowguard	oath	1	1	key	1.214	0	0	0	1.0	1.13	0	0	0	lowguard,lowguard	10Bswing.sweep,10Aguard.格挡	1
+shared.lowguard	oath	2	-1	key	1.214	0	0	0	1.0	1.13	0	0	0	lowguard,lowguard	10Bswing.sweep,10Aguard.格挡	1
+shared.lowguard	echo	1	1	key	1.214	0	0	0	1.0	1.13	0	0	0	lowguard,lowguard	10Bswing.sweep,10Aguard.格挡	1
+shared.lowguard	echo	2	-1	key	1.214	0	0	0	1.0	1.13	0	0	0	lowguard,lowguard	10Bswing.sweep,10Aguard.格挡	1
+shared.sweep	oath	1	1	key	1.214	0	8	1	1.0	1.35	0	0	0	sweep	10Aswing.sweep,10Bhit.	1
+shared.sweep	oath	2	-1	key	1.214	0	8	1	1.0	1.35	0	0	0	sweep	10Aswing.sweep,10Bhit.	1
+shared.sweep	echo	1	1	key	1.214	0	8	1	1.0	1.35	0	0	0	sweep	10Aswing.sweep,10Bhit.	1
+shared.sweep	echo	2	-1	key	1.214	0	8	1	1.0	1.35	0	0	0	sweep	10Aswing.sweep,10Bhit.	1
+shared.air	oath	1	1	key	1.214	0	8	1	1.0	1.35	0	0	0	jump,air	1Ajump.,35Aswing.air,39Bhit.	1
+shared.air	oath	2	-1	key	1.214	0	8	1	1.0	1.35	0	0	0	jump,air	1Ajump.,35Aswing.air,39Bhit.	1
+shared.air	echo	1	1	key	1.214	0	8	1	1.0	1.35	0	0	0	jump,air	1Ajump.,35Aswing.air,39Bhit.	1
+shared.air	echo	2	-1	key	1.214	0	8	1	1.0	1.35	0	0	0	jump,air	1Ajump.,35Aswing.air,39Bhit.	1
+shared.throw	oath	1	1	key	0.86	0	14	1	1.0	1.35	0	0	0	throw	1Acue.throw近投,6Aswing.throw,6Bhit.破防	1
+shared.throw	oath	2	-1	key	0.86	0	14	1	1.0	1.35	0	0	0	throw	1Acue.throw近投,6Aswing.throw,6Bhit.破防	1
+shared.throw	echo	1	1	key	0.86	0	14	1	1.0	1.35	0	0	0	throw	1Acue.throw近投,6Aswing.throw,6Bhit.破防	1
+shared.throw	echo	2	-1	key	0.86	0	14	1	1.0	1.35	0	0	0	throw	1Acue.throw近投,6Aswing.throw,6Bhit.破防	1
+shared.tech	oath	1	1	key	0.86	0	0	0	1.0	1.0	0	0	0	throw	1Acue.throw近投,1Bcue.throw近投,6Aswing.throw,6Bswing.throw,6Aguard.拆投	1
+shared.tech	oath	2	-1	key	0.86	0	0	0	1.0	1.0	0	0	0	throw	1Bcue.throw近投,1Acue.throw近投,6Bswing.throw,6Aswing.throw,6Bguard.拆投	1
+shared.tech	echo	1	1	key	0.86	0	0	0	1.0	1.0	0	0	0	throw	1Acue.throw近投,1Bcue.throw近投,6Aswing.throw,6Bswing.throw,6Aguard.拆投	1
+shared.tech	echo	2	-1	key	0.86	0	0	0	1.0	1.0	0	0	0	throw	1Bcue.throw近投,1Acue.throw近投,6Bswing.throw,6Aswing.throw,6Bguard.拆投	1
+shared.counter	oath	1	1	key	1.214	0	8	1	1.0	1.48	0	0	0	guard,light	11Bswing.upper,11Aguard.格挡,34Aswing.light,34Bhit.惩罚	1
+shared.counter	oath	2	-1	key	1.214	0	8	1	1.0	1.48	0	0	0	guard,light	11Bswing.upper,11Aguard.格挡,34Aswing.light,34Bhit.惩罚	1
+shared.counter	echo	1	1	key	1.214	0	8	1	1.0	1.48	0	0	0	guard,light	12Bswing.heavy,12Aguard.格挡,35Aswing.light,35Bhit.惩罚	1
+shared.counter	echo	2	-1	key	1.214	0	8	1	1.0	1.48	0	0	0	guard,light	12Bswing.heavy,12Aguard.格挡,35Aswing.light,35Bhit.惩罚	1
+shared.catch	oath	1	1	key	0.86	2	17	1	3.0	3.0	0	0	0	guard,throw	1Bcharge.super八转留一,22Bswing.super,22Aguard.格挡,40Acue.throw近投,45Aswing.throw,45Bhit.惩罚	1
+shared.catch	oath	2	-1	key	0.86	2	17	1	3.0	3.0	0	0	0	guard,throw	1Bcharge.super八转留一,22Bswing.super,22Aguard.格挡,40Acue.throw近投,45Aswing.throw,45Bhit.惩罚	1
+shared.catch	echo	1	1	key	0.86	2	17	1	3.0	3.0	0	0	0	guard,throw	1Bcharge.super还是得放！,22Bswing.super,22Aguard.格挡,40Acue.throw近投,45Aswing.throw,45Bhit.惩罚	1
+shared.catch	echo	2	-1	key	0.86	2	17	1	3.0	3.0	0	0	0	guard,throw	1Bcharge.super还是得放！,22Bswing.super,22Aguard.格挡,40Acue.throw近投,45Aswing.throw,45Bhit.惩罚	1
+shared.light-heavy	oath	1	1	key	1.214	0	16	2	1.0	1.7	0	0	0	light,heavy	6Aswing.light,6Bhit.,22Aswing.heavy,22Bhit.	1
+shared.light-heavy	oath	1	-1	key	1.214	0	16	2	1.0	1.7	0	0	0	light,heavy	6Aswing.light,6Bhit.,22Aswing.heavy,22Bhit.	1
+shared.light-heavy	oath	2	-1	key	1.214	0	16	2	1.0	1.7	0	0	0	light,heavy	6Aswing.light,6Bhit.,22Aswing.heavy,22Bhit.	1
+shared.light-heavy	oath	2	1	key	1.214	0	16	2	1.0	1.7	0	0	0	light,heavy	6Aswing.light,6Bhit.,22Aswing.heavy,22Bhit.	1
+shared.light-heavy	echo	1	1	key	1.214	0	15	2	1.0	1.7	0	0	0	light,upper	6Aswing.light,6Bhit.,21Aswing.upper,21Bhit.	1
+shared.light-heavy	echo	1	-1	key	1.214	0	15	2	1.0	1.7	0	0	0	light,upper	6Aswing.light,6Bhit.,21Aswing.upper,21Bhit.	1
+shared.light-heavy	echo	2	-1	key	1.214	0	15	2	1.0	1.7	0	0	0	light,upper	6Aswing.light,6Bhit.,21Aswing.upper,21Bhit.	1
+shared.light-heavy	echo	2	1	key	1.214	0	15	2	1.0	1.7	0	0	0	light,upper	6Aswing.light,6Bhit.,21Aswing.upper,21Bhit.	1
+oath.light	oath	1	1	key	1.214	0	5	1	1.0	1.35	0	0	0	light	6Aswing.light,6Bhit.	1
+oath.light	oath	2	-1	key	1.214	0	5	1	1.0	1.35	0	0	0	light	6Aswing.light,6Bhit.	1
+oath.heavy	oath	1	1	key	1.214	0	11	1	1.0	1.35	0	0	0	heavy	12Aswing.heavy,12Bhit.	1
+oath.heavy	oath	2	-1	key	1.214	0	11	1	1.0	1.35	0	0	0	heavy	12Aswing.heavy,12Bhit.	1
+echo.light	echo	1	1	key	1.214	0	5	1	1.0	1.35	0	0	0	light	6Aswing.light,6Bhit.	1
+echo.light	echo	2	-1	key	1.214	0	5	1	1.0	1.35	0	0	0	light	6Aswing.light,6Bhit.	1
+echo.heavy	echo	1	1	key	1.214	0	10	1	1.0	1.35	0	0	0	upper	11Aswing.upper,11Bhit.	1
+echo.heavy	echo	2	-1	key	1.214	0	10	1	1.0	1.35	0	0	0	upper	11Aswing.upper,11Bhit.	1
+oath.vow-heavy	oath	1	1	key	1.214	0	21	1	1.0	1.35	0	0	0	vow,break	6Avow.vow绝不重击,192Acue.break反悔 · 推掌,204Aswing.break,204Bhit.	1
+oath.vow-heavy	oath	2	-1	key	1.214	0	21	1	1.0	1.35	0	0	0	vow,break	6Avow.vow绝不重击,192Acue.break反悔 · 推掌,204Aswing.break,204Bhit.	1
+oath.vow-forward	oath	1	1	key	1.214	0	18	1	1.0	1.35	0	0	0	vow,rush	6Avow.vow绝不前进,192Acue.rush反悔 · 突进,201Aswing.rush,201Bhit.	1
+oath.vow-forward	oath	2	-1	key	1.214	0	18	1	1.0	1.35	0	0	0	vow,rush	6Avow.vow绝不前进,192Acue.rush反悔 · 突进,201Aswing.rush,201Bhit.	1
+oath.vow-back	oath	1	1	key	1.214	0	18	1	1.0	1.35	0	0	0	vow,evade	6Avow.vow绝不后退,192Acue.evade反悔 · 闪反,206Aswing.evade,206Bhit.	1
+oath.vow-back	oath	2	-1	key	1.214	0	18	1	1.0	1.35	0	0	0	vow,evade	6Avow.vow绝不后退,192Acue.evade反悔 · 闪反,206Aswing.evade,206Bhit.	1
+oath.vow-guard	oath	1	1	key	0.86	0	24	1	1.0	1.35	0	0	0	vow,parry,counter	6Avow.vow绝不防御,192Acue.parry反悔 · 精准防御,197Bswing.light,197Aguard.counter抓到了！,206Aswing.counter,206Bhit.惩罚	1
+oath.vow-guard	oath	2	-1	key	0.86	0	24	1	1.0	1.35	0	0	0	vow,parry,counter	6Avow.vow绝不防御,192Acue.parry反悔 · 精准防御,197Bswing.light,197Aguard.counter抓到了！,206Aswing.counter,206Bhit.惩罚	1
+oath.switch	oath	1	1	key	1.214	0	0	0	1.0	1.0	0	0	0	vow,vow	6Avow.vow绝不重击,197Avow.vow绝不前进	1
+oath.switch	oath	2	-1	key	1.214	0	0	0	1.0	1.0	0	0	0	vow,vow	6Avow.vow绝不重击,197Avow.vow绝不前进	1
+oath.ex-palm	oath	1	1	key	1.214	0	17	1	1.0	0.0	0	0	1	break	1Acharge.break强化,13Aswing.break,13Bhit.	1
+oath.ex-palm	oath	2	-1	key	1.214	0	17	1	1.0	0.0	0	0	1	break	1Acharge.break强化,13Aswing.break,13Bhit.	1
+oath.ex-rush	oath	1	1	key	1.214	0	14	1	1.0	0.0	0	0	1	rush	1Acharge.rush强化,10Aswing.rush,10Bhit.	1
+oath.ex-rush	oath	2	-1	key	1.214	0	14	1	1.0	0.0	0	0	1	rush	1Acharge.rush强化,10Aswing.rush,10Bhit.	1
+oath.ex-evade	oath	1	1	key	1.214	0	14	1	1.0	0.0	0	0	1	evade	1Acharge.evade强化,15Aswing.evade,15Bhit.	1
+oath.ex-evade	oath	2	-1	key	1.214	0	14	1	1.0	0.0	0	0	1	evade	1Acharge.evade强化,15Aswing.evade,15Bhit.	1
+oath.ex-parry	oath	1	1	key	0.86	0	20	1	1.0	0.0	0	0	1	parry,counter	1Acharge.parry强化,6Bswing.light,6Aguard.counter抓到了！,15Aswing.counter,15Bhit.惩罚	1
+oath.ex-parry	oath	2	-1	key	0.86	0	20	1	1.0	0.0	0	0	1	parry,counter	1Acharge.parry强化,6Bswing.light,6Aguard.counter抓到了！,15Aswing.counter,15Bhit.惩罚	1
+oath.super	oath	1	1	key	0.86	0	38	3	3.0	0.0	0	0	0	pledge,super	1Acharge.pledge绝不放大招！,242Acharge.super还是得放！,263Aswing.super,263Bhit.,274Bhit.,281Bhit.	1
+oath.super	oath	2	-1	key	0.86	0	38	3	3.0	0.0	0	0	0	pledge,super	1Acharge.pledge绝不放大招！,242Acharge.super还是得放！,263Aswing.super,263Bhit.,274Bhit.,281Bhit.	1
+oath.refund	oath	1	1	key	0.86	0	0	0	3.0	2.0	0	0	0	pledge	1Acharge.pledge绝不放大招！,301Avow.说到做到 · 返两格	1
+oath.refund	oath	2	-1	key	0.86	0	0	0	3.0	2.0	0	0	0	pledge	1Acharge.pledge绝不放大招！,301Avow.说到做到 · 返两格	1
+oath.combo-palm	oath	1	1	key	1.214	0	20	3	1.0	2.05	0	0	0	light,light,heavy	6Aswing.light,6Bhit.,16Aswing.light,16Bhit.,32Aswing.heavy,32Bhit.	1
+oath.combo-palm	oath	2	-1	key	1.214	0	20	3	1.0	2.05	0	0	0	light,light,heavy	6Aswing.light,6Bhit.,16Aswing.light,16Bhit.,32Aswing.heavy,32Bhit.	1
+oath.combo-vow	oath	1	1	key	1.214	0	28	3	1.0	2.05	0	0	0	vow,light,light,break	6Avow.vow绝不重击,197Aswing.light,197Bhit.,207Aswing.light,207Bhit.,212Acue.break反悔 · 推掌,224Aswing.break,224Bhit.	1
+oath.combo-vow	oath	2	-1	key	1.214	0	28	3	1.0	2.05	0	0	0	vow,light,light,break	6Avow.vow绝不重击,197Aswing.light,197Bhit.,207Aswing.light,207Bhit.,212Acue.break反悔 · 推掌,224Aswing.break,224Bhit.	1
+oath.combo-rush	oath	1	1	key	1.214	0	28	3	1.0	0.7	0	0	1	light,heavy,rush	6Aswing.light,6Bhit.,22Aswing.heavy,22Bhit.,30Acharge.rush强化,39Aswing.rush,39Bhit.	1
+oath.combo-rush	oath	2	-1	key	1.214	0	28	3	1.0	0.7	0	0	1	light,heavy,rush	6Aswing.light,6Bhit.,22Aswing.heavy,22Bhit.,30Acharge.rush强化,39Aswing.rush,39Bhit.	1
+oath.combo-pledge	oath	1	1	key	1.214	0	16	2	1.0	1.7	0	0	0	light,heavy,vow	6Aswing.light,6Bhit.,22Aswing.heavy,22Bhit.,35Avow.vow绝不重击	1
+oath.combo-pledge	oath	2	-1	key	1.214	0	16	2	1.0	1.7	0	0	0	light,heavy,vow	6Aswing.light,6Bhit.,22Aswing.heavy,22Bhit.,35Avow.vow绝不重击	1
+echo.seal	echo	1	1	key	1.214	0	7	1	1.0	1.35	1	0	0	seal	13Aswing.seal,13Bhit.末击已留	1
+echo.seal	echo	2	-1	key	1.214	0	7	1	1.0	1.35	1	0	0	seal	13Aswing.seal,13Bhit.末击已留	1
+echo.bank-light	echo	1	1	key	1.214	0	5	1	1.0	1.35	1	0	0	light,bank	6Aswing.light,6Bhit.,14Avow.bank末击已留	1
+echo.bank-light	echo	2	-1	key	1.214	0	5	1	1.0	1.35	1	0	0	light,bank	6Aswing.light,6Bhit.,14Avow.bank末击已留	1
+echo.bank-upper	echo	1	1	key	1.214	0	10	1	1.0	1.35	2	0	0	upper,bank	11Aswing.upper,11Bhit.,22Avow.bank末击已留	1
+echo.bank-upper	echo	2	-1	key	1.214	0	10	1	1.0	1.35	2	0	0	upper,bank	11Aswing.upper,11Bhit.,22Avow.bank末击已留	1
+echo.release	echo	1	1	key	0.86	0	13	1	1.35	1.7	0	0	0	release	1Acue.release揭盖 · 末击,17Aswing.release,17Bhit.	1
+echo.release	echo	2	-1	key	0.86	0	13	1	1.35	1.7	0	0	0	release	1Acue.release揭盖 · 末击,17Aswing.release,17Bhit.	1
+echo.slide	echo	1	1	key	4.105	0	7	1	1.0	1.35	0	0	0	slide	8Aswing.slide,27Bhit.	1
+echo.slide	echo	2	-1	key	4.105	0	7	1	1.0	1.35	0	0	0	slide	8Aswing.slide,27Bhit.	1
+echo.recall	echo	1	1	key	4.105	0	8	2	1.35	1.7	0	0	0	recall	13Aswing.recall,13Bhit.	1
+echo.recall	echo	2	-1	key	4.105	0	8	2	1.35	1.7	0	0	0	recall	13Aswing.recall,13Bhit.	1
+echo.steam	echo	1	1	key	1.214	0	11	1	1.0	1.35	0	0	0	rise	8Aswing.rise,8Bhit.	1
+echo.steam	echo	2	-1	key	1.214	0	11	1	1.0	1.35	0	0	0	rise	8Aswing.rise,8Bhit.	1
+echo.ex-seal	echo	1	1	key	1.214	0	12	1	1.0	0.0	1	0	1	seal	1Acharge.seal强化,13Aswing.seal,13Bhit.末击已留	1
+echo.ex-seal	echo	2	-1	key	1.214	0	12	1	1.0	0.0	1	0	1	seal	1Acharge.seal强化,13Aswing.seal,13Bhit.末击已留	1
+echo.ex-release	echo	1	1	key	0.86	0	22	1	1.35	0.35	0	0	1	release	1Acharge.release强化,17Aswing.release,17Bhit.	1
+echo.ex-release	echo	2	-1	key	0.86	0	22	1	1.35	0.35	0	0	1	release	1Acharge.release强化,17Aswing.release,17Bhit.	1
+echo.ex-slide	echo	1	1	key	4.105	0	12	1	1.0	0.0	0	0	1	slide	1Acharge.slide强化,8Aswing.slide,27Bhit.	1
+echo.ex-slide	echo	2	-1	key	4.105	0	12	1	1.0	0.0	0	0	1	slide	1Acharge.slide强化,8Aswing.slide,27Bhit.	1
+echo.ex-recall	echo	1	1	key	4.105	0	13	2	1.35	0.35	0	0	1	recall	8Acharge.recall强化,13Aswing.recall,13Bhit.	1
+echo.ex-recall	echo	2	-1	key	4.105	0	13	2	1.35	0.35	0	0	1	recall	8Acharge.recall强化,13Aswing.recall,13Bhit.	1
+echo.ex-steam	echo	1	1	key	1.214	0	16	1	1.0	0.0	0	0	1	rise	1Acharge.rise强化,8Aswing.rise,8Bhit.	1
+echo.ex-steam	echo	2	-1	key	1.214	0	16	1	1.0	0.0	0	0	1	rise	1Acharge.rise强化,8Aswing.rise,8Bhit.	1
+echo.super	echo	1	1	key	0.86	0	18	8	3.0	0.0	9	281	0	super	1Acharge.super八转留一,22Aswing.super,22Bhit.,30Bhit.,34Bhit.,38Bhit.,42Bhit.,46Bhit.,50Bhit.,54Bhit.第九击已留	1
+echo.super	echo	2	-1	key	0.86	0	18	8	3.0	0.0	9	281	0	super	1Acharge.super八转留一,22Aswing.super,22Bhit.,30Bhit.,34Bhit.,38Bhit.,42Bhit.,46Bhit.,50Bhit.,54Bhit.第九击已留	1
+echo.ninth	echo	1	1	key	0.86	0	20	1	0.0	0.35	0	0	0	ninth	1Acue.ninth第九击！,21Aswing.ninth,21Bhit.是故意的！	1
+echo.ninth	echo	2	-1	key	0.86	0	20	1	0.0	0.35	0	0	0	ninth	1Acue.ninth第九击！,21Aswing.ninth,21Bhit.是故意的！	1
+echo.ex-ninth	echo	1	1	key	0.86	0	25	1	1.05	0.05	0	0	1	ninth	1Acharge.ninth强化 · 第九击！,21Aswing.ninth,21Bhit.是故意的！	1
+echo.ex-ninth	echo	2	-1	key	0.86	0	25	1	1.05	0.05	0	0	1	ninth	1Acharge.ninth强化 · 第九击！,21Aswing.ninth,21Bhit.是故意的！	1
+echo.super-delay	echo	1	1	key	0.86	0	38	8	3.0	0.35	0	0	0	super,ninth	1Acharge.super八转留一,22Aswing.super,22Bhit.,30Bhit.,34Bhit.,38Bhit.,42Bhit.,46Bhit.,50Bhit.,54Bhit.第九击已留,100Acue.ninth第九击！,120Aswing.ninth,120Bhit.是故意的！	1
+echo.super-delay	echo	2	-1	key	0.86	0	38	8	3.0	0.35	0	0	0	super,ninth	1Acharge.super八转留一,22Aswing.super,22Bhit.,30Bhit.,34Bhit.,38Bhit.,42Bhit.,46Bhit.,50Bhit.,54Bhit.第九击已留,100Acue.ninth第九击！,120Aswing.ninth,120Bhit.是故意的！	1
+echo.combo-upper	echo	1	1	key	1.214	0	21	4	1.0	2.4	0	0	0	light,light,light,upper	6Aswing.light,6Bhit.,16Aswing.light,16Bhit.,26Aswing.light,26Bhit.,41Aswing.upper,41Bhit.	1
+echo.combo-upper	echo	2	-1	key	1.214	0	21	4	1.0	2.4	0	0	0	light,light,light,upper	6Aswing.light,6Bhit.,16Aswing.light,16Bhit.,26Aswing.light,26Bhit.,41Aswing.upper,41Bhit.	1
+echo.combo-steam	echo	1	1	key	1.214	0	25	3	1.0	2.05	0	0	0	light,upper,rise	6Aswing.light,6Bhit.,21Aswing.upper,21Bhit.,36Aswing.rise,36Bhit.	1
+echo.combo-steam	echo	2	-1	key	1.214	0	25	3	1.0	2.05	0	0	0	light,upper,rise	6Aswing.light,6Bhit.,21Aswing.upper,21Bhit.,36Aswing.rise,36Bhit.	1
+echo.combo-bank	echo	1	1	key	1.214	0	15	2	1.0	1.7	2	0	0	light,upper,bank	6Aswing.light,6Bhit.,21Aswing.upper,21Bhit.,32Avow.bank末击已留	1
+echo.combo-bank	echo	2	-1	key	1.214	0	15	2	1.0	1.7	2	0	0	light,upper,bank	6Aswing.light,6Bhit.,21Aswing.upper,21Bhit.,32Avow.bank末击已留	1
+echo.combo-five	echo	1	1	key	1.214	0	28	5	1.0	2.75	0	0	0	light,light,light,upper,rise	6Aswing.light,6Bhit.,16Aswing.light,16Bhit.,26Aswing.light,26Bhit.,41Aswing.upper,41Bhit.,56Aswing.rise,56Bhit.	1
+echo.combo-five	echo	2	-1	key	1.214	0	28	5	1.0	2.75	0	0	0	light,light,light,upper,rise	6Aswing.light,6Bhit.,16Aswing.light,16Bhit.,26Aswing.light,26Bhit.,41Aswing.upper,41Bhit.,56Aswing.rise,56Bhit.	1
+echo.combo-ninth	echo	1	1	key	0.86	0	30	2	0.0	0.7	0	0	0	upper,ninth	11Aswing.upper,11Bhit.,19Acue.ninth第九击！,39Aswing.ninth,39Bhit.是故意的！	1
+echo.combo-ninth	echo	2	-1	key	0.86	0	30	2	0.0	0.7	0	0	0	upper,ninth	11Aswing.upper,11Bhit.,19Acue.ninth第九击！,39Aswing.ninth,39Bhit.是故意的！	1
+echo.plate-return	echo	1	1	key	4.105	0	15	2	1.0	1.7	0	0	0	slide,recall	8Aswing.slide,27Bhit.,40Aswing.recall,40Bhit.	1
+echo.plate-return	echo	2	-1	key	4.105	0	15	2	1.0	1.7	0	0	0	slide,recall	8Aswing.slide,27Bhit.,40Aswing.recall,40Bhit.	1
+shared.whiff	oath	1	1	key	1.981	0	14	1	1.0	1.35	0	0	0	walk,walk,heavy	11Bswing.upper,33Aswing.heavy,33Bhit.惩罚	1
+shared.whiff	oath	2	-1	key	1.981	0	14	1	1.0	1.35	0	0	0	walk,walk,heavy	11Bswing.upper,33Aswing.heavy,33Bhit.惩罚	1
+shared.whiff	echo	1	1	key	1.981	0	13	1	1.0	1.35	0	0	0	walk,walk,upper	12Bswing.heavy,32Aswing.upper,32Bhit.惩罚	1
+shared.whiff	echo	2	-1	key	1.981	0	13	1	1.0	1.35	0	0	0	walk,walk,upper	12Bswing.heavy,32Aswing.upper,32Bhit.惩罚	1
+echo.disc-ninth	echo	1	1	key	4.99	0	27	2	0.0	0.7	0	0	0	slide,ninth	8Aswing.slide,28Acue.ninth第九击！,32Bhit.,55Aswing.ninth,55Bhit.是故意的！	1
+echo.disc-ninth	echo	2	-1	key	4.99	0	27	2	0.0	0.7	0	0	0	slide,ninth	8Aswing.slide,28Acue.ninth第九击！,32Bhit.,55Aswing.ninth,55Bhit.是故意的！	1
+echo.combo-super	echo	1	1	key	0.86	0	39	12	3.0	0.0	9	286	0	light,light,light,upper,super	6Aswing.light,6Bhit.,16Aswing.light,16Bhit.,26Aswing.light,26Bhit.,41Aswing.upper,41Bhit.,49Acharge.super八转留一,70Aswing.super,70Bhit.,78Bhit.,82Bhit.,86Bhit.,90Bhit.,94Bhit.,98Bhit.,102Bhit.第九击已留	1
+echo.combo-super	echo	2	-1	key	0.86	0	39	12	3.0	0.0	9	286	0	light,light,light,upper,super	6Aswing.light,6Bhit.,16Aswing.light,16Bhit.,26Aswing.light,26Bhit.,41Aswing.upper,41Bhit.,49Acharge.super八转留一,70Aswing.super,70Bhit.,78Bhit.,82Bhit.,86Bhit.,90Bhit.,94Bhit.,98Bhit.,102Bhit.第九击已留	1

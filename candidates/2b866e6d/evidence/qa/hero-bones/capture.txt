@@ -1,0 +1,7 @@
+[serial] waiting pid=26500 headless 0s free/commit_left=2528/2417MiB need=1792/1536 v2=6
+[serial] waiting pid=26500 headless 30s free/commit_left=2629/2464MiB need=1792/1536 v2=6
+[serial] waiting pid=26500 headless 60s free/commit_left=2401/2331MiB need=1792/1536 v2=5
+[serial] waiting pid=26500 headless 90s free/commit_left=2505/2442MiB need=1792/1536 v2=7
+[serial] waiting pid=26500 headless 120s free/commit_left=2386/2312MiB need=1792/1536 v2=7
+[serial] start pid=26500 headless waited=144.4s free=2740MiB commit_headroom=2651MiB need=1792/1536
+[serial] exit=0 direct_peak_ws=192MiB direct_peak_commit=135MiB

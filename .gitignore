@@ -66,3 +66,7 @@ Desktop.ini
 /pipeline_demo/motion/Relay_Straight_R.blend
 /pipeline_demo/rig/Relay_Rig.blend
 /pipeline_demo/rig/Relay_Rig.png
+
+# 本地 Windows 导出件。保留说明、许可证、资源及摘要清单。
+/dist/Meme-Mayhem-Heroes-*/*.exe
+/dist/Meme-Mayhem-Heroes-*/*.zip

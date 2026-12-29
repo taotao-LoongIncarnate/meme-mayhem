@@ -1,0 +1,17 @@
+{
+  "source": "3e9384446756a6a6e65ddd243619e883f957123f6ffc4413e9aa16d57637289b",
+  "files": 141,
+  "imported_files": 193,
+  "imported_listing_sha256": "1dab5b09b4c669b32c6c52d05172703da008ce83a39c22c519ef5105c50ab08d",
+  "motion": "3c773bfe27d4967f343e644211b079331ab0db7a733850e8c47fc16cab10977e",
+  "oath": "406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797",
+  "echo": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d",
+  "shader": "ae2b23afda403f7d218b881077a43e05d71b2011fab2c7d5b5fb9753709ac454",
+  "motion_path": "visual/fighter_motion.gd",
+  "import_origin": "517fed6bc0b063c9fbc529c7c18cf3dc2562b7f2208d7c74378e415cbf059734",
+  "parent_imported_listing_sha256": "31f7d518d94e5b9da3e274b15e1e424c8af8441abbfae129b5238290cda2ff0f",
+  "editor_reimport": false,
+  "changed_paths": [
+    "visual/fighter_motion.gd"
+  ]
+}

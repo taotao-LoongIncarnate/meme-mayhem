@@ -1,0 +1,28 @@
+test	last_line
+after_round	AFTER_ROUND cases=290 failures=0
+audio_audit	AUDIO cases=38 checks=2373 failures=0
+audio_hooks	AUDIO_HOOKS checks=35 failures=0
+camera_extended	CAMERA cases=46 frames=4664 top=5.4784104302727 bottom=77.9184189218178 meter=3.29208765907367 side=13.0596811042871 crosses=5 ok=true
+camera_extended_half	CAMERA cases=46 frames=2332 top=5.77337007037707 bottom=80.6636923943894 meter=3.29203129191308 side=13.0596811042871 crosses=5 ok=true
+camera_full	CAMERA cases=38 frames=3894 top=5.4784104302727 bottom=79.1423034598353 meter=10.606543678205 side=19.4707093437771 crosses=5 ok=true
+camera_half	CAMERA cases=38 frames=1947 top=5.77337007037707 bottom=80.6636923943894 meter=17.7782385867911 side=21.1648906064783 crosses=5 ok=true
+charged_chords	CHORD cases=215 failures=0
+cross_facing	CROSS pairs=1242 cases=1340 failures=0
+cues	CUES assertions=13084 ticks=4374 failures=0
+fast_pressure	FAST_PRESSURE cases=1181 failures=0
+guard_impact	GUARD_IMPACT cases=12 checks=328 failures=0
+local_controls	INPUT cases=260 failures=0
+match	MATCH COMPLETE [2, 0]
+navigation	NAV cases=34 failures=0
+ninth_lifetime	NINTH cases=360 steps=56918 failures=0
+options	OPTIONS cases=203 failures=0
+regression	RESULT cases=187 failures=0 cpu wins=[48, 42, 0] mean seconds=31.3159259259259 longest=65.05
+render_geometry	RENDER cases=844 failures=0
+sweep_response	SWEEP_RESPONSE cases=302 failures=0
+throw_symmetry	THROW_SYMMETRY cases=664 failures=0
+training	TRAINING checks=1440 failures=0 ticks=7252
+trajectory	floor -0.00055224075913 oath heavy 21 toe.R errors 0
+knockdown	KNOCKDOWN frames=12 positions=996474 failures=0
+upper	UPPER COMPLETE 8
+verify	FINISH pairs=2 checks=4254 failures=0
+verify_font	RESULT glyphs=1899 layout=1083 tests=16931 failures=0

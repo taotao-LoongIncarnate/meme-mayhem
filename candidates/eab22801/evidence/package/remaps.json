@@ -1,0 +1,158 @@
+{
+  "after_round/recap.gd": [
+    "after_round/recap.gdc"
+  ],
+  "combat/brain.gd": [
+    "combat/brain.gdc"
+  ],
+  "combat/duel.gd": [
+    "combat/duel.gdc"
+  ],
+  "fighters/echo.glb": [
+    ".godot/imported/echo.glb-0b4cb2f03dc3cbbe28f94448ebbdc044.scn"
+  ],
+  "fighters/oath.glb": [
+    ".godot/imported/oath.glb-16b6ba6fec9bea338c366a573137b875.scn"
+  ],
+  "fonts/game_theme.tres": [
+    ".godot/exported/133200997/export-ce734d5f3f93d26ab72dbc2cf232c03f-game_theme.res"
+  ],
+  "fonts/QuayArenaSC-Black.tres": [
+    ".godot/exported/133200997/export-6da635405affb8dae59164ca117b830e-QuayArenaSC-Black.res"
+  ],
+  "fonts/QuayArenaSC-Bold.tres": [
+    ".godot/exported/133200997/export-caba752d4b50e903fecd5f85bf29dfe5-QuayArenaSC-Bold.res"
+  ],
+  "fonts/QuayArenaSC-Medium.tres": [
+    ".godot/exported/133200997/export-a9a706cb492c84a3e004bf70373775f7-QuayArenaSC-Medium.res"
+  ],
+  "fonts/ui_fonts.gd": [
+    "fonts/ui_fonts.gdc"
+  ],
+  "input/local_controls.gd": [
+    "input/local_controls.gdc"
+  ],
+  "main.gd": [
+    "main.gdc"
+  ],
+  "main.tscn": [
+    ".godot/exported/133200997/export-3070c538c03ee49b7677ff960a3f5195-main.scn"
+  ],
+  "settings/panel.gd": [
+    "settings/panel.gdc"
+  ],
+  "settings/panel.tscn": [
+    ".godot/exported/133200997/export-6a5bfb8f1b4ada27cba5bf6fdd8a284f-panel.scn"
+  ],
+  "settings/preferences.gd": [
+    "settings/preferences.gdc"
+  ],
+  "stage/arena.tscn": [
+    ".godot/exported/133200997/export-ef0edcc10e3c757356788f488da69384-arena.scn"
+  ],
+  "stage/baked.tres": [
+    ".godot/exported/133200997/export-30569b26e8e1da426a5dc3525d5dbf6f-baked.res"
+  ],
+  "stage/halo.gdshader": [
+    "stage/halo.gdshader"
+  ],
+  "stage/kitchens.png": [
+    ".godot/imported/kitchens.png-8b64025e791b03071025849b99d8c15d.ctex"
+  ],
+  "stage/lettering.png": [
+    ".godot/imported/lettering.png-bbaf4b1ebb39f4a5ff5ca2f4bea60cd5.ctex"
+  ],
+  "stage/market.gd": [
+    "stage/market.gdc"
+  ],
+  "stage/pavement.jpg": [
+    ".godot/imported/pavement.jpg-421df04a377e569fb8cfae75ec130e0d.ctex"
+  ],
+  "stage/river.png": [
+    ".godot/imported/river.png-914169ea9736c00c7871b1321fe2bcd8.ctex"
+  ],
+  "stage/skyline.gdshader": [
+    "stage/skyline.gdshader"
+  ],
+  "stage/steam.gdshader": [
+    "stage/steam.gdshader"
+  ],
+  "stage/terrace.gdshader": [
+    "stage/terrace.gdshader"
+  ],
+  "stage/wayfinding.png": [
+    ".godot/imported/wayfinding.png-7cbfc8aa4526769cd13179ea997a42b1.ctex"
+  ],
+  "training/coach.gd": [
+    "training/coach.gdc"
+  ],
+  "training/feedback.gd": [
+    "training/feedback.gdc"
+  ],
+  "ui/hud.gd": [
+    "ui/hud.gdc"
+  ],
+  "ui/hud.tscn": [
+    ".godot/exported/133200997/export-bab6eb13998c1d76cbb0c1fb3e7dc228-hud.scn"
+  ],
+  "ui/portraits.gd": [
+    "ui/portraits.gdc"
+  ],
+  "ui/portraits.png": [
+    ".godot/imported/portraits.png-5bc8a5e75811c9e0cef0c7e07aad7adc.ctex"
+  ],
+  "visual/body.gd": [
+    "visual/body.gdc"
+  ],
+  "visual/cast_shadow.gd": [
+    "visual/cast_shadow.gdc"
+  ],
+  "visual/cast_shadow.gdshader": [
+    "visual/cast_shadow.gdshader"
+  ],
+  "visual/dojo.gd": [
+    "visual/dojo.gdc"
+  ],
+  "visual/fighter_material.gd": [
+    "visual/fighter_material.gdc"
+  ],
+  "visual/fighter_motion.gd": [
+    "visual/fighter_motion.gdc"
+  ],
+  "visual/fighter_surface.gdshader": [
+    "visual/fighter_surface.gdshader"
+  ],
+  "visual/guard_field.gd": [
+    "visual/guard_field.gdc"
+  ],
+  "visual/overlay.gd": [
+    "visual/overlay.gdc"
+  ],
+  "visual/sound.gd": [
+    "visual/sound.gdc"
+  ],
+  "visual/sparks.gd": [
+    "visual/sparks.gdc"
+  ],
+  "fighters/oath_00 Warm grain.png": [
+    ".godot/imported/oath_00 Warm grain.png-6fa9f2bf554a2eba86b13e3a48b043ca.ctex"
+  ],
+  "fighters/oath_06 Stubble grain.png": [
+    ".godot/imported/oath_06 Stubble grain.png-1fdf5ac90af8e33858fe616036d0a885.ctex"
+  ],
+  "fighters/oath_05 Chestnut grain.png": [
+    ".godot/imported/oath_05 Chestnut grain.png-2ea837602cd2f98ff8a86628e6786db1.ctex"
+  ],
+  "fighters/oath_01 Twill grain.png": [
+    ".godot/imported/oath_01 Twill grain.png-a177e9219746a5a30d62c080ed6424e5.ctex"
+  ],
+  "fighters/oath_03 Brushed grain.png": [
+    ".godot/imported/oath_03 Brushed grain.png-38d96096f5a964d63c650bae860288cf.ctex"
+  ],
+  "fighters/oath_02 Hide grain.png": [
+    ".godot/imported/oath_02 Hide grain.png-7e1c4da0194ea6e672393c5aeb3acae6.ctex"
+  ],
+  "fighters/echo_Twill.png": [
+    ".godot/imported/echo_Twill.png-bc80ac1800ccfc4528c8773dafeb454e.ctex"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "exe_sha": "89abd2c03983b9ddcbc1d27093bcb13f891df9bed3784f840dd8e57cc635f838",
+  "source": "eab22801856c7a8cdaafb219cc49625ebf85996c5d700eefb9b6413a5215c2cc",
+  "assets": 52,
+  "totals": {
+    ".ctex": 13,
+    ".scn": 6,
+    ".gdshader": 6,
+    ".gdc": 22,
+    ".fontdata": 0
+  },
+  "fonts": [
+    "res://fonts/QuayArenaSC-Black.tres",
+    "res://fonts/QuayArenaSC-Bold.tres",
+    "res://fonts/QuayArenaSC-Medium.tres"
+  ],
+  "probe": "484b1228e55c94f62201bbce2cb10a157a304f63315e1386e33168d3ec8200b9",
+  "runtime": "headless only",
+  "events": [
+    "LOAD|52|headless=headless|audio=Dummy",
+    "MODE|menu|cap=60|vsync=1|ticks=60|fast=true|MSAA=1|atlas=(672.0, 258.0)",
+    "EMBED|res://fonts/QuayArenaSC-Black.tres|family=Quay Arena SC Black|bytes=141028|glyphs=633|system_fallback=false",
+    "EMBED|res://fonts/QuayArenaSC-Bold.tres|family=Quay Arena SC Bold|bytes=141168|glyphs=633|system_fallback=false",
+    "EMBED|res://fonts/QuayArenaSC-Medium.tres|family=Quay Arena SC Medium|bytes=141352|glyphs=633|system_fallback=false",
+    "FONT|Quay Arena SC Bold|missing=庆",
+    "UI_LITERALS|533|missing=",
+    "PERSON|oath|誓约|bones=45|meshes=[\"oath_Express courier\"]|surfaces=7|vertices=88512|painted=7|maps={ \"res://fighters/oath_00 Warm grain.png\": [256, 256], \"res://fighters/oath_06 Stubble grain.png\": [256, 256], \"res://fighters/oath_05 Chestnut grain.png\": [256, 256], \"res://fighters/oath_01 Twill grain.png\": [256, 256], \"res://fighters/oath_03 Brushed grain.png\": [256, 256], \"res://fighters/oath_02 Hide grain.png\": [256, 256] }",
+    "PERSON|echo|回响|bones=45|meshes=[\"echo_Echo • skin\"]|surfaces=7|vertices=77567|painted=5|maps={ \"res://fighters/echo_Twill.png\": [256, 256] }",
+    "DEMO|oath|moves=[\"vow\", \"break\"]|socket=fist_socket.L|travel=1.38785779476166|hits=1|guard=false",
+    "DEMO|echo|moves=[\"super\", \"ninth\"]|socket=palm_socket.R|travel=0.74975782632828|hits=8|guard=true",
+    "KOS|2",
+    "RESULT|result|[2, 0]|round=2",
+    "REMATCH|fight|[0, 0]",
+    "KOS|2",
+    "RESULT|result|[2, 0]|round=2",
+    "RESELECT|fight|echo|oath",
+    "PACK_AUDIT|checks=265|failures=0"
+  ]
+}

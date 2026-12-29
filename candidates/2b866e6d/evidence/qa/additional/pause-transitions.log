@@ -1,0 +1,64 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK held J confirmation and OS echo do not attack
+OK F5 edge changes lesson once, held guard intentional
+OK hidden lesson and target persist on swap, guard cleared
+OK reset keeps dummy and selected lesson
+OK practice to selection
+OK F3 takeover is a fresh practice despite live demo stock
+OK held super does not recur after R
+OK practice to selection
+OK F3 cancellation restores selected character
+OK held J confirmation and OS echo do not attack
+LATE LESSON start HP=82 stock=9 timer=273 player=8/9   4.6 秒   /   只按技追击 lesson=已留第九击，倒计时内只按技
+LATE LESSON hit HP=62 events=[{ "kind": "swing", "i": 0, "text": "", "power": 1.15, "move": "ninth", "face": 1 }, { "kind": "hit", "i": 1, "text": "是故意的！", "power": 2.0, "move": "", "face": -1, "attack": "ninth", "punish": false }] done=true lesson=第九击命中
+OK ninth already earned before lesson should not trigger misleading meter advice
+FIRST LESSON THEN BANK HP=62 done=true lesson=第九击命中
+OK same input with lesson selected before banking
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK fresh direction and guard pressed in intro carry to fight
+PAUSE pre move=light freeze=3 stun=17 buffered=7 vars=40
+OK F1 suspends duel and drops pending command only
+OK F4 cancel from pause preserves both fighters and prior page
+OK pause confirm held no repeat attack, buffered heavy lost as documented
+OK F4 direct cancel resumes frozen state without held keys
+OK first resumed tick releases both sides
+OK F4 interrupted by focus loss cannot auto-resume
+OK unfocused keyboard ignored, remains paused
+OK no phantom guard
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK local P2 pad takes over P1 practice without phantom A
+OK practice to selection
+OK return restores local P2 controller
+OK swap seats does not transfer held buttons
+OK new seat accepts rearmed axis
+REARM first tilt=[0, 0] axis blocks=[true, false]
+OK post-focus recenter restores movement
+OK local 2P keyboard recovers after unplug
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK held J confirmation and OS echo do not attack
+PRACTICE SURVIVOR mode=fight seats=[52, -1] goal=1 p1=light shown=RB 站立   LB 复位   RS 换人   Back 招表   LS 换课
+OK single remaining pad can toggle lesson and attack
+LS WORKAROUND seats=[52, -1] p1=light
+OK manual LS workaround
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ROUND 1 score [1, 0] hp 100/0
+KO elapsed=646 mode=end wins=[1, 0]
+EARLY REGAIN mode=pause round=1 remaining=3994
+OK brief loss at KO should also require explicit continue
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ROUND 1 score [1, 0] hp 100/0
+KO elapsed=646 mode=end wins=[1, 0]
+END UNPLUG mode=pause round=1 remaining=3994
+OK active local controller unplug at KO must not start next round unattended
+ROUND 2 score [2, 0] hp 100/0
+REMATCH starts=idle wins=[0, 0] swap=true
+OK held direction and confirm do not carry into rematch
+TRANSITIONS failures=0

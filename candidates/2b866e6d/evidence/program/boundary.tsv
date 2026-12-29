@@ -1,0 +1,7 @@
+seat	walk	tick	frame	move	joint	mm
+1	150	171	10	throw	forearm.L	244.776666164398
+1	30	34	3	light	forearm.R	323.071181774139
+1	31	35	3	light	forearm.R	314.284294843674
+2	150	171	10	throw	forearm.L	244.776666164398
+2	30	34	3	light	forearm.R	323.071181774139
+2	31	35	3	light	forearm.R	314.284294843674

@@ -1,0 +1,105 @@
+label	seat	gap	chosen	hits	combo	hp	advance_mm	move	frame	arm	t	cancel_mm	link_frame	link_count
+throw-0--0	1	0.86	throw	1	1	86	244.776666164398	throw	10	left_mm	21	0.0		0
+throw-1--0	1	0.919	throw	1	1	86	228.653326630592	throw	10	left_mm	21	0.0		0
+throw-2--0	1	0.978	throw	1	1	86	243.955612182617	throw	1	left_mm	2	0.0		0
+throw-3--0	1	1.037	throw	1	1	86	280.514180660248	throw	1	left_mm	2	0.0		0
+throw-4--0	1	1.096	throw	1	1	86	289.87842798233	throw	1	left_mm	2	0.0		0
+throw-5--0	1	1.155	heavy	0	0	100	171.868398785591	heavy	2	left_mm	3	0.0		0
+throw-6--0	1	1.214	heavy	0	0	100	169.864520430565	heavy	2	left_mm	3	0.0		0
+open-25--0	1	2.05	light	0	0	100	323.809593915939	light	3	right_mm	4	0.0		0
+open-26--0	1	1.968	light	0	0	100	323.809623718262	light	3	right_mm	4	0.0		0
+open-27--0	1	1.886	light	0	0	100	323.809593915939	light	3	right_mm	4	0.0		0
+open-28--0	1	1.804	light	0	0	100	323.809593915939	light	3	right_mm	4	0.0		0
+open-29--0	1	1.722	light	0	0	100	323.809593915939	light	3	right_mm	4	0.0		0
+open-30--0	1	1.64	light	0	0	100	323.071181774139	light	3	right_mm	4	0.0		0
+open-31--0	1	1.558	light	1	1	95	314.284294843674	light	3	right_mm	4	0.0		0
+open-32--0	1	1.476	light	1	1	95	299.744695425034	light	3	right_mm	4	0.0		0
+open-33--0	1	1.394	light	1	1	95	281.617641448975	light	3	right_mm	4	0.0		0
+open-34--0	1	1.312	light	1	1	95	262.067586183548	light	3	right_mm	4	0.0		0
+open-35--0	1	1.23	light	1	1	95	243.249371647835	light	3	right_mm	4	0.0		0
+open-36--0	1	1.148	light	1	1	95	227.292478084564	light	3	right_mm	4	0.0		0
+open-37--0	1	1.066	light	1	1	95	216.289237141609	light	3	right_mm	4	0.0		0
+open-38--0	1	0.984	light	1	1	95	212.306991219521	light	3	right_mm	4	0.0		0
+wall-0--0	1	0.86	light	1	1	95	213.038221001625	light	3	right_mm	4	0.0		0
+wall-1--0	1	0.919	light	1	1	95	213.038221001625	light	3	right_mm	4	0.0		0
+wall-2--0	1	0.978	light	1	1	95	212.34717965126	light	3	right_mm	4	0.0		0
+wall-3--0	1	1.037	light	1	1	95	213.972046971321	light	3	right_mm	4	0.0		0
+wall-4--0	1	1.096	light	1	1	95	219.609588384628	light	3	right_mm	4	0.0		0
+wall-5--0	1	1.155	light	1	1	95	228.490307927132	light	3	right_mm	4	0.0		0
+wall-6--0	1	1.214	light	1	1	95	239.844962954521	light	3	right_mm	4	0.0		0
+wall-7--0	1	1.273	light	1	1	95	252.894699573517	light	3	right_mm	4	0.0		0
+wall-8--0	1	1.332	light	1	1	95	266.850739717484	light	3	right_mm	4	0.0		0
+wall-9--0	1	1.391	light	1	1	95	280.914783477783	light	3	right_mm	4	0.0		0
+wall-10--0	1	1.45	light	1	1	95	294.282376766205	light	3	right_mm	4	0.0		0
+wall-11--0	1	1.509	light	1	1	95	306.148767471313	light	3	right_mm	4	0.0		0
+wall-12--0	1	1.568	light	1	1	95	315.706580877304	light	3	right_mm	4	0.0		0
+wall-13--0	1	1.627	light	0	0	100	322.151988744736	light	3	right_mm	4	0.0		0
+chain-0--0	1	0.86	light	5	5	72	348.641157150269	rise	4	right_mm	53	154.85006570816	11	2
+palm-0--0	1	0.86	light	3	3	80	207.28774368763	light	1	left_mm	12	455.969601869583	11	1
+chain-3--0	1	1.037	light	5	5	72	348.641157150269	rise	4	right_mm	53	157.724037766457	11	2
+palm-3--0	1	1.037	light	3	3	80	221.206814050674	light	1	left_mm	12	454.196929931641	11	1
+chain-6--0	1	1.214	light	5	5	72	348.641157150269	rise	4	right_mm	53	184.814363718033	11	2
+palm-6--0	1	1.214	light	3	3	80	207.816332578659	light	1	left_mm	12	423.158138990402	11	1
+chain-8--0	1	1.332	light	5	5	72	348.641157150269	rise	4	right_mm	53	209.744587540627	11	2
+palm-8--0	1	1.332	light	3	3	80	207.747757434845	light	1	left_mm	12	391.243606805801	11	1
+chain-10--0	1	1.45	light	5	5	72	348.641157150269	rise	4	right_mm	53	233.334541320801	11	2
+palm-10--0	1	1.45	light	3	3	80	247.57331609726	light	3	left_mm	4	359.845131635666	11	1
+throw-0-menu-6	1	0.86	throw	1	1	86	244.776666164398	throw	10	left_mm	21	0.0		0
+throw-0-focus-20	1	0.86	throw	1	1	86	244.776666164398	throw	10	left_mm	21	0.0		0
+open-30-guide-3	1	1.64	light	0	0	100	323.071181774139	light	3	right_mm	4	0.0		0
+open-31-pad-3	1	1.558	light	1	1	95	314.284294843674	light	3	right_mm	4	0.0		0
+chain-6-settings-6	1	1.214	light	5	5	72	348.641157150269	rise	4	right_mm	53	184.814363718033	11	2
+chain-6-menu-16	1	1.214	light	5	5	72	348.641157150269	rise	4	right_mm	53	184.814363718033	11	2
+palm-6-focus-6	1	1.214	light	3	3	80	207.816332578659	light	1	left_mm	12	423.158138990402	11	1
+throw-0--0	2	0.86	throw	1	1	86	244.776666164398	throw	10	left_mm	21	0.0		0
+throw-1--0	2	0.919	throw	1	1	86	228.653326630592	throw	10	left_mm	21	0.0		0
+throw-2--0	2	0.978	throw	1	1	86	243.955612182617	throw	1	left_mm	2	0.0		0
+throw-3--0	2	1.037	throw	1	1	86	280.514180660248	throw	1	left_mm	2	0.0		0
+throw-4--0	2	1.096	throw	1	1	86	289.87842798233	throw	1	left_mm	2	0.0		0
+throw-5--0	2	1.155	heavy	0	0	100	171.868398785591	heavy	2	left_mm	3	0.0		0
+throw-6--0	2	1.214	heavy	0	0	100	169.864520430565	heavy	2	left_mm	3	0.0		0
+open-25--0	2	2.05	light	0	0	100	323.809593915939	light	3	right_mm	4	0.0		0
+open-26--0	2	1.968	light	0	0	100	323.809623718262	light	3	right_mm	4	0.0		0
+open-27--0	2	1.886	light	0	0	100	323.809593915939	light	3	right_mm	4	0.0		0
+open-28--0	2	1.804	light	0	0	100	323.809593915939	light	3	right_mm	4	0.0		0
+open-29--0	2	1.722	light	0	0	100	323.809593915939	light	3	right_mm	4	0.0		0
+open-30--0	2	1.64	light	0	0	100	323.071181774139	light	3	right_mm	4	0.0		0
+open-31--0	2	1.558	light	1	1	95	314.284294843674	light	3	right_mm	4	0.0		0
+open-32--0	2	1.476	light	1	1	95	299.744695425034	light	3	right_mm	4	0.0		0
+open-33--0	2	1.394	light	1	1	95	281.617641448975	light	3	right_mm	4	0.0		0
+open-34--0	2	1.312	light	1	1	95	262.067586183548	light	3	right_mm	4	0.0		0
+open-35--0	2	1.23	light	1	1	95	243.249371647835	light	3	right_mm	4	0.0		0
+open-36--0	2	1.148	light	1	1	95	227.292478084564	light	3	right_mm	4	0.0		0
+open-37--0	2	1.066	light	1	1	95	216.289237141609	light	3	right_mm	4	0.0		0
+open-38--0	2	0.984	light	1	1	95	212.306991219521	light	3	right_mm	4	0.0		0
+wall-0--0	2	0.86	light	1	1	95	213.038221001625	light	3	right_mm	4	0.0		0
+wall-1--0	2	0.919	light	1	1	95	213.038221001625	light	3	right_mm	4	0.0		0
+wall-2--0	2	0.978	light	1	1	95	212.34717965126	light	3	right_mm	4	0.0		0
+wall-3--0	2	1.037	light	1	1	95	213.972046971321	light	3	right_mm	4	0.0		0
+wall-4--0	2	1.096	light	1	1	95	219.609588384628	light	3	right_mm	4	0.0		0
+wall-5--0	2	1.155	light	1	1	95	228.490307927132	light	3	right_mm	4	0.0		0
+wall-6--0	2	1.214	light	1	1	95	239.844962954521	light	3	right_mm	4	0.0		0
+wall-7--0	2	1.273	light	1	1	95	252.894699573517	light	3	right_mm	4	0.0		0
+wall-8--0	2	1.332	light	1	1	95	266.850739717484	light	3	right_mm	4	0.0		0
+wall-9--0	2	1.391	light	1	1	95	280.914783477783	light	3	right_mm	4	0.0		0
+wall-10--0	2	1.45	light	1	1	95	294.282376766205	light	3	right_mm	4	0.0		0
+wall-11--0	2	1.509	light	1	1	95	306.148767471313	light	3	right_mm	4	0.0		0
+wall-12--0	2	1.568	light	1	1	95	315.706580877304	light	3	right_mm	4	0.0		0
+wall-13--0	2	1.627	light	0	0	100	322.151988744736	light	3	right_mm	4	0.0		0
+chain-0--0	2	0.86	light	5	5	72	348.641157150269	rise	4	right_mm	53	154.85006570816	11	2
+palm-0--0	2	0.86	light	3	3	80	207.28774368763	light	1	left_mm	12	455.969601869583	11	1
+chain-3--0	2	1.037	light	5	5	72	348.641157150269	rise	4	right_mm	53	157.724037766457	11	2
+palm-3--0	2	1.037	light	3	3	80	221.206814050674	light	1	left_mm	12	454.196929931641	11	1
+chain-6--0	2	1.214	light	5	5	72	348.641157150269	rise	4	right_mm	53	184.814363718033	11	2
+palm-6--0	2	1.214	light	3	3	80	207.816332578659	light	1	left_mm	12	423.158138990402	11	1
+chain-8--0	2	1.332	light	5	5	72	348.641157150269	rise	4	right_mm	53	209.744587540627	11	2
+palm-8--0	2	1.332	light	3	3	80	207.747757434845	light	1	left_mm	12	391.243606805801	11	1
+chain-10--0	2	1.45	light	5	5	72	348.641157150269	rise	4	right_mm	53	233.334541320801	11	2
+palm-10--0	2	1.45	light	3	3	80	247.57331609726	light	3	left_mm	4	359.845131635666	11	1
+throw-0-menu-6	2	0.86	throw	1	1	86	244.776666164398	throw	10	left_mm	21	0.0		0
+throw-0-focus-20	2	0.86	throw	1	1	86	244.776666164398	throw	10	left_mm	21	0.0		0
+open-30-guide-3	2	1.64	light	0	0	100	323.071181774139	light	3	right_mm	4	0.0		0
+open-31-pad-3	2	1.558	light	1	1	95	314.284294843674	light	3	right_mm	4	0.0		0
+chain-6-settings-6	2	1.214	light	5	5	72	348.641157150269	rise	4	right_mm	53	184.814363718033	11	2
+chain-6-menu-16	2	1.214	light	5	5	72	348.641157150269	rise	4	right_mm	53	184.814363718033	11	2
+palm-6-focus-6	2	1.214	light	3	3	80	207.816332578659	light	1	left_mm	12	423.158138990402	11	1

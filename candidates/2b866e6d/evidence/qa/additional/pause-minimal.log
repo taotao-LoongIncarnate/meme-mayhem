@@ -1,0 +1,14 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+KEYBOARD ONLY Esc-down W-down J-down mode=pause original_duel=true
+OK no jump+jab menu exit in the pause-entry tick
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ROUND 1 score [1, 0] hp 100/0
+KO elapsed=646 mode=end wins=[1, 0]
+BEFORE round=2 wins=[1, 0] remaining=4485
+AFTER mode=pause original_duel=true remaining=4485
+OK keep an ongoing scored match
+MINIMAL failures=0

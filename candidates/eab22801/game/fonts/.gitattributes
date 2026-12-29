@@ -1,0 +1,5 @@
+*.txt text eol=lf
+*.tres text eol=lf
+*.gd text eol=lf
+*.uid text eol=lf
+NOTICE.txt -text

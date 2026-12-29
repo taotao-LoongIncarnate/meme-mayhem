@@ -1,0 +1,101 @@
+{
+  "status": "First Playable 里程碑候选，待独立实测",
+  "qa_fingerprint": "ede6484fc3301610a9daf5b3d89e01bf9a31ba2faded44d8c11f1cdb40443124",
+  "files": 141,
+  "bytes": 20405290,
+  "sha256_list": "54732e44b5b24e26a4bf605f827f7171c667dafcfab339341f7712011814759a",
+  "sha256_table": "1765b8a7467ac1aa29554a727fc777163ee993bc72e9b066974b5207ef6a4444",
+  "origin_partition": "ead5",
+  "snapshot": "retake04/ready-ede6484f/source/game",
+  "handoff_sha256": "ae0dda0c1f98dbd38b50ce0943c6b2ad9e22f6105c6e4b738728ce281eefdec5",
+  "identity_sha256": "e492b2eaa7636f8408fd14fb66f2853ea1e15f23ae552792d01698969b5f3ac9",
+  "imported_listing_sha256": "eb24f4fd2e20862e4f3059e606ec2279ac9a5a9fd0933748863c47de043744c7",
+  "parent": "517fed6bc0b063c9fbc529c7c18cf3dc2562b7f2208d7c74378e415cbf059734",
+  "canonical_previous": "2b866e6d70978f9de056d43542d11a6387bd41737a9a58924aa28e77096f9ab9",
+  "comparison_only": "fc96a5d0983842bd1c6de5d0920e127f87cf408a0eaa7675f7df7dc50015ba64",
+  "components": {
+    "combat/duel.gd": "aeb06175aa32b83a5041107cbf4693fa6f8d321ff415aae1e746dd70aa041e15",
+    "fighters/echo.glb": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d",
+    "fighters/oath.glb": "406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797",
+    "main.gd": "5d4640c31f44a3299450b9894af6888ddaea79e93ff29404112e8ebb77a9988e",
+    "project.godot": "b1d486f6662dc50082bcad616312512958b3ac3f14dd2c42f5cb1472d7a07586",
+    "stage/market.gd": "a34e3ea58bc37c0f1f706805b17053f1375049bece94706e1976c5fb0f63fe3b",
+    "visual/body.gd": "0380e1a7a3e659b51ff4c7fffd60603f2946b6c960a74c5865d3ece30194f259",
+    "visual/fighter_material.gd": "91a17b9746a2efe24cb5f27a8755464e321d6bf517030db962e9d9575c604cee",
+    "visual/fighter_motion.gd": "61156fb15b6650b76781ce4dbb3d1a2b9c0b69e08d840388e89dd213f4dad57c",
+    "visual/fighter_motion.gd.uid": "0bf351d6f9a8876db82c7b71962150677c91e7e46eaad0205c3671a0fe7be51d",
+    "visual/fighter_surface.gdshader": "3ff736bc820473b9a2e5afbb28b40f1efe5858b71e06b6356199a683bcfa55fc",
+    "visual/sparks.gd": "04032ca4ce1b7757a1bf5c97c330e0f4740a496d0cd58a920bbe4e1a598b195a"
+  },
+  "fonts": {
+    "fonts/.gitattributes": "ae3ab9269bca6b701135ea30fe944a1153d0389c8acacf153d60049ab189b01a",
+    "fonts/NOTICE.txt": "f4afbbd465d5895ada7bb094669f54e0b20b96208dc3ba381f9f8991aae793af",
+    "fonts/OFL.txt": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+    "fonts/QuayArenaSC-Black.tres": "2d1b78f2ed515bac01c4017625943762e162fa152bfc656ff5994b24da08be83",
+    "fonts/QuayArenaSC-Bold.tres": "69edd65f242e40ba5076990a6848fc55badbda58b54cf7eaccf4966536d80514",
+    "fonts/QuayArenaSC-Medium.tres": "f9004ffc5e8b575e66102863de11e09ebb0a82e03ecc538226de11b00efc24af",
+    "fonts/coverage.txt": "f8fa7e0baf8d00bd9cf8f2d2485c21a5ff06a0414ecbd0d63801f903706e572e",
+    "fonts/game_theme.tres": "21ed2785fbb4d21262961735752144dda2f88b3633faa724ec8c614d5a204693",
+    "fonts/ui_fonts.gd": "bd2570b78e97f8fc59fa9b5b90f13f98a11570e31218e78eb85094a8fe50ef20",
+    "fonts/ui_fonts.gd.uid": "c6a298e5c71ebe038e587e38d55a78335fff6f7f5e6d4e11e8e1b7b2849692bb"
+  },
+  "models": {
+    "oath": {
+      "version": "誓约 1.2 D",
+      "owner": "8e98",
+      "evidence": "tooling/next_fighters/anatomy_review/lidfit_406a4aac.json",
+      "local_evidence": "tooling/next_fighters/anatomy_review/lidfit_local_406a4aac.json",
+      "delta": "art/playable/oath_v12/lidfit/delta.json",
+      "limits": "半闭抬眼时上睑内缘与虹膜层有内部横穿，全闭时上下睑内部重叠。抽查未见穿出眼皮。非新游戏整包验收。",
+      "blend": {
+        "path": "art/playable/oath_v12/lidfit/oath.blend",
+        "sha256": "6c9ec7cdb4feed408d81cb8a03d2b3d1279bbf88833ba1e7788f42f03f5d2a5f",
+        "bytes": 3206298
+      },
+      "glb": {
+        "path": "art/playable/oath_v12/lidfit/oath.glb",
+        "sha256": "406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797",
+        "bytes": 6313056
+      }
+    },
+    "echo": {
+      "version": "回响 1.2 掌垫版",
+      "owner": "6a40",
+      "evidence": "tooling/next_fighters/anatomy_review/bearing_30107a1d.json",
+      "glb": {
+        "path": "art/playable/echo_v12/bearing/echo.glb",
+        "sha256": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d",
+        "bytes": 5492160
+      },
+      "blend": {
+        "path": "art/playable/echo_v12/bearing/echo.blend",
+        "sha256": "05d7ba724dd41881712a97309bbd2c02ed3ee314c8e38a9ef175e1493e4034ed",
+        "bytes": 2696007
+      }
+    }
+  },
+  "motion": {
+    "sha256": "61156fb15b6650b76781ce4dbb3d1a2b9c0b69e08d840388e89dd213f4dad57c",
+    "author_source": "return_lab/tenth.gd",
+    "local": "game/visual/fighter_motion.gd",
+    "inputs": "evidence/motion/tenth_hashes.json",
+    "limit_mm": 400,
+    "standard_peak_mm": 345.83235507071333,
+    "expanded_peak_mm": 485.9804961322707,
+    "expanded_over_limit_records": 40,
+    "pending_contact_m": [
+      1.615,
+      1.625
+    ]
+  },
+  "art": {
+    "V4.1": [
+      "visual/fighter_surface.gdshader"
+    ],
+    "V4": [
+      "stage/market.gd",
+      "visual/sparks.gd"
+    ]
+  },
+  "authoring_paths": "models 下路径相对项目根，其余本地路径相对本候选。编辑档摘要沿用已验来源。"
+}

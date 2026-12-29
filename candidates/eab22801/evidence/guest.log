@@ -1,0 +1,45 @@
+GUEST_BEGIN
+PCI_CLASS 0x060000
+PCI_CLASS 0x060100
+PCI_CLASS 0x010180
+PCI_CLASS 0x068000
+GUEST_NO_GPU
+X_READY
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 128 bits)
+
+CPU_DEVICE llvmpipe (LLVM 19.1.7, 128 bits) cap=60 vsync_requested=1 vsync_observed=0
+MODE X11 dry=false wanted=["opening", "guard"]
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ACTOR oath bones=45 meshes=1
+ACTOR echo bones=45 meshes=1
+RECORD {"camera":[0.0,1.73864352703094,4.97550010681152],"clock":0,"combo_inputs":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855","events":[],"fov":36.0,"freeze":0,"lane":"original","mode":"fight","name":"opening","players":[{"attack":"","face":1,"frame":0,"hp":100,"power":0,"role":"oath","state":"idle","x":-2.05,"y":0.0},{"attack":"","face":-1,"frame":0,"hp":100,"power":0,"role":"echo","state":"idle","x":2.05,"y":0.0}],"rail_clock":4.84,"round":1,"sockets_px":{"echo":{"fist_socket.L":[1187.46,268.41],"foot.L":[1118.27,540.19],"foot.R":[1026.1,577.74],"head":[1078.68,261.72],"palm_socket.R":[978.76,295.41],"prop_socket.L":[1186.99,276.73]},"oath":{"fist_socket.L":[390.61,264.24],"foot.L":[291.71,545.7],"foot.R":[98.35,571.43],"head":[186.09,253.79],"palm_socket.R":[187.22,371.87],"prop_socket.L":[360.4,280.88]}},"step":64,"wins":[0,0]}
+VIEWPORT_READY opening
+0cf7e7f745cae4ea6257cf738afd27ce309c2158a0c624b3420ba85c5ad51732  /tmp/opening.png
+PNG_BEGIN opening
+[base64 omitted]
+PNG_END opening
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ACTOR oath bones=45 meshes=1
+ACTOR echo bones=45 meshes=1
+INPUT versus,65,2,1
+INPUT versus,75,0,0
+INPUT versus,76,64,0
+INPUT versus,77,0,0
+INPUT versus,138,0,128
+INPUT versus,145,32,128
+INPUT versus,146,0,128
+RECORD {"camera":[0.215698793530464,1.76720774173737,4.93677139282227],"clock":93,"combo_inputs":"e9816ea74acfdcc3f7fa7faffdca6e9fd74516666c7107f52a48eafbeb339a84","events":[["swing",0,""],["guard",1,""]],"fov":36.0,"freeze":4,"lane":"versus","mode":"fight","name":"guard","players":[{"attack":"break","face":1,"frame":12,"hp":100,"power":5,"role":"oath","state":"break","x":-0.579999999999999,"y":0.0},{"attack":"","face":-1,"frame":0,"hp":98,"power":0,"role":"echo","state":"block","x":1.23,"y":0.0}],"rail_clock":7.45666666666666,"round":1,"sockets_px":{"echo":{"fist_socket.L":[992.11,310.04],"foot.L":[908.98,550.07],"foot.R":[792.32,589.01],"head":[880.4,306.77],"palm_socket.R":[775.89,335.02],"prop_socket.L":[989.7,318.9]},"oath":{"fist_socket.L":[741.18,344.26],"foot.L":[551.95,555.89],"foot.R":[374.29,568.59],"head":[517.77,283.31],"palm_socket.R":[583.34,383.67],"prop_socket.L":[705.82,341.47]}},"step":157,"wins":[0,0]}
+VIEWPORT_READY guard
+c01be2774f1892fa02e7d40216e063198ff823191087d65ad8e7d012cfce6ad3  /tmp/guard.png
+PNG_BEGIN guard
+[base64 omitted]
+PNG_END guard
+BATCH_OK opening,guard
+RENDER_EXIT=0
+GUEST_DONE
+[  518.314022] reboot: Restarting system

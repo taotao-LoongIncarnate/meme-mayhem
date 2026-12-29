@@ -1,0 +1,43 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+FACE157 attacker=1 dim=false gap=1.81 vertices=22420 shield=(961.1817, 423.6254) halo=5.46916149272299 separation=22.583416479689 witness=[(0.99863, 0.052336), (1037.406, 334.8957), [4, 1125]]
+GUARD157 walk=10 seat=1 dim=false center=(961.1817, 423.6254) palm=(969.8568, 418.7734) eyes=(1070.003, 338.1519) glove=(926.4812, 430.3257) spark=(928.4812, 430.3531) margin=60.5998193216555 radii=(34.70049, 149.3605) captions=[[P: (320.794, 165.5075), S: (205.0, 44.0)], [P: (1221.912, 204.3505), S: (98.0, 44.0)]]
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+FACE157 attacker=1 dim=false gap=0.86 vertices=22420 shield=(842.8911, 424.7207) halo=5.4216882836098 separation=29.1503332007652 witness=[(0.994522, -0.104528), (904.2356, 340.9935), [4, 4961]]
+GUARD157 walk=16 seat=1 dim=false center=(842.8911, 424.7207) palm=(878.1454, 422.3964) eyes=(933.5655, 343.4185) glove=(801.0899, 427.9306) spark=(813.2894, 427.9447) margin=62.1417361070396 radii=(24.41099, 108.388) captions=[[P: (391.1882, 165.5909), S: (205.0, 44.0)], [P: (1088.046, 210.2081), S: (98.0, 44.0)]]
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+FACE157 attacker=1 dim=true gap=1.81 vertices=22420 shield=(961.1817, 423.6254) halo=5.46916149272299 separation=22.583416479689 witness=[(0.99863, 0.052336), (1037.406, 334.8957), [4, 1125]]
+GUARD157 walk=10 seat=1 dim=true center=(961.1817, 423.6254) palm=(969.8568, 418.7734) eyes=(1070.003, 338.1519) glove=(926.4812, 430.3257) spark=(928.4812, 430.3531) margin=60.5998193216555 radii=(34.70049, 149.3605) captions=[[P: (320.794, 165.5075), S: (205.0, 44.0)], [P: (1221.912, 204.3505), S: (98.0, 44.0)]]
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+FACE157 attacker=1 dim=true gap=0.86 vertices=22420 shield=(842.8911, 424.7207) halo=5.4216882836098 separation=29.1503332007652 witness=[(0.994522, -0.104528), (904.2356, 340.9935), [4, 4961]]
+GUARD157 walk=16 seat=1 dim=true center=(842.8911, 424.7207) palm=(878.1454, 422.3964) eyes=(933.5655, 343.4185) glove=(801.0899, 427.9306) spark=(813.2894, 427.9447) margin=62.1417361070396 radii=(24.41099, 108.388) captions=[[P: (391.1882, 165.5909), S: (205.0, 44.0)], [P: (1088.046, 210.2081), S: (98.0, 44.0)]]
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+FACE157 attacker=2 dim=false gap=1.81 vertices=22420 shield=(636.8683, 423.6254) halo=5.46916149272299 separation=22.536495703322 witness=[(-0.99863, 0.052336), (560.6862, 334.8957), [4, 1125]]
+GUARD157 walk=10 seat=2 dim=false center=(636.8683, 423.6254) palm=(628.1917, 418.7734) eyes=(528.0472, 338.1519) glove=(671.5753, 430.3257) spark=(669.5753, 430.3531) margin=60.5956016365405 radii=(34.70689, 149.3593) captions=[[P: (1072.207, 165.5075), S: (205.0, 44.0)], [P: (278.1941, 204.3505), S: (98.0, 44.0)]]
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+FACE157 attacker=2 dim=false gap=0.86 vertices=22420 shield=(755.1901, 424.7207) halo=5.4216882836098 separation=29.1161573279625 witness=[(-0.994522, -0.104528), (693.8743, 340.9935), [4, 4961]]
+GUARD157 walk=16 seat=2 dim=false center=(755.1901, 424.7207) palm=(719.9318, 422.3964) eyes=(664.5027, 343.4185) glove=(796.9832, 427.9306) spark=(784.7928, 427.9447) margin=62.1496898939337 radii=(24.41486, 108.395) captions=[[P: (1001.877, 165.5909), S: (205.0, 44.0)], [P: (412.0775, 210.2081), S: (98.0, 44.0)]]
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+FACE157 attacker=2 dim=true gap=1.81 vertices=22420 shield=(636.8683, 423.6254) halo=5.46916149272299 separation=22.536495703322 witness=[(-0.99863, 0.052336), (560.6862, 334.8957), [4, 1125]]
+GUARD157 walk=10 seat=2 dim=true center=(636.8683, 423.6254) palm=(628.1917, 418.7734) eyes=(528.0472, 338.1519) glove=(671.5753, 430.3257) spark=(669.5753, 430.3531) margin=60.5956016365405 radii=(34.70689, 149.3593) captions=[[P: (1072.207, 165.5075), S: (205.0, 44.0)], [P: (278.1941, 204.3505), S: (98.0, 44.0)]]
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+FACE157 attacker=2 dim=true gap=0.86 vertices=22420 shield=(755.1901, 424.7207) halo=5.4216882836098 separation=29.1161573279625 witness=[(-0.994522, -0.104528), (693.8743, 340.9935), [4, 4961]]
+GUARD157 walk=16 seat=2 dim=true center=(755.1901, 424.7207) palm=(719.9318, 422.3964) eyes=(664.5027, 343.4185) glove=(796.9832, 427.9306) spark=(784.7928, 427.9447) margin=62.1496898939337 radii=(24.41486, 108.395) captions=[[P: (1001.877, 165.5909), S: (205.0, 44.0)], [P: (412.0775, 210.2081), S: (98.0, 44.0)]]
+GUARD_IMPACT cases=12 checks=336 failures=0

@@ -1,0 +1,58 @@
+--- a/visual/fighter_motion.gd
++++ b/visual/fighter_motion.gd
+@@ -34,6 +34,7 @@
+ 	var flare := 0.0
+ 	var lift_arc := 0.0
+ 	var guard_lane := 0.0
++	var cover := 0.0
+ 	var lane_target := 0.0
+ 	var lane_frame := -1
+ 	var lane_state := ""
+@@ -279,6 +280,13 @@
+ 						var recover := smoothstep(5.0,10.0,float(f.frame))
+ 						p.guard_lane = crowded*recover
+ 						margin = lerpf(margin,maxf(margin,.321),p.guard_lane)
++				# On a blocked jab the palm stays up as the other hand opens.
++				# Clear it during recovery, after the last active frame.
++				if f.move=="light" and f.touched and not f.connected and other.id=="echo" and other.state in ["guard","lowguard","block"]:
++					var jab: Array = MOVES["light"]
++					var recovery := float(f.frame)-float(jab[0]+jab[1]-1)
++					var pull := smoothstep(0.,3.0,recovery)
++					p.guard_lane = pull*(1.0-smoothstep(1.54,1.84,gap))
+ 				p.lane_frame = f.frame
+ 				p.lane_state = f.state
+ 				p.lane_target = p.guard_lane
+@@ -330,6 +338,24 @@
+ 					limit = .31+.018*brace
+ 		p.stop = minf(p.stop,maxf(limit,gap-margin))
+ 	_reaction(p,f,dt)
++	# Take the mitt off the cheek on a close cancel. Let the elbow
++	# follow the returning glove over two beats. Hold the lane during
++	# the non-striking vow; unwind before a rushing punch goes live.
++	if _oath and f.chain>0 and f.move in ["vow","rush"] and gap<1.62 and is_finite(p.stop):
++		var wind := float(MOVES[f.move][0])
++		var fold := 1.0-smoothstep(1.03,1.62,gap)
++		if f.move=="rush":
++			fold *= 1.0-smoothstep(.25,.95,float(f.frame)/wind)
++		var tuck := lerpf(0.56,1.0,smoothstep(0.0,2.65,float(f.frame)))*fold
++		p.stop = lerpf(p.stop,minf(p.stop,maxf(0.535,gap-.398)),fold)
++		p.inside = maxf(p.inside,0.86*tuck)
++		p.guard_lane = maxf(p.guard_lane,tuck)
++	# The front foot scores a sweep. Tuck only the non-striking
++	# gauntlet into the open lane beyond the guarding hand. Leave
++	# pelvis, kick, and support leg on their authored curves.
++	if _oath and f.move=="sweep" and gap<1.53:
++		p.cover = 1.0-smoothstep(1.04,1.53,gap)
++		p.stop = lerpf(p.stop,minf(p.stop,maxf(0.595,gap-.355)),p.cover)
+ 	_solve(p)
+ 	_face(p)
+ 
+@@ -1192,6 +1218,8 @@
+ 			# Give the clasped shoulder enough room to rotate the bracer.
+ 			if p.guard_lane>0.0:
+ 				tip += forward*(-.20-tip.dot(forward))*p.guard_lane
++			if p.cover>0.0:
++				tip += forward*(-0.66-tip.dot(forward))*p.cover
+ 			var natural := tip.dot(line)
+ 			var end := minf(p.stop,maxf(natural,p.max_tip))
+ 			tip += line*(end-natural)

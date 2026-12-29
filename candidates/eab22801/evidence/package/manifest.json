@@ -1,0 +1,232 @@
+{
+  "subsets": {
+    "res://fonts/QuayArenaSC-Black.tres": "c269fcf10ea6b38525c86f3519deb2d272600340e8ef6d34bf0e63b5e0567bd6",
+    "res://fonts/QuayArenaSC-Bold.tres": "aed0239ef8b2688cd478786eb9b6571a2c01769e3c46dd4bbfa6310323c6291a",
+    "res://fonts/QuayArenaSC-Medium.tres": "bafe1fdea9c09597b06eb1c5daf2aee695a68f5e95db249cd81958d240a6058e"
+  },
+  "models": {
+    "oath": {
+      "bones": [
+        "root",
+        "pelvis",
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "jaw",
+        "eye.L",
+        "brow.L",
+        "lid.L",
+        "hair.L",
+        "eye.R",
+        "brow.R",
+        "lid.R",
+        "hair.R",
+        "pack_socket",
+        "clavicle.L",
+        "upper_arm.L",
+        "forearm.L",
+        "hand.L",
+        "fingers.L",
+        "thumb.L",
+        "palm_socket.L",
+        "prop_socket.L",
+        "glove.L",
+        "fist_socket.L",
+        "clavicle.R",
+        "upper_arm.R",
+        "forearm.R",
+        "hand.R",
+        "fingers.R",
+        "thumb.R",
+        "palm_socket.R",
+        "prop_socket.R",
+        "glove.R",
+        "fist_socket.R",
+        "belt_socket",
+        "thigh.L",
+        "shin.L",
+        "foot.L",
+        "toe.L",
+        "thigh.R",
+        "shin.R",
+        "foot.R",
+        "toe.R"
+      ],
+      "textures": {
+        "res://fighters/oath_00 Warm grain.png": [
+          256,
+          256
+        ],
+        "res://fighters/oath_06 Stubble grain.png": [
+          256,
+          256
+        ],
+        "res://fighters/oath_05 Chestnut grain.png": [
+          256,
+          256
+        ],
+        "res://fighters/oath_01 Twill grain.png": [
+          256,
+          256
+        ],
+        "res://fighters/oath_03 Brushed grain.png": [
+          256,
+          256
+        ],
+        "res://fighters/oath_02 Hide grain.png": [
+          256,
+          256
+        ]
+      },
+      "surfaces": 7,
+      "materials": [
+        "00 Warm",
+        "04 Enamel",
+        "06 Stubble",
+        "05 Chestnut",
+        "01 Twill",
+        "03 Brushed",
+        "02 Hide"
+      ],
+      "mesh_names": [
+        "Express courier"
+      ],
+      "glb_sha": "65610c876e5c0e489269d95d767ad1dac0d265d51d2b0fd368ee5fddf57cfc04"
+    },
+    "echo": {
+      "bones": [
+        "root",
+        "pelvis",
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "jaw",
+        "eye.L",
+        "brow.L",
+        "lid.L",
+        "hair.L",
+        "eye.R",
+        "brow.R",
+        "lid.R",
+        "hair.R",
+        "pack_socket",
+        "clavicle.L",
+        "upper_arm.L",
+        "forearm.L",
+        "hand.L",
+        "fingers.L",
+        "thumb.L",
+        "palm_socket.L",
+        "prop_socket.L",
+        "glove.L",
+        "fist_socket.L",
+        "clavicle.R",
+        "upper_arm.R",
+        "forearm.R",
+        "hand.R",
+        "fingers.R",
+        "thumb.R",
+        "palm_socket.R",
+        "prop_socket.R",
+        "glove.R",
+        "fist_socket.R",
+        "belt_socket",
+        "thigh.L",
+        "shin.L",
+        "foot.L",
+        "toe.L",
+        "thigh.R",
+        "shin.R",
+        "foot.R",
+        "toe.R"
+      ],
+      "textures": {
+        "res://fighters/echo_Twill.png": [
+          256,
+          256
+        ]
+      },
+      "surfaces": 7,
+      "materials": [
+        "echo.Skin",
+        "echo.Enamel",
+        "echo.Satin",
+        "echo.Citrine",
+        "echo.Alloy",
+        "echo.Canvas",
+        "echo.Signal"
+      ],
+      "mesh_names": [
+        "Echo • skin"
+      ],
+      "glb_sha": "d887dacd58e6b92e5db7802a4678099d12308bb25353e607af1bd0b98ced1a8d"
+    }
+  },
+  "atlas": [
+    672,
+    258
+  ],
+  "assets": [
+    "res://after_round/recap.gd",
+    "res://combat/brain.gd",
+    "res://combat/duel.gd",
+    "res://fighters/echo.glb",
+    "res://fighters/oath.glb",
+    "res://fonts/game_theme.tres",
+    "res://fonts/QuayArenaSC-Black.tres",
+    "res://fonts/QuayArenaSC-Bold.tres",
+    "res://fonts/QuayArenaSC-Medium.tres",
+    "res://fonts/ui_fonts.gd",
+    "res://input/local_controls.gd",
+    "res://main.gd",
+    "res://main.tscn",
+    "res://settings/panel.gd",
+    "res://settings/panel.tscn",
+    "res://settings/preferences.gd",
+    "res://stage/arena.tscn",
+    "res://stage/baked.tres",
+    "res://stage/halo.gdshader",
+    "res://stage/kitchens.png",
+    "res://stage/lettering.png",
+    "res://stage/market.gd",
+    "res://stage/pavement.jpg",
+    "res://stage/river.png",
+    "res://stage/skyline.gdshader",
+    "res://stage/steam.gdshader",
+    "res://stage/terrace.gdshader",
+    "res://stage/wayfinding.png",
+    "res://training/coach.gd",
+    "res://training/feedback.gd",
+    "res://ui/hud.gd",
+    "res://ui/hud.tscn",
+    "res://ui/portraits.gd",
+    "res://ui/portraits.png",
+    "res://visual/body.gd",
+    "res://visual/cast_shadow.gd",
+    "res://visual/cast_shadow.gdshader",
+    "res://visual/dojo.gd",
+    "res://visual/fighter_material.gd",
+    "res://visual/fighter_motion.gd",
+    "res://visual/fighter_surface.gdshader",
+    "res://visual/guard_field.gd",
+    "res://visual/overlay.gd",
+    "res://visual/sound.gd",
+    "res://visual/sparks.gd",
+    "res://fighters/oath_00 Warm grain.png",
+    "res://fighters/oath_06 Stubble grain.png",
+    "res://fighters/oath_05 Chestnut grain.png",
+    "res://fighters/oath_01 Twill grain.png",
+    "res://fighters/oath_03 Brushed grain.png",
+    "res://fighters/oath_02 Hide grain.png",
+    "res://fighters/echo_Twill.png"
+  ],
+  "fingerprint": "eab22801856c7a8cdaafb219cc49625ebf85996c5d700eefb9b6413a5215c2cc",
+  "fonts": [
+    "res://fonts/QuayArenaSC-Black.tres",
+    "res://fonts/QuayArenaSC-Bold.tres",
+    "res://fonts/QuayArenaSC-Medium.tres"
+  ],
+  "used": " #%&()*+,-./0123456789:;<=>ABCDEFGHIJKLMNOPQRSTUVWXY\\_abcdefghijklmnopqrstuvwxyz{|}·—…‹›←↑→↓、。一三上下不与两中为主久九也习乱了二五交亲人从件优会伤但位低住作使依保倒做停先光入全八六关内再写决准减出击分切初判别到刻削前力功加动包化十半单原去又双反发取受变口只可台右合同后向启员命和响回在地场块垂增声复外多夜大太失头套始子字存它守完定害家对将小少尚就尽局屏左已市师帧席常平并序应底废度延开异式弱弹强当录影待得御忍快恢悔惩意戏成或战截手才打扫找技把抓投抗抢护拆拍招拦择拳指按挑挡挨换掉掌探接推提揭摆摇撤操收改攻放故效敲整文斗断新方无旧早时明星是显晃晚普暂最有朝期未末本权杆束松板架柄查标核根格检模次正步段每气汽没沿法流测浮消清游源滑满演点狠玩生用由电画畅留痛的皮盖盘目直看知破硬确磁示离秒移程空突窗立站第等管篇簧精约练组绑结绝继绪续缓缺网罚置翻耗胜能脑脱腿自色节获菜蒙蒸蓄藏血行补表被要角解言誓计认记设试诱说请读课调败质贴资赛赢起趁越距跟跳蹲身转轻载输过近返还这进远连迟追退适选递通部都配释重量锋键锯镜门闪闭间防阴降限除隐难需震静靠面靶音页顶项顺飞餐首骗骨骼高默齐齿！（）＋，？"
+}

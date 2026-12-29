@@ -1,0 +1,128 @@
+--- a/visual/fighter_motion.gd
++++ b/visual/fighter_motion.gd
+@@ -32,6 +32,9 @@
+ 	var leg_free := -1
+ 	var tablet := 0.0
+ 	var flare := 0.0
++	var lift_arc := 0.0
++	var link_index := 0
++	var link_drive := 0.0
+ 	var recoil := 0.0
+ 	var inside := 0.0
+ 	var striking := 0.0
+@@ -117,6 +120,7 @@
+ # frame twice must produce the same answer even if the renderer stalls.
+ var _last_pose: Pose
+ var _last_hit := false
++var _last_hit_frame := -1
+ var _impact_from: Pose
+ var _last_face := 0
+ 
+@@ -129,7 +133,13 @@
+ 		_last_hit = false
+ 		_impact_from = null
+ 	var hit: bool = f.state=="hit" and f.move==""
+-	if hit and not _last_hit:
++	# A linked palm can restart stun while the previous hit is still active.
++	# Capture the actual recoil once, never again during the same hitstop.
++	var renewed := false
++	if hit and _oath and _last_hit and _last_hit_frame>0 and f.frame==0 and is_instance_valid(_body):
++		var pair: Array = _body.get("pair")
++		renewed = pair.size()==2 and pair[1-f.index].move=="light"
++	if hit and (not _last_hit or renewed):
+ 		_impact_from = _last_pose if f.frame==0 and f.face==_last_face and absf(f.push)>.0001 else null
+ 	if not hit:
+ 		_impact_from = null
+@@ -151,6 +161,7 @@
+ 		p.shrug = lerpf(r.shrug,p.shrug,t)
+ 		p.shoulder_drive = lerpf(r.shoulder_drive,p.shoulder_drive,t)
+ 		p.flare = lerpf(r.flare,p.flare,t)
++		p.lift_arc = lerpf(r.lift_arc,p.lift_arc,t)
+ 		p.tablet = lerpf(r.tablet,p.tablet,t)
+ 		p.grip = lerpf(r.grip,p.grip,t)
+ 		for i in 2:
+@@ -159,6 +170,7 @@
+ 	if dt>0.0 or hit:
+ 		_last_pose = p
+ 		_last_hit = hit
++		_last_hit_frame = f.frame if hit else -1
+ 		_last_face = f.face
+ 
+ 
+@@ -206,6 +218,15 @@
+ 					"hit": margin=.101+.086*smoothstep(0.0,9.0,float(other.frame))
+ 					"crouch","sweep": margin=.218
+ 					"jump","air": margin=.121
++				if f.state=="idle" and other.id=="echo" and other.move=="light":
++					# Dip the bracer clear of the incoming glasses.
++					var beat := float(other.frame)
++					var wind := float(MOVES["light"][0])
++					var recoil := smoothstep(.0,wind,beat)*(1.0-smoothstep(wind+2.0,wind+9.0,beat))
++					var ready := recoil*(1.0-smoothstep(1.62,1.98,gap))
++					p.inside = .76*ready
++					p.wrists[0] += Vector3(.025,-.13,-.177)*ready
++					p.palms[0].x -= .095*ready
+ 				if f.move in ["parry","counter"] and other.id=="echo":
+ 					# Keep the bracer high and pull the loaded shoulder behind
+ 					# the guarding fist before the spring starts to unwind.
+@@ -234,7 +255,7 @@
+ 					var brace := 1.0-smoothstep(1.0,11.0,float(other.frame)) if other.state=="block" else 0.0
+ 					margin = .621-.056*brace+.062*smoothstep(1.08,1.32,gap)*(1.0-smoothstep(1.52,1.807,gap))
+ 					limit = .31+.018*brace
+-		p.stop = maxf(limit,gap-margin)
++		p.stop = minf(p.stop,maxf(limit,gap-margin))
+ 	_reaction(p,f,dt)
+ 	_solve(p)
+ 	_face(p)
+@@ -542,6 +563,16 @@
+ 	var launch := maxf(0,wind-minf(7.0,wind*.81))
+ 	if move in ["counter","pledge","vow","bank"]: launch = 0.0
+ 	var uncoil := smoothstep(launch,wind,t)
++	if move=="light" and not _oath:
++		# Share the short palm drive across the wind-up. The first active
++		# pose, active window and recoil retain their exact timing and reach.
++		uncoil = lerpf(uncoil,clampf((t-launch)/(wind-launch),0.0,1.0),.72)
++		if f.lights>1 and _owner_id==f.get_instance_id() and is_instance_valid(_last_pose):
++			# Carry the actual extension through a cancel. A late cancel
++			# starts relaxed. Repeated samples reuse the same entry value.
++			p.link_index = f.lights
++			p.link_drive = _last_pose.link_drive if _last_pose.link_index==f.lights else _last_pose.striking
++			uncoil = lerpf(.64*p.link_drive,uncoil,smoothstep(0.0,wind*.50,t))
+ 	var load_up := smoothstep(-1.0,wind*.325,t)*(1.0-uncoil)
+ 	if move in ["vow","pledge","bank","counter"]: load_up *= .45
+ 	var impact := uncoil*(1.0-smoothstep(0.0,.71,recovery))
+@@ -612,7 +643,8 @@
+ 		return
+ 	if move == "throw":
+ 		var catch := smoothstep(1.0,wind,t)
+-		var toss := smoothstep(end,end+5,t)*(1.0-smoothstep(.28,.93,recovery)) if f.connected else 0.0
++		var lift := smoothstep(end,end+5,t) if f.connected else 0.0
++		var toss := lift*(1.0-smoothstep(.28,.93,recovery))
+ 		var open := catch*(1.0-smoothstep(.09,.72,recovery))-toss
+ 		var miss := 0.0 if f.connected else follow
+ 		p.chest.x += .17*open+.28*miss-.38*toss
+@@ -622,6 +654,14 @@
+ 		if _oath:
+ 			p.hip.z -= .069*open
+ 			p.spring -= .057*open
++			# Bow the elbow out during the lift, then return to the same
++			# finishing line. Keep the spring aimed along the lift.
++			p.lift_arc = 4.0*lift*(1.0-lift)
++			# Let the rear leg support the sprung arm in a short clinch.
++			var brace := smoothstep(-1.0,wind*.83,t)*(1.0-smoothstep(.83,1.02,recovery))
++			p.inside = 1.08*brace*(1.0-smoothstep(1.05,1.81,gap))
++			var clearance := lerpf(.30,.385,toss)+.22*smoothstep(.25,.52,recovery)*(1.0-smoothstep(.71,.91,recovery))
++			p.stop = maxf(.30,gap-clearance)
+ 		p.wrists[_back] = p.wrists[_back].lerp(Vector3(.16,-.147,.54) if _oath else Vector3(.125,.178,-.402),open)
+ 		p.wrists[_lead].y += .436*toss
+ 		p.wrists[_back] += (Vector3(-.095,.483,.15) if _oath else Vector3(.01,.33,.105))*toss
+@@ -1051,6 +1091,9 @@
+ 			if p.inside>0.0:
+ 				goal = saved+p.wrists[i]
+ 				pole += Vector3(.52,.22,0.0)*p.inside
++			# The rising barrel otherwise passes close to the negative
++			# elbow pole and swings the arm across its axis.
++			pole += Vector3(.45,0,.19)*p.lift_arc
+ 			var tip := goal+wrist.y*barrel
+ 			# Cancel the authored camera cheat at the end of a straight.
+ 			# The socket should travel through the opponent's depth plane.

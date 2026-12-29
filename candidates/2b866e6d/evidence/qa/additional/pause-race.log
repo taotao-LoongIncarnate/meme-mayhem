@@ -1,0 +1,52 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+CONTROL no pause move=light y=0.0 held=[20, 0]
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK deliberate later menu exit still works
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ORDER manual first ["esc", "detach"] -> ["fight", "pause/0", "pause/0"] after=pause original_duel=true remaining=4500 focused=true
+OK manual first remains paused pending a later input
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ORDER focus second ["start", "out", "in"] -> ["fight", "pause/0", "pause/0", "pause/0"] after=pause original_duel=true remaining=4500 focused=true
+OK focus second remains paused pending a later input
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ORDER focus first ["out", "esc", "in"] -> ["fight", "pause/0", "pause/0", "pause/0"] after=pause original_duel=true remaining=4500 focused=true
+OK focus first remains paused pending a later input
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ORDER held key echo ["jab", "detach", "echo"] -> ["fight", "fight/0", "pause/0", "pause/0"] after=pause original_duel=true remaining=4500 focused=true
+OK held key echo remains paused pending a later input
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ORDER two manual pauses ["start", "esc"] -> ["fight", "pause/0", "pause/0"] after=pause original_duel=true remaining=4500 focused=true
+OK two manual pauses remains paused pending a later input
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ORDER manual after disconnect ["detach", "esc"] -> ["fight", "pause/0", "pause/0"] after=pause original_duel=true remaining=4500 focused=true
+OK manual after disconnect remains paused pending a later input
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ORDER guard first ["guard", "detach"] -> ["fight", "fight/0", "pause/0"] after=pause original_duel=true remaining=4500 focused=true
+OK guard first remains paused pending a later input
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ORDER guard second ["detach", "guard"] -> ["fight", "pause/0", "pause/0"] after=pause original_duel=true remaining=4500 focused=true
+OK guard second remains paused pending a later input
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ORDER attack first ["jump", "jab", "detach"] -> ["fight", "fight/0", "fight/0", "pause/0"] after=pause original_duel=true remaining=4500 focused=true
+OK attack first remains paused pending a later input
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ORDER attack second ["detach", "jump", "jab"] -> ["fight", "pause/0", "pause/0", "pause/0"] after=pause original_duel=true remaining=4500 focused=true
+OK attack second remains paused pending a later input
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK next tick deliberate resume available
+RACE failures=0

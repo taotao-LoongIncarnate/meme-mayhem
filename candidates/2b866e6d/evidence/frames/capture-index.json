@@ -1,0 +1,134 @@
+{
+  "run": "compact-20261228-032802-674631",
+  "route": "recovery_v4/rescue512",
+  "environment": "QEMU x86_64 TCG 1 vCPU, Linux Xvfb, Mesa 25.0.7 llvmpipe LLVM 19.1.7 (128 bits), Godot 4.8.stable.official.6b1d9928d gl_compatibility",
+  "settings": {
+    "width": 1280,
+    "height": 720,
+    "fast": true,
+    "scale_3d": 1.0,
+    "msaa": 1,
+    "max_fps": 60,
+    "vsync_requested": 1,
+    "vsync_observed": 0
+  },
+  "job": {
+    "job_cap_bytes": 1006632960,
+    "ram_mib": 512,
+    "guest_swap_mib": 1024
+  },
+  "metrics": {
+    "start_utc": "2026-12-27T19:28:20.279698+00:00",
+    "limit_s": 2400,
+    "peak_rss_mib": 655.4,
+    "peak_commit_mib": 657.9,
+    "cpu_s": 1355.484,
+    "min_free_mib": 1617,
+    "min_commit_margin_mib": 1441,
+    "exit": 0,
+    "wall_s": 1320.75
+  },
+  "identity": {
+    "source": "2b866e6d70978f9de056d43542d11a6387bd41737a9a58924aa28e77096f9ab9",
+    "files": 141,
+    "imported_files": 193,
+    "imported_listing_sha256": "8d5265b434bcf3a605dafdfada3014f55881087d9885f9acac873ee774d4fb10",
+    "motion": "5414d48c195f79f7c9a03d9d85c72d817430bb0a97d35a7216adabb33df13c01",
+    "oath": "406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797",
+    "echo": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d",
+    "shader": "ae2b23afda403f7d218b881077a43e05d71b2011fab2c7d5b5fb9753709ac454",
+    "motion_path": "visual/fighter_motion.gd",
+    "import_origin": "517fed6bc0b063c9fbc529c7c18cf3dc2562b7f2208d7c74378e415cbf059734",
+    "parent_imported_listing_sha256": "31f7d518d94e5b9da3e274b15e1e424c8af8441abbfae129b5238290cda2ff0f",
+    "editor_reimport": false,
+    "changed_paths": [
+      "visual/fighter_motion.gd"
+    ]
+  },
+  "review": {
+    "entry_path": "recovery_v4/compact_receive.py",
+    "entry": "2f266f7d36ed15d005301a2297cfc304903c9e2b1626b37826362332a855f896",
+    "manifest_path": "recovery_v4/SHA256SUMS.compact",
+    "manifest": "adfbd1d86748e207f4bd7686c9373a933b5590caf0cb7062e40f1ea3eeea83a3",
+    "job_mib": 960,
+    "guest_mib": 512,
+    "active_process_limit": 2,
+    "suggested_gate_mib": [
+      2560,
+      1984
+    ]
+  },
+  "receipt_policy": "Game PNG bytes verified on receipt by SHA-256, size and CRCs. No output image reopened. Receipt stat fields are specific to the original disk.",
+  "evidence": {
+    "README.md": "da904195e773299d0d4479279470274d8bf7c74ce874de8f4be0fe4e2760b199",
+    "capture-log.txt": "c0095add145591ef68755c83b5d8e97d3007d53ed9ac861f9f08a8c983beb018",
+    "preflight.json": "3ad30fca8b14d9e894e519eb9f8d808bef5a46bdb7e4896610e7b40f5eeed8f5",
+    "inputs.json": "2059092a1c6c83c6393fb7c677f525c817a787d664ad0515f03090418d2cb9d9",
+    "job.json": "de5992d03bfb616f767961d37fccf56205192e7ffd4dce53ce33dc7a4d5c085e",
+    "launch.json": "89970dec853c6b11cd05f595ef74c72aabbd5dd40f32108bfa6009fe34e56f24",
+    "guest.sh": "a8b25d85115e417eced07c19d832e971036e8a60a22c0b6d35f66d9accfb37e6",
+    "metrics.json": "68df7df0ca116bdcd2fae60dca22b78f5b54fa002ed0250ad7235893d44e9591",
+    "modules.txt": "a16b364404d90a70b9e666659d8ce04fb5d5fed5741b0d5949dad483fee447ac",
+    "host.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "frames.json": "043733e62a084d8ce2acd15ca690ca1c544f3c2fcb5637d500f0e61d6929ce0c",
+    "opening.received.json": "05c0787f21726c4ea44dc299941bcc41d5e417d272ff9a3f02677217049a8615",
+    "guard.received.json": "92e3b60aa3f2f90dc3465d8eae34caace935d5546d9e3b77dde2c0ca6c80567b",
+    "echo.received.json": "808da7a0e36c8612d692611a9ab107a0c6d3de30d2558b94f66d0bc6b45439cf"
+  },
+  "images": [
+    {
+      "png": "opening.png",
+      "bytes": 1056814,
+      "sha256": "41f11eb8917a3357819de095d94ab39d137c02081b0058907218b6d84a3ba543",
+      "step": 64,
+      "clock": 0,
+      "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "freeze": 0,
+      "hp": [
+        100,
+        100
+      ],
+      "camera": [
+        0.0,
+        1.73864352703094,
+        4.97550010681152
+      ]
+    },
+    {
+      "png": "guard.png",
+      "bytes": 1037119,
+      "sha256": "4b5d58d9f7c6d6d5ecfc051f15ef46793ca4e0187366253ea1e4eb43d533b4c6",
+      "step": 157,
+      "clock": 93,
+      "input_sha256": "e34d97947fa310af85069c25d670873b1eb58cb8447600bc7ea7acbf70f9e144",
+      "freeze": 4,
+      "hp": [
+        100,
+        98
+      ],
+      "camera": [
+        0.186198890209198,
+        1.73419630527496,
+        4.8689866065979
+      ]
+    },
+    {
+      "png": "echo.png",
+      "bytes": 997564,
+      "sha256": "fec298d761defdf1e48019aa579427d815e89a0359ec06e58fd8824d995da0a1",
+      "step": 236,
+      "clock": 172,
+      "input_sha256": "ec80e4c1bd468c0b6e5abc21e448f780a53848c391bf17338a5d28f98e7655c8",
+      "freeze": 7,
+      "hp": [
+        89,
+        98
+      ],
+      "camera": [
+        -0.301361888647079,
+        1.93094623088837,
+        5.48215007781982
+      ]
+    }
+  ]
+}

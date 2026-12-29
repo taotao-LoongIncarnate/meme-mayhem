@@ -1,0 +1,282 @@
+{
+ "status": "SELFTEST_OK",
+ "source": {
+  "190": {
+   "0": {
+    "file": "final.tsv.wall_0_0.29.json",
+    "sha256": "1dc033ebd0020a97c932145747e08c694c011531255d83f94aa6a53dfc8475ce"
+   },
+   "1": {
+    "file": "final.tsv.wall_1_0.29.json",
+    "sha256": "528cde0759bdad1b84c9818758342814765efd0ce5e2d3399c33c729f011544b"
+   }
+  },
+  "191": {
+   "0": {
+    "file": "final.tsv.wall_0_0.30.json",
+    "sha256": "db95db6c08274fa3118e4b9d67ae17e55cac7be2aaf391fe9f3b0925ea7d1cfc"
+   },
+   "1": {
+    "file": "final.tsv.wall_1_0.30.json",
+    "sha256": "db060f730f81f784e78d8618ffd640d816117a0c4f8a22cd0dd77bc362183d7d"
+   }
+  },
+  "193": {
+   "0": {
+    "file": "final.tsv.wall_0_0.32.json",
+    "sha256": "646be8457e0fb3e759f5727b1e83a82182eb7f5758725062f91bb7742d89d40b"
+   },
+   "1": {
+    "file": "final.tsv.wall_1_0.32.json",
+    "sha256": "3dcd232f119fb7b842147c63adb833f642495a926b743b4292fb6663b65aae8e"
+   }
+  }
+ },
+ "history": "Historical depths from strike5414_touch.json and strike_touch_5414d48c_before.json; fresh projected masks, six ray votes, closest witness and side matching.",
+ "seats": {
+  "190": {
+   "0": {
+    "projection": {
+     "overlap_px": 259,
+     "hand_in_front_px": 259,
+     "glove_in_front_px": 0
+    },
+    "camera_error_px": 0.00007198251016810278,
+    "unique_glove_positions": 2072,
+    "inside": 0,
+    "source_tick": 190,
+    "oath": [
+     "throw",
+     29
+    ],
+    "echo": [
+     "hit",
+     24
+    ],
+    "status": "PROJECTION_ONLY"
+   },
+   "1": {
+    "projection": {
+     "overlap_px": 259,
+     "hand_in_front_px": 259,
+     "glove_in_front_px": 0
+    },
+    "camera_error_px": 0.00007837487721357183,
+    "unique_glove_positions": 2072,
+    "inside": 0,
+    "source_tick": 190,
+    "oath": [
+     "throw",
+     29
+    ],
+    "echo": [
+     "hit",
+     24
+    ],
+    "status": "PROJECTION_ONLY"
+   }
+  },
+  "191": {
+   "0": {
+    "projection": {
+     "overlap_px": 248,
+     "hand_in_front_px": 152,
+     "glove_in_front_px": 96
+    },
+    "camera_error_px": 0.00006786505406493298,
+    "unique_glove_positions": 2072,
+    "inside": 581,
+    "source_tick": 191,
+    "oath": [
+     "throw",
+     30
+    ],
+    "echo": [
+     "guard",
+     25
+    ],
+    "deepest": {
+     "bone": "thumb.R",
+     "vertex": 10956,
+     "point_mm": [
+      5208.99506080267,
+      1343.8677122833908,
+      -29.434613260278297
+     ],
+     "nearest_surface_mm": [
+      5256.75735605522,
+      1308.102632394899,
+      -23.96397569221341
+     ],
+     "depth_mm": 59.919159395163966,
+     "screen_xy": [
+      669.9489717125675,
+      317.47676984903865
+     ]
+    },
+    "status": "ENTERED"
+   },
+   "1": {
+    "projection": {
+     "overlap_px": 248,
+     "hand_in_front_px": 152,
+     "glove_in_front_px": 96
+    },
+    "camera_error_px": 0.00007029575398537696,
+    "unique_glove_positions": 2072,
+    "inside": 581,
+    "source_tick": 191,
+    "oath": [
+     "throw",
+     30
+    ],
+    "echo": [
+     "guard",
+     25
+    ],
+    "deepest": {
+     "bone": "thumb.R",
+     "vertex": 10956,
+     "point_mm": [
+      -5208.99506080267,
+      1343.8677122833908,
+      -29.434613260278297
+     ],
+     "nearest_surface_mm": [
+      -5256.75735605522,
+      1308.102632394899,
+      -23.96397569221341
+     ],
+     "depth_mm": 59.919159395163966,
+     "screen_xy": [
+      610.0510282874325,
+      317.47676984903865
+     ]
+    },
+    "status": "ENTERED"
+   }
+  },
+  "193": {
+   "0": {
+    "projection": {
+     "overlap_px": 382,
+     "hand_in_front_px": 217,
+     "glove_in_front_px": 165
+    },
+    "camera_error_px": 0.00007166242978223205,
+    "unique_glove_positions": 2072,
+    "inside": 869,
+    "source_tick": 193,
+    "oath": [
+     "throw",
+     32
+    ],
+    "echo": [
+     "guard",
+     27
+    ],
+    "deepest": {
+     "bone": "thumb.R",
+     "vertex": 10956,
+     "point_mm": [
+      5210.4489372980315,
+      1340.909295344609,
+      -29.68840983773191
+     ],
+     "nearest_surface_mm": [
+      5286.987704927022,
+      1286.4541359479304,
+      -26.599307413545947
+     ],
+     "depth_mm": 93.98451941074845,
+     "screen_xy": [
+      670.4504299296477,
+      314.03751900846424
+     ]
+    },
+    "status": "ENTERED"
+   },
+   "1": {
+    "projection": {
+     "overlap_px": 382,
+     "hand_in_front_px": 217,
+     "glove_in_front_px": 165
+    },
+    "camera_error_px": 0.00006762660414745673,
+    "unique_glove_positions": 2072,
+    "inside": 869,
+    "source_tick": 193,
+    "oath": [
+     "throw",
+     32
+    ],
+    "echo": [
+     "guard",
+     27
+    ],
+    "deepest": {
+     "bone": "thumb.R",
+     "vertex": 10956,
+     "point_mm": [
+      -5210.4489372980315,
+      1340.909295344609,
+      -29.68840983773191
+     ],
+     "nearest_surface_mm": [
+      -5286.987704927022,
+      1286.4541359479304,
+      -26.599307413545947
+     ],
+     "depth_mm": 93.98451941074845,
+     "screen_xy": [
+      609.5495700703523,
+      314.03751900846424
+     ]
+    },
+    "status": "ENTERED"
+   }
+  }
+ },
+ "invalid_inputs": {
+  "wrong_motion": {
+   "status": "INCONCLUSIVE",
+   "reason": "motion or hash list does not match independent pose index"
+  },
+  "unknown_mesh": {
+   "status": "INCONCLUSIVE",
+   "reason": "echo mesh is not the reviewed layout; re-identify vertex regions"
+  },
+  "wrong_pose_hash": {
+   "status": "INCONCLUSIVE",
+   "reason": "pose fingerprint mismatch for tick 190 seat 0"
+  },
+  "wrong_pose_step": {
+   "status": "INCONCLUSIVE",
+   "reason": "wrong seat or simulation step"
+  },
+  "wrong_seat": {
+   "status": "INCONCLUSIVE",
+   "reason": "wrong seat or simulation step"
+  },
+  "missing_pair": {
+   "status": "INCONCLUSIVE",
+   "reason": "missing seat for 190"
+  },
+  "unregistered_tick": {
+   "status": "INCONCLUSIVE",
+   "reason": "missing independently registered pair for 920"
+  },
+  "missing_triangle": {
+   "status": "INCONCLUSIVE",
+   "reason": "missing glove rows or non-finite shell"
+  },
+  "cracked_edge": {
+   "status": "INCONCLUSIVE",
+   "reason": "open or nonmanifold glove"
+  },
+  "flipped_face": {
+   "status": "INCONCLUSIVE",
+   "reason": "inconsistent shell winding"
+  }
+ }
+}

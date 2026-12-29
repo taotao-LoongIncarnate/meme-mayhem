@@ -1,0 +1,77 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ROUND 1 score [1, 0] hp 100/0
+KO elapsed=646 mode=end wins=[1, 0]
+HOLD end+94 mode=pause prior=end clock=94 score=[1, 0] remaining=3994
+OK KO remains frozen until explicit input
+OK guide/settings cancel returns to pending KO
+OK resume exactly once at former clock
+OK KO remainder to next intro
+CONTINUE mode=fight round=2 clock=0 wins=[1, 0] remaining=4500 held=[0, 0]
+OK second round fresh, score retained
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ROUND 1 score [1, 0] hp 100/0
+KO elapsed=646 mode=end wins=[1, 0]
+OK 2P unplug never moves 1P
+HOLD end+1 mode=pause prior=end clock=1 score=[1, 0] remaining=3994
+OK KO remains frozen until explicit input
+OK guide/settings cancel returns to pending KO
+OK resume exactly once at former clock
+OK KO remainder to next intro
+CONTINUE mode=fight round=2 clock=0 wins=[1, 0] remaining=4500 held=[0, 0]
+OK second round fresh, score retained
+ROUND 2 score [2, 0] hp 100/0
+DECIDED mode=result wins=[2, 0] round=2
+OK match decided, focus loss and active detach lead to results, no restart
+OK keyboard rematch from result
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ROUND 1 score [0, 1] hp 0/100
+UNUSED end clock=13 seats=[31, -1] mode=end
+OK idle disconnect leaves KO progressing
+ACTIVE end clock=13 seats=[32, -1] mode=pause notice=手柄 32 断开   ·   手柄 33 接管 1P
+OK active detach latches pending KO, parked pad promoted
+OK returning pad stays parked during KO
+OK solo continue respects score and time
+OK reconnected pad cannot attack from reserve
+OK surviving pad can attack after KO
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK held J confirmation and OS echo do not attack
+OK survivor occupies 1P after original reconnect
+OK no stored analog or guard after promotion
+OK active pad light accepted
+OK practice to selection
+RETURN swaps=0 seats=[41, 42] expected=[41, 42]
+OK borrowed seat restored unless player explicitly swapped
+OK actual guard on local 2P only
+OK local surviving 2P stays in place
+OK 1P keyboard recovery, no stale 2P guard
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK held J confirmation and OS echo do not attack
+OK survivor occupies 1P after original reconnect
+OK no stored analog or guard after promotion
+OK active pad light accepted
+OK practice to selection
+RETURN swaps=1 seats=[41, 42] expected=[41, 42]
+OK borrowed seat restored unless player explicitly swapped
+OK actual guard on local 2P only
+OK local surviving 2P stays in place
+OK 1P keyboard recovery, no stale 2P guard
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK held J confirmation and OS echo do not attack
+OK survivor occupies 1P after original reconnect
+OK no stored analog or guard after promotion
+OK active pad light accepted
+OK practice to selection
+RETURN swaps=2 seats=[42, 41] expected=[42, 41]
+OK borrowed seat restored unless player explicitly swapped
+OK actual guard on local 2P only
+OK local surviving 2P stays in place
+OK 1P keyboard recovery, no stale 2P guard
+EDGES failures=0

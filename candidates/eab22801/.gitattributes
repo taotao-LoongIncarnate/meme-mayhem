@@ -1,0 +1,5 @@
+# Frozen snapshot; keep original file bytes.
+game/** -text !eol
+manifest.json -text !eol
+game.sha256 -text !eol
+files.tsv -text !eol

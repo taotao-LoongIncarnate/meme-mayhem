@@ -1,0 +1,2 @@
+[serial] start pid=12612 headless waited=0.0s free=2864MiB commit_headroom=2637MiB need=1792/1536
+[serial] exit=0 direct_peak_ws=178MiB direct_peak_commit=137MiB

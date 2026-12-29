@@ -1,0 +1,539 @@
+FIXTURE focus_out + focus_in | document "前＋技出盘","餐盘在外时后＋技撤盘","下＋技用蒸汽对空"
+PROBE base 5941a87ca8ea3720dfb7803b7209e3cc3387a3338894b1f60e2a4c266455d321
+PROBE night 941d5a20bb27c2b384038b600281c2f0e950afdbfdb3146f9e7ae6d3720cdea7
+PROBE menus 9bba1f52bfaacc9890b1f738c1cbe01a9258ee88e1744231dd72ac2d1ba6ffd0
+START ext-base
+[serial] exit=0 direct_peak_ws=193MiB direct_peak_commit=136MiB
+
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+PASS|keyboard_start|fight
+PASS|ninth_expiry|[0, 82, "seal", 82]
+PASS|vow_refund|[2.0, 100]
+PASS|vow_input_0|["vow", 55, 100, "绝不重击  0.9 秒  +4"]
+PASS|vow_input_2|["vow", 55, 100, "绝不前进  0.9 秒  +4"]
+PASS|vow_input_1|["vow", 55, 100, "绝不后退  0.9 秒  +4"]
+PASS|vow_input_8|["vow", 55, 100, "绝不防御  0.9 秒  +4"]
+OBS|echo_0|["seal", 1, 93, "快击已留   /   只按技放出"]
+OBS|echo_2|["slide", 0, 93, "餐盘在外   /   后＋技撤盘"]
+OBS|echo_1|["", 0, 100, "轻或重命中   /   只按技留招"]
+OBS|echo_8|["rise", 0, 89, "轻或重命中   /   只按技留招"]
+OBS|jump_vs_lowguard|100
+PASS|oath_walk|
+PASS|oath_crouch|
+PASS|oath_cross|[3.773, 1.815, -1]
+PASS|oath_light_no_autofire|95
+PASS|oath_heavy|[89, 0.0]
+PASS|oath_guard|
+PASS|oath_sweep_stand|
+PASS|oath_sweep_low|
+PASS|oath_air_vs_128|100
+PASS|oath_air_vs_136|92
+PASS|oath_throw_vs_128|[100, 86, "throw", "hit"]
+PASS|oath_throw_vs_33|[100, 100, "block", "block"]
+PASS|oath_throw_vs_4|[100, 100, "throw", "jump"]
+PASS|oath_whiff_locked|
+PASS|oath_trade|
+PASS|oath_under_3|["", 2.99]
+PASS|oath_under_1|["vow", 0.99]
+PASS|oath_meter_cap|3.0
+PASS|oath_ex_0|[["break", true, 0.0], 83]
+PASS|oath_ex_2|[["rush", true, 0.0], 86]
+PASS|oath_ex_1|[["evade", true, 0.0], 86]
+PASS|oath_ex_8|[["parry", true, 0.0], 100]
+PASS|oath_ex_chord|["break", 0.0]
+PASS|oath_super_chord|["pledge", 0.0]
+PASS|echo_walk|
+PASS|echo_crouch|
+PASS|echo_cross|[3.773, 1.815, -1]
+PASS|echo_light_no_autofire|95
+PASS|echo_heavy|[90, 0.077]
+PASS|echo_guard|
+PASS|echo_sweep_stand|
+PASS|echo_sweep_low|
+PASS|echo_air_vs_128|100
+PASS|echo_air_vs_136|92
+PASS|echo_throw_vs_128|[100, 86, "throw", "hit"]
+PASS|echo_throw_vs_33|[100, 100, "block", "block"]
+PASS|echo_throw_vs_4|[100, 100, "throw", "jump"]
+PASS|echo_whiff_locked|
+PASS|echo_trade|
+PASS|echo_under_3|["", 2.99]
+PASS|echo_under_1|["seal", 0.99]
+PASS|echo_meter_cap|3.0
+PASS|echo_ex_0|[["seal", true, 0.0], 88]
+PASS|echo_ex_2|[["slide", true, 0.0], 88]
+PASS|echo_ex_1|[["recall", true, 0.0], 80]
+PASS|echo_ex_8|[["rise", true, 0.0], 84]
+PASS|echo_ex_chord|["seal", 0.0]
+PASS|echo_super_chord|["super", 0.0]
+PASS|oath_LL_H|[["light", 1, 95, 17], ["light", 2, 90, 17], ["heavy", 3, 80, 20]]
+PASS|oath_L_H_EX_rush|[["light", 1, 95, 17], ["heavy", 2, 84, 20], ["rush", 3, 72, 19]]
+PASS|oath_L_H_EX|[["light", 1, 95, 17], ["heavy", 2, 84, 20], ["break", 3, 69, 25]]
+PASS|echo_LLL_H|[["light", 1, 95, 17], ["light", 2, 90, 17], ["light", 3, 86, 17], ["upper", 4, 79, 22]]
+PASS|echo_L_H_steam|[["light", 1, 95, 17], ["upper", 2, 85, 22], ["rise", 3, 75, 21]]
+PASS|oath_L_H_vow|[["light", 1, 95, 17], ["heavy", 2, 84, 20], ["vow", 2, 84, 5]]
+PASS|echo_L_H_bank|[["light", 1, 95, 17], ["upper", 2, 85, 22], ["bank", 2, 85, 10]]
+PASS|guide_old_text|轻击命中 → 重击 → 技能，逐次按下
+PASS|guide_old_text|最多等四秒
+PASS|guide_old_text|下＋技命中存末击
+PASS|guide_old_text|前＋技突进，后＋技对空
+PASS|break_break_18|["break", [15, 3.58172190400482, 100, 0.645, 13, 3]]
+PASS|break_break_190|["break", [21, 4.54020893662243, 100, 0.645, 180, 9]]
+PASS|gain_break|[[15, 3.58172190400482, 100, 0.645, 13, 3], [21, 4.54020893662243, 100, 0.645, 180, 9]]
+PASS|heavy_push_gain|[[15, 3.58172190400482, 100, 0.645, 13, 3], [21, 4.54020893662243, 100, 0.645, 180, 9]]
+PASS|break_rush_18|["rush", [12, 2.8018753386851, 100, 1.275, 13, 3]]
+PASS|break_rush_190|["rush", [18, 3.13173792633463, 100, 1.605, 180, 9]]
+PASS|gain_rush|[[12, 2.8018753386851, 100, 1.275, 13, 3], [18, 3.13173792633463, 100, 1.605, 180, 9]]
+PASS|rush_distance|[1.91, 2.57]
+PASS|break_evade_18|["evade", [15, 1.75832555370896, 100, -0.61, 13, 3]]
+PASS|break_evade_190|["evade", [21, 1.75832555370896, 100, -0.61, 180, 9]]
+PASS|gain_evade|[[15, 1.75832555370896, 100, -0.61, 13, 3], [21, 1.75832555370896, 100, -0.61, 180, 9]]
+PASS|break_parry_18|["parry", [18, 2.51213285476866, 100, 0.41333333333333, 13, 3]]
+PASS|break_parry_190|["parry", [24, 2.51213285476866, 100, 0.41333333333333, 180, 9]]
+PASS|gain_parry|[[18, 2.51213285476866, 100, 0.41333333333333, 13, 3], [24, 2.51213285476866, 100, 0.41333333333333, 180, 9]]
+PASS|throw_beats_parry|[86, 100]
+PASS|interrupted_oath_charge|[[95, 1, -1, "只按技  或  前、后、下＋技 立誓"], "", 0]
+PASS|new_vow_resets_charge|[1, 15]
+PASS|pledge_start_20|[0.0, 300]
+PASS|pledge_finish_20|[0, 0.0, 73]
+PASS|pledge_start_260|[0.0, 300]
+PASS|pledge_finish_260|[0, 0.0, 61]
+PASS|pledge_wait_bonus|[27, 39]
+PASS|refund_not_early|[1, 0.0]
+PASS|refund_on_300|[0, 2.0]
+PASS|refund_only_once|
+PASS|pledge_last_live_tick|[0.0, 60]
+PASS|store_16_guard_0|[1, 95, 82, 0]
+PASS|store_16_guard_128|[1, 95, 93, 0]
+PASS|store_32_guard_0|[2, 90, 73, 0]
+PASS|store_32_guard_128|[2, 90, 88, 0]
+PASS|block_no_stock|0
+PASS|release_whiff_spent|[93, 93, 0]
+PASS|no_phantom_plate|[100, 0]
+PASS|slide_recall|[5.5, 93, 85, 0]
+PASS|jump_plate|100
+PASS|steam_anti_air|[89, 1.463]
+PASS|eight_and_free_0|[0.0, 9, 82, 280, "", 0]
+PASS|delayed_ninth_0|[9.896, 62, 0, 0]
+PASS|eight_and_free_128|[0.0, 9, 82, 280, "", 0]
+PASS|delayed_ninth_128|[9.896, 80, 0, 0]
+PASS|guard_super_no_ninth|[0.0, 0, 98]
+PASS|interface_controls|
+PASS|pledge_defense_128|98
+PASS|ninth_defense_128|80
+PASS|plate_both_legs_defense_128|100
+PASS|pledge_defense_4|100
+PASS|ninth_defense_4|82
+PASS|plate_both_legs_defense_4|100
+PASS|guard_steam|100
+PASS|parry_incoming_f8|[100, 81]
+PASS|parry_incoming_f9|[92, 100]
+PASS|eight_window|[8, 300]
+PASS|ninth_last_visible|[9, 1]
+PASS|ninth_timeout|[0, 0]
+PASS|vow_parries_ninth|[84, 82, 0, -1]
+PASS|upper_ex_late_guard|[2, 0, 68, 0.35]
+PASS|held_no_accidental_break|
+PASS|blocked_heavy_punish|[92, 100]
+PASS|corner_five_escape|[[5, 31, 21, 72], 1.3868, 72]
+PASS|guard_stun_end_oath|[2, 84, "hit"]
+PASS|guard_stun_end_echo|[2, 85, "hit"]
+PASS|pause_freezes|[42, 4458, 35, 100]
+PASS|guide_pause|
+PASS|resume_no_leak|
+PASS|focus_out|
+PASS|pause_restart|
+ROUND 1 score [1, 0] hp 100/95
+ROUND 2 score [2, 0] hp 100/95
+PASS|best_of_three_false|
+PASS|rematch_swap_false|
+ROUND 1 score [1, 0] hp 100/95
+ROUND 2 score [2, 0] hp 100/95
+PASS|best_of_three_true|
+PASS|rematch_swap_true|
+ROUND 1 score [0, 0] hp 100/100
+PASS|draw|
+PASS|p2_numpad|95
+PASS|menu_return|
+PASS|training_guard|
+PASS|training_switch_reset|
+PASS|corner_echo_false|[288, 43, 2]
+PASS|corner_echo_true|[288, 64, 3]
+PASS|cpu_54_rounds|[[26, 28, 0], 3743, { "vow": 217, "seal": 285, "rush": 54, "release": 76, "upper": 236, "break": 205, "slide": 81, "recall": 53, "parry": 9, "sweep": 435, "heavy": 188, "light": 314, "super": 128, "throw": 14, "ninth": 27, "pledge": 57, "rise": 34, "bank": 8, "evade": 7, "air": 38, "counter": 3 }]
+BASELINE|144|failures=0
+PASS|oath_cross_forward_plate|[1, 1, 93]
+PASS|oath_cross_back_recall|["recall", 85]
+PASS|cross_vow_0_true|[1, 1, "rush"]
+PASS|cross_vow_0_false|[2, 2, "evade"]
+PASS|oath_reverse_tech|["block", "block"]
+PASS|echo_cross_forward_plate|[0, -1, 93]
+PASS|echo_cross_back_recall|["recall", 85]
+PASS|cross_vow_1_true|[2, 1, "rush"]
+PASS|cross_vow_1_false|[1, 2, "evade"]
+PASS|echo_reverse_tech|["block", "block"]
+PASS|hold_oath_32|[1, 0, 3.0, 89, 0]
+PASS|hold_oath_4|[0, 1, 3.0, 100, 0]
+PASS|hold_oath_64|[1, 0, 3.0, 100, 0]
+PASS|hold_oath_192|[1, 0, 2.0, 83, 0]
+PASS|hold_oath_96|[1, 0, 2.0, 100, 0]
+PASS|chord_oath_96_64_1|["pledge", 0.0]
+PASS|chord_oath_96_64_2|["pledge", 0.0]
+PASS|chord_oath_96_32_1|["pledge", 0.0]
+PASS|chord_oath_96_32_2|["pledge", 0.0]
+PASS|chord_oath_192_64_1|["break", 2.0]
+PASS|chord_oath_192_64_2|["break", 2.0]
+PASS|chord_oath_192_128_1|["break", 2.0]
+PASS|chord_oath_192_128_2|["break", 2.0]
+PASS|insufficient_no_fallback_oath|
+PASS|hold_echo_32|[1, 0, 3.0, 90, 0]
+PASS|hold_echo_4|[0, 1, 3.0, 100, 0]
+PASS|hold_echo_64|[1, 0, 3.0, 93, 1]
+PASS|hold_echo_192|[1, 0, 2.0, 88, 1]
+PASS|hold_echo_96|[1, 0, 0.0, 82, 0]
+PASS|chord_echo_96_64_1|["super", 0.0]
+PASS|chord_echo_96_64_2|["super", 0.0]
+PASS|chord_echo_96_32_1|["super", 0.0]
+PASS|chord_echo_96_32_2|["super", 0.0]
+PASS|chord_echo_192_64_1|["seal", 2.0]
+PASS|chord_echo_192_64_2|["seal", 2.0]
+PASS|chord_echo_192_128_1|["seal", 2.0]
+PASS|chord_echo_192_128_2|["seal", 2.0]
+PASS|insufficient_no_fallback_echo|
+PASS|release_held_once|[80, 0]
+PASS|freeze_static_2_0|
+PASS|freeze_edge_2_0|[4, "rush", -1]
+PASS|freeze_static_2_1|
+PASS|freeze_edge_2_1|[4, "rush", -1]
+PASS|freeze_static_2_2|
+PASS|freeze_edge_2_2|[4, "rush", -1]
+PASS|freeze_static_2_3|
+PASS|freeze_edge_2_3|[4, "rush", -1]
+PASS|freeze_edge_2_4|[4, "rush", -1]
+PASS|freeze_static_1_0|
+PASS|freeze_edge_1_0|[4, "evade", -1]
+PASS|freeze_static_1_1|
+PASS|freeze_edge_1_1|[4, "evade", -1]
+PASS|freeze_static_1_2|
+PASS|freeze_edge_1_2|[4, "evade", -1]
+PASS|freeze_static_1_3|
+PASS|freeze_edge_1_3|[4, "evade", -1]
+PASS|freeze_edge_1_4|[4, "evade", -1]
+PASS|freeze_static_128_0|
+PASS|freeze_edge_128_0|[4, "parry", -1]
+PASS|freeze_static_128_1|
+PASS|freeze_edge_128_1|[4, "parry", -1]
+PASS|freeze_static_128_2|
+PASS|freeze_edge_128_2|[4, "parry", -1]
+PASS|freeze_static_128_3|
+PASS|freeze_edge_128_3|[4, "parry", -1]
+PASS|freeze_edge_128_4|[4, "parry", -1]
+PASS|first_guardable_oath|[95, "block"]
+PASS|freeze_attack_buffer_oath|[7, "light"]
+PASS|resume_attack_oath|heavy
+PASS|first_guardable_echo|[95, "block"]
+PASS|freeze_attack_buffer_echo|[7, "light"]
+PASS|resume_attack_echo|upper
+PASS|timer_hud_oath|再按重＋技  0.1 秒
+PASS|last_frame_release_oath|["super", 60, 0.0, 0.0]
+PASS|post_deadline_oath|["", 2.0]
+PASS|freeze_final_tick_oath|[4, 1, 17, 7]
+PASS|locked_expiry_oath|[[0, 0, 0, 2.26], "", 2.26]
+PASS|timer_hud_echo|8/9   0.1 秒   /   只按技追击
+PASS|last_frame_release_echo|["ninth", 62, 0.0, 0.35]
+PASS|post_deadline_echo|["seal", 0.0]
+PASS|freeze_final_tick_echo|[4, 1, 17, 7]
+PASS|locked_expiry_echo|[[0, 0, 0, 0.26], "", 0.26]
+PASS|chip_nonlethal|[1, -1]
+ROUND 1 score [1, 0] hp 100/95
+PASS|last_round_tick_hit|[0, 95]
+PASS|charged_chord_0|[["break", 9, true, 0.0, 74, 100], ["break", 9, true, 0.0, 74, 100], ["break", 9, true, 0.0, 74, 100]]
+PASS|charged_chord_2|[["rush", 9, true, 0.0, 77, 100], ["rush", 9, true, 0.0, 77, 100], ["rush", 9, true, 0.0, 77, 100]]
+PASS|charged_chord_1|[["evade", 9, true, 0.0, 74, 100], ["evade", 9, true, 0.0, 74, 100], ["evade", 9, true, 0.0, 74, 100]]
+PASS|charged_chord_8|[["parry", 9, true, 0.0, 71, 100], ["parry", 9, true, 0.0, 71, 100], ["parry", 9, true, 0.0, 71, 100]]
+PASS|charged_guard_first_0|[["break", 9, true, 0.0, 74, 100], ["break", 9, true, 0.0, 74, 100], ["break", 9, true, 0.0, 74, 100]]
+PASS|charged_guard_first_2|[["rush", 9, true, 0.0, 77, 100], ["rush", 9, true, 0.0, 77, 100], ["rush", 9, true, 0.0, 77, 100]]
+PASS|charged_guard_first_1|[["evade", 9, true, 0.0, 74, 100], ["evade", 9, true, 0.0, 74, 100], ["evade", 9, true, 0.0, 74, 100]]
+PASS|charged_guard_first_8|[["parry", 9, true, 0.0, 71, 100], ["parry", 9, true, 0.0, 71, 100], ["parry", 9, true, 0.0, 71, 100]]
+PASS|integrated_assets|[&"LanternQuay", "oath", "echo"]
+PASS|fast_default|
+PASS|demo_start|
+PASS|demo_ignore_inputs|[180, 100]
+QUALITY fast=false 3D=1.0 MSAA=2
+PASS|demo_quality_high|
+PASS|demo_charged_hit|79
+PASS|demo_auto_next|
+PASS|demo_eight|8/9   4.3 秒   /   只按技追击
+PASS|demo_guard_chip|
+PASS|demo_left|
+PASS|demo_right|
+PASS|demo_restore_original|
+PASS|demo_restore_echo|
+PASS|demo_enter_during_barrage|
+QUALITY fast=true 3D=1.0 MSAA=1
+PASS|practice_fast_again|
+PASS|training_plate_reset|
+PASS|training_switch_ninth|
+PASS|training_pledge_reset|
+PASS|practice_ko_wait|
+PASS|practice_auto_reset|
+PASS|practice_exit|
+PASS|dirty_round_false_0|
+ROUND 1 score [1, 0] hp 100/95
+PASS|between_rounds_false|
+PASS|dirty_round_false_1|
+ROUND 2 score [2, 0] hp 100/95
+PASS|clean_rematch_false|
+PASS|no_input_leak_false|
+PASS|dirty_round_true_0|
+ROUND 1 score [1, 0] hp 100/82
+PASS|between_rounds_true|
+PASS|dirty_round_true_1|
+ROUND 2 score [2, 0] hp 100/82
+PASS|clean_rematch_true|
+PASS|no_input_leak_true|
+PASS|interface_and_guide|[]
+PASS|training_route_0|["oath", 3, 80, 3.0]
+PASS|training_route_1|["oath", 3, 72, 2.0]
+PASS|training_route_2|["echo", 4, 79, 3.0]
+PASS|training_route_3|["echo", 3, 75, 3.0]
+QA_DONE|cases=272 failures=0
+
+START ext-night
+[serial] exit=0 direct_peak_ws=175MiB direct_peak_commit=131MiB
+
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+PASS|dual_throw_outside_oath|[1.109, ["heavy", "upper"], 90, 100]
+PASS|dual_throw_inside_oath|[100, 100, 13, 13]
+PASS|dual_throw_outside_echo|[1.109, ["upper", "heavy"], 100, 90]
+PASS|dual_throw_inside_echo|[100, 100, 13, 13]
+PASS|dual_guard_53_false|["guard", "block", 100]
+PASS|dual_guard_53_true|["guard", "block", 100]
+PASS|dual_guard_4194443_false|["guard", "block", 100]
+PASS|dual_guard_4194443_true|["guard", "block", 100]
+OBS|physical_digit1_logical_ampersand|["light", 95]
+PASS|top_row_digit1|["light", 95]
+OBS|physical_A_held_after_logical_A_released|["walk", [1, 0]]
+OBS|physical_top_49|["light", 16]
+PASS|top_row_49|["light", 16]
+OBS|physical_top_50|["upper", 32]
+PASS|top_row_50|["upper", 32]
+OBS|physical_top_51|["seal", 64]
+PASS|top_row_51|["seal", 64]
+OBS|physical_top_53|["guard", 128]
+PASS|top_row_53|["guard", 128]
+PASS|logical_Z_physical_W|[0.0, "jump"]
+OBS|pad_axis_button|[[0, 0], "idle", "idle"]
+OBS|p2_left_right_2|["idle", "upper"]
+OBS|p2_left_tap_then_right_2_same_tick|[2, "upper"]
+PASS|p2_right_2_one_tick_later|[2, "upper"]
+PASS|p2_back_2|upper
+OBS|separate_taps_same_tick|["upper", 1.0, []]
+PASS|six_key_dual_ex|["rush", "slide", 0.0, 0.0]
+PASS|pause_frozen_false|["pause", 4480, 4480]
+PASS|no_menu_leak_false|["", ""]
+OBS|guard_held_resume_focus_false|["idle", 95]
+OBS|combo_buffer_resume_focus_false|[[3, 7], "", 95, 1]
+PASS|no_pause_buffer_false|[95, 1]
+PASS|pause_frozen_true|["pause", 4480, 4480]
+PASS|no_menu_leak_true|["", ""]
+OBS|guard_held_resume_focus_true|["idle", 95]
+OBS|combo_buffer_resume_focus_true|[[3, 7], "", 95, 1]
+PASS|no_pause_buffer_true|[95, 1]
+PASS|guide_focus_exit|["fight", 100, 100]
+PASS|guard_repress_on_resume|[100, "block"]
+PASS|jump_throw_tick_5|[100, "jump"]
+PASS|jump_throw_tick_6|[86, "hit"]
+PASS|tech_lag_0|[100, 100, "block", "block"]
+PASS|tech_lag_1|[100, 86, "throw", "hit"]
+PASS|ex_parry_light_f8|[100, 76, 0.0]
+PASS|ex_parry_throw_f8|[86, 100, 0.26]
+PASS|ex_parry_light_f9|[92, 100, 0.26]
+PASS|ex_parry_throw_f9|[83, 100, 0.26]
+OBS|practice_nonoverlap_same_tick|["heavy", 0, 3.0]
+PASS|practice_nonoverlap_next_tick|["heavy", 0, 3.0]
+PASS|practice_real_overlap_next_tick|["pledge", 300, 0.0]
+PASS|practice_overlap_first_75_release_false|["pledge", 300, 0.0]
+PASS|practice_overlap_first_75_release_true|["pledge", 300, 0.0]
+PASS|practice_overlap_first_76_release_false|["pledge", 300, 0.0]
+PASS|practice_overlap_first_76_release_true|["pledge", 300, 0.0]
+PASS|tab_held_skill|[0, 0]
+PASS|reset_during_barrage|[true, 3.0, 100]
+OBS|practice_reentry_dummy|[0, 100]
+PASS|demo_enter_held_after_focus|[true, [0, 0], 0, -0.595]
+PASS|demo_to_match_held|["fight", [0, 0], 1.0]
+NIGHT_DONE|cases=43 failures=0
+
+START ext-save
+[serial] exit=0 direct_peak_ws=181MiB direct_peak_commit=137MiB
+
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+PASS|save.defaults|
+QUALITY fast=false 3D=1.0 MSAA=2
+PASS|save.runtime_to_draft|{ "fast": false, "muted": true, "volume": 100, "fullscreen": false, "shake": 100, "reduce_flash": false }
+PASS|save.preview_isolated|
+PASS|save.cancel|
+PASS|save.pad_commit|70
+PASS|save.default_staged|
+PASS|save.cancel_default|
+QUALITY fast=true 3D=1.0 MSAA=1
+PASS|save.unsaved_shortcuts|
+MENU_DONE|save|cases=8 failures=0
+
+START ext-restart
+[serial] exit=0 direct_peak_ws=176MiB direct_peak_commit=133MiB
+
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+QUALITY fast=false 3D=1.0 MSAA=2
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+PASS|restart.read_saved_on_process_start|[70, true, false]
+QUALITY fast=true 3D=1.0 MSAA=1
+PASS|restart.keyboard_commit|
+PASS|restart.freeze_f4|
+PASS|restart.return_f4|
+PASS|restart.unfocused_reject|
+PASS|restart.focus_stays_paused|
+PASS|restart.unplug_stays_paused|
+PASS|restart.continue_keyboard|
+MENU_DONE|restart|cases=8 failures=0
+
+START ext-pad
+[serial] exit=0 direct_peak_ws=182MiB direct_peak_commit=138MiB
+
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+PASS|pad.demo_to_practice|
+PASS|pad.ls_lesson_lb_reset|A 命中  →  X
+PASS|pad.pad_confirm|["确认成功，命中后接重", "A   X"]
+PASS|pad.xy_ninth|[9, 62]
+PASS|pad.forward_yb|["rush", true, 2.0]
+PASS|pad.rs_swap_rb_dummy|
+PASS|pad.guide|
+PASS|pad.pause_settings|
+PASS|pad.return_menu|
+PASS|pad.swap_seats|[-1, 3]
+PASS|pad.hotplug_other_slot|[7, 3]
+PASS|pad.opposite_slots|["vow", "slide"]
+PASS|pad.disconnect_p2|[7, -1]
+PASS|pad.removed_cannot_attack|
+PASS|pad.keyboard_after_loss|light
+PASS|pad.pad_while_unfocused|
+PASS|pad.center_required|[0, 1]
+PASS|pad.single_pad_auto_first|[3, -1]
+PASS|pad.single_pad_restore_second|[-1, 3]
+MENU_DONE|pad|cases=19 failures=0
+
+START ext-coach
+[serial] exit=0 direct_peak_ws=176MiB direct_peak_commit=132MiB
+
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+PASS|coach.initial|
+PASS|coach.oath_mechanic|["反悔推掌命中，蓄力加成 +9", 1, 21]
+PASS|coach.oath_no_early_credit|["重击按早了。先看到轻击命中，再按重", 2]
+PASS|coach.oath_stop_on_block|停手正确。换站立靶练命中接重
+PASS|coach.oath_confirm|["确认成功，命中后接重", 16]
+PASS|coach.oath_route1|["3 连击成功，合计 20 伤害", 20]
+PASS|coach.oath_no_bank_credit|["这次出了立誓。前＋技＋防要一起按", 2]
+PASS|coach.oath_route2|["3 连击成功，合计 28 伤害", 28]
+PASS|coach.oath_punish|["反打成功，轻击抓到重击收招", 8, 100]
+PASS|coach.oath_hide|
+PASS|coach.oath_restore|
+PASS|coach.echo_mechanic|["留击释放命中", 1, 13]
+PASS|coach.echo_no_early_credit|["重击按早了。先看到轻击命中，再按重", 2]
+PASS|coach.echo_stop_on_block|停手正确。换站立靶练命中接重
+PASS|coach.echo_confirm|["确认成功，命中后接重", 15]
+PASS|coach.echo_route1|["4 连击成功，合计 21 伤害", 21]
+PASS|coach.echo_no_bank_credit|["这次留了上挑。按下＋技才能接蒸汽", 2]
+PASS|coach.echo_route2|["3 连击成功，合计 25 伤害", 25]
+PASS|coach.echo_punish|["反打成功，轻击抓到重击收招", 8, 100]
+PASS|coach.bank_eight|["已留第九击，收招后 5 秒内只按技", 18]
+PASS|coach.ninth|["第九击命中", 20]
+PASS|coach.echo_hide|
+PASS|coach.echo_restore|
+PASS|coach.new_session|
+MENU_DONE|coach|cases=24 failures=0
+
+START ext-match
+[serial] exit=0 direct_peak_ws=176MiB direct_peak_commit=132MiB
+
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+PASS|match.jump_cross|[2.047, 0.879, -1, 1]
+PASS|match.oath_after_cross|[87, -1]
+PASS|match.p2_return_after_cross|[93, 85, 0]
+ROUND 1 score [1, 0] hp 85/0
+ROUND 2 score [2, 0] hp 100/0
+PASS|match.real_result|["result", [2, 0], 2]
+PASS|match.swap_after_result|["echo", "oath", [0, 0]]
+PASS|match.rematch_both_skills|[98, 6]
+PASS|match.restart_clears|
+MENU_DONE|match|cases=7 failures=0
+
+START ext-cue
+[serial] exit=0 direct_peak_ws=176MiB direct_peak_commit=133MiB
+
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+PASS|cue.empty_recall|["无盘可撤 · 先按前＋技", "无盘可撤 · 先按前＋技", 0]
+PASS|cue.second_slide|["盘在外 · 后＋技收回", "盘在外 · 后＋技收回", 73]
+PASS|cue.second_recall|["餐盘回程中", "餐盘回程中", -26]
+PASS|cue.recovered|[0, 85]
+MENU_DONE|cue|cases=4 failures=0
+
+REGRESSION 385 PASS
+PROBE extra 7ad297089349b2467ef607645bbc84433d481c2f45078f2a35ef17dafa67427d
+START ext-extra
+[serial] exit=0 direct_peak_ws=176MiB direct_peak_commit=132MiB
+
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PACK|false|false|true|assets=43|excluded_scripts=23
+PASS|extra.assets|[[], []]
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+PASS|extra.modules|
+PASS|extra.f4|
+PASS|extra.oath_input|["L", "松开方向，只按技能立下重击誓言"]
+PASS|extra.oath_wait|180
+PASS|extra.oath_damage|["K", 79]
+PASS|extra.eight_start|["K + L", "满气发动，打完八击先留一手"]
+PASS|extra.eight_finish|["第九击已留，等收招和硬直结束", 9, 82, 8]
+PASS|extra.both_free|[[84, 3, "super", true, 10], 98, 98, []]
+PASS|extra.ninth_prompt|["1P  L", "2P 按 5 防御第九击"]
+PASS|extra.ninth_guard|[234, 80, "2P 按 5 挡住第九击，只掉 2 点血"]
+PASS|extra.one_pad|["1P  Y", "2P 按 5 挡住第九击，只掉 2 点血"]
+PASS|extra.two_pads|["1P  Y", "2P 按 B 挡住第九击，只掉 2 点血"]
+PASS|extra.cycle|
+PASS|extra.idle|T 站立   R 复位   Tab 换人   F1 招表   F5 换课
+PASS|extra.oath_dummy|["T 切到连续重击靶，再站防", "等重击打在防御上，再按轻击"]
+PASS|extra.oath_hide|T 站立   R 复位   Tab 换人   F1 招表   F5 显示
+PASS|extra.oath_restore|T 站立   R 复位   Tab 换人   F1 招表   F5 换课
+PASS|extra.echo_dummy|["RB 切到连续重击靶，再站防", "等重击打在防御上，再按轻击"]
+PASS|extra.echo_hide|RB 站立   LB 复位   RS 换人   Back 招表   LS 显示
+PASS|extra.echo_restore|RB 站立   LB 复位   RS 换人   Back 招表   LS 换课
+PASS|extra.practice_disconnect|
+PASS|extra.plate_missing|无盘可撤 · 先按前＋技
+PASS|extra.plate_out|盘在外 · 后＋技收回
+PASS|extra.plate_returning|餐盘回程中
+PASS|extra.challenge|2
+EXTRA_DONE|cases=26 failures=0
+

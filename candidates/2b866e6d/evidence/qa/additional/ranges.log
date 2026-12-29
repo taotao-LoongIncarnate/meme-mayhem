@@ -1,0 +1,11 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+FAIL chain-6-settings-6 echo chain
+FAIL chain-6-menu-16 echo chain
+FAIL palm-6-focus-6 palm chain
+FAIL chain-6-settings-6 echo chain
+FAIL chain-6-menu-16 echo chain
+FAIL palm-6-focus-6 palm chain
+RANGE trials=104 paused=842 errors=6

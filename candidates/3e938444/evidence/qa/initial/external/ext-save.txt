@@ -1,0 +1,1 @@
+[serial] exit=2 direct_peak_ws=104MiB direct_peak_commit=66MiB

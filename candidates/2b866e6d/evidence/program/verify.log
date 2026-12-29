@@ -1,0 +1,11 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Shader reflection ["cloth_map", "finish", "alternate", "impact"]
+ASSET echo 30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d
+Pair echo slots=7 poses=160 draw_overrides=5 cloth=1
+ASSET oath 406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797
+Pair oath slots=7 poses=160 draw_overrides=7 cloth=1
+BODY echo 30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d
+BODY oath 406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797
+BODY calls=216 errors=0
+FINISH pairs=2 checks=4254 failures=0

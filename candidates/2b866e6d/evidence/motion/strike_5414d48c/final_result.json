@@ -1,0 +1,139 @@
+{
+  "sha256": {
+    "visual/fighter_motion.gd": "5414d48c195f79f7c9a03d9d85c72d817430bb0a97d35a7216adabb33df13c01",
+    "fighters/oath.glb": "406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797",
+    "fighters/echo.glb": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d",
+    "combat/duel.gd": "aeb06175aa32b83a5041107cbf4693fa6f8d321ff415aae1e746dd70aa041e15",
+    "visual/body.gd": "0380e1a7a3e659b51ff4c7fffd60603f2946b6c960a74c5865d3ece30194f259",
+    "main.gd": "5d4640c31f44a3299450b9894af6888ddaea79e93ff29404112e8ebb77a9988e"
+  },
+  "before": "3c773bfe27d4967f343e644211b079331ab0db7a733850e8c47fc16cab10977e",
+  "lanes": 132,
+  "attack_count": {
+    "throw hit": 28,
+    "light miss": 62,
+    "light hit": 30
+  },
+  "same_inputs": 1204,
+  "same_contacts": 274,
+  "frozen": 454,
+  "drift_mm": 0,
+  "mirrors": 2109,
+  "mirror_mm": 0,
+  "continuous": {
+    "wall_EL": [
+      289.8784483082749,
+      "wall_1_4",
+      0,
+      1
+    ],
+    "wall_ER": [
+      191.77827535439945,
+      "wall_1_4",
+      3,
+      4
+    ],
+    "throw_EL": [
+      293.59779812159377,
+      "throw_1_37",
+      0,
+      1
+    ],
+    "throw_ER": [
+      191.57720898169674,
+      "throw_1_37",
+      3,
+      4
+    ],
+    "light_EL": [
+      126.86080668335114,
+      "light_1_29",
+      4,
+      5
+    ],
+    "light_ER": [
+      323.80961012814896,
+      "light_1_26",
+      2,
+      3
+    ]
+  },
+  "edges": {
+    "wall_EL": [
+      210.97599933285306,
+      "wall_1_0",
+      150,
+      0
+    ],
+    "wall_ER": [
+      127.37128936025883,
+      "wall_1_1",
+      151,
+      0
+    ],
+    "throw_EL": [
+      163.39047339435538,
+      "throw_1_45",
+      45,
+      0
+    ],
+    "throw_ER": [
+      85.80176081301445,
+      "throw_1_44",
+      44,
+      0
+    ],
+    "light_EL": [
+      224.77768163398216,
+      "light_1_9",
+      17,
+      19
+    ],
+    "light_ER": [
+      209.9567563310277,
+      "light_1_9",
+      17,
+      19
+    ]
+  },
+  "min_angle": {
+    "wall": [
+      50.71926166398494,
+      "wall_0_2",
+      33
+    ],
+    "throw": [
+      55.1238789374878,
+      "throw_0_40",
+      0
+    ],
+    "light": [
+      52.160280362993575,
+      "light_0_39",
+      1
+    ]
+  },
+  "errors": [],
+  "max_abs_bone_pose_deltas": {
+    "trajectory.tsv.282.0.json": 0.0,
+    "trajectory.tsv.282.1.json": 0.0,
+    "trajectory.tsv.594.0.json": 0.0,
+    "trajectory.tsv.594.1.json": 0.0,
+    "trajectory.tsv.894.0.json": 0.0,
+    "trajectory.tsv.894.1.json": 0.0,
+    "trajectory.tsv.1088.0.json": 0.0,
+    "trajectory.tsv.1088.1.json": 0.0,
+    "trajectory.tsv.1089.0.json": 0.0,
+    "trajectory.tsv.1089.1.json": 0.0,
+    "trajectory.tsv.1090.0.json": 0.0,
+    "trajectory.tsv.1090.1.json": 0.0,
+    "trajectory.tsv.1096.0.json": 0.0,
+    "trajectory.tsv.1096.1.json": 0.0,
+    "trajectory.tsv.1098.0.json": 0.0,
+    "trajectory.tsv.1098.1.json": 0.0,
+    "trajectory.tsv.1099.0.json": 0.0,
+    "trajectory.tsv.1099.1.json": 0.0,
+    "trajectory.tsv.1100.0.json": 0.0,
+    "trajectory.tsv.1100.1.json": 0.0
+  }
+}

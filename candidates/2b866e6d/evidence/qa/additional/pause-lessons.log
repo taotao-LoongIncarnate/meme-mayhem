@@ -1,0 +1,89 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK held J confirmation and OS echo do not attack
+OK ready hint ninth / 已留第九击，倒计时内只按技
+EVIDENCE ninth ready frame=20 event=hit hp=82->62 damage=20 chip=false done=true tip=第九击命中
+OK contact type, damage, completion ninth ready
+OK ready hint ninth / 已留第九击，倒计时内只按技
+EVIDENCE ninth ready frame=20 event=guard hp=82->80 damage=2 chip=true done=false tip=被挡了，换站立靶再试
+OK contact type, damage, completion ninth ready
+OK committed cue ninth / 第九击已放，等命中或格挡
+EVIDENCE ninth last frame=20 event=hit hp=82->62 damage=20 chip=false done=true tip=第九击命中
+OK contact type, damage, completion ninth last
+OK committed cue ninth / 第九击已放，等命中或格挡
+EVIDENCE ninth last frame=20 event=guard hp=82->80 damage=2 chip=true done=false tip=被挡了，换站立靶再试
+OK contact type, damage, completion ninth last
+EVIDENCE ninth post frame=20 event=hit hp=82->62 damage=20 chip=false done=false tip=满气重＋技，留招后松方向只按技
+OK contact type, damage, completion ninth post
+OK no inherited score in hitstop
+EVIDENCE ninth post frame=20 event=guard hp=82->80 damage=2 chip=true done=false tip=满气重＋技，留招后松方向只按技
+OK contact type, damage, completion ninth post
+OK no inherited score in hitstop
+EXPIRED stock=0 done=false tip=未命中，距离太远。靠近再试
+OK expired ninth cannot count
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK held J confirmation and OS echo do not attack
+OK ready hint light / 已留击，收招后松方向只按技
+EVIDENCE light ready frame=16 event=hit hp=95->82 damage=13 chip=false done=true tip=留击释放命中
+OK contact type, damage, completion light ready
+OK ready hint light / 已留击，收招后松方向只按技
+EVIDENCE light ready frame=16 event=guard hp=95->93 damage=2 chip=true done=false tip=被挡了，换站立靶再试
+OK contact type, damage, completion light ready
+OK committed cue light / 留击已放，等命中或格挡
+EVIDENCE light last frame=16 event=hit hp=95->82 damage=13 chip=false done=true tip=留击释放命中
+OK contact type, damage, completion light last
+OK committed cue light / 留击已放，等命中或格挡
+EVIDENCE light last frame=16 event=guard hp=95->93 damage=2 chip=true done=false tip=被挡了，换站立靶再试
+OK contact type, damage, completion light last
+EVIDENCE light post frame=16 event=hit hp=95->82 damage=13 chip=false done=false tip=轻击命中松方向，只按技留招
+OK contact type, damage, completion light post
+OK no inherited score in hitstop
+EVIDENCE light post frame=16 event=guard hp=95->93 damage=2 chip=true done=false tip=轻击命中松方向，只按技留招
+OK contact type, damage, completion light post
+OK no inherited score in hitstop
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK held J confirmation and OS echo do not attack
+OK ready hint upper / 已留击，收招后松方向只按技
+EVIDENCE upper ready frame=16 event=hit hp=90->73 damage=17 chip=false done=true tip=留击释放命中
+OK contact type, damage, completion upper ready
+OK ready hint upper / 已留击，收招后松方向只按技
+EVIDENCE upper ready frame=16 event=guard hp=90->88 damage=2 chip=true done=false tip=被挡了，换站立靶再试
+OK contact type, damage, completion upper ready
+OK committed cue upper / 留击已放，等命中或格挡
+EVIDENCE upper last frame=16 event=hit hp=90->73 damage=17 chip=false done=true tip=留击释放命中
+OK contact type, damage, completion upper last
+OK committed cue upper / 留击已放，等命中或格挡
+EVIDENCE upper last frame=16 event=guard hp=90->88 damage=2 chip=true done=false tip=被挡了，换站立靶再试
+OK contact type, damage, completion upper last
+EVIDENCE upper post frame=16 event=hit hp=90->73 damage=17 chip=false done=false tip=轻击命中松方向，只按技留招
+OK contact type, damage, completion upper post
+OK no inherited score in hitstop
+EVIDENCE upper post frame=16 event=guard hp=90->88 damage=2 chip=true done=false tip=轻击命中松方向，只按技留招
+OK contact type, damage, completion upper post
+OK no inherited score in hitstop
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK held J confirmation and OS echo do not attack
+OK ready hint oath / 蓄力已满，按重推掌
+EVIDENCE oath ready frame=12 event=hit hp=100->79 damage=21 chip=false done=true tip=反悔推掌命中，蓄力加成 +9
+OK contact type, damage, completion oath ready
+OK ready hint oath / 蓄力已满，按重推掌
+EVIDENCE oath ready frame=12 event=guard hp=100->98 damage=2 chip=true done=false tip=被挡了，换站立靶再试
+OK contact type, damage, completion oath ready
+OK committed cue oath / 推掌已出，等命中或格挡
+EVIDENCE oath last frame=12 event=hit hp=100->79 damage=21 chip=false done=true tip=反悔推掌命中，蓄力加成 +9
+OK contact type, damage, completion oath last
+OK committed cue oath / 推掌已出，等命中或格挡
+EVIDENCE oath last frame=12 event=guard hp=100->98 damage=2 chip=true done=false tip=被挡了，换站立靶再试
+OK contact type, damage, completion oath last
+EVIDENCE oath post frame=12 event=hit hp=100->79 damage=21 chip=false done=false tip=松开方向只按技，等满 3 秒再按重
+OK contact type, damage, completion oath post
+OK no inherited score in hitstop
+EVIDENCE oath post frame=12 event=guard hp=100->98 damage=2 chip=true done=false tip=松开方向只按技，等满 3 秒再按重
+OK contact type, damage, completion oath post
+OK no inherited score in hitstop
+LESSONS failures=0

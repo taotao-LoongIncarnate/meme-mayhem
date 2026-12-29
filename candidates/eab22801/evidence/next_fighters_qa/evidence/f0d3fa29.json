@@ -1,0 +1,15 @@
+{
+  "mode": "baseline",
+  "cases": 190,
+  "manual": 59,
+  "missing": [],
+  "mirrors": 0,
+  "unmatched": 0,
+  "freeze_actor_samples": 3616,
+  "contacts": 270,
+  "trajectory": "c1d3dbe13542f2ccf93c1d4fcc743cdf32085deb82cc763098199bdbaad8c996",
+  "flags": {},
+  "event_order": "38cc8bc886a624cf22672da33222e320908fb99e48418b9f0c9337408a77e95e",
+  "case_bytes": "476de2afc10e92d930c66590fdc6d1195512aafc9d743f212460ef44b729d0cb",
+  "matches_f0d3fa29": true
+}

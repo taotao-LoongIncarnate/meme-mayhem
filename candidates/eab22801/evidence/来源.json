@@ -1,0 +1,21 @@
+{
+  "earlier_board": "f946287793901e59748b4de1cecd59cb50290e200087f98fffc5df9ed3cadf28",
+  "exe_sha256": "89abd2c03983b9ddcbc1d27093bcb13f891df9bed3784f840dd8e57cc635f838",
+  "game_zip_sha256": "e1f5c2dea4c91e05b205c874b33465b2ba8305c2242bb5238823bb0383571038",
+  "import_records": "82f54dd79a0e537ce6fcccfb7be05b81f0e299ce7f82ab0021c0d01df79fdd25",
+  "metadata_only": [
+    "batch-init.sh",
+    "modules.txt"
+  ],
+  "observations_zip": "cb112af32911ca480e0fd337c57a03316c6ab3cf362853e298e10002b9bf96c0",
+  "observations_zip_files": 16,
+  "program_records": "696eca438f4d21be006dca24624aa0e1e7d9177f19101306e31f931e361b432f",
+  "project_build": "8c372c877920a4731792bfde99cce9e15e9dd95c",
+  "qa_records": "4be69e39c83fa9e40e50925c3f22abc8937c7b082da073c690450b19737c281c",
+  "reported_issues": [
+    "oath back vow elbow and clipping",
+    "echo grounded foot movement"
+  ],
+  "source": "eab22801856c7a8cdaafb219cc49625ebf85996c5d700eefb9b6413a5215c2cc",
+  "unpacked_files": 9
+}

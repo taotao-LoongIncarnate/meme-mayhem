@@ -1,0 +1,39 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ACTOR oath bones=45 meshes=1
+ACTOR echo bones=45 meshes=1
+INPUT versus,65,2,1
+INPUT versus,75,1,2
+INPUT versus,81,1,0
+INPUT versus,82,0,0
+INPUT versus,90,64,0
+INPUT versus,91,0,0
+INPUT versus,138,0,128
+INPUT versus,145,192,128
+INPUT versus,146,0,128
+INPUT versus,170,0,0
+INPUT versus,202,0,1
+INPUT versus,218,0,0
+INPUT versus,229,0,72
+INPUT versus,230,0,0
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ACTOR oath bones=45 meshes=1
+ACTOR echo bones=45 meshes=1
+INPUT versus,65,2,1
+INPUT versus,75,1,2
+INPUT versus,81,1,0
+INPUT versus,82,0,0
+INPUT versus,90,64,0
+INPUT versus,91,0,0
+INPUT versus,138,0,128
+INPUT versus,145,192,128
+INPUT versus,146,0,128
+INPUT versus,170,0,0
+INPUT versus,202,0,1
+INPUT versus,218,0,0
+INPUT versus,229,0,72
+INPUT versus,230,0,0
+BONES_OK 20

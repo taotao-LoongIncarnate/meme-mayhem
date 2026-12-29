@@ -1,0 +1,8 @@
+28eb4a4e2b805c8ee854e000f22d15bf6940b57acf226827b0eed19865de1ca5  ../../../../../art/playable/echo_v12/cut.py
+a958a2dcc92676b171dd6220cf74311a283706c86091b6e7b934329109f89da3  ../../../../../art/playable/echo_v12/tailor.py
+30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d  ../../../game/fighters/echo.glb
+5d4640c31f44a3299450b9894af6888ddaea79e93ff29404112e8ebb77a9988e  ../../../game/main.gd
+0380e1a7a3e659b51ff4c7fffd60603f2946b6c960a74c5865d3ece30194f259  ../../../game/visual/body.gd
+91a17b9746a2efe24cb5f27a8755464e321d6bf517030db962e9d9575c604cee  ../../../game/visual/fighter_material.gd
+5414d48c195f79f7c9a03d9d85c72d817430bb0a97d35a7216adabb33df13c01  ../../../game/visual/fighter_motion.gd
+ae2b23afda403f7d218b881077a43e05d71b2011fab2c7d5b5fb9753709ac454  ../../../game/visual/fighter_surface.gdshader

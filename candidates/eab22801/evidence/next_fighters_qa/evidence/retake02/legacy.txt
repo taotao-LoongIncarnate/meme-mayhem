@@ -1,0 +1,5 @@
+SCRIPT ERROR: Invalid access to property or key 'batches' on a base object of type 'Node3D (body.gd)'.
+   at: showcase (res://qa_base.gd:782)
+QA_DONE|cases=251 failures=0
+STEP base exit 0
+RuntimeError: base failed

@@ -1,0 +1,175 @@
+{
+  "status": "可用、可回退。独立玩法与连续攻击通过。近投穿掌和格挡拳面侧翻保留，下一版未封版。",
+  "source": "2b866e6d70978f9de056d43542d11a6387bd41737a9a58924aa28e77096f9ab9",
+  "motion": "5414d48c195f79f7c9a03d9d85c72d817430bb0a97d35a7216adabb33df13c01",
+  "independent_qa": "passed_gameplay_and_continuous_attacks",
+  "preferred": false,
+  "prior": "3e938444",
+  "program": {
+    "base": 23,
+    "visual": 4,
+    "extra": [
+      "parry_entry",
+      "boundary",
+      "strike_sweep"
+    ],
+    "initial_sweep": "tester index error",
+    "rerun": {
+      "runs": 362,
+      "peak_mm": 345.83,
+      "freeze": 1934,
+      "drift_mm": 0
+    }
+  },
+  "links": {
+    "manifest_sha256": "2b866e6d70978f9de056d43542d11a6387bd41737a9a58924aa28e77096f9ab9",
+    "motion": "5414d48c195f79f7c9a03d9d85c72d817430bb0a97d35a7216adabb33df13c01",
+    "source_tsv": "d94b937ce97f897e5ebb058625205ab320b296ac5796f7e2a6b76b7e1f83811d",
+    "samples": 20,
+    "matching_rows": 80,
+    "different_fields": 0,
+    "joint_max_error_mm": 7.489013675865408e-05
+  },
+  "capture": {
+    "run": "compact-20261228-032802-674631",
+    "settings": {
+      "width": 1280,
+      "height": 720,
+      "fast": true,
+      "scale_3d": 1.0,
+      "msaa": 1,
+      "max_fps": 60,
+      "vsync_requested": 1,
+      "vsync_observed": 0
+    },
+    "images": [
+      {
+        "png": "opening.png",
+        "bytes": 1056814,
+        "sha256": "41f11eb8917a3357819de095d94ab39d137c02081b0058907218b6d84a3ba543",
+        "step": 64,
+        "clock": 0,
+        "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "freeze": 0,
+        "hp": [
+          100,
+          100
+        ],
+        "camera": [
+          0.0,
+          1.73864352703094,
+          4.97550010681152
+        ]
+      },
+      {
+        "png": "guard.png",
+        "bytes": 1037119,
+        "sha256": "4b5d58d9f7c6d6d5ecfc051f15ef46793ca4e0187366253ea1e4eb43d533b4c6",
+        "step": 157,
+        "clock": 93,
+        "input_sha256": "e34d97947fa310af85069c25d670873b1eb58cb8447600bc7ea7acbf70f9e144",
+        "freeze": 4,
+        "hp": [
+          100,
+          98
+        ],
+        "camera": [
+          0.186198890209198,
+          1.73419630527496,
+          4.8689866065979
+        ]
+      },
+      {
+        "png": "echo.png",
+        "bytes": 997564,
+        "sha256": "fec298d761defdf1e48019aa579427d815e89a0359ec06e58fd8824d995da0a1",
+        "step": 236,
+        "clock": 172,
+        "input_sha256": "ec80e4c1bd468c0b6e5abc21e448f780a53848c391bf17338a5d28f98e7655c8",
+        "freeze": 7,
+        "hp": [
+          89,
+          98
+        ],
+        "camera": [
+          -0.301361888647079,
+          1.93094623088837,
+          5.48215007781982
+        ]
+      }
+    ],
+    "review": "主创已看三帧，Windows 硬件未测",
+    "runtime_matches": 159
+  },
+  "issues": [
+    {
+      "kind": "confirmed_geometry",
+      "label": "近投归防时回响右拇指进入誓约左拳套",
+      "depth_mm": {
+        "190": 0,
+        "191": 59.92,
+        "193": 93.98
+      }
+    },
+    {
+      "kind": "known_visual_issue",
+      "step": 157,
+      "label": "格挡拳面视觉侧翻",
+      "correction_applied": false
+    },
+    {
+      "kind": "diagnosed_fabric_rim_and_skinned_normals",
+      "step": 236,
+      "label": "蒸汽对空时腋下粉色楔形",
+      "attack": "rise",
+      "action": "回响【下＋技·蒸汽对空】",
+      "diagnosis": "指定区域无上臂露肤或背景破洞，紫滚边嵌合 12 条，同点 UV 拆分 3 条。",
+      "report": "qa/sleeve/ARM.md"
+    }
+  ],
+  "windows": {
+    "directory": "dist/Meme-Mayhem-Heroes-2b866e6d",
+    "resources": 104,
+    "exit": 0,
+    "reopened": false,
+    "reported_files": {
+      "Meme-Mayhem.exe": {
+        "sha256": "a253be43917e160999eca0903e7c3863f84a22aedc1db29be2d391217c0bea0d",
+        "bytes": 123003928
+      },
+      "Meme-Mayhem-Heroes-2b866e6d-Windows-x64.zip": {
+        "sha256": "ffbbb1c9d6f4e643fe0ffc69d990c75ea2524627075ed239466d1a86a06ce9a4",
+        "bytes": 58535656
+      }
+    }
+  },
+  "event_correction": {
+    "step": 236,
+    "event": [
+      "hit",
+      0,
+      "rise"
+    ],
+    "attacker": "echo",
+    "attack": "rise",
+    "command": "下＋技",
+    "move": "蒸汽对空",
+    "distinct": "重击上挑 upper",
+    "evidence": "frames/frames.json"
+  },
+  "qa": {
+    "archive": "qa/归档.md",
+    "upstream_matched": 259,
+    "retained": 137,
+    "bones": "qa/hero-bones/index.tsv",
+    "matrix_records": 20,
+    "joint_samples": 1800,
+    "initial_pause_failures": 6,
+    "retimed_pass": 104,
+    "max_advance_mm": 385.361,
+    "requires_visual_review_mm": {
+      "super_exchange": 609.23,
+      "corner_restart": 455.97
+    }
+  }
+}

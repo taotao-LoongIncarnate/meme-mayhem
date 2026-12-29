@@ -1,0 +1,27 @@
+{
+  "source": "3e9384446756a6a6e65ddd243619e883f957123f6ffc4413e9aa16d57637289b",
+  "imported_listing": "1dab5b09b4c669b32c6c52d05172703da008ce83a39c22c519ef5105c50ab08d",
+  "tree": "6a3699bd5ec2549f4efec318120cf60e52d4ebb4d5d888d436e45c0432a4fe85",
+  "raw_frames": "1f34514c4f179ec4f23dd9d9e6b969afba70b0eea614790d370448d70db1f954",
+  "raw_bytes": 82134342,
+  "baseline": "f0d3fa29ca93f572fe39089c9a449bd8fd3cb5986517225e4a942af617828b30",
+  "manual": {
+    "inputs.tsv": "6126a24de2405aa14b41e24f20dfb1761b5140dcb9082c1147cb49f8f1aa5b80",
+    "conditions.tsv": "1ae44214f9a28601c9b1eb89200a5559734e60204eca2d593881d56354ca893d"
+  },
+  "contacts": {
+    "guard": 24,
+    "hit": 246
+  },
+  "engine": "8c7728414c31641c0ce9411dc0e00f2f06915890d7fbf94e63b6592379ee491c",
+  "first_run_failures": [
+    "hero",
+    "clip",
+    "385+26"
+  ],
+  "retry_identical": [
+    "hero.json",
+    "clip.tsv"
+  ],
+  "boundary_result": "FAIL 6/6 above 400 mm on 3 real-input conditions in both directions"
+}

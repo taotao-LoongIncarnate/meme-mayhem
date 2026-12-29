@@ -1,0 +1,16 @@
+{
+  "application/config/name": "0400000012000000e585a8e6988ee6989fe5a4a7e4b9b1e696970000",
+  "application/run/main_scene": "040000000f0000007265733a2f2f6d61696e2e7473636e00",
+  "application/config/features": "220000000200000004000000342e380011000000474c20436f6d7061746962696c69747900000000",
+  "application/run/max_fps": 60,
+  "display/window/size/viewport_width": 1600,
+  "display/window/size/viewport_height": 900,
+  "display/window/size/window_width_override": 1280,
+  "display/window/size/window_height_override": 720,
+  "display/window/stretch/mode": "040000000c00000063616e7661735f6974656d73",
+  "gui/theme/custom": "040000001b0000007265733a2f2f666f6e74732f67616d655f7468656d652e7472657300",
+  "rendering/renderer/rendering_method": "0400000010000000676c5f636f6d7061746962696c697479",
+  "rendering/renderer/rendering_method.mobile": "0400000010000000676c5f636f6d7061746962696c697479",
+  "rendering/anti_aliasing/quality/msaa_3d": 2,
+  "rendering/environment/defaults/default_clear_color": "14000000295c0f3dec51383d0ad7a33d0000803f"
+}

@@ -1,0 +1,12 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+FRAMING idle oath t=1 height=500.761980390518 ratio=69.5502750542387 top=134.371334428961 bottom=635.13331481948
+FRAMING idle echo t=1 height=472.902595320893 ratio=65.6809160167907 top=151.165546402235 bottom=624.068141723128
+FRAMING opening oath t=1 height=501.966269817235 ratio=69.717537474616 top=122.315934563162 bottom=624.282204380397
+FRAMING opening echo t=1 height=473.166319292798 ratio=65.7175443462219 top=140.304149800137 bottom=613.470469092935
+ROUND 1 score [1, 0] hp 100/0
+ROUND 1 score [1, 1] hp 0/100
+SAMPLES 2332 TRACE c67f02d3b9dd84653e87fd4f9daba6174f82cfc7f80c0556cbcc3ca5ef0df1c0 HULL 714/689 ok=true
+CAMERA cases=46 frames=2332 top=6.00921372133516 bottom=80.6637462637183 meter=3.29203129191308 side=13.0596314816748 crosses=5 ok=true

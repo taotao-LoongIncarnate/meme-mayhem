@@ -1,0 +1,9 @@
+{
+  "manifest_sha256": "2b866e6d70978f9de056d43542d11a6387bd41737a9a58924aa28e77096f9ab9",
+  "motion": "5414d48c195f79f7c9a03d9d85c72d817430bb0a97d35a7216adabb33df13c01",
+  "source_tsv": "d94b937ce97f897e5ebb058625205ab320b296ac5796f7e2a6b76b7e1f83811d",
+  "samples": 20,
+  "matching_rows": 80,
+  "different_fields": 0,
+  "joint_max_error_mm": 7.489013675865408e-05
+}

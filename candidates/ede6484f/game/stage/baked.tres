@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Texture2D" path="res://stage/pavement.jpg" id="1"]
+
+[sub_resource type="Shader" id="Baked"]
+code = "shader_type spatial;
+render_mode unshaded, fog_disabled;
+uniform sampler2D paving : source_color, filter_linear_mipmap, repeat_disable;
+varying vec2 pavement_uv;
+void vertex() {
+    // 24 x 12 m overhead bake from the terrace shader, centred on the stage.
+    pavement_uv = VERTEX.xz / vec2(24.,12.) + vec2(.5);
+}
+void fragment() {
+    ALBEDO = texture(paving, pavement_uv, -0.15).rgb * vec3(1.32,1.20,1.28) + vec3(.065,.037,.042);
+}
+"
+
+[resource]
+shader = SubResource("Baked")
+shader_parameter/paving = ExtResource("1")

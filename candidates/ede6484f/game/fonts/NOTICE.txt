@@ -1,0 +1,6 @@
+Quay Arena SC — game UI font subsets, licensed under the SIL Open Font License 1.1.
+Derived from Noto Sans SC, version 2.004. Original copyright and terms in OFL.txt.
+Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'
+Upstream https://github.com/google/fonts/tree/a85815a42757630ce188fdad368c2dfc444d4773/ofl/notosanssc
+Modified for this game: character subsetting, static weights 500/750/900, renamed family.
+All three modified fonts remain under OFL 1.1. No endorsement is implied.

@@ -1,0 +1,31 @@
+{
+  "source": "fc96a5d0983842bd1c6de5d0920e127f87cf408a0eaa7675f7df7dc50015ba64",
+  "files": 141,
+  "imported_files": 193,
+  "imported_listing_sha256": "af83c981f4a796513e489c09c78b27942a8649a553495a224864ba4f84d0fb62",
+  "motion": "52d977132a92420d2c80650df52d9c1462657d3e852626d089438217dbc1eac4",
+  "oath": "406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797",
+  "echo": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d",
+  "shader": "3ff736bc820473b9a2e5afbb28b40f1efe5858b71e06b6356199a683bcfa55fc",
+  "motion_path": "visual/fighter_motion.gd",
+  "import_origin": "517fed6bc0b063c9fbc529c7c18cf3dc2562b7f2208d7c74378e415cbf059734",
+  "parent_imported_listing_sha256": "31f7d518d94e5b9da3e274b15e1e424c8af8441abbfae129b5238290cda2ff0f",
+  "editor_reimport": false,
+  "changed_paths": [
+    "stage/market.gd",
+    "visual/fighter_motion.gd",
+    "visual/fighter_surface.gdshader",
+    "visual/sparks.gd"
+  ],
+  "comparison_source": "2b866e6d70978f9de056d43542d11a6387bd41737a9a58924aa28e77096f9ab9",
+  "comparison_imported_listing_sha256": "8d5265b434bcf3a605dafdfada3014f55881087d9885f9acac873ee774d4fb10",
+  "changed_from_native": [
+    "stage/market.gd",
+    "visual/fighter_motion.gd",
+    "visual/fighter_surface.gdshader",
+    "visual/sparks.gd"
+  ],
+  "status": "candidate",
+  "market": "a34e3ea58bc37c0f1f706805b17053f1375049bece94706e1976c5fb0f63fe3b",
+  "sparks": "04032ca4ce1b7757a1bf5c97c330e0f4740a496d0cd58a920bbe4e1a598b195a"
+}

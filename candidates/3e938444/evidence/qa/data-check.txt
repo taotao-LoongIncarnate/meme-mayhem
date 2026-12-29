@@ -1,0 +1,7 @@
+moves 59 Counter({'echo': 26, 'oath': 17, 'shared': 16})
+groups Counter({'招牌': 13, '基础': 12, '连段': 11, '强化': 10, '防守': 7, '大招': 6})
+input runs 750 profiles 75 conditions 114
+devices Counter({'key': 300, 'pad': 300, 'numpad': 150}) facing Counter({'1': 375, '-1': 375})
+moves.json SHA256 b74a01f9af15d8e32cc2820875b8e38d1b69705a3cd82c22ee39dd44eacae3da
+controls.json SHA256 475535c31975d44c021de6ff575055bfa50eb8c1eb31f8e0cf5b2e377f3f0e91
+PASSED

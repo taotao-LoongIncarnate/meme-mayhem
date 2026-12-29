@@ -1,0 +1,1092 @@
+{
+  "max": {
+    "EL": [
+      311.12057785736596,
+      "lightnext_1_0",
+      195,
+      "throw",
+      33,
+      "light",
+      0
+    ],
+    "EL_wall": [
+      289.8784483082749,
+      "wall_1_4",
+      156,
+      "throw",
+      0,
+      "throw",
+      1
+    ],
+    "ER": [
+      326.7574820723242,
+      "center_1_39",
+      40,
+      "walk",
+      39,
+      "throw",
+      0
+    ],
+    "ER_wall": [
+      278.4559860964336,
+      "wall_1_1",
+      152,
+      "walk",
+      151,
+      "throw",
+      0
+    ],
+    "HL": [
+      343.60949667044395,
+      "ducknext_1_0",
+      195,
+      "throw",
+      33,
+      "crouch",
+      35
+    ],
+    "HL_wall": [
+      266.7494626459402,
+      "wall_1_4",
+      156,
+      "throw",
+      0,
+      "throw",
+      1
+    ],
+    "tip": [
+      462.1052292015327,
+      "sweepnext_1_0",
+      195,
+      "throw",
+      33,
+      "sweep",
+      0
+    ],
+    "tip_wall": [
+      305.27264440359045,
+      "wall_1_3",
+      173,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "otherL": [
+      324.741739955012,
+      "low_1_0",
+      191,
+      "throw",
+      29,
+      "throw",
+      30
+    ],
+    "otherL_wall": [
+      156.57385979357767,
+      "wall_1_4",
+      195,
+      "throw",
+      29,
+      "throw",
+      30
+    ],
+    "otherR": [
+      388.31968393529155,
+      "low_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "otherR_wall": [
+      295.64370297388064,
+      "wall_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "EL_free": [
+      252.8170232666278,
+      "free_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "ER_free": [
+      229.2698388332567,
+      "free_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "HL_free": [
+      256.0939187878456,
+      "free_1_0",
+      170,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "tip_free": [
+      305.27231464567814,
+      "free_1_0",
+      170,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "otherL_free": [
+      223.15627424449963,
+      "free_1_0",
+      191,
+      "throw",
+      29,
+      "throw",
+      30
+    ],
+    "otherR_free": [
+      335.75460684851066,
+      "free_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "EL_loose": [
+      244.77666256132298,
+      "loose_1_0",
+      171,
+      "throw",
+      9,
+      "throw",
+      10
+    ],
+    "ER_loose": [
+      229.2698388332567,
+      "loose_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "HL_loose": [
+      256.0939187878456,
+      "loose_1_0",
+      170,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "tip_loose": [
+      305.27231464567814,
+      "loose_1_0",
+      170,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "otherL_loose": [
+      156.57385979357767,
+      "loose_1_0",
+      191,
+      "throw",
+      29,
+      "throw",
+      30
+    ],
+    "otherR_loose": [
+      295.64370297388064,
+      "loose_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "EL_plain": [
+      60.262804094843766,
+      "plain_1_0",
+      151,
+      "walk",
+      150,
+      "idle",
+      151
+    ],
+    "ER_plain": [
+      60.90214476668384,
+      "plain_1_0",
+      151,
+      "walk",
+      150,
+      "idle",
+      151
+    ],
+    "HL_plain": [
+      63.42271993086809,
+      "plain_1_0",
+      151,
+      "walk",
+      150,
+      "idle",
+      151
+    ],
+    "tip_plain": [
+      66.50197506111363,
+      "plain_1_0",
+      151,
+      "walk",
+      150,
+      "idle",
+      151
+    ],
+    "otherL_plain": [
+      107.34868836816275,
+      "plain_1_0",
+      151,
+      "walk",
+      150,
+      "idle",
+      151
+    ],
+    "otherR_plain": [
+      295.64370297388064,
+      "plain_1_0",
+      151,
+      "walk",
+      150,
+      "idle",
+      151
+    ],
+    "EL_stand": [
+      60.262804094843766,
+      "stand_1_0",
+      151,
+      "walk",
+      150,
+      "idle",
+      151
+    ],
+    "ER_stand": [
+      60.90214476668384,
+      "stand_1_0",
+      151,
+      "walk",
+      150,
+      "idle",
+      151
+    ],
+    "HL_stand": [
+      63.42271993086809,
+      "stand_1_0",
+      151,
+      "walk",
+      150,
+      "idle",
+      151
+    ],
+    "tip_stand": [
+      66.50197506111363,
+      "stand_1_0",
+      151,
+      "walk",
+      150,
+      "idle",
+      151
+    ],
+    "otherL_stand": [
+      175.91485996413687,
+      "stand_1_0",
+      151,
+      "walk",
+      150,
+      "idle",
+      151
+    ],
+    "otherR_stand": [
+      335.75460684851066,
+      "stand_1_0",
+      151,
+      "walk",
+      150,
+      "idle",
+      151
+    ],
+    "EL_lightnext": [
+      311.12057785736596,
+      "lightnext_1_0",
+      195,
+      "throw",
+      33,
+      "light",
+      0
+    ],
+    "ER_lightnext": [
+      229.2698388332567,
+      "lightnext_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "HL_lightnext": [
+      256.0939187878456,
+      "lightnext_1_0",
+      170,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "tip_lightnext": [
+      305.27231464567814,
+      "lightnext_1_0",
+      170,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "otherL_lightnext": [
+      156.57385979357767,
+      "lightnext_1_0",
+      191,
+      "throw",
+      29,
+      "throw",
+      30
+    ],
+    "otherR_lightnext": [
+      295.64370297388064,
+      "lightnext_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "EL_backnext": [
+      244.77666256132298,
+      "backnext_1_0",
+      171,
+      "throw",
+      9,
+      "throw",
+      10
+    ],
+    "ER_backnext": [
+      229.2698388332567,
+      "backnext_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "HL_backnext": [
+      256.0939187878456,
+      "backnext_1_0",
+      170,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "tip_backnext": [
+      305.27231464567814,
+      "backnext_1_0",
+      170,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "otherL_backnext": [
+      156.57385979357767,
+      "backnext_1_0",
+      191,
+      "throw",
+      29,
+      "throw",
+      30
+    ],
+    "otherR_backnext": [
+      295.64370297388064,
+      "backnext_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "EL_guardnext": [
+      244.77666256132298,
+      "guardnext_1_0",
+      171,
+      "throw",
+      9,
+      "throw",
+      10
+    ],
+    "ER_guardnext": [
+      259.101654611296,
+      "guardnext_1_0",
+      195,
+      "throw",
+      33,
+      "guard",
+      35
+    ],
+    "HL_guardnext": [
+      256.0939187878456,
+      "guardnext_1_0",
+      170,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "tip_guardnext": [
+      305.27231464567814,
+      "guardnext_1_0",
+      170,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "otherL_guardnext": [
+      156.57385979357767,
+      "guardnext_1_0",
+      191,
+      "throw",
+      29,
+      "throw",
+      30
+    ],
+    "otherR_guardnext": [
+      295.64370297388064,
+      "guardnext_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "EL_sweepnext": [
+      293.2370871873634,
+      "sweepnext_1_0",
+      195,
+      "throw",
+      33,
+      "sweep",
+      0
+    ],
+    "ER_sweepnext": [
+      233.82442598833782,
+      "sweepnext_1_0",
+      195,
+      "throw",
+      33,
+      "sweep",
+      0
+    ],
+    "HL_sweepnext": [
+      256.0939187878456,
+      "sweepnext_1_0",
+      170,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "tip_sweepnext": [
+      462.1052292015327,
+      "sweepnext_1_0",
+      195,
+      "throw",
+      33,
+      "sweep",
+      0
+    ],
+    "otherL_sweepnext": [
+      156.57385979357767,
+      "sweepnext_1_0",
+      191,
+      "throw",
+      29,
+      "throw",
+      30
+    ],
+    "otherR_sweepnext": [
+      295.64370297388064,
+      "sweepnext_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "EL_jabnext": [
+      244.77733200564057,
+      "jabnext_1_0",
+      200,
+      "idle",
+      39,
+      "hit",
+      0
+    ],
+    "ER_jabnext": [
+      229.2698388332567,
+      "jabnext_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "HL_jabnext": [
+      256.0939187878456,
+      "jabnext_1_0",
+      170,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "tip_jabnext": [
+      305.27231464567814,
+      "jabnext_1_0",
+      170,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "otherL_jabnext": [
+      195.34720724088024,
+      "jabnext_1_0",
+      195,
+      "throw",
+      33,
+      "idle",
+      35
+    ],
+    "otherR_jabnext": [
+      295.64370297388064,
+      "jabnext_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "EL_thrownext": [
+      283.84203887582186,
+      "thrownext_1_0",
+      195,
+      "throw",
+      33,
+      "throw",
+      0
+    ],
+    "ER_thrownext": [
+      229.2698388332567,
+      "thrownext_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "HL_thrownext": [
+      256.0939187878456,
+      "thrownext_1_0",
+      214,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "tip_thrownext": [
+      305.27231464567814,
+      "thrownext_1_0",
+      214,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "otherL_thrownext": [
+      156.57385979357767,
+      "thrownext_1_0",
+      191,
+      "throw",
+      29,
+      "throw",
+      30
+    ],
+    "otherR_thrownext": [
+      295.64370297388064,
+      "thrownext_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "EL_ducknext": [
+      304.5949146040833,
+      "ducknext_1_0",
+      195,
+      "throw",
+      33,
+      "crouch",
+      35
+    ],
+    "ER_ducknext": [
+      257.973384513095,
+      "ducknext_1_0",
+      195,
+      "throw",
+      33,
+      "crouch",
+      35
+    ],
+    "HL_ducknext": [
+      343.60949667044395,
+      "ducknext_1_0",
+      195,
+      "throw",
+      33,
+      "crouch",
+      35
+    ],
+    "tip_ducknext": [
+      380.70559501652144,
+      "ducknext_1_0",
+      195,
+      "throw",
+      33,
+      "crouch",
+      35
+    ],
+    "otherL_ducknext": [
+      156.57385979357767,
+      "ducknext_1_0",
+      191,
+      "throw",
+      29,
+      "throw",
+      30
+    ],
+    "otherR_ducknext": [
+      295.64370297388064,
+      "ducknext_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "EL_early": [
+      244.77666256132298,
+      "early_1_0",
+      171,
+      "throw",
+      9,
+      "throw",
+      10
+    ],
+    "ER_early": [
+      229.2698388332567,
+      "early_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "HL_early": [
+      256.0939187878456,
+      "early_1_0",
+      170,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "tip_early": [
+      305.27231464567814,
+      "early_1_0",
+      170,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "otherL_early": [
+      156.57385979357767,
+      "early_1_0",
+      191,
+      "throw",
+      29,
+      "throw",
+      30
+    ],
+    "otherR_early": [
+      295.64370297388064,
+      "early_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "EL_reach": [
+      244.77733200564057,
+      "reach_1_0",
+      200,
+      "idle",
+      39,
+      "hit",
+      0
+    ],
+    "ER_reach": [
+      229.2698388332567,
+      "reach_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "HL_reach": [
+      256.0939187878456,
+      "reach_1_0",
+      170,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "tip_reach": [
+      305.27231464567814,
+      "reach_1_0",
+      170,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "otherL_reach": [
+      195.34720724088024,
+      "reach_1_0",
+      195,
+      "throw",
+      33,
+      "idle",
+      35
+    ],
+    "otherR_reach": [
+      295.64370297388064,
+      "reach_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "EL_walknext": [
+      244.77666256132298,
+      "walknext_1_0",
+      171,
+      "throw",
+      9,
+      "throw",
+      10
+    ],
+    "ER_walknext": [
+      229.2698388332567,
+      "walknext_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "HL_walknext": [
+      256.0939187878456,
+      "walknext_1_0",
+      170,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "tip_walknext": [
+      305.27231464567814,
+      "walknext_1_0",
+      170,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "otherL_walknext": [
+      156.57385979357767,
+      "walknext_1_0",
+      191,
+      "throw",
+      29,
+      "throw",
+      30
+    ],
+    "otherR_walknext": [
+      295.64370297388064,
+      "walknext_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "EL_forwardnext": [
+      244.77666256132298,
+      "forwardnext_1_0",
+      171,
+      "throw",
+      9,
+      "throw",
+      10
+    ],
+    "ER_forwardnext": [
+      229.2698388332567,
+      "forwardnext_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "HL_forwardnext": [
+      256.0939187878456,
+      "forwardnext_1_0",
+      170,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "tip_forwardnext": [
+      305.27231464567814,
+      "forwardnext_1_0",
+      170,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "otherL_forwardnext": [
+      197.1544594742769,
+      "forwardnext_1_0",
+      223,
+      "idle",
+      62,
+      "idle",
+      63
+    ],
+    "otherR_forwardnext": [
+      295.64370297388064,
+      "forwardnext_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "EL_low": [
+      244.77666256132298,
+      "low_1_0",
+      171,
+      "throw",
+      9,
+      "throw",
+      10
+    ],
+    "ER_low": [
+      229.2698388332567,
+      "low_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "HL_low": [
+      256.0939187878456,
+      "low_1_0",
+      170,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "tip_low": [
+      305.27231464567814,
+      "low_1_0",
+      170,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "otherL_low": [
+      324.741739955012,
+      "low_1_0",
+      191,
+      "throw",
+      29,
+      "throw",
+      30
+    ],
+    "otherR_low": [
+      388.31968393529155,
+      "low_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "EL_lean": [
+      244.77666256132298,
+      "lean_1_0",
+      171,
+      "throw",
+      9,
+      "throw",
+      10
+    ],
+    "ER_lean": [
+      229.2698388332567,
+      "lean_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "HL_lean": [
+      256.0939187878456,
+      "lean_1_0",
+      170,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "tip_lean": [
+      305.27231464567814,
+      "lean_1_0",
+      170,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "otherL_lean": [
+      181.18736850102204,
+      "lean_1_0",
+      194,
+      "throw",
+      32,
+      "throw",
+      33
+    ],
+    "otherR_lean": [
+      295.64370297388064,
+      "lean_1_0",
+      151,
+      "walk",
+      150,
+      "throw",
+      0
+    ],
+    "EL_center": [
+      293.59779812159377,
+      "center_1_37",
+      39,
+      "throw",
+      0,
+      "throw",
+      1
+    ],
+    "ER_center": [
+      326.7574820723242,
+      "center_1_39",
+      40,
+      "walk",
+      39,
+      "throw",
+      0
+    ],
+    "HL_center": [
+      268.1598228604252,
+      "center_1_37",
+      39,
+      "throw",
+      0,
+      "throw",
+      1
+    ],
+    "tip_center": [
+      309.83441874682626,
+      "center_1_39",
+      59,
+      "throw",
+      8,
+      "throw",
+      9
+    ],
+    "otherL_center": [
+      223.1558139691971,
+      "center_1_41",
+      82,
+      "throw",
+      29,
+      "throw",
+      30
+    ],
+    "otherR_center": [
+      274.0293580195119,
+      "center_1_41",
+      47,
+      "throw",
+      4,
+      "throw",
+      5
+    ]
+  },
+  "over400": [],
+  "mirror_mm": 0.0,
+  "frozen_mm": 0.0,
+  "held": 558,
+  "lanes": 54,
+  "equal_source_rows": 320,
+  "matching_parent_input_rows": 770,
+  "equal_reference_json": 8
+}

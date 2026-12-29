@@ -1,0 +1,78 @@
+[serial] start pid=9512 headless waited=0.0s free=3542MiB commit_headroom=3400MiB need=1792/1536
+[serial] exit=0 direct_peak_ws=176MiB direct_peak_commit=135MiB
+
+[serial] start pid=6320 headless waited=0.0s free=3646MiB commit_headroom=3338MiB need=1792/1536
+[serial] exit=0 direct_peak_ws=188MiB direct_peak_commit=145MiB
+
+[serial] start pid=29308 headless waited=0.0s free=3687MiB commit_headroom=3406MiB need=1792/1536
+[serial] exit=0 direct_peak_ws=105MiB direct_peak_commit=66MiB
+
+[serial] start pid=3656 headless waited=0.0s free=3802MiB commit_headroom=3563MiB need=1792/1536
+[serial] exit=0 direct_peak_ws=113MiB direct_peak_commit=73MiB
+
+[serial] start pid=31184 headless waited=0.0s free=3733MiB commit_headroom=3472MiB need=1792/1536
+[serial] exit=0 direct_peak_ws=103MiB direct_peak_commit=64MiB
+
+[serial] start pid=20180 headless waited=0.0s free=3695MiB commit_headroom=3447MiB need=1792/1536
+[serial] exit=0 direct_peak_ws=103MiB direct_peak_commit=64MiB
+
+[serial] start pid=12532 headless waited=0.0s free=3801MiB commit_headroom=3552MiB need=1792/1536
+[serial] exit=0 direct_peak_ws=103MiB direct_peak_commit=65MiB
+
+[serial] start pid=25436 headless waited=0.0s free=3748MiB commit_headroom=3523MiB need=1792/1536
+[serial] exit=0 direct_peak_ws=104MiB direct_peak_commit=65MiB
+
+[serial] start pid=8984 headless waited=0.0s free=3673MiB commit_headroom=3433MiB need=1792/1536
+[serial] exit=0 direct_peak_ws=103MiB direct_peak_commit=64MiB
+
+[serial] start pid=6920 headless waited=0.0s free=3697MiB commit_headroom=3447MiB need=1792/1536
+[serial] exit=0 direct_peak_ws=104MiB direct_peak_commit=65MiB
+
+[serial] start pid=5324 headless waited=0.0s free=3612MiB commit_headroom=3354MiB need=1792/1536
+[serial] exit=0 direct_peak_ws=181MiB direct_peak_commit=137MiB
+
+[serial] start pid=27480 headless waited=0.0s free=3640MiB commit_headroom=3392MiB need=1792/1536
+[serial] exit=0 direct_peak_ws=180MiB direct_peak_commit=136MiB
+
+[serial] start pid=10056 headless waited=0.0s free=3525MiB commit_headroom=3332MiB need=1792/1536
+[serial] exit=0 direct_peak_ws=183MiB direct_peak_commit=138MiB
+
+[serial] start pid=26776 headless waited=0.0s free=3581MiB commit_headroom=3372MiB need=1792/1536
+[serial] exit=0 direct_peak_ws=122MiB direct_peak_commit=79MiB
+
+[serial] start pid=30052 headless waited=0.0s free=3672MiB commit_headroom=3492MiB need=1792/1536
+[serial] exit=0 direct_peak_ws=109MiB direct_peak_commit=70MiB
+
+[serial] start pid=30756 headless waited=0.0s free=3667MiB commit_headroom=3487MiB need=1792/1536
+[serial] exit=0 direct_peak_ws=176MiB direct_peak_commit=132MiB
+
+[serial] start pid=12580 headless waited=0.0s free=3564MiB commit_headroom=3368MiB need=1792/1536
+[serial] exit=0 direct_peak_ws=175MiB direct_peak_commit=132MiB
+
+[serial] start pid=17948 headless waited=0.0s free=3586MiB commit_headroom=3441MiB need=1792/1536
+[serial] exit=0 direct_peak_ws=176MiB direct_peak_commit=133MiB
+
+[serial] waiting pid=25552 headless 0s free/commit_left=2976/2991MiB need=1792/1536 v2=2
+[serial] start pid=25552 headless waited=13.0s free=2810MiB commit_headroom=2759MiB need=1792/1536
+[serial] exit=0 direct_peak_ws=178MiB direct_peak_commit=134MiB
+
+[serial] waiting pid=32136 headless 0s free/commit_left=3058/2953MiB need=1792/1536 v2=5
+[serial] waiting pid=32136 headless 30s free/commit_left=3001/2924MiB need=1792/1536 v2=4
+[serial] start pid=32136 headless waited=59.2s free=2838MiB commit_headroom=2775MiB need=1792/1536
+[serial] exit=0 direct_peak_ws=178MiB direct_peak_commit=134MiB
+
+[serial] waiting pid=29812 headless 0s free/commit_left=2869/2773MiB need=1792/1536 v2=6
+[serial] waiting pid=29812 headless 30s free/commit_left=2344/2214MiB need=1792/1536 v2=7
+[serial] start pid=29812 headless waited=46.1s free=2676MiB commit_headroom=2504MiB need=1792/1536
+[serial] exit=0 direct_peak_ws=109MiB direct_peak_commit=70MiB
+
+[serial] waiting pid=24396 headless 0s free/commit_left=2870/2720MiB need=1792/1536 v2=4
+[serial] waiting pid=24396 headless 30s free/commit_left=2390/2338MiB need=1792/1536 v2=4
+[serial] start pid=24396 headless waited=32.1s free=2516MiB commit_headroom=2447MiB need=1792/1536
+[serial] exit=0 direct_peak_ws=125MiB direct_peak_commit=84MiB
+
+[serial] waiting pid=34012 headless 0s free/commit_left=2635/2485MiB need=2505/2249 v2=4
+[serial] waiting pid=34012 headless 30s free/commit_left=2527/2409MiB need=2505/2249 v2=4
+[serial] start pid=34012 headless waited=52.1s free=2792MiB commit_headroom=2653MiB need=2505/2249
+[serial] exit=0 direct_peak_ws=192MiB direct_peak_commit=148MiB
+

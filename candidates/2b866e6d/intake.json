@@ -1,0 +1,96 @@
+{
+  "status": "待独立实测",
+  "qa_fingerprint": "2b866e6d70978f9de056d43542d11a6387bd41737a9a58924aa28e77096f9ab9",
+  "files": 141,
+  "bytes": 20394909,
+  "sha256_list": "6cd63a2172ebb9628fe1c678b5ce0ebcb740c29b94c33051085380ae40310dfd",
+  "sha256_table": "cd823dc3a0a5f9a82586f503b5a04f0fb80ac2b30a7d84f8259981770c7d0c70",
+  "origin_partition": "ead5",
+  "snapshot": "ready-2b866e6d/source/game",
+  "parent": "517fed6bc0b063c9fbc529c7c18cf3dc2562b7f2208d7c74378e415cbf059734",
+  "canonical_previous": "3e9384446756a6a6e65ddd243619e883f957123f6ffc4413e9aa16d57637289b",
+  "components": {
+    "fighters/echo.glb": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d",
+    "fighters/oath.glb": "406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797",
+    "visual/fighter_motion.gd": "5414d48c195f79f7c9a03d9d85c72d817430bb0a97d35a7216adabb33df13c01",
+    "visual/fighter_motion.gd.uid": "0bf351d6f9a8876db82c7b71962150677c91e7e46eaad0205c3671a0fe7be51d",
+    "visual/fighter_surface.gdshader": "ae2b23afda403f7d218b881077a43e05d71b2011fab2c7d5b5fb9753709ac454",
+    "visual/fighter_material.gd": "91a17b9746a2efe24cb5f27a8755464e321d6bf517030db962e9d9575c604cee",
+    "visual/body.gd": "0380e1a7a3e659b51ff4c7fffd60603f2946b6c960a74c5865d3ece30194f259",
+    "combat/duel.gd": "aeb06175aa32b83a5041107cbf4693fa6f8d321ff415aae1e746dd70aa041e15",
+    "main.gd": "5d4640c31f44a3299450b9894af6888ddaea79e93ff29404112e8ebb77a9988e",
+    "project.godot": "b1d486f6662dc50082bcad616312512958b3ac3f14dd2c42f5cb1472d7a07586"
+  },
+  "fonts": {
+    "fonts/.gitattributes": "ae3ab9269bca6b701135ea30fe944a1153d0389c8acacf153d60049ab189b01a",
+    "fonts/NOTICE.txt": "f4afbbd465d5895ada7bb094669f54e0b20b96208dc3ba381f9f8991aae793af",
+    "fonts/OFL.txt": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+    "fonts/QuayArenaSC-Black.tres": "2d1b78f2ed515bac01c4017625943762e162fa152bfc656ff5994b24da08be83",
+    "fonts/QuayArenaSC-Bold.tres": "69edd65f242e40ba5076990a6848fc55badbda58b54cf7eaccf4966536d80514",
+    "fonts/QuayArenaSC-Medium.tres": "f9004ffc5e8b575e66102863de11e09ebb0a82e03ecc538226de11b00efc24af",
+    "fonts/coverage.txt": "f8fa7e0baf8d00bd9cf8f2d2485c21a5ff06a0414ecbd0d63801f903706e572e",
+    "fonts/game_theme.tres": "21ed2785fbb4d21262961735752144dda2f88b3633faa724ec8c614d5a204693",
+    "fonts/ui_fonts.gd": "bd2570b78e97f8fc59fa9b5b90f13f98a11570e31218e78eb85094a8fe50ef20",
+    "fonts/ui_fonts.gd.uid": "c6a298e5c71ebe038e587e38d55a78335fff6f7f5e6d4e11e8e1b7b2849692bb"
+  },
+  "model_source_index": "tooling/next_fighters/v12_handoff/current.json",
+  "model_source_index_sha256": "2ace1e5cdb05f4323c4511cbedbe82ba8e664c59f8d60274a13635df774031c9",
+  "models": {
+    "oath": {
+      "version": "誓约 1.2 D",
+      "owner": "8e98",
+      "evidence": "tooling/next_fighters/anatomy_review/lidfit_406a4aac.json",
+      "local_evidence": "tooling/next_fighters/anatomy_review/lidfit_local_406a4aac.json",
+      "delta": "art/playable/oath_v12/lidfit/delta.json",
+      "limits": "半闭抬眼时上睑内缘与虹膜层有内部横穿，全闭时上下睑内部重叠。抽查未见穿出眼皮。非新游戏整包验收。",
+      "blend": {
+        "path": "art/playable/oath_v12/lidfit/oath.blend",
+        "sha256": "6c9ec7cdb4feed408d81cb8a03d2b3d1279bbf88833ba1e7788f42f03f5d2a5f",
+        "bytes": 3206298
+      },
+      "glb": {
+        "path": "art/playable/oath_v12/lidfit/oath.glb",
+        "sha256": "406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797",
+        "bytes": 6313056
+      }
+    },
+    "echo": {
+      "version": "回响 1.2 掌垫版",
+      "owner": "6a40",
+      "evidence": "tooling/next_fighters/anatomy_review/bearing_30107a1d.json",
+      "glb": {
+        "path": "art/playable/echo_v12/bearing/echo.glb",
+        "sha256": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d",
+        "bytes": 5492160
+      },
+      "blend": {
+        "path": "art/playable/echo_v12/bearing/echo.blend",
+        "sha256": "05d7ba724dd41881712a97309bbd2c02ed3ee314c8e38a9ef175e1493e4034ed",
+        "bytes": 2696007
+      }
+    }
+  },
+  "motion": {
+    "origin": ".runs/next_fighters/motion/strike_5414d48c/fighter_motion.gd",
+    "sha256": "5414d48c195f79f7c9a03d9d85c72d817430bb0a97d35a7216adabb33df13c01",
+    "author_sample_models": {
+      "oath": "406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797",
+      "echo": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d"
+    },
+    "references": {
+      ".runs/next_fighters/motion/strike_5414d48c/hashes.json": "d25a520f6cb98b8bfaa0e6981d66f4afda5e3106e9999b0ab1972ee22b5a8265",
+      ".runs/next_fighters/motion/strike_5414d48c/README.md": "35dd98cd71e0033ba1a23168c1fe67794073a1075c9705261343133a988dc174"
+    }
+  },
+  "parent_cache_records": {
+    "godot": 38,
+    "extracted_textures": 7,
+    "texture_imports": 7,
+    "copied_to_source": 0
+  },
+  "child_engine_rerun": false,
+  "child_package_received": false,
+  "child_frames_received": 0,
+  "previous_imported_sha256": "1dab5b09b4c669b32c6c52d05172703da008ce83a39c22c519ef5105c50ab08d",
+  "retake02": "eab22801856c7a8cdaafb219cc49625ebf85996c5d700eefb9b6413a5215c2cc"
+}
