@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>原创双人造型交接 · 誓约 1.2 D 与回响掌垫版</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f4ef;color:#192836;font:16px/1.75 "Microsoft YaHei",sans-serif}main{max-width:1160px;margin:auto;padding:32px 5%}header{border-top:6px solid #203649;padding:22px 0}h1,h2,p{margin:0 0 12px}h1{font-size:clamp(24px,4vw,40px)}h2{font-size:22px}a{color:#065e69;text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#9a3210}nav{display:flex;gap:7px 19px;flex-wrap:wrap}.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}article{background:white;border-top:4px solid #b74712;padding:18px 22px}article+article{border-color:#187568}.tag,figcaption{font-size:14px;color:#455f68}.button{padding:5px 13px;background:#17374e;text-decoration:none;color:white;border-radius:4px;margin-right:10px;display:inline-block}.button:hover{background:#086157;color:white}section{border-top:1px solid #b8c5c7;padding:24px 0;margin-top:22px}aside{padding:14px 19px;margin:14px 0;border-left:4px solid #b74712;background:#fff6e7}figure{margin:14px 0 0}img{display:block;width:100%;border-radius:4px}figcaption{margin-top:6px}code{overflow-wrap:anywhere}small{font-size:14px}details{margin-top:16px}summary{cursor:pointer;font-weight:700}summary+nav{margin-top:12px}@media(max-width:720px){.row{grid-template-columns:1fr}main{padding:20px 4%}}
+</style></head>
+<body><main><header><div class="tag">全明星大乱斗　 /　原创可玩角色　 /　模型定稿</div>
+<h1>双人造型 · 当前首选</h1>
+<p>程序、动作和独立复验统一按 <a href="current.json">current.json</a> 的相对路径及完整 SHA-256 取件。誓约 D 替代 C，回响保持原版。此次未替换游戏包。</p>
+<nav><a href="#review">眼睑复审</a><a href="#views">实网对照</a><a href="#restore">核验与回退</a></nav></header>
+<div class="row">
+<article><div class="tag">唯一作者 8e98　 /　406a4aac</div><h2>誓约 1.2 D · 上眼睑</h2>
+<p><a class="button" href="../../../art/playable/oath_v12/lidfit/oath.glb">权威 GLB</a><a href="../../../art/playable/oath_v12/lidfit/oath.blend">Blender 工程</a></p>
+<nav><a href="../../../art/playable/oath_v12/lidfit/README.md">作者说明</a><a href="../../../art/playable/oath_v12/lidfit/delta.json">几何差分</a><a href="../../../art/playable/oath_v12/lidfit/build_lids.py">制作脚本</a></nav>
+</article>
+<article><div class="tag">唯一作者 6a40　 /　30107a1d</div><h2>回响 1.2 · 掌垫</h2>
+<p><a class="button" href="../../../art/playable/echo_v12/bearing/echo.glb">权威 GLB</a><a href="../../../art/playable/echo_v12/bearing/echo.blend">Blender 工程</a></p>
+<nav><a href="../../../art/playable/echo_v12/bearing/../HANDOFF.md">作者说明</a><a href="../../../art/playable/echo_v12/bearing/weights.json">掌垫权重</a><a href="../../../art/playable/echo_v12/bearing/left.png">持板动作</a></nav>
+</article></div>
+<section id="review"><h2>眼睑复审 · 正向和镜像受击均通过</h2>
+<p>独立复审以每像素 6 × 6 子采样检查历史第 487 步。近侧右眼的眼白与虹膜可见面积均为 0，远侧左眼被鼻梁遮挡，不能据此判断闭合。第 65 步睁眼右眼仍有 134.94 平方像素眼白和 48.83 平方像素虹膜组。作者图版另用 4 × 4 子采样，读数分列保留。</p>
+<p>左右眼各 10 组全闭视角（含抬眼及方位 ±58°、仰视 −32°）未采到眼白或虹膜。独立复审另外检查双侧全闭、闭合抬眼，结果一致。</p>
+<aside><strong>内部接触仍存在</strong>　半闭抬眼时，上睑回卷内缘与虹膜层仍有内部横穿。全闭时上下睑内部也有重叠。当前抽样没有看到眼部构件穿出眼皮，未证明所有角度或动画插值均无干涉。</aside>
+<nav><a href="../anatomy_review/lidfit_406a4aac.png">独立复审图</a><a href="../anatomy_review/lidfit_406a4aac.json">6 × 6 历史采样</a><a href="../anatomy_review/lidfit_local_406a4aac.json">内部接触与补测</a><a href="../../../art/playable/oath_v12/lidfit/camera.json">作者相机采样</a><a href="../../../art/playable/oath_v12/lidfit/angles.json">双眼角度表</a></nav>
+<figure><a href="../../../art/playable/oath_v12/lidfit/impact.png"><img src="../../../art/playable/oath_v12/lidfit/impact.png" alt="第65和487步，双眼正向与镜像改前改后对照"></a><figcaption>点图查看原尺寸。各列依次为右眼改前、改后和左眼改前、改后。F 为原向，M 为镜像。</figcaption></figure>
+</section>
+<section id="views"><h2>同镜位实网对照</h2>
+<p>沿用 2feab2cf 时期的历史轨迹和相机，按导出模型和蒙皮矩阵离线投影。没有启动新游戏、渲染场景或测量硬件帧率。</p>
+<div class="row">
+<figure><a href="../../../art/playable/oath_v12/lidfit/closed.png"><img loading="lazy" src="../../../art/playable/oath_v12/lidfit/closed.png" alt="闭眼对照"></a><figcaption>全闭 · 正侧及仰视</figcaption></figure>
+<figure><a href="../../../art/playable/oath_v12/lidfit/open.png"><img loading="lazy" src="../../../art/playable/oath_v12/lidfit/open.png" alt="睁眼对照"></a><figcaption>睁眼 · 同角度</figcaption></figure>
+<figure><a href="../../../art/playable/oath_v12/lidfit/gaze.png"><img loading="lazy" src="../../../art/playable/oath_v12/lidfit/gaze.png" alt="闭合抬眼"></a><figcaption>抬眼 · 闭合覆盖</figcaption></figure>
+<figure><a href="../../../art/playable/oath_v12/lidfit/partial.png"><img loading="lazy" src="../../../art/playable/oath_v12/lidfit/partial.png" alt="半闭及反向抬眼"></a><figcaption>半闭及反向抬眼 · 注意内部重叠</figcaption></figure></div>
+<p><a href="../../../art/playable/oath_v12/lidfit/masks.png">仰视分件</a>　<a href="../../../art/playable/oath_v12/lidfit/other.png">126 和 894 步</a>　<a href="../../../art/playable/oath_v12/lidfit/aperture.json">睑缘过渡量测</a></p>
+<p>双眼上睑改动 126 个位置、42 组权重。网格标识、顶点顺序、骨架、贴图和材质保持。导出器改变 4 个四边面的剖分对角线，涉及 8 个三角形。使用三角内坐标的工具须按 <a href="../../../art/playable/oath_v12/lidfit/delta.json">delta.json</a> 读取新索引。</p></section>
+<section id="restore"><h2>核验与回退</h2>
+<p>上次交接的 <a href="authority.json">C 版指针</a>、<a href="README.md">C 版说明</a> 和 <a href="SHA256SUMS">原清单</a> 仅供历史回退。当前以 <a href="current.json">D 版指针</a> 为准。回响复用上次原件。</p>
+<nav><a href="lidfit_406a4aac/README.md">恢复说明</a><a href="lidfit_406a4aac/receipt.json">来源及摘要</a><a href="lidfit_406a4aac/SHA256SUMS">增量清单</a><a href="lidfit_406a4aac/verify.py">只读核验器</a></nav>
+<details><summary>作者本次制作与复验资料</summary><nav><a href="../../../art/playable/oath_v12/lidfit/BUILD-INPUTS.sha256">输入摘要</a><a href="../../../art/playable/oath_v12/lidfit/make.txt">导出节选</a><a href="../../../art/playable/oath_v12/lidfit/delta.py">差分</a><a href="../../../art/playable/oath_v12/lidfit/eye.py">眼部采样</a><a href="../../../art/playable/oath_v12/lidfit/plates.py">角度图</a><a href="../../../art/playable/oath_v12/lidfit/aperture.py">睑缘量测</a><a href="../../../art/playable/oath_v12/lidfit/camera.py">历史相机</a><a href="../../../art/playable/oath_v12/lidfit/SHA256SUMS.txt">本机文件摘要</a></nav></details>
+</section></main></body></html>

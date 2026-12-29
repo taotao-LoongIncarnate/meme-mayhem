@@ -1,0 +1,114 @@
+[
+ {
+  "file": [
+   "eighth.tsv.sweepnext_0_0.204.json",
+   "10608642acc475fe9f7ee2044ab0f194702fe11087c88342fa4e1ccc1e103f2d"
+  ],
+  "label": "52d97713   /   sweepnext   /   204   /   seat 0   /   sweep - hit",
+  "camera_crop_1x": [
+   443,
+   221,
+   442,
+   264
+  ],
+  "projection_error": 8.317459105388331e-05
+ },
+ {
+  "file": [
+   "eighth.tsv.sweepnext_0_0.212.json",
+   "8c6ecd53fc840494cc236dab96cde9c49f1cc7f7b644dbfe314a701bdd578b42"
+  ],
+  "label": "52d97713   /   sweepnext   /   212   /   seat 0   /   sweep - hit",
+  "camera_crop_1x": [
+   432,
+   218,
+   442,
+   264
+  ],
+  "projection_error": 7.246309404574735e-05
+ },
+ {
+  "file": [
+   "eighth.tsv.sweepnext_0_0.216.json",
+   "111bd5eb832fa8a8ba2866a4ccfb142f681db8dace8e91d9ef7774e530ca182b"
+  ],
+  "label": "52d97713   /   sweepnext   /   216   /   seat 0   /   sweep - hit",
+  "camera_crop_1x": [
+   433,
+   219,
+   442,
+   264
+  ],
+  "projection_error": 8.852091192398333e-05
+ },
+ {
+  "file": [
+   "eighth.tsv.sweepnext_0_0.221.json",
+   "4a8c4e6d08668f0b07fa1ce95d968950ea8d4e89d3c87b169abc9a36538d475f"
+  ],
+  "label": "52d97713   /   sweepnext   /   221   /   seat 0   /   sweep - hit",
+  "camera_crop_1x": [
+   422,
+   189,
+   442,
+   264
+  ],
+  "projection_error": 7.002895658936688e-05
+ },
+ {
+  "file": [
+   "eighth.tsv.sweepnext_0_0.223.json",
+   "19cf370330d96c905b1474760942107bf9a77281ca0e17baf21e06e09574f0ae"
+  ],
+  "label": "52d97713   /   sweepnext   /   223   /   seat 0   /   sweep - hit",
+  "camera_crop_1x": [
+   420,
+   178,
+   442,
+   264
+  ],
+  "projection_error": 7.068247982169839e-05
+ },
+ {
+  "file": [
+   "eighth.tsv.sweepnext_0_0.224.json",
+   "9e1f918281a1bd33c439671bf3e67dc8f6948ba3440de8f5174fa30805163580"
+  ],
+  "label": "52d97713   /   sweepnext   /   224   /   seat 0   /   sweep - hit",
+  "camera_crop_1x": [
+   420,
+   174,
+   442,
+   264
+  ],
+  "projection_error": 7.241602005426555e-05
+ },
+ {
+  "file": [
+   "eighth.tsv.sweepnext_0_0.225.json",
+   "3b81e772220749ec93728ffb978d353aee337363a9bcc30cb258ee10e8491d17"
+  ],
+  "label": "52d97713   /   sweepnext   /   225   /   seat 0   /   sweep - hit",
+  "camera_crop_1x": [
+   419,
+   171,
+   442,
+   264
+  ],
+  "projection_error": 6.650683329541421e-05
+ },
+ {
+  "file": [
+   "eighth.tsv.sweepnext_0_0.226.json",
+   "10e0bba7f97de75dd600be925e49b0f59ac63fe566c450e031aa57baa3641cea"
+  ],
+  "label": "52d97713   /   sweepnext   /   226   /   seat 0   /   sweep - hit",
+  "camera_crop_1x": [
+   419,
+   169,
+   442,
+   264
+  ],
+  "projection_error": 7.450729582199344e-05
+ }
+]

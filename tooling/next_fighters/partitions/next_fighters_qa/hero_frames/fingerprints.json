@@ -1,0 +1,17 @@
+{
+  "source": "eab22801856c7a8cdaafb219cc49625ebf85996c5d700eefb9b6413a5215c2cc",
+  "files": 141,
+  "control_guard": "c01be2774f1892fa02e7d40216e063198ff823191087d65ad8e7d012cfce6ad3",
+  "scene_frames": "0a1894b89e3d120823cd967f1a375b499cb8f79e11f3cf699410eb52755392fc",
+  "scene_parser": "6d02d837b956182dbfa49fcde9c7026cc16f1c5a08d3f429f1d136b7a6182801",
+  "handoff": "38bba0eace54e46f97028af5384d3b2b22a59f7ac7951a86a1e78a2a5d9ec819",
+  "engine": "8c7728414c31641c0ce9411dc0e00f2f06915890d7fbf94e63b6592379ee491c",
+  "assets": {
+    "fighters/oath.glb": "65610c876e5c0e489269d95d767ad1dac0d265d51d2b0fd368ee5fddf57cfc04",
+    "fighters/echo.glb": "d887dacd58e6b92e5db7802a4678099d12308bb25353e607af1bd0b98ced1a8d",
+    "visual/fighter_motion.gd": "2feab2cf73e39054d9b36a46d7e6059ee5abc54ca4cf952b27ffc2ddc03b1a0a",
+    "visual/sparks.gd": "5a4d2f5786e96944831503cf09b68da21255e968b88f914cfc35d13b12d06a64",
+    "combat/duel.gd": "aeb06175aa32b83a5041107cbf4693fa6f8d321ff415aae1e746dd70aa041e15",
+    "main.gd": "5d4640c31f44a3299450b9894af6888ddaea79e93ff29404112e8ebb77a9988e"
+  }
+}

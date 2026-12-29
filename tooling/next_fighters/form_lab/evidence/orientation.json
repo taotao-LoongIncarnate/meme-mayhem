@@ -1,0 +1,48 @@
+{
+  "recall": {
+    "over90": 22,
+    "negative_to_reference": [
+      49,
+      0
+    ],
+    "over90_negative_to_reference": [
+      22,
+      0
+    ],
+    "centroid_mm_min_max": [
+      [
+        -33.9,
+        -13.0,
+        -129.5
+      ],
+      [
+        80.9,
+        13.0,
+        -90.0
+      ]
+    ]
+  },
+  "slide": {
+    "over90": 21,
+    "negative_to_reference": [
+      47,
+      0
+    ],
+    "over90_negative_to_reference": [
+      21,
+      0
+    ],
+    "centroid_mm_min_max": [
+      [
+        -19.2,
+        -13.0,
+        -129.5
+      ],
+      [
+        80.9,
+        13.0,
+        -90.0
+      ]
+    ]
+  }
+}

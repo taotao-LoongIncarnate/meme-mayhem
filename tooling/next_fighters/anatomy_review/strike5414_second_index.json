@@ -1,0 +1,90 @@
+{
+ "5414d48c    /  link6_0_31    /   tick 41": {
+  "camera_residual_px": 9.05803328770837e-05,
+  "camera_crop": [
+   547,
+   190,
+   416,
+   220
+  ],
+  "file": "links_final.tsv.link6_0_31.41.json",
+  "sha256": "72abc36649265c017831cc9f387a01fdd56076d0251437f7d3b7c0bbef903386"
+ },
+ "5414d48c    /  link6_0_31    /   tick 42": {
+  "camera_residual_px": 7.697079081654131e-05,
+  "camera_crop": [
+   530,
+   188,
+   416,
+   220
+  ],
+  "file": "links_final.tsv.link6_0_31.42.json",
+  "sha256": "6e9fb0145dd7daeec91abb16c83e5193b1b9bab16f0f0f4813cddce10e17ab62"
+ },
+ "5414d48c    /  link6_0_31    /   tick 43": {
+  "camera_residual_px": 0.00010305425000249362,
+  "camera_crop": [
+   514,
+   190,
+   416,
+   220
+  ],
+  "file": "links_final.tsv.link6_0_31.43.json",
+  "sha256": "193788910b1c265b4c3e1206c83606ecd61cd3fe5350dca7c74d334710861818"
+ },
+ "5414d48c    /  link6_0_31    /   tick 44": {
+  "camera_residual_px": 0.00011009761141882835,
+  "camera_crop": [
+   502,
+   192,
+   416,
+   220
+  ],
+  "file": "links_final.tsv.link6_0_31.44.json",
+  "sha256": "9b09c4e1991f434e6cbb48b916a17731aa2317e99ed22d6a50e7a10f87557280"
+ },
+ "5414d48c    /  link6_0_31    /   tick 45": {
+  "camera_residual_px": 9.780955645463577e-05,
+  "camera_crop": [
+   505,
+   193,
+   416,
+   220
+  ],
+  "file": "links_final.tsv.link6_0_31.45.json",
+  "sha256": "87f1270c57d087312f7cbd887e4a62383b4883af64a10c31924e366cffd770d7"
+ },
+ "5414d48c    /  link6_0_31    /   tick 46": {
+  "camera_residual_px": 8.626227669920144e-05,
+  "camera_crop": [
+   510,
+   194,
+   416,
+   220
+  ],
+  "file": "links_final.tsv.link6_0_31.46.json",
+  "sha256": "816f4fc6c78e646581bd18e9b2fffe19bf41843b16e071a9666dd23c6d780c66"
+ },
+ "5414d48c    /  link6_0_31    /   tick 47": {
+  "camera_residual_px": 0.00010970846194342679,
+  "camera_crop": [
+   513,
+   199,
+   416,
+   220
+  ],
+  "file": "links_final.tsv.link6_0_31.47.json",
+  "sha256": "2b1780209806e382d7d99c6fa309f12f3932f54bc867ecee9275bdb3c65dd024"
+ },
+ "5414d48c    /  link6_0_31    /   tick 48": {
+  "camera_residual_px": 9.51456273478257e-05,
+  "camera_crop": [
+   516,
+   193,
+   416,
+   220
+  ],
+  "file": "links_final.tsv.link6_0_31.48.json",
+  "sha256": "e430294c974d9a9ad8b2dffd032cdace88c6f05860c99486362731a5f3cb7212"
+ }
+}

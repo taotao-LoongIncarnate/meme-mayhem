@@ -1,0 +1,752 @@
+{
+ "source": {
+  "visual/fighter_motion.gd": "5414d48c195f79f7c9a03d9d85c72d817430bb0a97d35a7216adabb33df13c01",
+  "fighters/oath.glb": "406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797",
+  "fighters/echo.glb": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d",
+  "combat/duel.gd": "aeb06175aa32b83a5041107cbf4693fa6f8d321ff415aae1e746dd70aa041e15",
+  "visual/body.gd": "0380e1a7a3e659b51ff4c7fffd60603f2946b6c960a74c5865d3ece30194f259",
+  "main.gd": "5d4640c31f44a3299450b9894af6888ddaea79e93ff29404112e8ebb77a9988e"
+ },
+ "series": {
+  "final.tsv.wall_0_0.9.json": {
+   "camera_residual_px": 8.100948484198566e-05,
+   "counts": {
+    "glove_head": 0,
+    "glove_glass": 0,
+    "glove_coat": 0,
+    "glove_hair": 0,
+    "glove_arm": 0,
+    "glove_other": 0,
+    "glove_hand": 0,
+    "metal_head": 0,
+    "metal_glass": 0,
+    "metal_coat": 0,
+    "metal_hair": 0,
+    "metal_arm": 0,
+    "metal_other": 0,
+    "metal_hand": 0,
+    "metal_upper": 0,
+    "metal_twill": 0
+   },
+   "seams": {},
+   "visibility": {},
+   "input": {
+    "sha256": "a0723e57d34030678bd63fbf8578d4b18ff6001b1a33245fe2eb1eaf0017046c",
+    "bytes": 74489,
+    "utc": "2026-12-27T19:14:13.032003+00:00"
+   }
+  },
+  "final.tsv.wall_0_0.10.json": {
+   "camera_residual_px": 7.684012173186973e-05,
+   "counts": {
+    "glove_head": 0,
+    "glove_glass": 0,
+    "glove_coat": 0,
+    "glove_hair": 0,
+    "glove_arm": 0,
+    "glove_other": 0,
+    "glove_hand": 0,
+    "metal_head": 0,
+    "metal_glass": 0,
+    "metal_coat": 0,
+    "metal_hair": 0,
+    "metal_arm": 0,
+    "metal_other": 0,
+    "metal_hand": 0,
+    "metal_upper": 0,
+    "metal_twill": 0
+   },
+   "seams": {},
+   "visibility": {},
+   "input": {
+    "sha256": "7d3da478af180383aa7d3a24be1fe337a3209f3731267281ec5572694c478661",
+    "bytes": 74414,
+    "utc": "2026-12-27T19:14:12.963077+00:00"
+   }
+  },
+  "final.tsv.wall_0_0.11.json": {
+   "camera_residual_px": 6.750106376660105e-05,
+   "counts": {
+    "glove_head": 0,
+    "glove_glass": 0,
+    "glove_coat": 0,
+    "glove_hair": 0,
+    "glove_arm": 0,
+    "glove_other": 0,
+    "glove_hand": 0,
+    "metal_head": 0,
+    "metal_glass": 0,
+    "metal_coat": 0,
+    "metal_hair": 0,
+    "metal_arm": 0,
+    "metal_other": 0,
+    "metal_hand": 0,
+    "metal_upper": 0,
+    "metal_twill": 0
+   },
+   "seams": {},
+   "visibility": {},
+   "input": {
+    "sha256": "44cc2682f301e69b3edb3508a153aa9419bd6ae01d5230dc1a3e5ceefb29eaff",
+    "bytes": 74477,
+    "utc": "2026-12-27T19:14:12.965091+00:00"
+   }
+  },
+  "final.tsv.wall_0_0.12.json": {
+   "camera_residual_px": 7.074741387498594e-05,
+   "counts": {
+    "glove_head": 0,
+    "glove_glass": 0,
+    "glove_coat": 0,
+    "glove_hair": 0,
+    "glove_arm": 0,
+    "glove_other": 0,
+    "glove_hand": 0,
+    "metal_head": 0,
+    "metal_glass": 0,
+    "metal_coat": 0,
+    "metal_hair": 0,
+    "metal_arm": 0,
+    "metal_other": 0,
+    "metal_hand": 0,
+    "metal_upper": 0,
+    "metal_twill": 0
+   },
+   "seams": {},
+   "visibility": {},
+   "input": {
+    "sha256": "33f097c66fc187104937b8ccc5fd9663c4465a5ec6a34c6d7754aefe15093be5",
+    "bytes": 74403,
+    "utc": "2026-12-27T19:14:12.967282+00:00"
+   }
+  },
+  "final.tsv.wall_0_0.29.json": {
+   "camera_residual_px": 7.198251016810278e-05,
+   "counts": {
+    "glove_head": 0,
+    "glove_glass": 0,
+    "glove_coat": 0,
+    "glove_hair": 0,
+    "glove_arm": 0,
+    "glove_other": 0,
+    "glove_hand": 0,
+    "metal_head": 0,
+    "metal_glass": 0,
+    "metal_coat": 0,
+    "metal_hair": 0,
+    "metal_arm": 0,
+    "metal_other": 0,
+    "metal_hand": 0,
+    "metal_upper": 0,
+    "metal_twill": 0
+   },
+   "seams": {},
+   "visibility": {},
+   "input": {
+    "sha256": "1dc033ebd0020a97c932145747e08c694c011531255d83f94aa6a53dfc8475ce",
+    "bytes": 74674,
+    "utc": "2026-12-27T19:14:13.008440+00:00"
+   }
+  },
+  "final.tsv.wall_0_0.30.json": {
+   "camera_residual_px": 6.786505406493298e-05,
+   "counts": {
+    "glove_head": 0,
+    "glove_glass": 0,
+    "glove_coat": 0,
+    "glove_hair": 0,
+    "glove_arm": 0,
+    "glove_other": 0,
+    "glove_hand": 220,
+    "metal_head": 0,
+    "metal_glass": 0,
+    "metal_coat": 0,
+    "metal_hair": 0,
+    "metal_arm": 0,
+    "metal_other": 0,
+    "metal_hand": 0,
+    "metal_upper": 0,
+    "metal_twill": 0
+   },
+   "seams": {
+    "glove_hand": {
+     "pairs": 220,
+     "bbox_px": [
+      676.7539181403057,
+      304.5859433844853,
+      682.8704166714543,
+      329.095751803518
+     ],
+     "span_px": [
+      6.116498531148636,
+      24.50980841903271
+     ],
+     "length_mm": 443.42549948153476
+    }
+   },
+   "visibility": {
+    "glove_hand": {
+     "samples": 259,
+     "front_samples": 41,
+     "front_mm": 66.8663864483176,
+     "depth_mm_percentiles": [
+      0.0,
+      0.0,
+      47.85770808350844,
+      115.23741090299173,
+      119.35070147410534
+     ],
+     "front_span_px": [
+      2.956685620279586,
+      12.750161341235298
+     ]
+    }
+   },
+   "input": {
+    "sha256": "db95db6c08274fa3118e4b9d67ae17e55cac7be2aaf391fe9f3b0925ea7d1cfc",
+    "bytes": 74616,
+    "utc": "2026-12-27T19:14:13.012479+00:00"
+   }
+  },
+  "final.tsv.wall_0_0.31.json": {
+   "camera_residual_px": 7.376096693797161e-05,
+   "counts": {
+    "glove_head": 0,
+    "glove_glass": 0,
+    "glove_coat": 0,
+    "glove_hair": 0,
+    "glove_arm": 0,
+    "glove_other": 0,
+    "glove_hand": 240,
+    "metal_head": 0,
+    "metal_glass": 0,
+    "metal_coat": 0,
+    "metal_hair": 0,
+    "metal_arm": 0,
+    "metal_other": 0,
+    "metal_hand": 0,
+    "metal_upper": 242,
+    "metal_twill": 359
+   },
+   "seams": {
+    "glove_hand": {
+     "pairs": 240,
+     "bbox_px": [
+      678.9874733468149,
+      308.46634784023234,
+      687.0081564467123,
+      330.761190804826
+     ],
+     "span_px": [
+      8.020683099897383,
+      22.29484296459367
+     ],
+     "length_mm": 445.5204519635324
+    },
+    "metal_upper": {
+     "pairs": 242,
+     "bbox_px": [
+      581.9546287696139,
+      301.19794142361013,
+      605.0770963516055,
+      332.61505631742426
+     ],
+     "span_px": [
+      23.1224675819916,
+      31.41711489381413
+     ],
+     "length_mm": 1524.1179774487227
+    },
+    "metal_twill": {
+     "pairs": 359,
+     "bbox_px": [
+      581.8662949671246,
+      298.9761261606442,
+      598.4416690641642,
+      326.7057712221185
+     ],
+     "span_px": [
+      16.57537409703957,
+      27.729645061474343
+     ],
+     "length_mm": 1610.548581752019
+    }
+   },
+   "visibility": {
+    "glove_hand": {
+     "samples": 272,
+     "front_samples": 61,
+     "front_mm": 102.61677294238707,
+     "depth_mm_percentiles": [
+      0.0,
+      0.0,
+      43.15739506587897,
+      111.526359969864,
+      119.99911680667992
+     ],
+     "front_span_px": [
+      1.6410155780288278,
+      19.42790314517839
+     ]
+    },
+    "metal_upper": {
+     "samples": 537,
+     "front_samples": 0,
+     "front_mm": 0.0,
+     "depth_mm_percentiles": [
+      13.313962593527322,
+      39.52127453515004,
+      100.10176031661649,
+      263.7072260021374,
+      280.9774761343515
+     ],
+     "front_span_px": [
+      0,
+      0
+     ]
+    },
+    "metal_twill": {
+     "samples": 593,
+     "front_samples": 63,
+     "front_mm": 159.64139939810556,
+     "depth_mm_percentiles": [
+      0.0,
+      0.0,
+      50.89467984733619,
+      136.3609425823557,
+      192.95769544774703
+     ],
+     "front_span_px": [
+      11.650000753141285,
+      26.504905056440464
+     ]
+    }
+   },
+   "input": {
+    "sha256": "3ee8b41be531a702f3d6e8dd73dd8c67bfa184af012f3f1b2917265611793a7a",
+    "bytes": 74577,
+    "utc": "2026-12-27T19:14:13.014490+00:00"
+   }
+  },
+  "final.tsv.wall_0_0.32.json": {
+   "camera_residual_px": 7.166242978223205e-05,
+   "counts": {
+    "glove_head": 0,
+    "glove_glass": 0,
+    "glove_coat": 0,
+    "glove_hair": 0,
+    "glove_arm": 0,
+    "glove_other": 0,
+    "glove_hand": 287,
+    "metal_head": 0,
+    "metal_glass": 0,
+    "metal_coat": 0,
+    "metal_hair": 0,
+    "metal_arm": 0,
+    "metal_other": 0,
+    "metal_hand": 0,
+    "metal_upper": 385,
+    "metal_twill": 629
+   },
+   "seams": {
+    "glove_hand": {
+     "pairs": 287,
+     "bbox_px": [
+      676.610191482907,
+      298.61013703252223,
+      688.8512557250668,
+      333.0523831547704
+     ],
+     "span_px": [
+      12.241064242159837,
+      34.44224612224815
+     ],
+     "length_mm": 576.2755173090752
+    },
+    "metal_upper": {
+     "pairs": 385,
+     "bbox_px": [
+      584.6376907719105,
+      304.1552676872621,
+      617.9870252547848,
+      347.23765017743375
+     ],
+     "span_px": [
+      33.34933448287438,
+      43.08238249017165
+     ],
+     "length_mm": 2540.0201572500655
+    },
+    "metal_twill": {
+     "pairs": 629,
+     "bbox_px": [
+      584.67454127369,
+      301.2964665586681,
+      614.0637275770838,
+      341.03626251506967
+     ],
+     "span_px": [
+      29.389186303393785,
+      39.739795956401565
+     ],
+     "length_mm": 2906.952906786405
+    }
+   },
+   "visibility": {
+    "glove_hand": {
+     "samples": 340,
+     "front_samples": 69,
+     "front_mm": 116.7985036003964,
+     "depth_mm_percentiles": [
+      0.0,
+      0.0,
+      26.701670049771565,
+      110.06446111940983,
+      116.56495231816734
+     ],
+     "front_span_px": [
+      6.348918043354047,
+      32.34574112873821
+     ]
+    },
+    "metal_upper": {
+     "samples": 852,
+     "front_samples": 0,
+     "front_mm": 0.0,
+     "depth_mm_percentiles": [
+      45.60107297172999,
+      105.55973600249786,
+      278.09273539812466,
+      447.1684933111047,
+      459.92132926278555
+     ],
+     "front_span_px": [
+      0,
+      0
+     ]
+    },
+    "metal_twill": {
+     "samples": 1015,
+     "front_samples": 12,
+     "front_mm": 30.55031303409497,
+     "depth_mm_percentiles": [
+      0.0,
+      40.63432893839426,
+      249.06726053063812,
+      390.1808262742942,
+      425.08417251880564
+     ],
+     "front_span_px": [
+      4.282297966562055,
+      6.420539861808095
+     ]
+    }
+   },
+   "input": {
+    "sha256": "646be8457e0fb3e759f5727b1e83a82182eb7f5758725062f91bb7742d89d40b",
+    "bytes": 74624,
+    "utc": "2026-12-27T19:14:13.017051+00:00"
+   }
+  },
+  "original.tsv.wall_0_0.10.json": {
+   "camera_residual_px": 7.04870305132142e-05,
+   "counts": {
+    "glove_head": 0,
+    "glove_glass": 0,
+    "glove_coat": 0,
+    "glove_hair": 0,
+    "glove_arm": 0,
+    "glove_other": 0,
+    "glove_hand": 0,
+    "metal_head": 554,
+    "metal_glass": 35,
+    "metal_coat": 279,
+    "metal_hair": 0,
+    "metal_arm": 0,
+    "metal_other": 354,
+    "metal_hand": 0,
+    "metal_upper": 337,
+    "metal_twill": 419
+   },
+   "seams": {
+    "metal_head": {
+     "pairs": 554,
+     "bbox_px": [
+      734.6334938639426,
+      274.9729107317555,
+      753.562763768312,
+      331.57247402266773
+     ],
+     "span_px": [
+      18.92926990436945,
+      56.599563290912215
+     ],
+     "length_mm": 2118.1101634907727
+    },
+    "metal_glass": {
+     "pairs": 35,
+     "bbox_px": [
+      720.9378373346442,
+      278.9441200839061,
+      723.456937203017,
+      282.62715397437273
+     ],
+     "span_px": [
+      2.519099868372791,
+      3.6830338904666178
+     ],
+     "length_mm": 38.36069328590333
+    },
+    "metal_coat": {
+     "pairs": 279,
+     "bbox_px": [
+      715.8807681120973,
+      308.7918713087992,
+      751.5555972048094,
+      336.7537487618699
+     ],
+     "span_px": [
+      35.674829092712116,
+      27.961877453070656
+     ],
+     "length_mm": 1778.9922153985565
+    },
+    "metal_other": {
+     "pairs": 354,
+     "bbox_px": [
+      705.7182499876998,
+      298.8540813321608,
+      737.3585706378182,
+      332.57873872341594
+     ],
+     "span_px": [
+      31.640320650118383,
+      33.724657391255164
+     ],
+     "length_mm": 3184.1176751060766
+    },
+    "metal_upper": {
+     "pairs": 337,
+     "bbox_px": [
+      686.0656418794733,
+      298.3978074120089,
+      727.2844502397472,
+      336.84374656010203
+     ],
+     "span_px": [
+      41.2188083602739,
+      38.445939148093146
+     ],
+     "length_mm": 2416.862872455508
+    },
+    "metal_twill": {
+     "pairs": 419,
+     "bbox_px": [
+      687.6141283670352,
+      297.98793734116924,
+      725.5460442583997,
+      336.81639538726984
+     ],
+     "span_px": [
+      37.9319158913645,
+      38.82845804610059
+     ],
+     "length_mm": 2494.368020408549
+    }
+   },
+   "input": {
+    "sha256": "eb3eba80a11000f945bed4b7c861173c4221385129448ef4fa54873973e5d632",
+    "bytes": 74405,
+    "utc": "2026-12-27T19:14:17.725404+00:00"
+   }
+  },
+  "original.tsv.wall_0_0.11.json": {
+   "camera_residual_px": 6.243635682139528e-05,
+   "counts": {
+    "glove_head": 0,
+    "glove_glass": 0,
+    "glove_coat": 0,
+    "glove_hair": 0,
+    "glove_arm": 0,
+    "glove_other": 0,
+    "glove_hand": 0,
+    "metal_head": 332,
+    "metal_glass": 363,
+    "metal_coat": 0,
+    "metal_hair": 0,
+    "metal_arm": 0,
+    "metal_other": 226,
+    "metal_hand": 0,
+    "metal_upper": 219,
+    "metal_twill": 320
+   },
+   "seams": {
+    "metal_head": {
+     "pairs": 332,
+     "bbox_px": [
+      718.3481437383938,
+      260.0887437215794,
+      734.8176621885426,
+      279.33432157859926
+     ],
+     "span_px": [
+      16.469518450148826,
+      19.24557785701984
+     ],
+     "length_mm": 741.0449465383995
+    },
+    "metal_glass": {
+     "pairs": 363,
+     "bbox_px": [
+      716.9638459646494,
+      249.84115565137455,
+      734.9954685204248,
+      274.2504666276
+     ],
+     "span_px": [
+      18.031622555775357,
+      24.40931097622547
+     ],
+     "length_mm": 488.1109153788341
+    },
+    "metal_other": {
+     "pairs": 226,
+     "bbox_px": [
+      705.9941880598308,
+      293.18506087250967,
+      731.0499267085409,
+      313.76197757890327
+     ],
+     "span_px": [
+      25.055738648710076,
+      20.576916706393604
+     ],
+     "length_mm": 1109.0751519234166
+    },
+    "metal_upper": {
+     "pairs": 219,
+     "bbox_px": [
+      671.3793085211544,
+      284.6591725015321,
+      710.9311833298348,
+      313.65114567592013
+     ],
+     "span_px": [
+      39.551874808680395,
+      28.991973174388022
+     ],
+     "length_mm": 1902.6072549661417
+    },
+    "metal_twill": {
+     "pairs": 320,
+     "bbox_px": [
+      671.8883444692804,
+      287.284476172176,
+      712.5865899865981,
+      313.56055881773017
+     ],
+     "span_px": [
+      40.69824551731779,
+      26.27608264555414
+     ],
+     "length_mm": 1974.6488938817124
+    }
+   },
+   "input": {
+    "sha256": "aeb5c6301333b1274f2d27da055aab3387921f6310eb91c5344f5e02b83d1d82",
+    "bytes": 74494,
+    "utc": "2026-12-27T19:14:17.725404+00:00"
+   }
+  },
+  "final.tsv.throw_0_40.10.json": {
+   "camera_residual_px": 9.177418720773245e-05,
+   "counts": {
+    "glove_head": 0,
+    "glove_glass": 0,
+    "glove_coat": 0,
+    "glove_hair": 0,
+    "glove_arm": 0,
+    "glove_other": 0,
+    "glove_hand": 0,
+    "metal_head": 0,
+    "metal_glass": 0,
+    "metal_coat": 0,
+    "metal_hair": 0,
+    "metal_arm": 0,
+    "metal_other": 0,
+    "metal_hand": 0,
+    "metal_upper": 78,
+    "metal_twill": 33
+   },
+   "seams": {
+    "metal_upper": {
+     "pairs": 78,
+     "bbox_px": [
+      663.860115432213,
+      314.51535646426754,
+      676.3057466904401,
+      331.4884122621906
+     ],
+     "span_px": [
+      12.445631258227081,
+      16.973055797923053
+     ],
+     "length_mm": 563.8286912389239
+    },
+    "metal_twill": {
+     "pairs": 33,
+     "bbox_px": [
+      664.001196086837,
+      321.59094128152765,
+      666.3937648332839,
+      326.1763621023656
+     ],
+     "span_px": [
+      2.392568746446841,
+      4.585420820837953
+     ],
+     "length_mm": 95.61409901218812
+    }
+   },
+   "visibility": {
+    "metal_upper": {
+     "samples": 171,
+     "front_samples": 7,
+     "front_mm": 28.83752477725643,
+     "depth_mm_percentiles": [
+      0.0,
+      1.161053191184692,
+      46.589718538952184,
+      131.84847825649285,
+      135.88722247620262
+     ],
+     "front_span_px": [
+      0.4487957040846595,
+      2.158203454294494
+     ]
+    },
+    "metal_twill": {
+     "samples": 41,
+     "front_samples": 2,
+     "front_mm": 2.8429419750722706,
+     "depth_mm_percentiles": [
+      9.094947017729282e-13,
+      2.9069248400437573,
+      35.75110777557711,
+      49.37645485830399,
+      49.41492759847824
+     ],
+     "front_span_px": [
+      0.0582456790713195,
+      0.21179211898697758
+     ]
+    }
+   },
+   "input": {
+    "sha256": "9f027723a9ece357b3e088db5014bc8b4ac1a0060ce8207111af4585d9fb0879",
+    "bytes": 74670,
+    "utc": "2026-12-27T19:14:12.436058+00:00"
+   }
+  }
+ }
+}

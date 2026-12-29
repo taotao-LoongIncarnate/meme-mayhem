@@ -1,0 +1,98 @@
+{
+  "input": {
+    "sha256": "97c598228d99802befd2da2b48bb77d9e789fcff5ce2bfb5bf906096ae3855d3",
+    "bytes": 6313056,
+    "utc": "2026-12-27T15:57:28.853353+00:00"
+  },
+  "fingertip_cuffs": {
+    "skin_edges": 80,
+    "glove_edges": 80,
+    "matching_edges": 80,
+    "shared_positions": 80,
+    "matching_weights": 80
+  },
+  "index_thumb_Z": {
+    "directional_gap": 0.60734,
+    "sample": [
+      1482.6038,
+      -14.6613,
+      138.03316,
+      138.6405
+    ],
+    "triangles": [
+      13034,
+      15155
+    ],
+    "crossing_pairs": 0
+  },
+  "middle_index_T": {
+    "directional_gap": 2.26896,
+    "sample": [
+      -55.60527,
+      115.74421,
+      1457.76086,
+      1460.02981
+    ],
+    "triangles": [
+      13493,
+      12885
+    ],
+    "crossing_pairs": 0
+  },
+  "middle_thumb_Z": {
+    "directional_gap": 0.53064,
+    "sample": [
+      1427.43306,
+      -17.5834,
+      132.54272,
+      133.07336
+    ],
+    "triangles": [
+      13629,
+      15442
+    ],
+    "crossing_pairs": 0
+  },
+  "ring_middle_T": {
+    "directional_gap": 1.09712,
+    "sample": [
+      -59.38837,
+      110.8584,
+      1410.12174,
+      1411.21886
+    ],
+    "triangles": [
+      14051,
+      13509
+    ],
+    "crossing_pairs": 0
+  },
+  "ring_thumb_Z": {
+    "directional_gap": 21.31065,
+    "sample": [
+      1402.52251,
+      -15.36223,
+      120.1684,
+      141.47905
+    ],
+    "triangles": [
+      14210,
+      15601
+    ],
+    "crossing_pairs": 0
+  },
+  "little_ring_T": {
+    "directional_gap": 2.49319,
+    "sample": [
+      -1.05262,
+      90.27548,
+      1368.07929,
+      1370.57248
+    ],
+    "triangles": [
+      14865,
+      14387
+    ],
+    "crossing_pairs": 0
+  }
+}

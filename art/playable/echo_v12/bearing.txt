@@ -1,0 +1,13 @@
+PATCH {'sha': '5f8bc2be27d729ac8feb7638e0261d611650de13c774d0c7b814125632902ab7', 'affected': 27, 'extent': [[-41.881, 25.077, 7.392], [-5.189, 71.44, 22.36]], 'frames': {}}
+UPDATE ninth {'self_pairs': 0, 'previous': 0, 'device': {'screen': 0, 'shell': 0, 'decoration': 0}, 'initial': {'screen': 18, 'shell': 6, 'decoration': 0}, 'gap_mm': 1.19545}
+UPDATE release {'self_pairs': 49, 'previous': 49, 'device': {'screen': 0, 'shell': 0, 'decoration': 0}, 'initial': {'screen': 18, 'shell': 6, 'decoration': 0}, 'gap_mm': 1.19544}
+UPDATE seal {'self_pairs': 51, 'previous': 51, 'device': {'screen': 0, 'shell': 0, 'decoration': 0}, 'initial': {'screen': 20, 'shell': 10, 'decoration': 0}, 'gap_mm': 0.83437}
+UPDATE slide_ex_21 {'self_pairs': 70, 'previous': 71, 'device': {'screen': 0, 'shell': 0, 'decoration': 0}, 'initial': {'screen': 0, 'shell': 0, 'decoration': 0}, 'gap_mm': 5.06666}
+UPDATE 894 {'self_pairs': 0, 'previous': 0, 'device': {'screen': 0, 'shell': 0, 'decoration': 0}, 'initial': {'screen': 18, 'shell': 6, 'decoration': 0}, 'gap_mm': 1.19544}
+PATCH APPROVED 27
+Info: Saved copy as "echo.blend"
+SIGNED {'echo.glb': '30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d', 'echo.blend': '05d7ba724dd41881712a97309bbd2c02ed3ee314c8e38a9ef175e1493e4034ed'}
+Blender 4.5.18 LTS (hash 4b433dc91dcc built 2026-12-15 01:34:15)
+
+Blender quit
+[serial] exit=0 direct_peak_ws=234MiB direct_peak_commit=240MiB

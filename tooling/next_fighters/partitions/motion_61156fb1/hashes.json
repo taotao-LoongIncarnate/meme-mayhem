@@ -1,0 +1,8 @@
+{
+  "visual/fighter_motion.gd": "61156fb15b6650b76781ce4dbb3d1a2b9c0b69e08d840388e89dd213f4dad57c",
+  "fighters/oath.glb": "406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797",
+  "fighters/echo.glb": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d",
+  "combat/duel.gd": "aeb06175aa32b83a5041107cbf4693fa6f8d321ff415aae1e746dd70aa041e15",
+  "visual/body.gd": "0380e1a7a3e659b51ff4c7fffd60603f2946b6c960a74c5865d3ece30194f259",
+  "main.gd": "5d4640c31f44a3299450b9894af6888ddaea79e93ff29404112e8ebb77a9988e"
+}

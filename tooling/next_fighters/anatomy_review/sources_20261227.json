@@ -1,0 +1,305 @@
+{
+  "recorded_at": "2026-12-27T15:42:46.299446+00:00",
+  "files": {
+    "worktrees/8e98/全明星大乱斗/art/playable/oath_v11/oath.glb": {
+      "sha256": "d295dc1783dea563e79d9a889ccc8e637962d5a26dc324dd8bb784707b922de0",
+      "bytes": 6338340,
+      "utc": "2026-12-27T14:34:30.204907+00:00"
+    },
+    "worktrees/6a40/全明星大乱斗/art/playable/echo_v11/echo.glb": {
+      "sha256": "103a78bbd58aacb0fab29b93772a35de122f763ab731f6b7762c63c8d706c8b5",
+      "bytes": 5388696,
+      "utc": "2026-12-27T14:55:00.360211+00:00"
+    },
+    "art/playable/oath/oath.glb": {
+      "sha256": "65610c876e5c0e489269d95d767ad1dac0d265d51d2b0fd368ee5fddf57cfc04",
+      "bytes": 6395028,
+      "utc": "2026-12-27T08:24:32.300851+00:00"
+    },
+    "art/playable/echo/echo.glb": {
+      "sha256": "d887dacd58e6b92e5db7802a4678099d12308bb25353e607af1bd0b98ced1a8d",
+      "bytes": 5832320,
+      "utc": "2026-12-27T08:01:54.963315+00:00"
+    },
+    "art/maquette_refinements/face_audit/04/ready/Bolt.glb": {
+      "sha256": "3a026064f8b492985c38f777cae15f3d67bb2e17e903b71079e21e220eb57f26",
+      "bytes": 32182328,
+      "utc": "2026-12-27T14:25:43.898023+00:00"
+    },
+    "art/maquette_refinements/14/v4/Ronaldo.glb": {
+      "sha256": "27ca69d089a5b64d9ecf7e4758f093840e708d197a193d3bdd6c420b4311159b",
+      "bytes": 13287648,
+      "utc": "2026-12-27T13:49:58.761934+00:00"
+    },
+    "art/maquette_refinements/02/YuTao.glb": {
+      "sha256": "48c2a3f64aca0092d1c13d1716308c2d596042cd477405a94bc3453f9246e3ac",
+      "bytes": 24106088,
+      "utc": "2026-12-27T08:12:07.963884+00:00"
+    },
+    "art/maquette_refinements/face_audit/61/revised/Einstein.glb": {
+      "sha256": "1ab1deed1a90666ca3c5e79e55b35c17d91b7c0de8f6e4548c9730d1d07168c7",
+      "bytes": 10936252,
+      "utc": "2026-12-27T13:23:27.280501+00:00"
+    },
+    "art/playable/concepts/reference.png": {
+      "sha256": "f3d5cfdaad2f0b9d223ccd4c06f02998e75eaa9fb783897c3c43f743bf97673f",
+      "bytes": 3194232,
+      "utc": "2026-12-26T16:29:18.387115+00:00"
+    },
+    "art/playable/oath/hero.png": {
+      "sha256": "78463448e6b0fa2ac41d77ab10e5947e43ae94800bc6c7b11e24baf846534984",
+      "bytes": 1679289,
+      "utc": "2026-12-27T09:12:12.165075+00:00"
+    },
+    "art/playable/oath/mitt.png": {
+      "sha256": "5fec5effca1501cae174267ae9438b2e9cc457d1cdef744d91f02dbb7808c1b1",
+      "bytes": 599783,
+      "utc": "2026-12-27T09:12:12.294842+00:00"
+    },
+    "art/playable/oath/spring.png": {
+      "sha256": "16741fda0a91380d550cb7c8eb61e38717b088c1b0ae719254561d8571599e01",
+      "bytes": 687052,
+      "utc": "2026-12-27T09:12:12.518341+00:00"
+    },
+    "art/playable/oath/front.png": {
+      "sha256": "d85d2d5f702e98e94e95dc67755100c9b94dd7a0f064b4eca6173fa2615ec00b",
+      "bytes": 1574695,
+      "utc": "2026-12-27T09:12:12.113607+00:00"
+    },
+    "art/playable/oath/side.png": {
+      "sha256": "b2003d70fe719eb6e38e4451091e62fc8d9a23ee85ead56dde7ffaf439b23b20",
+      "bytes": 1046419,
+      "utc": "2026-12-27T09:12:12.497812+00:00"
+    },
+    "art/playable/oath/back.png": {
+      "sha256": "91da36158abc86f1087e3ca1f7fe8c13f0500d0f2cd5c0f9e69929ffe7ec8a28",
+      "bytes": 1535080,
+      "utc": "2026-12-27T09:12:12.040524+00:00"
+    },
+    "art/playable/oath/face.png": {
+      "sha256": "cf420d750b9ddf50cdc1c7af24a6915fc2a8dcb7040cb0847b7ad85bc72d13b1",
+      "bytes": 1339005,
+      "utc": "2026-12-27T09:12:12.080837+00:00"
+    },
+    "art/playable/echo/front.png": {
+      "sha256": "54ecaaf9262b0d8221896417f3ae02603fd033440327e4d949bfa4642f448e65",
+      "bytes": 1280224,
+      "utc": "2026-12-27T08:51:21.206638+00:00"
+    },
+    "art/playable/echo/open.png": {
+      "sha256": "3fe7c22e4f897a7786dded8462ed19d4260801c1879992128ccb00db70792911",
+      "bytes": 442368,
+      "utc": "2026-12-27T08:51:21.722035+00:00"
+    },
+    "art/playable/echo/grip.png": {
+      "sha256": "2d8195dd1a403d8e74594dc67b5348ab297f685e77fb1af8fd995445287b32b3",
+      "bytes": 527185,
+      "utc": "2026-12-27T08:51:21.299880+00:00"
+    },
+    "art/playable/echo/side.png": {
+      "sha256": "d4d864100223e1ec45ded79173b068101b2363f9c8052dbe4f8a129dccfce8ec",
+      "bytes": 733466,
+      "utc": "2026-12-27T08:51:22.068834+00:00"
+    },
+    "art/playable/echo/back.png": {
+      "sha256": "c89e201fd0b89209f1d4ea8ead6a41735b57bd3d927443dd22684278cfe8af32",
+      "bytes": 1263352,
+      "utc": "2026-12-27T08:48:57.337747+00:00"
+    },
+    "art/playable/echo/portrait.png": {
+      "sha256": "4456519ff90ac5310843e42603826b3feb7f12d7ab62845ee0103b7a866ace5a",
+      "bytes": 1229756,
+      "utc": "2026-12-27T08:51:21.850408+00:00"
+    },
+    "worktrees/6a40/全明星大乱斗/art/playable/echo_v11/fabric_C_front-roof.png": {
+      "sha256": "0702f8789a3d83debfca078233a1de023ddd6d5acb6d1afbb259e6cd0f5ba69c",
+      "bytes": 840844,
+      "utc": "2026-12-27T15:02:48.905330+00:00"
+    },
+    "worktrees/6a40/全明星大乱斗/art/playable/echo_v11/fabric_C_side.png": {
+      "sha256": "55df6deae83439c71376153ae8a3f87a8ea7acf9ca96dac9071d39ac6b4fd9f1",
+      "bytes": 492061,
+      "utc": "2026-12-27T15:07:51.031901+00:00"
+    },
+    "worktrees/6a40/全明星大乱斗/art/playable/echo_v11/fabric_C_back.png": {
+      "sha256": "dc8413488dc865c1d9846a47a424fd0123f522397c6f3a17f72f6a7030192c86",
+      "bytes": 789286,
+      "utc": "2026-12-27T15:08:00.462106+00:00"
+    },
+    "worktrees/6a40/全明星大乱斗/art/playable/echo_v11/detail_C_open.png": {
+      "sha256": "15ba518e4c68092b9f61ba96bc389585f8d5c3828f657c8e789325943a39f209",
+      "bytes": 568022,
+      "utc": "2026-12-27T15:06:13.222980+00:00"
+    },
+    "worktrees/6a40/全明星大乱斗/art/playable/echo_v11/detail_C_grip.png": {
+      "sha256": "d0dd8724798c7476744969764570fbc8b62e5603bbe9878512ecbb893e9a96d5",
+      "bytes": 603259,
+      "utc": "2026-12-27T15:06:22.171625+00:00"
+    },
+    "worktrees/6a40/全明星大乱斗/art/playable/echo_v11/detail_C_reverse.png": {
+      "sha256": "d8e77d131342bb8419e0ca125b9e0afb5709bf4634bd9fbec114646deda5642f",
+      "bytes": 583760,
+      "utc": "2026-12-27T15:06:31.353431+00:00"
+    },
+    "worktrees/6a40/全明星大乱斗/art/playable/echo_v11/stage_C_guard.png": {
+      "sha256": "a26e9e2286fe804f0b793bf2e11cd4722bfc0e41d71183d8d26a283dcfb6ed03",
+      "bytes": 476638,
+      "utc": "2026-12-27T15:02:01.210909+00:00"
+    },
+    "worktrees/6a40/全明星大乱斗/art/playable/echo_v11/stage_C_idle.png": {
+      "sha256": "7b5d1216b946989baf0caad19d5438e02d1d1c3bc7493a459408eafaaa754a00",
+      "bytes": 482303,
+      "utc": "2026-12-27T15:01:55.071686+00:00"
+    },
+    "worktrees/6a40/全明星大乱斗/art/playable/echo_v11/lit_C_front_rest.png": {
+      "sha256": "4638a0bddd47bb482628cdd5d8389681b5894ea06f56b451693089f6de9c13ca",
+      "bytes": 985849,
+      "utc": "2026-12-27T15:04:43.776756+00:00"
+    },
+    "worktrees/6a40/全明星大乱斗/art/playable/echo_v11/lit_C_left_hit.png": {
+      "sha256": "396a9dd4360fb18eaf03bb4e9b967e22dee67c6448f7d2b0989de07f46171de4",
+      "bytes": 948475,
+      "utc": "2026-12-27T15:05:27.599861+00:00"
+    },
+    "worktrees/8e98/全明星大乱斗/art/playable/oath_v11/review/v11/pbr-play-282.png": {
+      "sha256": "c703f111424e79f21da23d20a44ae2897c9d68106a98fb5bef76eaa9402966ac",
+      "bytes": 1643812,
+      "utc": "2026-12-27T14:42:53.903059+00:00"
+    },
+    "worktrees/8e98/全明星大乱斗/art/playable/oath_v11/review/v11/pbr-play-894.png": {
+      "sha256": "b0643eeec888cb649f20f2000ec0de2e09978d88855a8fd18bbd6175b04105a8",
+      "bytes": 1601657,
+      "utc": "2026-12-27T14:43:18.595557+00:00"
+    },
+    "worktrees/8e98/全明星大乱斗/art/playable/oath_v11/review/v11/pbr-mitt.png": {
+      "sha256": "dcca257862783af2486ab6629f4d544f00bd0973fd73dec381a448781ff526dc",
+      "bytes": 489686,
+      "utc": "2026-12-27T14:40:55.454586+00:00"
+    },
+    "worktrees/8e98/全明星大乱斗/art/playable/oath_v11/review/v11/pbr-quarter.png": {
+      "sha256": "69cc6001818e0bfd6a7bd6d086a46120402d146c97a17d2fae367aad7db68ae1",
+      "bytes": 871102,
+      "utc": "2026-12-27T14:40:47.375568+00:00"
+    },
+    "worktrees/8e98/全明星大乱斗/art/playable/oath_v11/review/v11/pbr-gazeL.png": {
+      "sha256": "18ec51623d7169f9c72306bfe243ad9fdf51bc19da553be87781150f2b31fede",
+      "bytes": 320729,
+      "utc": "2026-12-27T14:40:31.892749+00:00"
+    },
+    "worktrees/8e98/全明星大乱斗/art/playable/oath_v11/review/v11/pbr-gazeR.png": {
+      "sha256": "78977a966f6e11110e0d7167fdbcf1ecc4cc954cac95b7d4f6e5b3147105c364",
+      "bytes": 324148,
+      "utc": "2026-12-27T14:40:36.169022+00:00"
+    },
+    "art/maquette_refinements/face_audit/04/ready/after.png": {
+      "sha256": "211e7d9b94284e1cfd5c0168dd87b28214287bb6c313f128a8053f275b18cad6",
+      "bytes": 449106,
+      "utc": "2026-12-27T14:27:20.188412+00:00"
+    },
+    "art/maquette_refinements/face_audit/04/ready/grip.png": {
+      "sha256": "2c022af5804c06e4ab84b520891b3b40742d75b89aca944c176e2d4c564a46db",
+      "bytes": 324613,
+      "utc": "2026-12-27T14:28:09.759793+00:00"
+    },
+    "art/maquette_refinements/face_audit/04/ready/grip_0.png": {
+      "sha256": "cbdc848d9fe508c2dfa39dad32054b54b358d402d99b55ebdae1198dee4457bc",
+      "bytes": 123457,
+      "utc": "2026-12-27T14:26:56.648600+00:00"
+    },
+    "art/maquette_refinements/face_audit/04/ready/grip_1.png": {
+      "sha256": "c0226c1371d595856e04228182a6393aa220432e20ba7446d5548929ce8ffa4d",
+      "bytes": 136170,
+      "utc": "2026-12-27T14:27:02.043350+00:00"
+    },
+    "art/maquette_refinements/face_audit/04/ready/grip_2.png": {
+      "sha256": "8e02c4cea9a82aac4a6f2d521c6703a1c48f83b2fca86617aee627df141db0dd",
+      "bytes": 119161,
+      "utc": "2026-12-27T14:27:06.185110+00:00"
+    },
+    "art/maquette_refinements/face_audit/04/ready/Studio_pair.png": {
+      "sha256": "405e6976372a67e12eba2563703da286e8e342ee8d98bdcd6bdfd9696125e289",
+      "bytes": 530379,
+      "utc": "2026-12-27T14:28:09.498573+00:00"
+    },
+    "art/maquette_refinements/14/v4/Ronaldo_Views.png": {
+      "sha256": "054988e18ddf9a9d58f8914699dbebfab6b4092dbf03901b44b073062e4c86a7",
+      "bytes": 1678864,
+      "utc": "2026-12-27T14:02:53.859209+00:00"
+    },
+    "art/maquette_refinements/14/v4/Hands.png": {
+      "sha256": "0d492fd70b15b3fd35fdbcd8cb58d5be058fd71b776fce5f1ee9b64577288b31",
+      "bytes": 459732,
+      "utc": "2026-12-27T14:13:04.502352+00:00"
+    },
+    "art/maquette_refinements/14/v4/Head.png": {
+      "sha256": "7abb35915b1522910c8f5c6a44e0280b85e1a9e44b1c520d9d23bae430c506f9",
+      "bytes": 686351,
+      "utc": "2026-12-27T14:12:53.478946+00:00"
+    },
+    "art/maquette_refinements/02/YuTao_Views.png": {
+      "sha256": "60e55310434c1903f064de7e4628c31bab9d9300d7f0ec7b971f8757843d7b4b",
+      "bytes": 1876436,
+      "utc": "2026-12-27T08:29:57.987715+00:00"
+    },
+    "art/maquette_refinements/02/YuTao_Hands.png": {
+      "sha256": "cf2476674aeae449160258f41f111c621e43125cce71775a41f69b8b5dfef33d",
+      "bytes": 1043285,
+      "utc": "2026-12-27T08:30:03.024987+00:00"
+    },
+    "art/maquette_refinements/face_audit/61/revised/after.png": {
+      "sha256": "b55373c7685786b0e00ef0afc6107a91e246f58a995577d4abf0c84ac15c71bb",
+      "bytes": 370025,
+      "utc": "2026-12-27T14:08:04.433323+00:00"
+    },
+    "art/maquettes/bolt/Bolt_Views.png": {
+      "sha256": "df357a3e12410a7ad14e6b7363ada456e9297f69d0aa9d1155b46a1e2ad7c20f",
+      "bytes": 1845622,
+      "utc": "2026-12-26T18:25:17.564207+00:00"
+    },
+    "art/maquettes/einstein/Einstein_Views.png": {
+      "sha256": "2a2a6e8096a348d2f15c5b44d4c5f401f9a8ccc6851f21e9abf34025a79e4f72",
+      "bytes": 1652927,
+      "utc": "2026-12-26T21:41:39.713235+00:00"
+    },
+    "candidates/eab22801/evidence/guard.png": {
+      "sha256": "c01be2774f1892fa02e7d40216e063198ff823191087d65ad8e7d012cfce6ad3",
+      "bytes": 1051759,
+      "utc": "2026-12-27T13:22:12.374220+00:00"
+    },
+    ".runs/next_fighters/skill-forward-art/pro-reference/body.png": {
+      "sha256": "39c5ee113b9336fb8e2bbc6fd3fe40e4e4dd19cbf912c5777e0316c1ef5484b5",
+      "bytes": 412983,
+      "utc": "2026-12-27T15:29:27.811184+00:00"
+    },
+    ".runs/next_fighters/skill-forward-art/pro-reference/face.png": {
+      "sha256": "91074aaaf53adaa4addb1bc46df05303ae32fc2783edc20d7898ba40b3b351ee",
+      "bytes": 713156,
+      "utc": "2026-12-27T15:29:27.989802+00:00"
+    },
+    ".runs/next_fighters/skill-forward-art/pro-reference/hand.png": {
+      "sha256": "355e40a76b4f79658644b77e3011990462e35d54c70d1102dd6b9b8d1ccdeeb5",
+      "bytes": 604437,
+      "utc": "2026-12-27T15:27:29.411833+00:00"
+    },
+    "art/maquettes/bolt/Bolt.glb": {
+      "sha256": "05755477f92b9d6a00f72f21714dce3a3191df9fe089f4101a3929572d7ae3ed",
+      "bytes": 32182536,
+      "utc": "2026-12-26T18:25:17.206024+00:00"
+    },
+    "art/maquettes/einstein/Einstein.glb": {
+      "sha256": "48122ae7a00269b3d078d2702dbc6195e181668f1dfe78748eaa8465bc0d356c",
+      "bytes": 10936252,
+      "utc": "2026-12-26T21:41:39.388568+00:00"
+    },
+    "candidates/eab22801/game/fighters/oath.glb": {
+      "sha256": "65610c876e5c0e489269d95d767ad1dac0d265d51d2b0fd368ee5fddf57cfc04",
+      "bytes": 6395028,
+      "utc": "2026-12-27T10:14:58.529927+00:00"
+    },
+    "candidates/eab22801/game/fighters/echo.glb": {
+      "sha256": "d887dacd58e6b92e5db7802a4678099d12308bb25353e607af1bd0b98ced1a8d",
+      "bytes": 5832320,
+      "utc": "2026-12-27T10:14:58.370354+00:00"
+    }
+  }
+}

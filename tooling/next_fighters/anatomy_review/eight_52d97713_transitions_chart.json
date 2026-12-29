@@ -1,0 +1,142 @@
+[
+ {
+  "file": [
+   "sixth.tsv.backnext_0_0.203.json",
+   "c31c12b7752fe6d538ddc1cbce256a979071b87a80f50e3eeaca03315204d4f7"
+  ],
+  "label": "25aae6aa   /   backnext   /   203   /   seat 0   /   walk - guard",
+  "camera_crop_1x": [
+   357,
+   180,
+   488,
+   264
+  ],
+  "projection_error": 7.199858043789592e-05
+ },
+ {
+  "file": [
+   "eighth.tsv.backnext_0_0.203.json",
+   "59ae0a49c8106a0955af6e36a394302d4600a19c9cd7c679c1ed741e10e04b9c"
+  ],
+  "label": "52d97713   /   backnext   /   203   /   seat 0   /   walk - guard",
+  "camera_crop_1x": [
+   329,
+   181,
+   488,
+   264
+  ],
+  "projection_error": 7.534454013052797e-05
+ },
+ {
+  "file": [
+   "sixth.tsv.backnext_0_0.204.json",
+   "465377a963564008506fe6968facbfcf262bed8fe64bcbfcc4c2a8d54903a112"
+  ],
+  "label": "25aae6aa   /   backnext   /   204   /   seat 0   /   walk - guard",
+  "camera_crop_1x": [
+   359,
+   181,
+   488,
+   264
+  ],
+  "projection_error": 8.682383138203717e-05
+ },
+ {
+  "file": [
+   "eighth.tsv.backnext_0_0.204.json",
+   "66193b8cc6669a00375b2e5e7505ea7d238811cf4847781b734fa36c5e8f985a"
+  ],
+  "label": "52d97713   /   backnext   /   204   /   seat 0   /   walk - guard",
+  "camera_crop_1x": [
+   328,
+   182,
+   488,
+   264
+  ],
+  "projection_error": 9.181806562300682e-05
+ },
+ {
+  "file": [
+   "eighth.tsv.guardnext_0_0.226.json",
+   "f1e014b8f5d92d20d72132a4e0c8784aeed4cad0de50099c0b3daadc8a7128b7"
+  ],
+  "label": "52d97713   /   guardnext   /   226   /   seat 0   /   guard - guard",
+  "camera_crop_1x": [
+   368,
+   182,
+   488,
+   264
+  ],
+  "projection_error": 8.545282958831156e-05
+ },
+ {
+  "file": [
+   "eighth.tsv.guardnext_1_0.226.json",
+   "0b3b4d7a98ae47b2e0c122620a14bfe5df1ba1539964332826a8f1d640455cd2"
+  ],
+  "label": "52d97713   /   guardnext   /   226   /   seat 1   /   guard - guard",
+  "camera_crop_1x": [
+   424,
+   182,
+   488,
+   264
+  ],
+  "projection_error": 8.065865237708475e-05
+ },
+ {
+  "file": [
+   "eighth.tsv.ducknext_0_0.195.json",
+   "9440223ecc12650371efa1bc68eef529be1d71e06be864f53065919c902a8761"
+  ],
+  "label": "52d97713   /   ducknext   /   195   /   seat 0   /   crouch - guard",
+  "camera_crop_1x": [
+   369,
+   209,
+   488,
+   264
+  ],
+  "projection_error": 8.197116786167274e-05
+ },
+ {
+  "file": [
+   "eighth.tsv.ducknext_1_0.195.json",
+   "7a2125f07b92265b0ac12a57e4465519d11d459edf41d65f721839aacd27ff0a"
+  ],
+  "label": "52d97713   /   ducknext   /   195   /   seat 1   /   crouch - guard",
+  "camera_crop_1x": [
+   423,
+   209,
+   488,
+   264
+  ],
+  "projection_error": 8.294237937674575e-05
+ },
+ {
+  "file": [
+   "eighth.tsv.walknext_0_0.226.json",
+   "7703d432bd5a7412bd0c5b28504ab52fb299aae415b81766e599b14088e0ebe2"
+  ],
+  "label": "52d97713   /   walknext   /   226   /   seat 0   /   walk - guard",
+  "camera_crop_1x": [
+   364,
+   202,
+   488,
+   264
+  ],
+  "projection_error": 7.818450246747714e-05
+ },
+ {
+  "file": [
+   "eighth.tsv.walknext_1_0.226.json",
+   "b7552b153e61daaecab368dfa92b6b5aa07b7d85847ccdb1ebdae97dff2c57e3"
+  ],
+  "label": "52d97713   /   walknext   /   226   /   seat 1   /   walk - guard",
+  "camera_crop_1x": [
+   428,
+   202,
+   488,
+   264
+  ],
+  "projection_error": 7.308922126939891e-05
+ }
+]

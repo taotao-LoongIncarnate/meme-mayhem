@@ -1,0 +1,14 @@
+{
+  "scene_sha256": "225a683d9a33a24393981f13df2084d170e47401dc699a40c095d40a69269aa3",
+  "parent_scene_sha256": "18022a9e074f65d7ac037cb4690bf39e936259efd765a9f7509ab86e49764cb7",
+  "oath_glb_sha256": "406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797",
+  "echo_glb_sha256": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d",
+  "camera_lights_pose_unchanged": true,
+  "rig_and_light_state_sha256": "90fecfb547993ccd351c0e103e41fc435b6afba3d8677bffd30d714669ec81b3",
+  "oath_vertices": 86238,
+  "oath_triangles": 104474,
+  "textures_unchanged": true,
+  "source": "../oath_v12/lidfit/oath.glb",
+  "script_sha256": "ec17544cbfaf9cedbc4802dafedd50f315384cd22158ccfe5eed047a1b9c2041",
+  "echo_source": "../echo_v12/bearing/echo.glb"
+}

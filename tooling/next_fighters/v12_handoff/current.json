@@ -1,0 +1,41 @@
+{
+  "scope": "v12-model-only",
+  "models": {
+    "oath": {
+      "version": "誓约 1.2 D",
+      "owner": "8e98",
+      "evidence": "tooling/next_fighters/anatomy_review/lidfit_406a4aac.json",
+      "local_evidence": "tooling/next_fighters/anatomy_review/lidfit_local_406a4aac.json",
+      "delta": "art/playable/oath_v12/lidfit/delta.json",
+      "limits": "半闭抬眼时上睑内缘与虹膜层有内部横穿，全闭时上下睑内部重叠。抽查未见穿出眼皮。非新游戏整包验收。",
+      "blend": {
+        "path": "art/playable/oath_v12/lidfit/oath.blend",
+        "sha256": "6c9ec7cdb4feed408d81cb8a03d2b3d1279bbf88833ba1e7788f42f03f5d2a5f",
+        "bytes": 3206298
+      },
+      "glb": {
+        "path": "art/playable/oath_v12/lidfit/oath.glb",
+        "sha256": "406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797",
+        "bytes": 6313056
+      }
+    },
+    "echo": {
+      "version": "回响 1.2 掌垫版",
+      "owner": "6a40",
+      "evidence": "tooling/next_fighters/anatomy_review/bearing_30107a1d.json",
+      "glb": {
+        "path": "art/playable/echo_v12/bearing/echo.glb",
+        "sha256": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d",
+        "bytes": 5492160
+      },
+      "blend": {
+        "path": "art/playable/echo_v12/bearing/echo.blend",
+        "sha256": "05d7ba724dd41881712a97309bbd2c02ed3ee314c8e38a9ef175e1493e4034ed",
+        "bytes": 2696007
+      }
+    }
+  },
+  "supersedes": "tooling/next_fighters/v12_handoff/authority.json",
+  "previous_sha256": "e2f98ac92b4cc52a4e1a659968ecefe6471d9054e18f5e1844e566ee3f129b4b",
+  "previous_receipt_sha256": "a8f4ffa8600bdf96cf478897a20dc146a30c87bd4d84e875f1ef8e4d3c85d494"
+}

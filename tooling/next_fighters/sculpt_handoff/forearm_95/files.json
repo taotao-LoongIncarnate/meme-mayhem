@@ -1,0 +1,91 @@
+{
+  "scope": "95_forearm",
+  "status": "preferred_static_only",
+  "total_static": 18,
+  "count_change": 0,
+  "owner": "95 静态精修作者",
+  "source": "art/maquette_refinements/95_forearm/validation.json",
+  "readback": false,
+  "files": {
+    "art/maquette_refinements/95_forearm/GeYou.glb": {
+      "bytes": 14116556,
+      "sha256": "616692c2c84443b82d61e871c4e26ef3ebd07fc50b81c7b30784fe4e73c23c8e",
+      "method": "author_write_stream"
+    },
+    "art/maquette_refinements/95_forearm/GeYou.blend": {
+      "bytes": 10761558,
+      "sha256": "6ab5c1e0490e825a0fc2d890eda37e7f2800c4d4bb8ca455a8e910cdd264597e",
+      "method": "author_write_stream"
+    },
+    "art/maquette_refinements/95_forearm/fit.png": {
+      "bytes": 359714,
+      "method": "path_size_only"
+    },
+    "art/maquette_refinements/95_forearm/fit_audit.png": {
+      "bytes": 342077,
+      "method": "path_size_only"
+    },
+    "art/maquette_refinements/95_forearm/wrist.png": {
+      "bytes": 233479,
+      "method": "path_size_only"
+    },
+    "art/maquette_refinements/95_forearm/fit_sections.json": {
+      "bytes": 19248,
+      "sha256": "ae15cd2a7f88e9740c5174435feb28ce0c3f54f3b267c6918883909bd6b23aac",
+      "method": "index_text"
+    },
+    "art/maquette_refinements/95_forearm/validation.json": {
+      "bytes": 1447,
+      "sha256": "8fcd5ef721ab357655d4c954565b8d0de4fc67c1c713d9c8a3d2c0b10538de26",
+      "method": "index_text"
+    },
+    "art/maquette_refinements/95_forearm/README.md": {
+      "bytes": 6093,
+      "sha256": "858069f307bcb89db4b7eeec7adfe11fedc691963d059f456e2741c5c6b54e07",
+      "method": "index_text"
+    },
+    "art/maquette_refinements/95_forearm/index.html": {
+      "bytes": 3766,
+      "sha256": "a69961d8f9b0a6ebe19cb5dc44e23aacdcabe040c27c1a2b05ad7d6c1f825514",
+      "method": "index_text"
+    },
+    "art/maquette_refinements/95_forearm/revise.py": {
+      "bytes": 10468,
+      "sha256": "2ae6f3c4cf11aa0026e7e99ed37f96d762080be5d617e9d7444658c35689abdf",
+      "method": "index_text"
+    },
+    "art/maquette_refinements/95_forearm/part.py": {
+      "bytes": 2797,
+      "sha256": "2d37b1258d95d45b436c2a108569d96979913fbb94a3bda7b875e1ca6bd71ca0",
+      "method": "index_text"
+    },
+    "art/maquette_refinements/95_forearm/views.py": {
+      "bytes": 2879,
+      "sha256": "0ae6d8b2bbab4eeacdda365e6c42d6d520d8c84069bbafb445d53a7073e592de",
+      "method": "index_text"
+    },
+    "art/maquette_refinements/95_forearm/sections.py": {
+      "bytes": 2111,
+      "sha256": "594ded425c5d8683df8b67eedc0bd6d87d3643234b4b51b66f79638055865385",
+      "method": "index_text"
+    },
+    "art/maquette_refinements/95_forearm/board.py": {
+      "bytes": 4477,
+      "sha256": "edbcfacd8a7c6294d4b70f2d7afe9fde1bc2d49812695bb2ae9bb549b2570ea7",
+      "method": "index_text"
+    },
+    "art/maquette_refinements/95_forearm/wrist.py": {
+      "bytes": 1896,
+      "sha256": "d09390e5a1557867eb0bb124602501f390d971485a301f4077b28f368b6d4e29",
+      "method": "index_text"
+    }
+  },
+  "previous": {
+    "art/maquettes/geyou/GeYou.blend": "266a08579aa5c5dfdfc3ccccb68ecca509399f6f09f1a4a3d56ff7298b64a5f1",
+    "art/maquettes/geyou/GeYou.glb": "9b3d46accc721b6d2b3399315ccd3db84f2f0237b6b7ee1e947761e1fb97f855"
+  },
+  "previous_board": {
+    "current.hands_04_14.json": "0c4ca061ec7a55c7022c55236f1ddca383a1e0d75da18f0020d641df87b329ba",
+    "index.hands_04_14.html": "3af8e0ce3ef180eabe8b9a6f50ebf378e73ba18160e976ad70e9d111cbe2907e"
+  }
+}

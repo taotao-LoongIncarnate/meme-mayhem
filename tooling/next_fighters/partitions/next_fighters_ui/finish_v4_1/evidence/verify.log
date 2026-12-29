@@ -1,0 +1,112 @@
+[serial] waiting pid=33568 headless 0s free/commit_left=2891/3032MiB need=1792/1536 v2=3
+[serial] start pid=33568 headless waited=22.0s free=3078MiB commit_headroom=3207MiB need=1792/1536
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+shader 3ff736bc820473b9a2e5afbb28b40f1efe5858b71e06b6356199a683bcfa55fc uniforms=4
+234.0 face=-1.0 err=0.0000682393802 anchor=630,198
+234.0 all_outer n=440 warm_sum=42.5179 -> 40.2936 >.16=103 -> 97 maxdelta=0.374581
+234.0 matched n=14945 warm_sum=643.3788 -> 643.3788 >.16=1299 -> 1299 maxdelta=0.000000
+234.0 matched_outer n=355 warm_sum=33.9551 -> 33.9551 >.16=82 -> 82 maxdelta=0.000000
+234.0 all n=18483 warm_sum=1041.7808 -> 762.2125 >.16=2073 -> 1562 maxdelta=0.690470
+234.0 grazing n=1211 warm_sum=177.0459 -> 177.0459 >.16=409 -> 409 maxdelta=0.000000
+234.0 outline n=256 warm_sum=24.2107 -> 24.2107 >.16=59 -> 59 maxdelta=0.000000
+234.0 false_rim n=686 warm_sum=161.5674 -> 6.6706 >.16=284 -> 14 maxdelta=0.690470
+234.0 fold_faces n=668 warm_sum=268.4867 -> 31.8314 >.16=491 -> 76 maxdelta=0.690470
+234.1 face=1.0 err=0.00009281559323 anchor=330,198
+234.1 all_outer n=440 warm_sum=42.5180 -> 40.2936 >.16=103 -> 97 maxdelta=0.374581
+234.1 matched n=14944 warm_sum=643.3788 -> 643.3788 >.16=1299 -> 1299 maxdelta=0.000000
+234.1 matched_outer n=355 warm_sum=33.9551 -> 33.9551 >.16=82 -> 82 maxdelta=0.000000
+234.1 all n=18483 warm_sum=1041.7810 -> 762.2126 >.16=2073 -> 1562 maxdelta=0.690470
+234.1 grazing n=1211 warm_sum=177.0460 -> 177.0460 >.16=409 -> 409 maxdelta=0.000000
+234.1 outline n=256 warm_sum=24.2107 -> 24.2107 >.16=59 -> 59 maxdelta=0.000000
+234.1 false_rim n=686 warm_sum=161.5676 -> 6.6706 >.16=284 -> 14 maxdelta=0.690470
+234.1 fold_faces n=668 warm_sum=268.4869 -> 31.8315 >.16=491 -> 76 maxdelta=0.690470
+235.0 face=-1.0 err=0.0001220703125 anchor=617,185
+235.0 all_outer n=451 warm_sum=49.2355 -> 47.3166 >.16=115 -> 111 maxdelta=0.406158
+235.0 matched n=14347 warm_sum=664.5359 -> 664.5359 >.16=1409 -> 1409 maxdelta=0.000000
+235.0 matched_outer n=358 warm_sum=38.4205 -> 38.4205 >.16=92 -> 92 maxdelta=0.000000
+235.0 all n=18238 warm_sum=1107.4330 -> 775.1758 >.16=2244 -> 1631 maxdelta=0.713633
+235.0 grazing n=1215 warm_sum=186.1062 -> 186.1062 >.16=442 -> 442 maxdelta=0.000000
+235.0 outline n=280 warm_sum=29.5368 -> 29.5368 >.16=72 -> 72 maxdelta=0.000000
+235.0 false_rim n=812 warm_sum=219.2260 -> 11.8733 >.16=385 -> 30 maxdelta=0.713633
+235.0 fold_faces n=830 warm_sum=305.8075 -> 17.1775 >.16=542 -> 38 maxdelta=0.713633
+235.1 face=1.0 err=0.00009650505672 anchor=343,185
+235.1 all_outer n=451 warm_sum=49.2354 -> 47.3165 >.16=115 -> 111 maxdelta=0.406158
+235.1 matched n=14347 warm_sum=664.5361 -> 664.5361 >.16=1409 -> 1409 maxdelta=0.000000
+235.1 matched_outer n=358 warm_sum=38.4204 -> 38.4204 >.16=92 -> 92 maxdelta=0.000000
+235.1 all n=18238 warm_sum=1107.4330 -> 775.1759 >.16=2244 -> 1631 maxdelta=0.713633
+235.1 grazing n=1215 warm_sum=186.1063 -> 186.1063 >.16=442 -> 442 maxdelta=0.000000
+235.1 outline n=280 warm_sum=29.5367 -> 29.5367 >.16=72 -> 72 maxdelta=0.000000
+235.1 false_rim n=812 warm_sum=219.2260 -> 11.8733 >.16=385 -> 30 maxdelta=0.713633
+235.1 fold_faces n=830 warm_sum=305.8074 -> 17.1775 >.16=542 -> 38 maxdelta=0.713633
+236.0 face=-1.0 err=0.00008631674427 anchor=605,193
+sample 752 355 tri=15734 g=0.93628120422363 nv=-0.14070500433445 warm=0.62772518171239 -> 0.0
+twill estimate (217.0, 145.0, 174.0) -> (61.0, 26.0, 100.0)
+estimated pink box 462 -> 31 original pink subset 448 -> 27
+236.0 all_outer n=436 warm_sum=44.3340 -> 41.8002 >.16=104 -> 100 maxdelta=0.412126
+236.0 matched n=13610 warm_sum=619.6108 -> 619.6108 >.16=1330 -> 1330 maxdelta=0.000000
+236.0 matched_outer n=328 warm_sum=33.7352 -> 33.7352 >.16=79 -> 79 maxdelta=0.000000
+236.0 all n=17412 warm_sum=1045.5074 -> 728.1469 >.16=2129 -> 1553 maxdelta=0.711672
+236.0 grazing n=1264 warm_sum=178.0345 -> 178.0345 >.16=439 -> 439 maxdelta=0.000000
+236.0 outline n=273 warm_sum=26.5358 -> 26.5358 >.16=65 -> 65 maxdelta=0.000000
+236.0 false_rim n=739 warm_sum=192.7967 -> 7.9030 >.16=336 -> 20 maxdelta=0.711672
+236.0 fold_faces n=784 warm_sum=296.1582 -> 18.6371 >.16=534 -> 49 maxdelta=0.711672
+236.0 box n=1290 warm_sum=280.0150 -> 19.4358 >.16=499 -> 42 maxdelta=0.711672
+236.0 pink n=478 warm_sum=268.4236 -> 13.8072 >.16=476 -> 38 maxdelta=0.711672
+236.1 face=1.0 err=0.00008631674427 anchor=338,193
+236.1 all_outer n=436 warm_sum=46.5943 -> 44.5006 >.16=118 -> 112 maxdelta=0.356645
+236.1 matched n=13590 warm_sum=633.4256 -> 633.4256 >.16=1367 -> 1367 maxdelta=0.000000
+236.1 matched_outer n=338 warm_sum=36.0745 -> 36.0745 >.16=90 -> 90 maxdelta=0.000000
+236.1 all n=17380 warm_sum=1060.9625 -> 745.4686 >.16=2169 -> 1592 maxdelta=0.711954
+236.1 grazing n=1237 warm_sum=188.8348 -> 188.8348 >.16=466 -> 466 maxdelta=0.000000
+236.1 outline n=249 warm_sum=26.3448 -> 26.3448 >.16=69 -> 69 maxdelta=0.000000
+236.1 false_rim n=755 warm_sum=196.0798 -> 10.0070 >.16=347 -> 26 maxdelta=0.711954
+236.1 fold_faces n=777 warm_sum=294.6034 -> 18.5781 >.16=526 -> 45 maxdelta=0.711954
+237.0 face=-1.0 err=0.00008631674427 anchor=624,187
+237.0 all_outer n=443 warm_sum=46.8545 -> 44.9193 >.16=123 -> 119 maxdelta=0.368054
+237.0 matched n=13197 warm_sum=613.4435 -> 613.4435 >.16=1310 -> 1310 maxdelta=0.000000
+237.0 matched_outer n=338 warm_sum=37.1923 -> 37.1923 >.16=98 -> 98 maxdelta=0.000000
+237.0 all n=16855 warm_sum=1021.9201 -> 719.6163 >.16=2074 -> 1528 maxdelta=0.702562
+237.0 grazing n=1180 warm_sum=182.5468 -> 182.5468 >.16=443 -> 443 maxdelta=0.000000
+237.0 outline n=264 warm_sum=28.6975 -> 28.6975 >.16=79 -> 79 maxdelta=0.000000
+237.0 false_rim n=729 warm_sum=198.8229 -> 9.4061 >.16=351 -> 27 maxdelta=0.702562
+237.0 fold_faces n=747 warm_sum=280.2335 -> 17.2245 >.16=500 -> 43 maxdelta=0.702562
+237.1 face=1.0 err=0.00008631674427 anchor=359,187
+237.1 all_outer n=442 warm_sum=43.1052 -> 41.7505 >.16=110 -> 105 maxdelta=0.334440
+237.1 matched n=13183 warm_sum=603.6415 -> 603.6415 >.16=1288 -> 1288 maxdelta=0.000000
+237.1 matched_outer n=335 warm_sum=34.7612 -> 34.7612 >.16=89 -> 89 maxdelta=0.000000
+237.1 all n=16896 warm_sum=1004.2797 -> 704.2406 >.16=2038 -> 1487 maxdelta=0.712566
+237.1 grazing n=1195 warm_sum=168.6743 -> 168.6743 >.16=418 -> 418 maxdelta=0.000000
+237.1 outline n=273 warm_sum=26.1869 -> 26.1869 >.16=70 -> 70 maxdelta=0.000000
+237.1 false_rim n=728 warm_sum=191.2286 -> 9.4254 >.16=339 -> 23 maxdelta=0.712566
+237.1 fold_faces n=740 warm_sum=274.2487 -> 15.2059 >.16=493 -> 38 maxdelta=0.712566
+238.0 face=-1.0 err=0.00008631674427 anchor=603,200
+238.0 all_outer n=432 warm_sum=44.8946 -> 43.4483 >.16=107 -> 102 maxdelta=0.294005
+238.0 matched n=12933 warm_sum=575.1579 -> 575.1579 >.16=1212 -> 1212 maxdelta=0.000000
+238.0 matched_outer n=348 warm_sum=37.5560 -> 37.5560 >.16=87 -> 87 maxdelta=0.000000
+238.0 all n=16464 warm_sum=964.4942 -> 670.3722 >.16=1949 -> 1410 maxdelta=0.711247
+238.0 grazing n=1155 warm_sum=154.2903 -> 154.2903 >.16=371 -> 371 maxdelta=0.000000
+238.0 outline n=263 warm_sum=26.6883 -> 26.6883 >.16=63 -> 63 maxdelta=0.000000
+238.0 false_rim n=684 warm_sum=176.4330 -> 7.6931 >.16=312 -> 19 maxdelta=0.711247
+238.0 fold_faces n=712 warm_sum=270.0541 -> 14.2397 >.16=488 -> 37 maxdelta=0.711247
+238.1 face=1.0 err=0.0000682393802 anchor=339,200
+238.1 all_outer n=431 warm_sum=46.4409 -> 44.2850 >.16=118 -> 113 maxdelta=0.304943
+238.1 matched n=12898 warm_sum=587.6293 -> 587.6293 >.16=1251 -> 1251 maxdelta=0.000000
+238.1 matched_outer n=327 warm_sum=37.7115 -> 37.7115 >.16=95 -> 95 maxdelta=0.000000
+238.1 all n=16438 warm_sum=978.7456 -> 688.5113 >.16=1989 -> 1462 maxdelta=0.711282
+238.1 grazing n=1145 warm_sum=166.3789 -> 166.3789 >.16=414 -> 414 maxdelta=0.000000
+238.1 outline n=245 warm_sum=27.5495 -> 27.5495 >.16=71 -> 71 maxdelta=0.000000
+238.1 false_rim n=699 warm_sum=175.6480 -> 7.6175 >.16=310 -> 19 maxdelta=0.711282
+238.1 fold_faces n=701 warm_sum=266.3091 -> 15.7531 >.16=482 -> 40 maxdelta=0.711282
+TOTAL all_outer n=4402 warm_sum=455.7302 -> 435.9241 >.16=1116 -> 1067 maxdelta=0.412126
+TOTAL matched n=137994 warm_sum=6248.7382 -> 6248.7382 >.16=13174 -> 13174 maxdelta=0.000000
+TOTAL matched_outer n=3440 warm_sum=361.7818 -> 361.7818 >.16=886 -> 886 maxdelta=0.000000
+TOTAL all n=174887 warm_sum=10374.3373 -> 7331.1328 >.16=20982 -> 15418 maxdelta=0.713633
+TOTAL grazing n=12028 warm_sum=1765.0639 -> 1765.0639 >.16=4253 -> 4253 maxdelta=0.000000
+TOTAL outline n=2639 warm_sum=269.4976 -> 269.4976 >.16=679 -> 679 maxdelta=0.000000
+TOTAL false_rim n=7330 warm_sum=1892.5960 -> 89.1399 >.16=3333 -> 222 maxdelta=0.713633
+TOTAL fold_faces n=7457 warm_sum=2830.1955 -> 197.6564 >.16=5089 -> 480 maxdelta=0.713633
+TOTAL box n=1290 warm_sum=280.0150 -> 19.4358 >.16=499 -> 42 maxdelta=0.711672
+TOTAL pink n=478 warm_sum=268.4236 -> 13.8072 >.16=476 -> 38 maxdelta=0.711672
+checks=125 failures=0
+[serial] exit=0 direct_peak_ws=8MiB direct_peak_commit=2MiB

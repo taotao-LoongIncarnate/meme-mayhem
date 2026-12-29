@@ -1,0 +1,90 @@
+[
+ {
+  "label": "5414d48c   /   191    throw 30   /   seat 0   /   1x",
+  "hash": "db95db6c08274fa3118e4b9d67ae17e55cac7be2aaf391fe9f3b0925ea7d1cfc",
+  "camera_error_px": 6.786505406493298e-05,
+  "rectangle": [
+   390,
+   186,
+   442,
+   242
+  ]
+ },
+ {
+  "label": "a2b44f01   /   191    throw 30   /   seat 0   /   1x",
+  "hash": "a8d3c0864054cc0df7e507d803e07c05937a99284ff9bd4392c1dac7122ae3ca",
+  "camera_error_px": 7.191081131362304e-05,
+  "rectangle": [
+   389,
+   186,
+   442,
+   242
+  ]
+ },
+ {
+  "label": "5414d48c   /   194    throw 33   /   seat 0   /   1x",
+  "hash": "7f7b40849122f6dfdf8e601fda0619e52180834d320c7dc87e2c85f910dbc6b9",
+  "camera_error_px": 7.187511019386032e-05,
+  "rectangle": [
+   417,
+   181,
+   442,
+   242
+  ]
+ },
+ {
+  "label": "a2b44f01   /   194    throw 33   /   seat 0   /   1x",
+  "hash": "c24b9f9ef9844d04ecd794171aa05ba096fc3025e0f633961c19ff3d3598e235",
+  "camera_error_px": 6.99204771174758e-05,
+  "rectangle": [
+   387,
+   181,
+   442,
+   242
+  ]
+ },
+ {
+  "label": "5414d48c   /   195    idle 35   /   seat 0   /   1x",
+  "hash": "ca3cbcb5988c996f3448d63635729b401f56dce4f77097d407544243ff313f62",
+  "camera_error_px": 8.197116786167274e-05,
+  "rectangle": [
+   418,
+   180,
+   442,
+   242
+  ]
+ },
+ {
+  "label": "a2b44f01   /   195    idle 35   /   seat 0   /   1x",
+  "hash": "130013735d5b5a38e3df8a430c96889d3fc885e8d25f4d9d7578a6bcb9a6689b",
+  "camera_error_px": 8.197116786167274e-05,
+  "rectangle": [
+   387,
+   180,
+   442,
+   242
+  ]
+ },
+ {
+  "label": "5414d48c   /   226    idle 66   /   seat 0   /   1x",
+  "hash": "64a929ad2b26aba81c54073a40fa7800c7e8773f04cea00c2f8c3177fb11685a",
+  "camera_error_px": 7.818450246747714e-05,
+  "rectangle": [
+   416,
+   178,
+   442,
+   242
+  ]
+ },
+ {
+  "label": "a2b44f01   /   226    idle 66   /   seat 0   /   1x",
+  "hash": "8f3db4ac97c00dace60ac4cee51dcb1a0ffcadf399af2e159a9f6ba67f382f89",
+  "camera_error_px": 7.818450246747714e-05,
+  "rectangle": [
+   384,
+   177,
+   442,
+   242
+  ]
+ }
+]

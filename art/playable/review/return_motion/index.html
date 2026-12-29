@@ -1,0 +1,140 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>近投归防 · 右掌与左拳套</title>
+<style>
+:root{color-scheme:dark;--bg:#0c131b;--paper:#172330;--edge:#324352;--ink:#f2f2ec;--muted:#a7bac7;--new:#78e5c3;--old:#ff977b;--yellow:#f8cb83}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:15px/1.62 "Microsoft YaHei UI","PingFang SC",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}main{width:96%;max-width:1550px;margin:auto;padding:18px 0 42px}
+header,nav,.line,.bar,.set,.legend,.title{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,.line,.bar,.legend,nav,.title{justify-content:space-between}header{margin:6px 0 14px}h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(23px,2.05vw,34px);letter-spacing:.02em;line-height:1.4}h2{font-size:22px;margin:8px 0}small,.quiet,footer{color:var(--muted);font-size:13px}a{color:var(--new);text-underline-offset:4px}b{font-weight:650}
+nav{border-bottom:1px solid var(--edge);padding-bottom:9px;font-size:13px;color:var(--muted)}nav a{text-decoration:none}
+button{background:#192838;border:1px solid #3a4d5b;font:inherit;font-size:14px;border-radius:6px;padding:6px 14px;color:var(--ink);cursor:pointer}button:hover{border-color:var(--new)}button:disabled{opacity:.4;cursor:auto}button[aria-pressed=true]{background:var(--new);border-color:var(--new);color:#0e2423;font-weight:600}:focus-visible{outline:2px solid var(--yellow);outline-offset:3px}
+.set{gap:5px}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.card{background:var(--paper);border-radius:10px;overflow:hidden;border:1px solid var(--edge);min-width:0;--tone:var(--old)}.card.new{--tone:var(--new)}
+.title{padding:9px 15px;font-size:15px;gap:5px}.title b,.measure strong{color:var(--tone)}.mono{font-family:Consolas,monospace;letter-spacing:.03em}.plate{display:block;position:relative;background:#152337;aspect-ratio:14/9;overflow:hidden}.plate img{display:block;width:100%;height:100%;object-fit:contain}.plate strong{position:absolute;top:10px;left:12px;background:#101921cd;border-radius:4px;padding:3px 9px;font-size:12px;color:#e9f0f5}
+.measure{display:flex;align-items:baseline;gap:8px 20px;padding:7px 15px;flex-wrap:wrap;font-size:14px}.measure strong{font-size:20px}
+#controls{margin:12px 0 18px;background:#121e2b;border-radius:10px;border:1px solid var(--edge);padding:10px 18px}.step{font-size:22px;color:var(--yellow);font-weight:bold}#meter{display:flex;gap:3px;margin:8px 8px 0;align-items:end;height:24px}#meter i{flex:1;background:#445663;height:4px}#meter .on{background:var(--old)}#meter .now{background:var(--yellow);outline:1px solid var(--yellow)}input[type=range]{width:100%;accent-color:var(--yellow);margin:0;display:block;cursor:ew-resize;touch-action:pan-y;height:21px}#steps{font-size:13px;color:var(--muted)}.tip{color:var(--yellow)}
+#note{font-size:16px;margin:6px 0 0;line-height:1.65}#tick{min-width:3ch;display:inline-block}.legend{margin-bottom:9px}.notes{margin:17px 0 22px;max-width:1160px;color:#c6d5df}.legend span,.tag{font-size:13px;color:var(--muted)}
+.cut svg{width:100%;display:block}.cut b{font-size:14px}.cut{background:#14212e}.cut .title{padding-bottom:0}.cut p{padding:5px 15px 10px;color:var(--muted);font-size:13px}
+details,footer{border-top:1px solid var(--edge);padding-top:14px;margin-top:18px}summary{cursor:pointer;color:var(--new)}details li,footer p{margin:7px 0;color:#bfd0db}details ul{padding-left:19px}details a,code{overflow-wrap:anywhere}.err{color:var(--old)}#loading{font-size:13px;color:var(--muted)}
+@media(min-width:1000px) and (max-height:920px){main{max-width:min(1500px,calc((100vh - 320px)*3.12))}nav{padding-bottom:5px}main{padding-top:7px}.measure{padding:4px 12px}.title{padding:6px 12px}header{margin:8px 0}#controls{padding:7px 14px;margin:8px 0 14px}}
+@media(max-width:960px){.two{gap:6px}.title,.measure{padding:6px 8px;font-size:13px}.measure strong{font-size:17px}.measure{gap:1px 8px}button{font-size:13px;padding:5px 9px}#controls{padding:9px 10px}#note{font-size:14px}.title small{font-size:11px}nav{font-size:12px}.plate strong{font-size:10px;left:5px;top:5px}.cut p{padding:5px 9px 8px}}
+@media(max-width:580px){.measure>span{width:100%}.plate strong{display:none}#meter{gap:1px}.cut .title{font-size:12px}.cut p{font-size:11px}#steps{font-size:11px}}
+</style></head><body><main>
+<nav><span>全明星大乱斗　/　近投归防　·　离线实网对照</span><div class="set"><a href="first.png">193 步四图</a>　<a href="#cross">看截面 ↓</a>　<a href="../full_motion/index.html">全身体积</a>　<a href="#source">输入和证据</a></div></nav>
+<header><div><h1>左拳套怎样避开右掌？</h1><p class="quiet">相同输入与朝向，逐步重建两人的真实蒙皮。画面采用离线着色。</p></div>
+<div class="set"><button id="camera" aria-pressed="true">对局机位</button><button id="top" aria-pressed="false">斜俯视</button><button id="zoom" aria-pressed="false">手部放大</button></div></header>
+<div class="two" id="panels">
+<article class="card "><div class="title"><b id="label0">旧动作　5414d48c</b><small id="count0"></small></div><a class="plate" id="link0" target="_blank" rel="noopener"><img id="photo0" alt="旧版墙角近投实网局部"><strong id="view0"></strong></a><div class="measure"><span id="reading0"></span><small id="pixels0"></small></div></article><article class="card new"><div class="title"><b id="label1">修订动作</b><small id="count1"></small></div><a class="plate" id="link1" target="_blank" rel="noopener"><img id="photo1" alt="修订墙角近投实网局部"><strong id="view1"></strong></a><div class="measure"><span id="reading1"></span><small id="pixels1"></small></div></article>
+</div>
+<section id="controls">
+<div class="bar"><div class="set"><button id="prev" aria-label="前一步">←</button>　<span>模拟步 <span class="step mono" id="tick">193</span></span>　<button id="next" aria-label="后一步">→</button>　<small id="phase"></small></div><div class="set" id="stops"></div></div>
+<div id="meter" aria-hidden="true"></div><input id="scrub" type="range" min="184" max="226" step="1" value="193" aria-label="墙角近投模拟步">
+<div class="line" id="steps"><span>184　开始观察</span><span>橙柱为旧版壳内掌指点数　·　← → 逐步</span><span>226　记录末尾</span></div>
+<p id="note" aria-live="polite"></p><div id="loading"></div></section>
+<section id="cross"><div class="legend"><h2>沿右拇指横切，检查拳套内外</h2><div class="set"><span style="color:#ff977b">● 拳套主壳</span>　<span style="color:#78e5c3">━ 右掌与手指</span>　<span style="color:#f8cb83">● 拇指样点</span></div></div>
+<div class="two"><figure class="card cut "><div class="title"><b>旧动作</b><small id="height0"></small></div><svg viewBox="0 0 620 362" role="img" aria-label="世界水平面上的掌部与拳套交线" id="cut0"></svg><p id="foot0"></p></figure><figure class="card cut new"><div class="title"><b>修订动作</b><small id="height1"></small></div><svg viewBox="0 0 620 362" role="img" aria-label="世界水平面上的掌部与拳套交线" id="cut1"></svg><p id="foot1"></p></figure></div>
+<p class="notes">两侧切面同高，均从正上方向下看。上方远离对局镜头，下方靠近镜头。切面随同一拇指点升降，从而保留手掌与拳套的前后关系。红色只表示拳套封闭主体的内部，腕甲、袖子、饰件和其余身体均未参与此处的判定。</p></section>
+<details id="source"><summary>版本、实际输入与可复查的原始依据</summary>
+<ul>
+<li id="version"></li>
+<li>模型保持誓约 D <code>406a4aac</code> 与回响 <code>30107a1d</code>。展示誓约在第一席、面朝右的 <code>wall_0_0</code>。两人向同一墙角走 150 步，第 151 步誓约前重，回响持续防守。投后距离 0.86 m。184 至 226 步逐一配对，包括第 194 步投技帧 33 转到第 195 步待机帧 35，使用记录中的实际状态，没有插入帧 34。</li>
+<li>左侧读取 <a href="../../../../.runs/next_fighters/motion/return_lab/parent_index.tsv">原始索引</a>对应的 <code>parent</code> 样本。右侧出图使用 <a href="../../../../.runs/next_fighters/motion/return_lab/review_sixth/wall.json">25aae6aa 取样</a>。两席各 43 个姿势摘要逐项对齐 <a id="approved">先前 52d97713 取样索引</a> 与 <a href="../../../../tooling/next_fighters/anatomy_review/return_a2b44f01_samples.json">a2b44f01 的独立测量</a>。相同只限这些输入和步号，不能外推到后退、换招或其他间距。</li>
+<li>记录相机由 1280 × 720 画面裁取 (388,128) 起的 448 × 288 区域，逐步使用原镜头的姿态与透视。斜俯视固定在水平以上 68°，正交宽度 1.21 m。两版本共用各自视图的取景，按世界蒙皮矩阵与原权重重建网格。使用顶点色、基础纹理、网格法线和统一棚光，透明眼镜简化处理。没有描边、特效或场景。每张图按 1344 × 864 计算再缩至 896 × 576，手部放大仅改变显示比例。</li>
+<li>截面是世界 Y 等于回响皮肤原语 0 顶点 10956 高度的平面，沿 X、Z 绘制与三角网格相交的线段。拳套原语 6 选 [7378,9841)，右手原语 0 选 [8680,11023)。未切到拳套时不补画。深度按该点到三维主壳最近面的距离，不能按截面中的横线长度换算，也不表示它每一步都是最深点。</li>
+<li>进入点数取自独立复审的六向射线判内。分离下界由投影到分离轴后的区间间隙给出，页面向下截断到 0.01 mm。二维重叠像素按原 1280 × 720 相机统计两组选区的遮挡，和离线大图像素无关。<a href="../../../../tooling/next_fighters/anatomy_review/return_5414d48c_samples.json">旧件测量</a> · <a href="../../../../tooling/next_fighters/anatomy_review/归防与待机_a2b44f01.md">审查原文</a> · <a href="../../../../tooling/skills/fighter-sculpt-review/references/examples.html#palm">穿掌回归图例</a></li>
+<li><a href="process/render.py">离线求值与绘制</a> · <a href="process/assemble.py">样本对齐</a>（项目根目录传入本次 review_eighth/wall.json 的项目相对路径与对应批名 focus、early、middle 或 end） · <a href="focus/data.json">关键步数据</a> · <a href="early/data.json">184–189、196–201</a> · <a href="middle/data.json">202–213</a> · <a href="end/data.json">214–225</a>。输入均为本地已存记录，脚本受项目单队列约束，拒绝覆盖原件。</li>
+</ul></details>
+<footer>游戏画面另见 <a href="../../../../candidates/2b866e6d/evidence/frames/README.md">旧候选视口采集说明</a> · <a href="../../../../candidates/2b866e6d/evidence/guard.png">实际格挡画面</a>。这是第 157 步远距格挡，供看游戏外观，与本页近投属于不同输入。</footer>
+</main>
+<script src="samples.js"></script>
+<script>
+const by=id=>document.getElementById(id),frames=archive.frames;
+let t=193,mode='camera',zoom=false,request=0,drag=0;
+const keys=Object.keys(frames).map(Number).sort((a,b)=>a-b);
+const jump=dir=>keys[Math.max(0,Math.min(keys.length-1,keys.indexOf(t)+dir))];
+if(keys.length<43){
+ by('steps').innerHTML='<span>当前 '+keys.length+' / 43 步</span><span>只看已出图的步骤，缺口直接跳到下一个样本</span><span>橙柱为旧版壳内点数</span>';
+ by('scrub').min=0;by('scrub').max=keys.length-1;
+ for(let a of document.querySelectorAll('a[href$="/data.json"]'))if(!Object.values(frames).some(r=>a.getAttribute('href')===r.folder+'/data.json'))a.hidden=true;
+}
+const current='61156fb15b6650b76781ce4dbb3d1a2b9c0b69e08d840388e89dd213f4dad57c',ver=current.slice(0,8),short='修订动作';
+by('label1').textContent=short+'　'+ver;
+by('approved').href=archive.ref;
+by('version').innerHTML='左为 5414d48c，右侧与拟用动作 <code>'+current+'</code> 的这段取样完全一致。首图仍标首次确认的 52d97713。<a href="match-61156fb1.json">四份索引与双席摘要</a> · <a href="../../../../.runs/next_fighters/motion/return_lab/review_tenth/wall.json">修订版姿态索引</a> · <a href="process/equivalent.py">等价核对脚本</a>。';
+const stopList=[[184,'收招'],[190,'接近'],[191,'首次穿入'],[193,'深穿'],[195,'转待机'],[226,'末步']];
+for(const [i,name] of stopList){if(!frames[i])continue;const b=document.createElement('button');b.textContent=i+' '+name;b.onclick=()=>go(i);b.value=i;by('stops').append(b)}
+const ticks=Object.keys(frames).map(Number).sort((a,b)=>a-b);
+const peak=Math.max(...ticks.map(i=>frames[i].pair[0].inside));
+for(let i of ticks){const b=document.createElement('i'),num=frames[i].pair[0].inside;b.title=i+' 步 · '+num+' 点';b.style.height=(3+21*num/peak)+'px';b.onclick=()=>go(i);b.className=num?'on':'';by('meter').append(b)}
+// Use one XZ scale for the entire sequence, including both shells.
+let xmin=Infinity,xmax=-Infinity,zmin=Infinity,zmax=-Infinity;
+for(const i of ticks){let r=frames[i];for(const lines of [r.hand,...r.pair.map(x=>x.shell)])for(const e of lines)for(const [x,z] of e){xmin=Math.min(xmin,x);xmax=Math.max(xmax,x);zmin=Math.min(zmin,z);zmax=Math.max(zmax,z)}}
+const scale=Math.min(567/(xmax-xmin),316/(zmax-zmin));
+const point=([x,z])=>[(310+scale*(x-(xmin+xmax)/2)).toFixed(2),(166+scale*(z-(zmin+zmax)/2)).toFixed(2)];
+function path(edges){
+ const map=new Map(),used=new Set(),key=p=>p.join(',');
+ edges.forEach((e,i)=>{for(let p of e){let k=key(p);if(!map.has(k))map.set(k,[]);map.get(k).push(i)}});
+ let d='';
+ edges.forEach(([p,q],i)=>{if(used.has(i))return;used.add(i);
+ d+='M'+point(p)+'L'+point(q);
+ while(key(q)!==key(p)){const n=map.get(key(q)).find(k=>!used.has(k));if(n===undefined)break;
+ used.add(n);const [a,b]=edges[n];q=key(a)===key(q)?b:a;d+='L'+point(q)}
+ if(key(p)===key(q))d+='Z'
+ });return d
+}
+function drawCut(r,c,j){
+ const [x,z]=point([r.thumb[0],r.thumb[2]]),bar=(scale*100).toFixed(2);
+ by('height'+j).textContent='切面高 '+r.thumb[1].toFixed(1)+' mm';
+ by('cut'+j).innerHTML='<path d="'+path(c.shell)+'" stroke="#ff9d80" fill="#ef7854" fill-opacity=".31" fill-rule="evenodd" stroke-width="2"/>'+
+ '<path d="'+path(r.hand)+'" stroke="#73f0d4" fill="none" stroke-linecap="round" stroke-width="2.4"/>'+
+ '<circle cx="'+x+'" cy="'+z+'" r="5" fill="#ffdb8e" stroke="#102330" stroke-width="1.6"/>'+
+ '<path d="M25 338h'+bar+'" stroke="#ccdbe4" stroke-width="3"/><text x="'+(35+Number(bar))+'" y="342" font-size="14" fill="#ccdbe4">100 mm</text>'+
+ '<text x="598" y="342" text-anchor="end" font-size="14" fill="#91abbc">↓ 靠近镜头</text>';
+ by('foot'+j).textContent=(!c.shell.length?'此高度未切到拳套主体。':c.depth?'黄点在主壳内，三维深度 '+c.depth.toFixed(2)+' mm。':'黄点在主壳外，掌指选区与主壳分离。')
+}
+function focus(r,view){
+ let [x,y,z]=r.thumb.map(a=>a/1000),a=r.cam;
+ if(view==='top')return [.5+(x-5.11)/1.21,.5-((y-1.47)*Math.cos(68*Math.PI/180)-(z+.045)*Math.sin(68*Math.PI/180))/1.21*14/9];
+ let dot=k=>(x-a[3])*a[k]+(y-a[7])*a[4+k]+(z-a[11])*a[8+k],f=-360/Math.tan(r.fov*Math.PI/360)/dot(2);
+ return [(640+f*dot(0)-388)/448,(360-f*dot(1)-128)/288]
+}
+const lower=b=>(Math.floor(b[0]*100)/100).toFixed(2);
+function show(i,r,view,urls){
+ by('tick').textContent=i;
+ by('phase').textContent=(r.label[0]==='throw'?'近投':'待机')+'帧 '+r.label[1]+'　·　回响'+(r.other[0]==='guard'?'防守':'受击')+'帧 '+r.other[1];
+ Array.from(by('stops').children).forEach(b=>b.setAttribute('aria-pressed',Number(b.value)===i));
+ Array.from(by('meter').children).forEach((b,k)=>b.classList.toggle('now',k===keys.indexOf(i)));
+ by('prev').disabled=i===keys[0];by('next').disabled=i===keys[keys.length-1];
+ for(const k of ['camera','top'])by(k).setAttribute('aria-pressed',view===k);
+ by('zoom').setAttribute('aria-pressed',zoom);
+ const [cx,cy]=focus(r,view);
+ r.pair.forEach((c,j)=>{
+  const img=by('photo'+j);img.src=urls[j];by('link'+j).href=urls[j];
+  img.style.transformOrigin='0 0';
+  const u=v=>Math.min(0,Math.max(-1.2,.5-2.2*v))*100;
+  img.style.transform=zoom?'translate('+u(cx)+'%,'+u(cy)+'%) scale(2.2)':'none';
+  by('view'+j).textContent=(view==='top'?'斜俯 68°':'对局机位')+(zoom?' · 2.2×':'');
+  by('count'+j).textContent='主壳内 '+c.inside+' / 2343 点';
+  by('pixels'+j).textContent='原机位重叠 '+c.overlap+' px';
+  by('reading'+j).innerHTML=c.depth?'拇指进入 <strong>'+c.depth.toFixed(2)+' mm</strong>':'分离至少 <strong>'+lower(c.bounds)+' mm</strong>';
+  drawCut(r,c,j)
+ });
+ by('note').textContent=i<190?'拳套正在收回。观察肩部后撤和手腕走向，两侧均未检出掌指进入。':i===190?'旧版距离很近，掌指仍在壳外。向右走一步，重叠像素反而减少，拇指却已进入。':i===191?'旧版进入 581 点，投影重叠从 259 降到 248 像素。单看轮廓会误判。':i<195?'看右侧拳套怎样从掌后绕过。切到斜俯视，或向下看同一高度的截面，核对手与拳套之间的空隙。':i<226?'誓约已转入待机，回响保持防架。旧版拇指仍在拳套内，修订动作保留了间距。':'记录到此结束。旧版从 191 到 226 连续 36 步检出进入，结束时刻未知。修订动作这 43 步均未检出进入。';
+}
+async function go(step){
+ const id=++request; t=Math.max(184,Math.min(226,step));const i=t,view=mode,r=frames[i];
+ by('scrub').value=keys.length===43?i:keys.indexOf(i);by('scrub').setAttribute('aria-valuetext','模拟步 '+i);by('loading').textContent='正在读取第 '+i+' 步…';
+ const urls=r.pair.map(c=>r.folder+'/'+view+'-'+i+'-'+c.key+'.jpg');
+ try{
+  const images=await Promise.all(urls.map(src=>new Promise((resolve,reject)=>{let a=new Image();a.onload=()=>resolve(a);a.onerror=reject;a.src=src})));
+  if(id!==request)return;
+  show(i,r,view,urls);by('loading').textContent='';
+ }catch(err){if(id===request)by('loading').textContent='第 '+i+' 步未能成对载入，保留上一个完整对照。请确认离线文件夹完整。';console.error(err)}
+}
+by('prev').onclick=()=>go(jump(-1));by('next').onclick=()=>go(jump(1));
+by('scrub').oninput=e=>{let v=Number(e.target.value);if(keys.length<43)v=keys[v];cancelAnimationFrame(drag);drag=requestAnimationFrame(()=>go(v))};
+for(const k of ['camera','top'])by(k).onclick=()=>{mode=k;go(t)};
+by('zoom').onclick=()=>{zoom=!zoom;go(t)};
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey)return;
+ let i=({ArrowLeft:jump(-1),ArrowRight:jump(1),Home:keys[0],End:keys[keys.length-1]})[e.key];
+ if(i!==undefined){e.preventDefault();go(i)}
+});
+go(193);
+</script></body></html>

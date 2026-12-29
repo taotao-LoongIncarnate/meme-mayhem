@@ -1,0 +1,362 @@
+{
+ "versions": {
+  "sixth": "25aae6aa1f96b0344e2c7299fad3892abd1c6088fcaee72ed8aa7e4462bffb0a",
+  "eighth": "52d977132a92420d2c80650df52d9c1462657d3e852626d089438217dbc1eac4"
+ },
+ "samples": {
+  "sixth_backnext_203": {
+   "source": [
+    [
+     "sixth.tsv.backnext_0_0.203.json",
+     "c31c12b7752fe6d538ddc1cbce256a979071b87a80f50e3eeaca03315204d4f7"
+    ],
+    [
+     "sixth.tsv.backnext_1_0.203.json",
+     "415042742829d1f225099e579cf0e68a1a107f1842fe38fcf1bb5ae50e6a850d"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     43
+    ],
+    [
+     "guard",
+     37
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 47,
+      "hand_in_front_px": 47,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.199858043789592e-05,
+     "unique_glove_positions": 2072,
+     "inside": 23,
+     "source_tick": 203,
+     "oath": [
+      "walk",
+      43
+     ],
+     "echo": [
+      "guard",
+      37
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 47,
+      "hand_in_front_px": 47,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.15696410448926e-05,
+     "unique_glove_positions": 2072,
+     "inside": 23,
+     "source_tick": 203,
+     "oath": [
+      "walk",
+      43
+     ],
+     "echo": [
+      "guard",
+      37
+     ]
+    }
+   ],
+   "gap_mm": 1391.0000000000018,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {
+    "thumb.R": 23
+   },
+   "deepest_checked": {
+    "vertex": 10942,
+    "region": "thumb.R",
+    "all_inside_tested": true,
+    "samples": 23,
+    "depth": 3.4615861526355594,
+    "point0": [
+     5050.268940956414,
+     1319.3846986282836,
+     -4.451297817986699
+    ],
+    "nearest0": [
+     5053.380374070564,
+     1319.8386870552652,
+     -3.003728415004092
+    ],
+    "pixel0": [
+     666.3840067278327,
+     313.3508015306439
+    ],
+    "pixel1": [
+     613.6159932721673,
+     313.3508015306439
+    ]
+   }
+  },
+  "sixth_backnext_204": {
+   "source": [
+    [
+     "sixth.tsv.backnext_0_0.204.json",
+     "465377a963564008506fe6968facbfcf262bed8fe64bcbfcc4c2a8d54903a112"
+    ],
+    [
+     "sixth.tsv.backnext_1_0.204.json",
+     "4d2ad63b7b54d2c8dd28be7c10fe995edb8784d69cb4be20492ee28ae955d2f4"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     44
+    ],
+    [
+     "guard",
+     38
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 20,
+      "hand_in_front_px": 16,
+      "glove_in_front_px": 4
+     },
+     "camera_error_px": 8.682383138203717e-05,
+     "unique_glove_positions": 2072,
+     "inside": 74,
+     "source_tick": 204,
+     "oath": [
+      "walk",
+      44
+     ],
+     "echo": [
+      "guard",
+      38
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 20,
+      "hand_in_front_px": 16,
+      "glove_in_front_px": 4
+     },
+     "camera_error_px": 9.685003091332992e-05,
+     "unique_glove_positions": 2072,
+     "inside": 74,
+     "source_tick": 204,
+     "oath": [
+      "walk",
+      44
+     ],
+     "echo": [
+      "guard",
+      38
+     ]
+    }
+   ],
+   "gap_mm": 1450.000000000002,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {
+    "thumb.R": 74
+   },
+   "deepest_checked": {
+    "vertex": 10942,
+    "region": "thumb.R",
+    "all_inside_tested": true,
+    "samples": 74,
+    "depth": 10.119765401947491,
+    "point0": [
+     5048.419354178894,
+     1318.2543471084641,
+     -4.128497488689931
+    ],
+    "nearest0": [
+     5057.95372066078,
+     1318.9523112289996,
+     -0.809106932280951
+    ],
+    "pixel0": [
+     671.254008255472,
+     313.5047546182308
+    ],
+    "pixel1": [
+     608.745991744528,
+     313.5047546182308
+    ]
+   }
+  },
+  "eighth_backnext_203": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.203.json",
+     "59ae0a49c8106a0955af6e36a394302d4600a19c9cd7c679c1ed741e10e04b9c"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.203.json",
+     "6fa5486929a00f86e5e45ebb3e6287d707c54ee2a2b7d06d72812945ac49e0ce"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     43
+    ],
+    [
+     "guard",
+     37
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.534454013052797e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 203,
+     "oath": [
+      "walk",
+      43
+     ],
+     "echo": [
+      "guard",
+      37
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.052596493939986e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 203,
+     "oath": [
+      "walk",
+      43
+     ],
+     "echo": [
+      "guard",
+      37
+     ]
+    }
+   ],
+   "gap_mm": 1391.0000000000018,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    148.62103794371222,
+    148.92184962001807
+   ]
+  },
+  "eighth_backnext_204": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.204.json",
+     "66193b8cc6669a00375b2e5e7505ea7d238811cf4847781b734fa36c5e8f985a"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.204.json",
+     "a15adaf1908c2899072183ebb8d09a6f13ba31f08cb65a94fa13a4c02bd56652"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     44
+    ],
+    [
+     "guard",
+     38
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.181806562300682e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 204,
+     "oath": [
+      "walk",
+      44
+     ],
+     "echo": [
+      "guard",
+      38
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.640359176808018e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 204,
+     "oath": [
+      "walk",
+      44
+     ],
+     "echo": [
+      "guard",
+      38
+     ]
+    }
+   ],
+   "gap_mm": 1450.000000000002,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    156.7928524261176,
+    157.0680878038073
+   ]
+  }
+ }
+}

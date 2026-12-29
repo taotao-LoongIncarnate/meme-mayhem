@@ -1,0 +1,112 @@
+"""Stream RGB16 Cycles borders in original camera order. No paint, denoise, grading or interpolation.
+The only resampling is on the separate share-size JPEG. No Blender process or large float buffer."""
+from pathlib import Path
+import os,hashlib,struct,json,zlib
+from PIL import Image
+root=Path(__file__).resolve().parents[1]
+dst=root/'delivery'
+def sha(p):
+    h=hashlib.sha256()
+    with p.open('rb') as f:
+        for b in iter(lambda:f.read(65536),b''):h.update(b)
+    return h.hexdigest()
+
+magic=b'\x89PNG\r\n\x1a\n'
+def chunk(tag,data):
+    return struct.pack('>I',len(data))+tag+data+struct.pack('>I',zlib.crc32(tag+data))
+
+def unpack_line(kind,bb,prev):
+    if kind==0:return bb
+    assert kind in (1,2,3,4)
+    out=bytearray(len(bb))
+    for i,value in enumerate(bb):
+        a=out[i-6] if i>=6 else 0
+        b=prev[i]
+        if kind==1:v=a
+        elif kind==2:v=b
+        elif kind==3:v=(a+b)//2
+        else:
+            c=prev[i-6] if i>=6 else 0
+            pa,pb,pc=abs(b-c),abs(a-c),abs(a+b-2*c)
+            v=a if pa<=pb and pa<=pc else b if pb<=pc else c
+        out[i]=(value+v)&255
+    return bytes(out)
+
+def rows(p,w,h):
+    assert p.stat().st_size<3500000
+    stream=bytearray()
+    with p.open('rb') as f:
+        assert f.read(8)==magic
+        while True:
+            n,tag=struct.unpack('>I4s',f.read(8))
+            assert n<=3500000
+            data=f.read(n)
+            assert struct.unpack('>I',f.read(4))[0]==zlib.crc32(tag+data)
+            if tag==b'IHDR':assert struct.unpack('>IIBBBBB',data)==(w,h,16,2,0,0,0)
+            if tag==b'IDAT':stream.extend(data)
+            if tag==b'IEND':break
+    stride=1+6*w
+    dec=zlib.decompressobj()
+    raw=dec.decompress(stream,stride*h+1)
+    assert len(raw)==stride*h and dec.eof
+    prev=bytes(stride-1)
+    for i in range(h):
+        j=i*stride
+        prev=unpack_line(raw[j],raw[j+1:j+stride],prev)
+        yield prev
+
+def main():
+    rec=json.loads((dst/'camera.json').read_bytes())
+    assert os.environ.get('NEXT_FIGHTERS_SERIAL_ACTIVE')=='1' and len(rec['borders'])==8
+    assert rec['scene_sha256']=='225a683d9a33a24393981f13df2084d170e47401dc699a40c095d40a69269aa3'
+    assert rec['proof_sha256']=='f8efa6091889cab5b4e4041c1697b773bb2349f6b8cd682a1dfef369d23fffe9'
+    assert rec['camera_script_sha256']==sha(root/'release/camera.py') and rec['editable_saved'] is True
+    assert rec['threads']==2 and rec['denoiser']=='OPENIMAGEDENOISE' and rec['samples']==64
+    assert (dst/'Impact-v12D.blend').is_file() and not (dst/'cover.json').exists()
+    assert rec['resolution']==[2560,1280] and rec['device']=='CPU' and rec['crop_pixels']==48
+    png=dst/'Impact-v12D.png'
+    small=dst/'Impact-v12D-1600.jpg'
+    assert not png.exists() and not small.exists()
+    temp=dst/'Impact-v12D.png.part'
+    comp=zlib.compressobj(3)
+    preview=bytearray()
+    full_sha=hashlib.sha256()
+    with temp.open('xb') as out:
+        def write(data):
+            full_sha.update(data)
+            out.write(data)
+        write(magic+chunk(b'IHDR',struct.pack('>IIBBBBB',2560,1280,16,2,0,0,0))+chunk(b'sRGB',b'\0'))
+        write(chunk(b'tEXt',b'Description\0Impact v12D | Offline Blender Cycles CPU still'))
+        write(chunk(b'tEXt',b'Base scene SHA256\0'+rec['scene_sha256'].encode('ascii')))
+        write(chunk(b'tEXt',b'Pose SHA256\0'+rec['proof_sha256'].encode('ascii')))
+        for y in range(2):
+            it=[]
+            for x in range(4):
+                part=rec['borders'][4*y+x]
+                n=f'b{y}{x}.png'
+                assert part['render_finished'] and part['file']==n and part['core']==[640*x,640*y]
+                l,t,r,b=part['xyxy']
+                assert [l,t,r,b]==[max(0,x*640-48),max(0,y*640-48),min(2560,x*640+688),min(1280,y*640+688)]
+                lines=rows(root/'tiles'/n,r-l,b-t)
+                for _ in range(640*y-t):next(lines)
+                it.append((lines,(640*x-l)*6))
+            for _ in range(640):
+                row=b''.join(next(g)[i:i+3840] for g,i in it)
+                assert len(row)==2560*6
+                data=comp.compress(b'\0'+row)
+                preview.extend(row[::2])
+                if data:write(chunk(b'IDAT',data))
+        write(chunk(b'IDAT',comp.flush())+chunk(b'IEND',b''))
+    assert len(preview)==2560*1280*3
+    temp.rename(png)
+    from io import BytesIO
+    im=Image.frombytes('RGB',(2560,1280),bytes(preview))
+    buf=BytesIO()
+    im.resize((1600,800),Image.Resampling.LANCZOS).save(buf,'JPEG',quality=96,subsampling=0)
+    with small.open('xb') as fp:fp.write(buf.getbuffer())
+    result=dict(png_sha256=full_sha.hexdigest(),jpg_sha256=hashlib.sha256(buf.getbuffer()).hexdigest(),
+                base_scene_sha256=rec['scene_sha256'],proof_sha256=rec['proof_sha256'],editable='Impact-v12D.blend',
+                camera_script_sha256=rec['camera_script_sha256'],assets=rec['assets'],assembly_sha256=sha(Path(__file__)),png=[2560,1280,16],jpg=[1600,800,8])
+    (dst/'cover.json').write_text(json.dumps(result,indent=2),encoding='utf8')
+    print(result)
+if __name__=='__main__':main()

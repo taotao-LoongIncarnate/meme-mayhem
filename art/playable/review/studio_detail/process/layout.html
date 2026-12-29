@@ -1,0 +1,35 @@
+<!doctype html><html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>从控制网格到细分表面 · Snow 与回响</title>
+<style>
+:root{--ink:#132836;--night:#101e29;--mint:#79e6c8;--muted:#b9cad7;--tile:#1f2a36;--gold:#ffc487}*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.75 "Microsoft YaHei UI","Microsoft YaHei",sans-serif;background:#f3f3ec;color:var(--ink)}header,footer{background:var(--night);color:#f9f7f0}main,.inside{width:min(1410px,94vw);margin:auto}
+header .inside{padding:36px 0 32px}.eyebrow{font:600 13px Consolas,monospace;color:var(--mint);letter-spacing:.14em}h1{font-size:clamp(30px,3.7vw,49px);line-height:1.32;margin:14px 0}h2{font-size:clamp(23px,2.2vw,32px);line-height:1.38;margin:0 0 14px}h3{font-size:21px;margin:0 0 8px;line-height:1.4}p{max-width:1050px;margin:6px 0 12px}header p,footer p,.box p{color:var(--muted)}a{color:#007260;text-underline-offset:4px}header a,footer a,.box a{color:var(--mint)}nav,#tabs{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+button,nav a{font:inherit;font-size:15px;padding:7px 16px;border-radius:6px;border:1px solid #4b6371;background:#1d3445;color:#eff4ed;text-decoration:none;cursor:pointer}button[aria-pressed=true],button:hover,nav a:hover{background:var(--mint);color:var(--ink)}section{margin:32px 0}.box{background:var(--night);color:white;border-radius:14px;padding:19px 22px}.box #tabs{margin-top:0}
+#trio,.pair,.split{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0 12px}
+figure{margin:0}#trio figure{background:var(--tile);border-radius:8px;overflow:hidden}figcaption{padding:11px 14px;background:#293e4c;color:var(--muted)}.box b{display:block;font-size:19px;font-weight:600;color:white}#trio figure:nth-child(2) b{color:var(--mint)}#trio figure:last-child b{color:var(--gold)}img{display:block;width:100%;height:auto}#trio img{aspect-ratio:1;max-width:470px;margin:auto}#guide{font-size:16px}.fine,figcaption,footer,.box .fine{font-size:14px}.fine{color:#516675}.pair{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.split{grid-template-columns:minmax(320px,540px) 1fr;gap:22px}
+article,details{background:#fff;border:1px solid #dbe1de;border-radius:12px;padding:22px 24px}strong{color:#126858}summary{cursor:pointer;font-size:17px;font-weight:bold}#wipe{position:relative;overflow:hidden;border-radius:9px;background:var(--tile)}#wipe img{aspect-ratio:1}
+#after,#line{position:absolute;inset:0}#after{clip-path:inset(0 0 0 50%)}#line{left:50%;right:auto;width:2px;background:var(--mint);pointer-events:none}input{width:100%;accent-color:#05725c}label{display:flex;justify-content:space-between;gap:5px;font-size:14px}svg{display:block;width:100%;height:auto}.chart{padding:10px;background:#f5f6f2;border-radius:8px;margin:12px 0}code{font:15px Consolas,monospace}footer .inside{padding:24px 0}a:focus-visible,button:focus-visible{outline:3px solid #e4b86b}table{border-collapse:collapse;font-size:15px;text-align:left;white-space:nowrap}th,td{border-bottom:1px solid #dde4df;padding:7px 16px 7px 0}.scroll{overflow:auto}
+@media(max-width:840px){#trio{grid-template-columns:repeat(3,minmax(246px,1fr));overflow:auto;scroll-snap-type:x mandatory}figure{scroll-snap-align:start}.pair,.split{grid-template-columns:1fr}.box{padding:12px}article,details{padding:16px}.fine,figcaption{font-size:13px}button,nav a{padding:6px 9px}header .inside{padding:24px 0}}
+#band{position:absolute;background:#ffc05d;outline:1px solid #17212e85;pointer-events:none}#toggle{accent-color:#007962;width:auto;margin-right:8px}#view .fine{color:#b1c5d2}.check{justify-content:flex-start;align-items:center;gap:2px}
+</style>
+<header><div class="inside"><div class="eyebrow">STUDIO DETAIL　/　SNOW × ECHO</div>
+<h1>细分能消掉折面，掌根的厚度从哪里来？</h1>
+<p>Snow 的脸部皮肤、眉和右手沿原修改器链求值。眼球单件使用同参数多边形副本实验。沿下睑看到颧面，再看拇指根怎样接进掌心。</p>
+<nav><a href="compare.png">打开双排首图 ↗</a><a href="#detail">叠图与深度</a><a href="#process">制作依据</a><a href="../v12/index.html">返回跨版对照</a></nav></div></header>
+<main><section class="box" id="view"><div id="tabs"></div><div id="trio"></div>
+<p id="guide"></p><p class="fine">左、中同一局部镜头、同一套相机光，使用原四边面和折痕设置。右栏为回响 <code>30107a1d</code> 原导出件的静态灰模。点击可看原尺寸，窄屏横向滑动。</p></section>
+<section id="detail"><h2>把两层表面对齐</h2><div class="split"><div><div id="wipe"><img id="before" alt="Snow 细分前"><img id="after" alt="Snow 原生细分后"><div id="line"></div><div id="band"></div></div>
+<label for="slider"><span>左 · 控制网格</span><span>拖动分界线</span><span>右 · 细分后</span></label><input id="slider" type="range" min="0" max="100" value="50" aria-label="控制网格和细分表面分界"><label class="check"><input type="checkbox" checked id="toggle">显示橙色采样线</label></div>
+<article><h3 id="detailTitle"></h3><p id="read"></p><div class="chart" id="plot"></div><p class="fine" id="axis"></p><p class="fine">采样来自同机位最近可见三角面，纵轴放大显示前后差。只比较 Snow 自身，遮挡换面会改变读数。这条曲线不是实体切面，不能据此判定穿插。</p>
+<a href="#view">返回上方切换眼颊、掌面或斜视 ↑</a></article></div></section>
+@@observations@@
+<section id="process"><details><summary>修改器、模型版本与复核方法</summary>
+<p>Snow 是 Blender Studio 官方发布页 v5 下载的 v4.3 工程。保留完整服装、遮罩与静态姿势。在 Blender 5.3.1 的离线内存会话里，分别停用细分、将原修改器的视口级别设为记录的渲染级别。只在求值后才三角化用于投影。原文件未回写。</p>
+<p><strong>眼球的例外。</strong>原链将眼球设置为 2 级后，仍读到 1,410 个面。眼球单件改用已通过晶格变形的原多边形控制面副本，再以同参数细分到 22,304 面。原链是先细分再变形，这次顺序不同。它只能辅助判断遮挡，不能代表原厂眼球成片。眼睑属于头部皮肤，保留原链。</p>
+<div class="scroll"><table><thead><tr><th>部位</th><th>原视口 / 渲染</th><th>本次级别</th><th>控制面 / 求值面</th><th>正折痕边 / 点</th></tr></thead><tbody>@@rows@@</tbody></table></div>
+<p>@@limits@@</p>
+<p>眼部取头、眉、眼球，右手取原身体网格的局部窗口。只显示灰模，未重建材质和电影灯光。眼颊正交画幅宽约 0.55 倍面宽，Snow 140.25 mm、回响 166.10 mm。手部为 2.64 倍近似掌宽，分别为 256.08 和 253.44 mm。两人各自按掌骨定向，斜视从掌面转 42°。灯光与相机绑定，按法线插值、深度缓冲及屏幕空间接触明暗计算。</p>
+<p><a href="surface/record.json">原设置与深度样本</a> · <a href="method.json">本页来源与画幅</a> · <a href="process/surface.py">原生细分脚本</a> · <a href="../pro_reference/manifest.json">原取景</a> · <a href="../v12/tiles/echo/evidence.json">回响原机位</a> · <a href="process/README.md">复做说明</a></p></details></section></main>
+<footer><div class="inside"><p>Snow Rig (CC) Blender Foundation | studio.blender.org　·　<a href="https://studio.blender.org/characters/snow/v5/">官方工程</a>　·　<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p><p>设计与建模 Julien Kaspar，绑定 Demeter Dzadik。<a href="https://studio.blender.org/blog/introducing-snow/">制作介绍</a>。本地静态研究使用重新取景、原生细分对照、灰模投影与采样曲线，不包含源网格。</p></div></footer>
+<script>const views=@@views@@;
+@@script@@</script></html>

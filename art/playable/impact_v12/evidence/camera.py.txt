@@ -1,0 +1,137 @@
+"""Repose the existing packed rooftop project from the approved 960 px still.
+Save one editable full-frame copy. Render eight overlapping CPU camera regions."""
+import gc,os,json,hashlib
+from pathlib import Path
+import bpy
+from mathutils import Vector as V,Matrix as M
+root=Path(__file__).resolve().parents[1]
+base=root.parent/'hero_review_v12'
+dst=root/'delivery'
+out=root/'tiles'
+assert not dst.exists() and not out.exists()
+assert bpy.app.background and not bpy.app.online_access and not bpy.context.preferences.filepaths.use_scripts_auto_execute
+assert bpy.app.version==(4,5,18) and os.environ.get('NEXT_FIGHTERS_SERIAL_ACTIVE')=='1'
+def sha(p):
+    h=hashlib.sha256()
+    with p.open('rb') as f:
+        for block in iter(lambda:f.read(65536),b''):h.update(block)
+    return h.hexdigest()
+scene_path=base/'lid-output/Rooftop-v12D.blend'
+key='225a683d9a33a24393981f13df2084d170e47401dc699a40c095d40a69269aa3'
+assert sha(scene_path)==key and sha(base/'output/review.json')=='749cbebb33f3eb11834397bc7f97b605c25284b4d77652b138d64a923792b9e8'
+old=json.loads((base/'output/review.json').read_bytes())
+proof_key='f8efa6091889cab5b4e4041c1697b773bb2349f6b8cd682a1dfef369d23fffe9'
+assert sha(root/'proof.json')==proof_key
+proof=json.loads((root/'proof.json').read_bytes())
+assert proof['scene']==key and proof['render_finished'] and proof['device']=='CPU' and proof['resolution']==[960,480]
+assert proof['script']=='87bfa158eb236dfcb0d771bb9e980d21b16e3447317431da918dec99f6a5757c'
+assert sha(base/'lid-output/relay.json')=='ecc1f479fd710001cd7ad66d781c31e4000c7b8ebb00c8eedf934b65dd7d74c5'
+receipt=json.loads((base/'lid-output/relay.json').read_bytes())
+assert receipt['scene_sha256']==key and receipt['camera_lights_pose_unchanged'] and receipt['textures_unchanged']
+assets={'oath':'406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797',
+        'echo':'30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d'}
+for role,pin in assets.items():
+    assert sha(root.parents[2]/'candidates/2b866e6d/game/fighters'/(role+'.glb'))==pin==receipt[role+'_glb_sha256']
+assert bpy.ops.wm.open_mainfile(filepath=str(scene_path),load_ui=False,use_scripts=False)=={'FINISHED'}
+ctx=bpy.context;s=ctx.scene;D=bpy.data
+assert not D.libraries and not ctx.preferences.filepaths.use_scripts_auto_execute
+packed={hashlib.sha256(im.packed_file.data).hexdigest() for im in D.images if im.packed_file}
+assert len(packed)==7 and packed=={x['sha256'] for x in old['images'].values()}
+assert s.render.engine=='CYCLES' and s.cycles.device=='CPU' and not s.render.use_compositing
+assert sum(len(o.data.polygons) for o in s.objects if o.type=='MESH' and any(m.type=='ARMATURE' for m in o.modifiers))==226474
+assert len(s.objects)<3200
+ctx.view_layer.update()
+normal=V(old['shield']['normal']).normalized()
+U=V((.57,1,0)).normalized();W=normal.cross(U).normalized()
+hit0=V(old['shield']['hit_m'])
+mid0=hit0+.476*U+.070*W
+camera=s.camera.matrix_world.copy()
+report={}
+arms={}
+motions={}
+unchanged={}
+def state(a):return {b.name:a.matrix_world@b.matrix for b in a.pose.bones}
+def compare(m,n):return max(abs(v) for row in m-n for v in row)
+def apply(role):
+    a=arms[role]
+    transforms=motions[role]
+    world_inv=a.matrix_world.inverted()
+    target={k:world_inv@transforms.get(k,M.Identity(4))@m for k,m in unchanged[role].items()}
+    rest={b.name:b.matrix_local.copy() for b in a.data.bones}
+    for k in transforms:
+        b=a.pose.bones[k]
+        par=b.parent.name
+        b.matrix_basis=rest[k].inverted()@rest[par]@target[par].inverted()@target[k]
+    ctx.view_layer.update()
+    err=max(compare(target[k],a.pose.bones[k].matrix) for k in target)
+    assert err<.00005,err
+    locked=[k for k in target if k.startswith(('foot.','toe.','thigh.','shin.','pelvis','root'))]
+    if role=='echo':locked+=['prop_socket.L','hand.L']
+    assert max(compare(unchanged[role][k],a.matrix_world@a.pose.bones[k].matrix) for k in locked)<.00005
+    report[role]={'pose_err':err,'motion_count':len(transforms)}
+for role,pin in assets.items():
+    arm,=[a for a in s.objects if a.type=='ARMATURE' and a['asset_sha256']==pin]
+    assert len(arm.pose.bones)==45
+    arms[role]=arm
+    unchanged[role]=state(arm)
+    motions[role]={k:M(t) for k,t in proof[role]['motion_world'].items()}
+    assert all(abs(t.to_3x3().determinant()-1)<1e-5 for t in motions[role].values())
+    apply(role)
+hit=V(proof['shield']['fist']);mid=V(proof['shield']['mid'])
+for ob in D.collections['05 | Echo intercept'].objects:
+    ob.location+=hit-hit0 if ob.name.startswith(('Impact','Burst')) else mid-mid0
+ctx.view_layer.update()
+assert compare(camera,s.camera.matrix_world)<1e-6
+# Inspect the two exact proof contact vertices on the live evaluated meshes.
+def witness(role,point):
+    arm=arms[role];pose=proof[role]
+    ob,=[o for o in s.objects if o.type=='MESH' and any(m.type=='ARMATURE' and m.object==arm for m in o.modifiers)]
+    obj=ob.evaluated_get(ctx.evaluated_depsgraph_get())
+    xyz=obj.matrix_world@obj.data.vertices[pose['contact_vertex']].co
+    err=(xyz-V(point)).length
+    assert err<.00005,(role,err)
+    report[role]['contact_error_mm']=err*1000
+    return xyz
+fist=witness('oath',hit);palm=witness('echo',proof['shield']['palm'])
+gap_mm=(palm-fist).dot(normal)*1000
+assert abs(gap_mm-3)<.05 and max(proof['shield']['fist_r2'],proof['shield']['palm_r2'])<.985
+r=s.render;cy=s.cycles
+r.threads_mode='FIXED';r.threads=2;r.use_persistent_data=False
+r.use_compositing=False;r.use_sequencer=False;r.use_stamp=False
+r.resolution_x=2560;r.resolution_y=1280;r.resolution_percentage=100
+r.image_settings.file_format='PNG';r.image_settings.color_mode='RGB';r.image_settings.color_depth='16'
+cy.device='CPU';cy.samples=64;cy.use_adaptive_sampling=True;cy.adaptive_min_samples=12;cy.adaptive_threshold=.031
+cy.use_auto_tile=False;cy.use_denoising=True;cy.denoising_use_gpu=False
+cy.denoiser='OPENIMAGEDENOISE';cy.denoising_prefilter='ACCURATE';cy.denoising_input_passes='RGB_ALBEDO_NORMAL'
+r.use_border=False;r.use_crop_to_border=False
+r.border_min_x=0;r.border_min_y=0;r.border_max_x=1;r.border_max_y=1
+r.filepath='//Impact-v12D-rerender.png'
+s['impact_source']=key
+s['impact_pose']=proof_key
+s['impact_note']='Offline Cycles CPU still | 2b866e6d | 4 x 2 regions, 48 px overlap per inner side'
+dst.mkdir()
+project=dst/'Impact-v12D.blend'
+assert bpy.ops.wm.save_as_mainfile(filepath=str(project),check_existing=False,compress=True,relative_remap=False)=={'FINISHED'}
+assert Path(D.filepath)==project and not D.libraries
+assert not ctx.preferences.filepaths.use_scripts_auto_execute
+gc.collect()
+r.use_border=True;r.use_crop_to_border=True
+out.mkdir()
+info=dict(scene_sha256=receipt['scene_sha256'],camera_script_sha256=sha(Path(__file__)),proof_sha256=proof_key,editable_saved=True,
+          editable=project.name,assets=assets,packed=sorted(packed),pose_check=report,gap_mm=gap_mm,render_engine=r.engine,threads=r.threads,device=cy.device,denoiser=cy.denoiser,
+          resolution=[2560,1280],samples=cy.samples,seed=cy.seed,threshold=cy.adaptive_threshold,crop_pixels=48,borders=[])
+for y in range(2):
+    for x in range(4):
+        # Extra coverage for the CPU denoiser. Shared camera coordinates use binary-friendly fractions.
+        left=max(0,x*640-48);top=max(0,y*640-48)
+        right=min(2560,x*640+640+48);bottom=min(1280,y*640+640+48)
+        r.border_min_x=0;r.border_min_y=0
+        r.border_max_x=right/2560;r.border_max_y=(1280-top)/1280
+        r.border_min_x=left/2560;r.border_min_y=(1280-bottom)/1280
+        path=out/f'b{y}{x}.png'
+        r.filepath=str(path)
+        print('BORDER',y,x,left,top,right,bottom,flush=True)
+        assert bpy.ops.render.render(write_still=True)=={'FINISHED'}
+        info['borders'].append(dict(file=path.name,xyxy=[left,top,right,bottom],core=[x*640,y*640],render_finished=True))
+        gc.collect()
+(dst/'camera.json').write_text(json.dumps(info,indent=2),encoding='utf8')

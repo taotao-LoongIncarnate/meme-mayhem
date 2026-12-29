@@ -1,0 +1,42 @@
+{
+  "block": [
+    "candidates/2b866e6d/evidence/qa/hero-bones/trajectory.tsv.157.0.json",
+    "97b6277606cc4875d00dd029589e62836d7bbe5806cfd92f21185697cb8da443"
+  ],
+  "rise": [
+    "candidates/2b866e6d/evidence/qa/hero-bones/trajectory.tsv.236.0.json",
+    "04b1d0a6aca3d93f1f6625611ce41af788ef0c7ec1294cce1975ca9a8f10bd88"
+  ],
+  "blink": [
+    "candidates/2b866e6d/evidence/qa/hero-bones/trajectory.tsv.235.0.json",
+    "046b7344e460f202a7bfd45771a7b0af07d17c287dfeeecf413ccbdf24838ff3"
+  ],
+  "hit": [
+    ".runs/next_fighters/motion/strike_5414d48c/.new/trajectory.tsv.282.0.json",
+    "ced126ba99ae415faf71eb50a2db20624bd9b446d75fa2ac0491fb336e6185a5"
+  ],
+  "wall": [
+    ".runs/next_fighters/motion/strike_5414d48c/.new/final.tsv.wall_0_0.5.json",
+    "4c36543f4adce960c397a8eb6c700b82539c55ce81c61a01e1686e8daa0f0d1a"
+  ],
+  "half": [
+    ".runs/next_fighters/motion/strike_5414d48c/.new/final.tsv.wall_0_0.16.json",
+    "e179025d7a5aff4cb3383f4080eda3a95f0d4b2463cb0f1804d98781c68dee57"
+  ],
+  "rest": [
+    ".runs/next_fighters/motion/strike_5414d48c/.new/final.tsv.wall_0_0.27.json",
+    "b4823b69d35e6c886e7a65239c819cc6d0217a61f41b6bb3fb78cbcf922560b6"
+  ],
+  "light": [
+    ".runs/next_fighters/motion/strike_5414d48c/.new/final.tsv.light_0_31.9.json",
+    "5ea3952d32ba9e419b231d1521b00fc7d90c75c26bad46d4639039db1b909b65"
+  ],
+  "echo": [
+    "candidates/2b866e6d/game/fighters/echo.glb",
+    "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d"
+  ],
+  "oath": [
+    "candidates/2b866e6d/game/fighters/oath.glb",
+    "406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797"
+  ]
+}

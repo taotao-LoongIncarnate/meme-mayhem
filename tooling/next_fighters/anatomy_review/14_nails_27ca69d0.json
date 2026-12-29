@@ -1,0 +1,99 @@
+{
+  "input": {
+    "sha256": "27ca69d089a5b64d9ecf7e4758f093840e708d197a193d3bdd6c420b4311159b",
+    "bytes": 13287648,
+    "utc": "2026-12-27T13:49:58.761934+00:00"
+  },
+  "nails": [
+    {
+      "nail_mesh": 21,
+      "skin_mesh": 20,
+      "first": 0,
+      "sampled": 160,
+      "inside": 71,
+      "inside_example": 0,
+      "outside_example": 32
+    },
+    {
+      "nail_mesh": 21,
+      "skin_mesh": 20,
+      "first": 160,
+      "sampled": 160,
+      "inside": 61,
+      "inside_example": 160,
+      "outside_example": 199
+    },
+    {
+      "nail_mesh": 21,
+      "skin_mesh": 20,
+      "first": 320,
+      "sampled": 160,
+      "inside": 70,
+      "inside_example": 320,
+      "outside_example": 352
+    },
+    {
+      "nail_mesh": 21,
+      "skin_mesh": 20,
+      "first": 480,
+      "sampled": 160,
+      "inside": 47,
+      "inside_example": 480,
+      "outside_example": 527
+    },
+    {
+      "nail_mesh": 21,
+      "skin_mesh": 20,
+      "first": 640,
+      "sampled": 160,
+      "inside": 48,
+      "inside_example": 640,
+      "outside_example": 673
+    },
+    {
+      "nail_mesh": 24,
+      "skin_mesh": 23,
+      "first": 0,
+      "sampled": 160,
+      "inside": 63,
+      "inside_example": 0,
+      "outside_example": 32
+    },
+    {
+      "nail_mesh": 24,
+      "skin_mesh": 23,
+      "first": 160,
+      "sampled": 160,
+      "inside": 50,
+      "inside_example": 160,
+      "outside_example": 198
+    },
+    {
+      "nail_mesh": 24,
+      "skin_mesh": 23,
+      "first": 320,
+      "sampled": 160,
+      "inside": 54,
+      "inside_example": 320,
+      "outside_example": 358
+    },
+    {
+      "nail_mesh": 24,
+      "skin_mesh": 23,
+      "first": 480,
+      "sampled": 160,
+      "inside": 41,
+      "inside_example": 480,
+      "outside_example": 518
+    },
+    {
+      "nail_mesh": 24,
+      "skin_mesh": 23,
+      "first": 640,
+      "sampled": 160,
+      "inside": 48,
+      "inside_example": 640,
+      "outside_example": 684
+    }
+  ]
+}

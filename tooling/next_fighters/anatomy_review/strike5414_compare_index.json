@@ -1,0 +1,68 @@
+{
+ "Prior  /  light_0_30  /  f5": {
+  "camera_residual_px": 0.00011649791922856266,
+  "camera_crop": [
+   574,
+   163,
+   424,
+   262
+  ],
+  "file": "original.tsv.light_0_30.5.json",
+  "sha256": "f3baacac271ca364176d0279ea943c1ea60ee805cade43b957fc7b77da24a587"
+ },
+ "5414d48c  /  light_0_30  /  f5": {
+  "camera_residual_px": 0.0001022409785997417,
+  "camera_crop": [
+   600,
+   162,
+   424,
+   262
+  ],
+  "file": "final.tsv.light_0_30.5.json",
+  "sha256": "bd00b43ccc772fe5062d1a3ae0898fc3289e667dfd4d27fb581ece1a03f7495e"
+ },
+ "Prior  /  light_0_31  /  f4": {
+  "camera_residual_px": 9.876698745658435e-05,
+  "camera_crop": [
+   585,
+   162,
+   424,
+   262
+  ],
+  "file": "original.tsv.light_0_31.4.json",
+  "sha256": "9291bc6a0e846ac758d8c5d4a2d03ddb65d2fc539d160bd4d005ff86ef75f179"
+ },
+ "5414d48c  /  light_0_31  /  f4": {
+  "camera_residual_px": 0.00011066121143261965,
+  "camera_crop": [
+   605,
+   161,
+   424,
+   262
+  ],
+  "file": "final.tsv.light_0_31.4.json",
+  "sha256": "ff17bf3bf93fa1b59abd6b3c4ea43ee33abee5a4cdcd828228786c0e52d9446f"
+ },
+ "Prior  /  light_0_31  /  f5": {
+  "camera_residual_px": 0.00010362387990765276,
+  "camera_crop": [
+   575,
+   161,
+   424,
+   262
+  ],
+  "file": "original.tsv.light_0_31.5.json",
+  "sha256": "69835e8211958311f208e97fc034f3d023b5db7b91361b828389874fc1fe4518"
+ },
+ "5414d48c  /  light_0_31  /  f5": {
+  "camera_residual_px": 0.00011253588467845207,
+  "camera_crop": [
+   581,
+   171,
+   424,
+   262
+  ],
+  "file": "final.tsv.light_0_31.5.json",
+  "sha256": "08395ea10d7fcb37bc108862fac400ecc5d2af925038bd74a8a83a5c1c5471ea"
+ }
+}

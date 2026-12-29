@@ -1,0 +1,3387 @@
+{
+ "index": {
+  "motion": "5414d48c195f79f7c9a03d9d85c72d817430bb0a97d35a7216adabb33df13c01",
+  "oath": "406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797",
+  "echo": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d",
+  "rows": {
+   "184": [
+    "5662e6961d8f2a4718bc62cc86b38c4342aaeeb8f925ce8012bc53e1f7e4645d",
+    "308feac9f7377a1cd2832deaa4ebaedaf0808853560d5374ce277b0b239af466"
+   ],
+   "185": [
+    "b30a77af7da2eb9910f7b0937615392b03f8b34fb001eaf627feeb95bd6dc67d",
+    "63e7c00cb57cd3cf5161ece4be6a72a8685c0f2d4e92b57bfa88fcd828ecde7d"
+   ],
+   "186": [
+    "e094278513973249673de8a2bca7202b5917c08707daf66a7e7fb04c515a6fec",
+    "d4811fb5f04d3d41909db1b82821049d42d2404cee63ea3f68d77f3f1fe4cedb"
+   ],
+   "187": [
+    "1b079b7bfe7df6f2c7e0f1e2fa19f6168e36c0e0f8bf6231cb59edfe68e52556",
+    "d77b56661691670a04223d6b9542df825b27da2a555194fada99c9b566b18a92"
+   ],
+   "188": [
+    "b4823b69d35e6c886e7a65239c819cc6d0217a61f41b6bb3fb78cbcf922560b6",
+    "a3f94e91956046a83f0cc3c30b85da9a3bd81d95e7fb6ce22b74fa9a04fb3858"
+   ],
+   "189": [
+    "1b49e4e0eead612b625fb550c9f0a5b44fdba06038fa8eb9e5c9fd2617846365",
+    "1a86567bc9524b5c1df02160df3e4f7faaf03c5e5352ec1f4620cb2a99604e8a"
+   ],
+   "190": [
+    "1dc033ebd0020a97c932145747e08c694c011531255d83f94aa6a53dfc8475ce",
+    "528cde0759bdad1b84c9818758342814765efd0ce5e2d3399c33c729f011544b"
+   ],
+   "191": [
+    "db95db6c08274fa3118e4b9d67ae17e55cac7be2aaf391fe9f3b0925ea7d1cfc",
+    "db060f730f81f784e78d8618ffd640d816117a0c4f8a22cd0dd77bc362183d7d"
+   ],
+   "192": [
+    "3ee8b41be531a702f3d6e8dd73dd8c67bfa184af012f3f1b2917265611793a7a",
+    "2d0371c5f1a1a80df4d0c66844e47347a2adffbb973102b999c2885563b720f6"
+   ],
+   "193": [
+    "646be8457e0fb3e759f5727b1e83a82182eb7f5758725062f91bb7742d89d40b",
+    "3dcd232f119fb7b842147c63adb833f642495a926b743b4292fb6663b65aae8e"
+   ],
+   "194": [
+    "7f7b40849122f6dfdf8e601fda0619e52180834d320c7dc87e2c85f910dbc6b9",
+    "c2754ed4a12e4e482ccb4765db01bccad2159e80d82534cfb2efe0e3b2ab00b1"
+   ],
+   "195": [
+    "ca3cbcb5988c996f3448d63635729b401f56dce4f77097d407544243ff313f62",
+    "45b644d5f260f0c7f7dccba9c54eebeda16f275c1b12835122a738f163a98cc0"
+   ],
+   "196": [
+    "44369b768dd6ac7fe782ed5b099f8a0b7687e43204ae8bc3e9b8aa68e9a93f83",
+    "e6201f12ebe6ba90351af76d33311f5ffb172ba34fdceecde7804e42379d5c7e"
+   ],
+   "197": [
+    "566a5a4d4172c0d93eade999d1160206dc2b71176ce9e5e33ef6809acbf54c5b",
+    "c473ea25eb866c76ae6d8e0e177036a30be5c8c17965c8f94a6bc778683bd22f"
+   ],
+   "198": [
+    "7ec9490f21743883be8fcb8656e1f6f2cdc7a89bcf0bbffba0256496a9445a0b",
+    "85ab20d0715d56bf47e892d9d292a10b9e0f56b2b30bbc3bc9b6fc62f0519e49"
+   ],
+   "199": [
+    "a63feaf50162a5a1cc919742d3a850c4eac599c48e7c5f8f8fd8c2f1fc95e79a",
+    "451246397ce1a3f7f11ca4a9307cc2401b94a676d21307b6e95baad4b7495444"
+   ],
+   "200": [
+    "0d39967a66f571cc10c69ae6d0e49ea4e57bd33d22119ac100afcc832f414380",
+    "28b83de36661e7c950ff79ba7e073a7137220eb9aec07eb2f4537e001e4ddb50"
+   ],
+   "201": [
+    "033016abad2b066ffe53daabefbb6b162c896f89ede3319eb0b767a39c33d856",
+    "29bbf71e0b9ee3e3fb791d27a8e3125c4d645b78e6793ae7134f8725c7d8e068"
+   ],
+   "202": [
+    "1e3a92253f31a6d7340e6add60d8d7f7dbc84a96e19e1d1ffe88d0e7d2054430",
+    "2b0004d11251db7880fa2143301b18b698ec4e7c01d73e0485cce89455f03a34"
+   ],
+   "203": [
+    "56a869594422dbb57ffc38fa5853c738b485ed80d6b2d7c03c2061d2414583a6",
+    "bcff11a9a546fc95bc03b69f8550291123edb7a0989b7cbc4120f2bce57e969e"
+   ],
+   "204": [
+    "238d73b7553b5990146de247dc608b91c65fc99c156941c0e93d63616e2cce71",
+    "c00269ea8b58c1e1eda2c5fbf9d89178cbe574a980bb210b06d0b1623bcf6a78"
+   ],
+   "205": [
+    "6d78d42c4aefdb49c3bd802da57146fde22dd805d95590aba719e9a6c8ae9530",
+    "17deba4216740371fae34b5c87d7f9e384e8dea5650029b1633469eb4ccd3232"
+   ],
+   "206": [
+    "61c73310782ab2b0f17b8d175e61e7df7c13771bac9650f084224adf635401ec",
+    "d66be01174fc737cab1eafc40680d0611cf951f16db25e06a5bfe825c077905a"
+   ],
+   "207": [
+    "a0f925b8ef8aa9f766b84a1ceda0b6d806b04a1adf667cf73ca22fbd525bbd3f",
+    "a2e5901a824480d155f04eb623a00cf2104c4e245a1457c25181b7848aab2507"
+   ],
+   "208": [
+    "ba2ec1941eecf16a8143a2b6881d7e6041fdae82e9e7946e434d685499600c41",
+    "7cfbdc1604f644f15a551e1b4c9c20391069cef8262914e690af1ba2b8f3da20"
+   ],
+   "209": [
+    "66b99496ce9919a02e6f1c232cdf28854ad74a3e037adfbb04f35cef897f4f40",
+    "11c5ceda4e52261c6fa235b317ab48994bd103b9afe14f240fb810232e80885b"
+   ],
+   "210": [
+    "a88d1329cb465ec27e736e495efeb2b8d57f6494a2c5fa2b997635f11ec4ae02",
+    "6aca77bd2ec9a5fbca57570f326bc341a3b81a91859dc42369daab2b6946be38"
+   ],
+   "211": [
+    "87ff91a91f624a74fec702e387484d5cf066eb29ea0f5d921add7f93bbbfe782",
+    "723f09c9a57d6c1e05dd400ab20c2c7814359d41600dae22de48cf49c5715868"
+   ],
+   "212": [
+    "4fcc899a489379848f8f59b2cea527370ffd0726b26a1eaedbbff15821c64b6b",
+    "f0a9d9d85f4dc8c0cfceb168194ec74e5da70b86c4d0207474be960dcdb5b208"
+   ],
+   "213": [
+    "9bb24dd931739c2af85325ef9b4b814899138d7fda407121c28dc3b3e16957cc",
+    "c1e3df547789374e75be02522cbf1a1fc729eb40a7fe9e75d2c239ec960059d8"
+   ],
+   "214": [
+    "07a0748be73897a0fe8278a34563ea46c116d9134197db4e78d44ba3dad1e928",
+    "a22e0591532125764c00cee1fd9a5a68ccfc6c0952f54158817b0c94256cd4c6"
+   ],
+   "215": [
+    "33e26aab3bc7ad438b5528c5c9e5f90cb7b40888e5df1a1ce53cdcad9dcbd2a1",
+    "995a3b93eab33d7a394576d4da961ce0e22e41bd1a4132cf397dbcbc58eabf89"
+   ],
+   "216": [
+    "ecbaee647b467e07992f29581e5fbcf84814fab67f8a6b66207ebaee1f9fa227",
+    "7ec0458267d14a59c973828b23376754914dabb709055b1c6884764952726172"
+   ],
+   "217": [
+    "73817189dc10d530dd38465364f1a47dde2999f780f787614c6053ad5d9adbb7",
+    "48fee3ae3fecf7b144fc889f2cc6453f1723dd666020374be3e916258ee6f82a"
+   ],
+   "218": [
+    "7fa6a48429b2a8fc9d5c672868101dbd1ea5e909a6b84230cb763302866798e3",
+    "c032a857814d3ae9581dd1d14bc229107e24413b23ee9454370281e5baecdcdb"
+   ],
+   "219": [
+    "7a15831ed56cc26171e34fe00d2b8de5eafb31b98119cce32701a6cf5a1299ca",
+    "be1abe0097d41f86703b677501af4e4f09006f0c8262c2b1f8439dc4822dee5e"
+   ],
+   "220": [
+    "340b13b4116da61879e1eceedd2b2ed261ca708751ca6a0af1e78caa4b2bc7d1",
+    "256bd155b763fb48e1b788838986ff956a3e835d05cda85edd6698bb87398468"
+   ],
+   "221": [
+    "15708030e8ebc1af7c2ca8b703e69962d25e1d6b34006a602b6f149b0b878887",
+    "a2a0af7e370c12d7bb2f4615a209e192e142d9f72801c5bc711694d4c78bfd8e"
+   ],
+   "222": [
+    "330a1cb1bf5616fdfbcd646e76e86d90e7f853c3f57e42d115e42b0b0d7f64ff",
+    "7f582e6f79101dffcb84578a08d8d4bbf796092680d5f03cd6ecb43a3ca426cc"
+   ],
+   "223": [
+    "9d097e77100a3d07660e23ab612ec261e8d6cfb938e5463686a8daf6deaa10b5",
+    "6231da3d784bea35265cfc61bfe052e25387d08aeee839023e33b426ba8bff79"
+   ],
+   "224": [
+    "8ba7b311f1d2c58b599db895a460baf5cc8dc1b69c7d8b067b38337bb8a55869",
+    "4dd7732480f7ac535293d1739c6b36cd29f43d67e04ca748717f1ba249d680b3"
+   ],
+   "225": [
+    "8f08acab3727600e6ecb263d3b87c671c36e44dedb2ddab9fe65ba799b2fafab",
+    "36513162f04244950b20c44aaa058372ff38b995321899ac8b8f9840128fcee0"
+   ],
+   "226": [
+    "64a929ad2b26aba81c54073a40fa7800c7e8773f04cea00c2f8c3177fb11685a",
+    "228103ca04c7124bc7537347e826c671e7179f99c960170a36b7fa79c00d7212"
+   ]
+  }
+ },
+ "role": "Oath left / Echo right. Counts and index 10956 are exact vertex samples. Separation values are lower/upper bounds.",
+ "samples": {
+  "184": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.879067282618506e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 184,
+     "oath": [
+      "throw",
+      23
+     ],
+     "echo": [
+      "hit",
+      18
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.656013541274153e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 184,
+     "oath": [
+      "throw",
+      23
+     ],
+     "echo": [
+      "hit",
+      18
+     ]
+    }
+   ],
+   "bones_inside": {},
+   "separation_bounds": [
+    159.86542761885366,
+    160.00471600700902
+   ]
+  },
+  "185": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.694956790343429e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 185,
+     "oath": [
+      "throw",
+      24
+     ],
+     "echo": [
+      "hit",
+      19
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.037377857055293e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 185,
+     "oath": [
+      "throw",
+      24
+     ],
+     "echo": [
+      "hit",
+      19
+     ]
+    }
+   ],
+   "bones_inside": {},
+   "arm": {
+    "elbow": [
+     80.32907345510024,
+     13.185903270042806,
+     80.32907345510024
+    ],
+    "hand": [
+     67.24238798342336,
+     10.40249470094669,
+     67.24238798342336
+    ],
+    "upper_lower": [
+     406.10914294042846,
+     366.67417551583634
+    ],
+    "angle": 108.67865211069437
+   },
+   "separation_bounds": [
+    155.1149267740998,
+    155.11526543654858
+   ]
+  },
+  "186": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.671590196510135e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 186,
+     "oath": [
+      "throw",
+      25
+     ],
+     "echo": [
+      "hit",
+      20
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.082410056824772e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 186,
+     "oath": [
+      "throw",
+      25
+     ],
+     "echo": [
+      "hit",
+      20
+     ]
+    }
+   ],
+   "bones_inside": {},
+   "arm": {
+    "elbow": [
+     83.17046089411575,
+     14.074578184810164,
+     83.17046089411575
+    ],
+    "hand": [
+     71.51123343473671,
+     11.341478457283086,
+     71.51123343473671
+    ],
+    "upper_lower": [
+     406.1096753066685,
+     366.67420288928423
+    ],
+    "angle": 108.67865033172781
+   },
+   "separation_bounds": [
+    156.03367879385596,
+    156.04457605005928
+   ]
+  },
+  "187": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.703571425617872e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 187,
+     "oath": [
+      "throw",
+      26
+     ],
+     "echo": [
+      "hit",
+      21
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.497725775179003e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 187,
+     "oath": [
+      "throw",
+      26
+     ],
+     "echo": [
+      "hit",
+      21
+     ]
+    }
+   ],
+   "bones_inside": {},
+   "arm": {
+    "elbow": [
+     64.30960925743045,
+     10.379324085942093,
+     64.30960925743045
+    ],
+    "hand": [
+     67.16809586508909,
+     10.204684829981707,
+     67.16809586508909
+    ],
+    "upper_lower": [
+     406.10970302281333,
+     366.6741965620719
+    ],
+    "angle": 108.67864263176587
+   },
+   "separation_bounds": [
+    157.10032350134955,
+    157.14329505348437
+   ]
+  },
+  "188": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.107414033597962e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 188,
+     "oath": [
+      "throw",
+      27
+     ],
+     "echo": [
+      "hit",
+      22
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.06452670760031e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 188,
+     "oath": [
+      "throw",
+      27
+     ],
+     "echo": [
+      "hit",
+      22
+     ]
+    }
+   ],
+   "bones_inside": {},
+   "arm": {
+    "elbow": [
+     50.53629095489079,
+     4.800618491738895,
+     50.53629095489079
+    ],
+    "hand": [
+     70.3709781201256,
+     9.159770954422866,
+     70.3709781201256
+    ],
+    "upper_lower": [
+     406.10963093165793,
+     366.67409009052375
+    ],
+    "angle": 108.67865121399652
+   },
+   "separation_bounds": [
+    75.19765490782461,
+    75.50218091879036
+   ]
+  },
+  "189": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 80,
+      "hand_in_front_px": 80,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.46142768611901e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 189,
+     "oath": [
+      "throw",
+      28
+     ],
+     "echo": [
+      "hit",
+      23
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 80,
+      "hand_in_front_px": 80,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.184664899180762e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 189,
+     "oath": [
+      "throw",
+      28
+     ],
+     "echo": [
+      "hit",
+      23
+     ]
+    }
+   ],
+   "bones_inside": {},
+   "arm": {
+    "elbow": [
+     56.32610424004458,
+     7.465046530606282,
+     56.32610424004458
+    ],
+    "hand": [
+     74.10303492294459,
+     11.380686854221318,
+     74.10303492294459
+    ],
+    "upper_lower": [
+     406.1093152934226,
+     366.6740996095551
+    ],
+    "angle": 108.67863209797393
+   },
+   "separation_bounds": [
+    34.78975191321164,
+    37.26891526198203
+   ]
+  },
+  "190": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 259,
+      "hand_in_front_px": 259,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.198251016810278e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 190,
+     "oath": [
+      "throw",
+      29
+     ],
+     "echo": [
+      "hit",
+      24
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 259,
+      "hand_in_front_px": 259,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.837487721357183e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 190,
+     "oath": [
+      "throw",
+      29
+     ],
+     "echo": [
+      "hit",
+      24
+     ]
+    }
+   ],
+   "bones_inside": {},
+   "arm": {
+    "elbow": [
+     56.86782586955314,
+     8.530774359415036,
+     56.86782586955314
+    ],
+    "hand": [
+     68.47954042002031,
+     11.401795115026694,
+     68.47954042002031
+    ],
+    "upper_lower": [
+     406.1095181336536,
+     366.6739722282163
+    ],
+    "angle": 106.5020830466245
+   },
+   "separation_bounds": [
+    5.306750954560442,
+    8.608714576681253
+   ]
+  },
+  "191": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 248,
+      "hand_in_front_px": 152,
+      "glove_in_front_px": 96
+     },
+     "camera_error_px": 6.786505406493298e-05,
+     "unique_glove_positions": 2072,
+     "inside": 581,
+     "source_tick": 191,
+     "oath": [
+      "throw",
+      30
+     ],
+     "echo": [
+      "guard",
+      25
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 248,
+      "hand_in_front_px": 152,
+      "glove_in_front_px": 96
+     },
+     "camera_error_px": 7.029575398537696e-05,
+     "unique_glove_positions": 2072,
+     "inside": 581,
+     "source_tick": 191,
+     "oath": [
+      "throw",
+      30
+     ],
+     "echo": [
+      "guard",
+      25
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 50,
+    "fingers.R": 269,
+    "thumb.R": 262
+   },
+   "arm": {
+    "elbow": [
+     64.72090851891977,
+     10.055302080641152,
+     64.72090851891977
+    ],
+    "hand": [
+     53.107650777367574,
+     8.380309186261238,
+     53.107650777367574
+    ],
+    "upper_lower": [
+     406.10933942991943,
+     366.67419036674886
+    ],
+    "angle": 95.09630789162338
+   },
+   "vertex_10956": {
+    "position": [
+     5208.99506080267,
+     1343.8677122833908,
+     -29.434613260278297
+    ],
+    "nearest": [
+     5256.75735605522,
+     1308.102632394899,
+     -23.96397569221341
+    ],
+    "inside_mm": 59.919159395163966
+   }
+  },
+  "192": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 332,
+      "hand_in_front_px": 215,
+      "glove_in_front_px": 117
+     },
+     "camera_error_px": 7.376096693797161e-05,
+     "unique_glove_positions": 2072,
+     "inside": 756,
+     "source_tick": 192,
+     "oath": [
+      "throw",
+      31
+     ],
+     "echo": [
+      "guard",
+      26
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 332,
+      "hand_in_front_px": 215,
+      "glove_in_front_px": 117
+     },
+     "camera_error_px": 7.376096693797161e-05,
+     "unique_glove_positions": 2072,
+     "inside": 756,
+     "source_tick": 192,
+     "oath": [
+      "throw",
+      31
+     ],
+     "echo": [
+      "guard",
+      26
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 178,
+    "fingers.R": 289,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     83.4155868018846,
+     14.179182818162998,
+     83.4155868018846
+    ],
+    "hand": [
+     45.782969707306314,
+     7.1565475790467215,
+     45.782969707306314
+    ],
+    "upper_lower": [
+     406.10957221793944,
+     366.6741648673478
+    ],
+    "angle": 78.54228780920361
+   },
+   "vertex_10956": {
+    "position": [
+     5209.809603416185,
+     1342.422581627023,
+     -29.576696845509787
+    ],
+    "nearest": [
+     5280.915385901727,
+     1306.265460945618,
+     -13.976383664565555
+    ],
+    "inside_mm": 81.28185191169287
+   }
+  },
+  "193": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 382,
+      "hand_in_front_px": 217,
+      "glove_in_front_px": 165
+     },
+     "camera_error_px": 7.166242978223205e-05,
+     "unique_glove_positions": 2072,
+     "inside": 869,
+     "source_tick": 193,
+     "oath": [
+      "throw",
+      32
+     ],
+     "echo": [
+      "guard",
+      27
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 382,
+      "hand_in_front_px": 217,
+      "glove_in_front_px": 165
+     },
+     "camera_error_px": 6.762660414745673e-05,
+     "unique_glove_positions": 2072,
+     "inside": 869,
+     "source_tick": 193,
+     "oath": [
+      "throw",
+      32
+     ],
+     "echo": [
+      "guard",
+      27
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 258,
+    "fingers.R": 322,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     78.71786321700422,
+     13.023089067967499,
+     78.71786321700422
+    ],
+    "hand": [
+     37.39282220304049,
+     5.574108577473558,
+     37.39282220304049
+    ],
+    "upper_lower": [
+     406.1094657459594,
+     366.674185488011
+    ],
+    "angle": 62.120298156713154
+   },
+   "vertex_10956": {
+    "position": [
+     5210.4489372980315,
+     1340.909295344609,
+     -29.68840983773191
+    ],
+    "nearest": [
+     5286.987704927022,
+     1286.4541359479304,
+     -26.599307413545947
+    ],
+    "inside_mm": 93.98451941074845
+   }
+  },
+  "194": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 402,
+      "hand_in_front_px": 217,
+      "glove_in_front_px": 185
+     },
+     "camera_error_px": 7.187511019386032e-05,
+     "unique_glove_positions": 2072,
+     "inside": 942,
+     "source_tick": 194,
+     "oath": [
+      "throw",
+      33
+     ],
+     "echo": [
+      "guard",
+      28
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 402,
+      "hand_in_front_px": 217,
+      "glove_in_front_px": 185
+     },
+     "camera_error_px": 7.561837457315237e-05,
+     "unique_glove_positions": 2072,
+     "inside": 942,
+     "source_tick": 194,
+     "oath": [
+      "throw",
+      33
+     ],
+     "echo": [
+      "guard",
+      28
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 310,
+    "fingers.R": 343,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     48.88063447320168,
+     7.116123869787192,
+     48.88063447320168
+    ],
+    "hand": [
+     23.264732844230455,
+     2.8029735225569556,
+     23.264732844230455
+    ],
+    "upper_lower": [
+     406.1095638450298,
+     366.6739878166881
+    ],
+    "angle": 51.110491968323686
+   },
+   "vertex_10956": {
+    "position": [
+     5210.906224132748,
+     1339.3449118378342,
+     -29.768160852441383
+    ],
+    "nearest": [
+     5291.6462970655075,
+     1283.1629811812134,
+     -32.14660068872939
+    ],
+    "inside_mm": 98.39220337784626
+   }
+  },
+  "195": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 379,
+      "hand_in_front_px": 253,
+      "glove_in_front_px": 126
+     },
+     "camera_error_px": 8.197116786167274e-05,
+     "unique_glove_positions": 2072,
+     "inside": 675,
+     "source_tick": 195,
+     "oath": [
+      "idle",
+      35
+     ],
+     "echo": [
+      "guard",
+      29
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 379,
+      "hand_in_front_px": 253,
+      "glove_in_front_px": 126
+     },
+     "camera_error_px": 8.294237937674575e-05,
+     "unique_glove_positions": 2072,
+     "inside": 675,
+     "source_tick": 195,
+     "oath": [
+      "idle",
+      35
+     ],
+     "echo": [
+      "guard",
+      29
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 192,
+    "fingers.R": 194,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     26.85729597211506,
+     3.4768387814639303,
+     26.85729597211506
+    ],
+    "hand": [
+     35.96085803181587,
+     3.850246453176581,
+     35.96085803181587
+    ],
+    "upper_lower": [
+     406.1095498740999,
+     366.67402874691106
+    ],
+    "angle": 49.27436100187642
+   },
+   "vertex_10956": {
+    "position": [
+     5211.176695548754,
+     1337.7467164536831,
+     -29.81535384319045
+    ],
+    "nearest": [
+     5295.4589636592555,
+     1316.1368238318569,
+     -6.12920132417328
+    ],
+    "inside_mm": 90.17495216595071
+   }
+  },
+  "196": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 384,
+      "hand_in_front_px": 258,
+      "glove_in_front_px": 126
+     },
+     "camera_error_px": 7.038211221090709e-05,
+     "unique_glove_positions": 2072,
+     "inside": 657,
+     "source_tick": 196,
+     "oath": [
+      "idle",
+      36
+     ],
+     "echo": [
+      "guard",
+      30
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 384,
+      "hand_in_front_px": 258,
+      "glove_in_front_px": 126
+     },
+     "camera_error_px": 7.665049484615469e-05,
+     "unique_glove_positions": 2072,
+     "inside": 657,
+     "source_tick": 196,
+     "oath": [
+      "idle",
+      36
+     ],
+     "echo": [
+      "guard",
+      30
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 184,
+    "fingers.R": 184,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.841991515629495,
+     0.5799540610209896,
+     1.841991515629495
+    ],
+    "hand": [
+     2.052586167903694,
+     0.4738804327214515,
+     2.052586167903694
+    ],
+    "upper_lower": [
+     406.1094729989306,
+     366.6741755982996
+    ],
+    "angle": 49.27439869371584
+   },
+   "vertex_10956": {
+    "position": [
+     5211.25728102849,
+     1336.1320266267178,
+     -29.829420539357443
+    ],
+    "nearest": [
+     5295.1665766799915,
+     1314.3759038570074,
+     -6.249906389257646
+    ],
+    "inside_mm": 89.83369224437203
+   }
+  },
+  "197": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 385,
+      "hand_in_front_px": 263,
+      "glove_in_front_px": 122
+     },
+     "camera_error_px": 7.698486570815151e-05,
+     "unique_glove_positions": 2072,
+     "inside": 633,
+     "source_tick": 197,
+     "oath": [
+      "idle",
+      37
+     ],
+     "echo": [
+      "guard",
+      31
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 385,
+      "hand_in_front_px": 263,
+      "glove_in_front_px": 122
+     },
+     "camera_error_px": 9.709945901580678e-05,
+     "unique_glove_positions": 2072,
+     "inside": 633,
+     "source_tick": 197,
+     "oath": [
+      "idle",
+      37
+     ],
+     "echo": [
+      "guard",
+      31
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 179,
+    "fingers.R": 165,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.8168947535424937,
+     0.4492678294115304,
+     1.8168947535424937
+    ],
+    "hand": [
+     2.050166914747758,
+     0.3006594832523748,
+     2.050166914747758
+    ],
+    "upper_lower": [
+     406.1095393500082,
+     366.67409343441386
+    ],
+    "angle": 49.27443478845718
+   },
+   "vertex_10956": {
+    "position": [
+     5211.1460732233245,
+     1334.5187237503708,
+     -29.810003313073707
+    ],
+    "nearest": [
+     5295.142498018991,
+     1314.242735969156,
+     -5.807307366556326
+    ],
+    "inside_mm": 89.68079209986409
+   }
+  },
+  "198": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 388,
+      "hand_in_front_px": 267,
+      "glove_in_front_px": 121
+     },
+     "camera_error_px": 8.148350796294545e-05,
+     "unique_glove_positions": 2072,
+     "inside": 623,
+     "source_tick": 198,
+     "oath": [
+      "idle",
+      38
+     ],
+     "echo": [
+      "guard",
+      32
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 388,
+      "hand_in_front_px": 267,
+      "glove_in_front_px": 121
+     },
+     "camera_error_px": 7.529415118540658e-05,
+     "unique_glove_positions": 2072,
+     "inside": 623,
+     "source_tick": 198,
+     "oath": [
+      "idle",
+      38
+     ],
+     "echo": [
+      "guard",
+      32
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 178,
+    "fingers.R": 156,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.7899363570357738,
+     0.3617746648250091,
+     1.7899363570357738
+    ],
+    "hand": [
+     2.038401043169697,
+     0.18587466949479683,
+     2.038401043169697
+    ],
+    "upper_lower": [
+     406.1093683256838,
+     366.6741584853495
+    ],
+    "angle": 49.2743088510593
+   },
+   "vertex_10956": {
+    "position": [
+     5210.845770560961,
+     1332.924700691354,
+     -29.757656547047873
+    ],
+    "nearest": [
+     5294.839394895122,
+     1312.437563617528,
+     -5.744093251782743
+    ],
+    "inside_mm": 89.72905291156022
+   }
+  },
+  "199": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 393,
+      "hand_in_front_px": 273,
+      "glove_in_front_px": 120
+     },
+     "camera_error_px": 6.697232055180217e-05,
+     "unique_glove_positions": 2072,
+     "inside": 613,
+     "source_tick": 199,
+     "oath": [
+      "idle",
+      39
+     ],
+     "echo": [
+      "guard",
+      33
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 393,
+      "hand_in_front_px": 273,
+      "glove_in_front_px": 120
+     },
+     "camera_error_px": 7.489608287488754e-05,
+     "unique_glove_positions": 2072,
+     "inside": 613,
+     "source_tick": 199,
+     "oath": [
+      "idle",
+      39
+     ],
+     "echo": [
+      "guard",
+      33
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 173,
+    "fingers.R": 151,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.7616602623452267,
+     0.3101810859157872,
+     1.7616602623452267
+    ],
+    "hand": [
+     2.0194048574908385,
+     0.14370456643588106,
+     2.0194048574908385
+    ],
+    "upper_lower": [
+     406.109431800921,
+     366.6740520616444
+    ],
+    "angle": 49.27435925589405
+   },
+   "vertex_10956": {
+    "position": [
+     5210.358919822435,
+     1331.3674697419522,
+     -29.672541114308615
+    ],
+    "nearest": [
+     5271.104585097106,
+     1371.9988647078328,
+     21.80505721111433
+    ],
+    "inside_mm": 89.39177387147706
+   }
+  },
+  "200": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 400,
+      "hand_in_front_px": 278,
+      "glove_in_front_px": 122
+     },
+     "camera_error_px": 6.907295653249559e-05,
+     "unique_glove_positions": 2072,
+     "inside": 605,
+     "source_tick": 200,
+     "oath": [
+      "idle",
+      40
+     ],
+     "echo": [
+      "guard",
+      34
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 400,
+      "hand_in_front_px": 278,
+      "glove_in_front_px": 122
+     },
+     "camera_error_px": 6.758062458773053e-05,
+     "unique_glove_positions": 2072,
+     "inside": 605,
+     "source_tick": 200,
+     "oath": [
+      "idle",
+      40
+     ],
+     "echo": [
+      "guard",
+      34
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 173,
+    "fingers.R": 143,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.7320707271612608,
+     0.28578435621872944,
+     1.7320707271612608
+    ],
+    "hand": [
+     1.9909789712574382,
+     0.16562288896996719,
+     1.9909789712574382
+    ],
+    "upper_lower": [
+     406.1095710501195,
+     366.6740763993476
+    ],
+    "angle": 49.274392650428666
+   },
+   "vertex_10956": {
+    "position": [
+     5209.690766216489,
+     1329.8639586212814,
+     -29.556087526330543
+    ],
+    "nearest": [
+     5268.115016232244,
+     1370.35176258522,
+     24.10342689240135
+    ],
+    "inside_mm": 89.06176928053863
+   }
+  },
+  "201": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 402,
+      "hand_in_front_px": 279,
+      "glove_in_front_px": 123
+     },
+     "camera_error_px": 8.041617492660472e-05,
+     "unique_glove_positions": 2072,
+     "inside": 600,
+     "source_tick": 201,
+     "oath": [
+      "idle",
+      41
+     ],
+     "echo": [
+      "guard",
+      35
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 402,
+      "hand_in_front_px": 279,
+      "glove_in_front_px": 123
+     },
+     "camera_error_px": 8.608054293688203e-05,
+     "unique_glove_positions": 2072,
+     "inside": 600,
+     "source_tick": 201,
+     "oath": [
+      "idle",
+      41
+     ],
+     "echo": [
+      "guard",
+      35
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 176,
+    "fingers.R": 135,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.7026261704316645,
+     0.27874308817039106,
+     1.7026261704316645
+    ],
+    "hand": [
+     1.9552777335514147,
+     0.2058934398892077,
+     1.9552777335514147
+    ],
+    "upper_lower": [
+     406.1094645968176,
+     366.6742255348195
+    ],
+    "angle": 49.27443844755604
+   },
+   "vertex_10956": {
+    "position": [
+     5208.848593640976,
+     1328.431044478741,
+     -29.40917215036265
+    ],
+    "nearest": [
+     5267.189500837284,
+     1368.7072566456802,
+     24.158679290038897
+    ],
+    "inside_mm": 88.85577880445057
+   }
+  },
+  "202": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 411,
+      "hand_in_front_px": 290,
+      "glove_in_front_px": 121
+     },
+     "camera_error_px": 6.998246171684864e-05,
+     "unique_glove_positions": 2072,
+     "inside": 596,
+     "source_tick": 202,
+     "oath": [
+      "idle",
+      42
+     ],
+     "echo": [
+      "guard",
+      36
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 411,
+      "hand_in_front_px": 290,
+      "glove_in_front_px": 121
+     },
+     "camera_error_px": 7.798453608486815e-05,
+     "unique_glove_positions": 2072,
+     "inside": 596,
+     "source_tick": 202,
+     "oath": [
+      "idle",
+      42
+     ],
+     "echo": [
+      "guard",
+      36
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 176,
+    "fingers.R": 131,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.6721090848388815,
+     0.2801216392285698,
+     1.6721090848388815
+    ],
+    "hand": [
+     1.9109363267025739,
+     0.2420217192751484,
+     1.9109363267025739
+    ],
+    "upper_lower": [
+     406.1094842824393,
+     366.67396047232705
+    ],
+    "angle": 49.27435658663937
+   },
+   "vertex_10956": {
+    "position": [
+     5207.842605032769,
+     1327.0844118332654,
+     -29.233700712463673
+    ],
+    "nearest": [
+     5266.178615165389,
+     1367.2266077478605,
+     24.325543203708747
+    ],
+    "inside_mm": 88.78670272011965
+   }
+  },
+  "203": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 414,
+      "hand_in_front_px": 292,
+      "glove_in_front_px": 122
+     },
+     "camera_error_px": 6.654644465035149e-05,
+     "unique_glove_positions": 2072,
+     "inside": 595,
+     "source_tick": 203,
+     "oath": [
+      "idle",
+      43
+     ],
+     "echo": [
+      "guard",
+      37
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 414,
+      "hand_in_front_px": 292,
+      "glove_in_front_px": 122
+     },
+     "camera_error_px": 7.135580198570367e-05,
+     "unique_glove_positions": 2072,
+     "inside": 595,
+     "source_tick": 203,
+     "oath": [
+      "idle",
+      43
+     ],
+     "echo": [
+      "guard",
+      37
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 177,
+    "fingers.R": 129,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.6424835577872587,
+     0.2850284682034501,
+     1.6424835577872587
+    ],
+    "hand": [
+     1.8596515068539652,
+     0.269453391633271,
+     1.8596515068539652
+    ],
+    "upper_lower": [
+     406.10935753534125,
+     366.67422589094787
+    ],
+    "angle": 49.27436551598226
+   },
+   "vertex_10956": {
+    "position": [
+     5206.683276105576,
+     1325.8387192681696,
+     -29.031159493197123
+    ],
+    "nearest": [
+     5265.08843144165,
+     1365.9213506770714,
+     24.598385064496888
+    ],
+    "inside_mm": 88.84766490999364
+   }
+  },
+  "204": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 421,
+      "hand_in_front_px": 298,
+      "glove_in_front_px": 123
+     },
+     "camera_error_px": 7.741252252336257e-05,
+     "unique_glove_positions": 2072,
+     "inside": 597,
+     "source_tick": 204,
+     "oath": [
+      "idle",
+      44
+     ],
+     "echo": [
+      "guard",
+      38
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 421,
+      "hand_in_front_px": 298,
+      "glove_in_front_px": 123
+     },
+     "camera_error_px": 6.448810648790058e-05,
+     "unique_glove_positions": 2072,
+     "inside": 597,
+     "source_tick": 204,
+     "oath": [
+      "idle",
+      44
+     ],
+     "echo": [
+      "guard",
+      38
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 180,
+    "fingers.R": 128,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.6127203240709989,
+     0.29029199540383727,
+     1.6127203240709989
+    ],
+    "hand": [
+     1.8001942381074374,
+     0.2878222859300143,
+     1.8001942381074374
+    ],
+    "upper_lower": [
+     406.10946425166736,
+     366.6739167178067
+    ],
+    "angle": 49.27432569983737
+   },
+   "vertex_10956": {
+    "position": [
+     5205.383168776123,
+     1324.7076846473717,
+     -28.804318016691255
+    ],
+    "nearest": [
+     5259.975004529811,
+     1369.781280150862,
+     25.05640550070448
+    ],
+    "inside_mm": 88.95434267300946
+   }
+  },
+  "205": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 429,
+      "hand_in_front_px": 303,
+      "glove_in_front_px": 126
+     },
+     "camera_error_px": 7.656797538454734e-05,
+     "unique_glove_positions": 2072,
+     "inside": 606,
+     "source_tick": 205,
+     "oath": [
+      "idle",
+      45
+     ],
+     "echo": [
+      "guard",
+      39
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 429,
+      "hand_in_front_px": 303,
+      "glove_in_front_px": 126
+     },
+     "camera_error_px": 7.914712134492665e-05,
+     "unique_glove_positions": 2072,
+     "inside": 606,
+     "source_tick": 205,
+     "oath": [
+      "idle",
+      45
+     ],
+     "echo": [
+      "guard",
+      39
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 188,
+    "fingers.R": 129,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.5844018237893431,
+     0.2947755491652164,
+     1.5844018237893431
+    ],
+    "hand": [
+     1.734490542637617,
+     0.29840306519027165,
+     1.734490542637617
+    ],
+    "upper_lower": [
+     406.10949467873814,
+     366.6739631721052
+    ],
+    "angle": 49.274402639273404
+   },
+   "vertex_10956": {
+    "position": [
+     5203.956859030572,
+     1323.7043516373426,
+     -28.555399854919727
+    ],
+    "nearest": [
+     5258.675111065982,
+     1368.8224592837878,
+     25.45176483597446
+    ],
+    "inside_mm": 89.14316901118238
+   }
+  },
+  "206": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 434,
+      "hand_in_front_px": 310,
+      "glove_in_front_px": 124
+     },
+     "camera_error_px": 7.830536320323858e-05,
+     "unique_glove_positions": 2072,
+     "inside": 612,
+     "source_tick": 206,
+     "oath": [
+      "idle",
+      46
+     ],
+     "echo": [
+      "guard",
+      40
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 434,
+      "hand_in_front_px": 310,
+      "glove_in_front_px": 124
+     },
+     "camera_error_px": 8.318150471810871e-05,
+     "unique_glove_positions": 2072,
+     "inside": 612,
+     "source_tick": 206,
+     "oath": [
+      "idle",
+      46
+     ],
+     "echo": [
+      "guard",
+      40
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 191,
+    "fingers.R": 132,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.557367953523589,
+     0.29792413452793304,
+     1.557367953523589
+    ],
+    "hand": [
+     1.6616098647848543,
+     0.302078971200996,
+     1.6616098647848543
+    ],
+    "upper_lower": [
+     406.10939370325843,
+     366.6741145468132
+    ],
+    "angle": 49.27434714072318
+   },
+   "vertex_10956": {
+    "position": [
+     5202.420102675049,
+     1322.8390790336632,
+     -28.287068909330415
+    ],
+    "nearest": [
+     5255.3801666422005,
+     1368.2658515815422,
+     27.631658814307592
+    ],
+    "inside_mm": 89.4162409730575
+   }
+  },
+  "207": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 444,
+      "hand_in_front_px": 313,
+      "glove_in_front_px": 131
+     },
+     "camera_error_px": 7.199099196394578e-05,
+     "unique_glove_positions": 2072,
+     "inside": 622,
+     "source_tick": 207,
+     "oath": [
+      "idle",
+      47
+     ],
+     "echo": [
+      "guard",
+      41
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 444,
+      "hand_in_front_px": 313,
+      "glove_in_front_px": 131
+     },
+     "camera_error_px": 7.22038102477569e-05,
+     "unique_glove_positions": 2072,
+     "inside": 622,
+     "source_tick": 207,
+     "oath": [
+      "idle",
+      47
+     ],
+     "echo": [
+      "guard",
+      41
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 196,
+    "fingers.R": 137,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.5322223012615426,
+     0.29981836790998956,
+     1.5322223012615426
+    ],
+    "hand": [
+     1.5829958925459722,
+     0.30026121514383214,
+     1.5829958925459722
+    ],
+    "upper_lower": [
+     406.10946239269924,
+     366.67408625742024
+    ],
+    "angle": 49.27439289329446
+   },
+   "vertex_10956": {
+    "position": [
+     5200.789274894457,
+     1322.1218356629727,
+     -28.00241896770217
+    ],
+    "nearest": [
+     5253.929258722368,
+     1367.698512502203,
+     28.152072787934657
+    ],
+    "inside_mm": 89.74641105510669
+   }
+  },
+  "208": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 452,
+      "hand_in_front_px": 318,
+      "glove_in_front_px": 134
+     },
+     "camera_error_px": 7.378438845957185e-05,
+     "unique_glove_positions": 2072,
+     "inside": 634,
+     "source_tick": 208,
+     "oath": [
+      "idle",
+      48
+     ],
+     "echo": [
+      "guard",
+      42
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 452,
+      "hand_in_front_px": 318,
+      "glove_in_front_px": 134
+     },
+     "camera_error_px": 7.965104854283232e-05,
+     "unique_glove_positions": 2072,
+     "inside": 634,
+     "source_tick": 208,
+     "oath": [
+      "idle",
+      48
+     ],
+     "echo": [
+      "guard",
+      42
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 204,
+    "fingers.R": 141,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.5091212686292792,
+     0.3005565447995713,
+     1.5091212686292792
+    ],
+    "hand": [
+     1.4990094266969642,
+     0.2937390199217191,
+     1.4990094266969642
+    ],
+    "upper_lower": [
+     406.1094356200815,
+     366.67430228771957
+    ],
+    "angle": 49.274391891749154
+   },
+   "vertex_10956": {
+    "position": [
+     5199.0831064365775,
+     1321.5601341461927,
+     -27.704722364685352
+    ],
+    "nearest": [
+     5252.434062998149,
+     1367.3404424643436,
+     28.73093828277809
+    ],
+    "inside_mm": 90.15067935659323
+   }
+  },
+  "209": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 463,
+      "hand_in_front_px": 322,
+      "glove_in_front_px": 141
+     },
+     "camera_error_px": 7.033412745144287e-05,
+     "unique_glove_positions": 2072,
+     "inside": 648,
+     "source_tick": 209,
+     "oath": [
+      "idle",
+      49
+     ],
+     "echo": [
+      "guard",
+      43
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 463,
+      "hand_in_front_px": 322,
+      "glove_in_front_px": 141
+     },
+     "camera_error_px": 7.192998388619725e-05,
+     "unique_glove_positions": 2072,
+     "inside": 648,
+     "source_tick": 209,
+     "oath": [
+      "idle",
+      49
+     ],
+     "echo": [
+      "guard",
+      43
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 211,
+    "fingers.R": 148,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.4896115402417653,
+     0.3006197771527761,
+     1.4896115402417653
+    ],
+    "hand": [
+     1.410931349744906,
+     0.28355123402181615,
+     1.410931349744906
+    ],
+    "upper_lower": [
+     406.10936710647,
+     366.6740308534821
+    ],
+    "angle": 49.2743165302018
+   },
+   "vertex_10956": {
+    "position": [
+     5197.319624829941,
+     1321.1603506997492,
+     -27.397038552035013
+    ],
+    "nearest": [
+     5250.906718162179,
+     1367.193335315182,
+     29.358655339070587
+    ],
+    "inside_mm": 90.61909861317034
+   }
+  },
+  "210": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 472,
+      "hand_in_front_px": 329,
+      "glove_in_front_px": 143
+     },
+     "camera_error_px": 7.102137627859118e-05,
+     "unique_glove_positions": 2072,
+     "inside": 657,
+     "source_tick": 210,
+     "oath": [
+      "idle",
+      50
+     ],
+     "echo": [
+      "guard",
+      44
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 472,
+      "hand_in_front_px": 329,
+      "glove_in_front_px": 143
+     },
+     "camera_error_px": 8.193474146899035e-05,
+     "unique_glove_positions": 2072,
+     "inside": 657,
+     "source_tick": 210,
+     "oath": [
+      "idle",
+      50
+     ],
+     "echo": [
+      "guard",
+      44
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 218,
+    "fingers.R": 150,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.4728228631848317,
+     0.2998831658673686,
+     1.4728228631848317
+    ],
+    "hand": [
+     1.3192513609856265,
+     0.2701556688620173,
+     1.3192513609856265
+    ],
+    "upper_lower": [
+     406.10952404326747,
+     366.6740721949424
+    ],
+    "angle": 49.27441390211155
+   },
+   "vertex_10956": {
+    "position": [
+     5195.519270621996,
+     1320.9271201630947,
+     -27.082719298817892
+    ],
+    "nearest": [
+     5249.427091478877,
+     1367.2973299250648,
+     29.930819010345523
+    ],
+    "inside_mm": 91.14160989052749
+   }
+  },
+  "211": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 478,
+      "hand_in_front_px": 331,
+      "glove_in_front_px": 147
+     },
+     "camera_error_px": 8.452217208474405e-05,
+     "unique_glove_positions": 2072,
+     "inside": 671,
+     "source_tick": 211,
+     "oath": [
+      "idle",
+      51
+     ],
+     "echo": [
+      "guard",
+      45
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 478,
+      "hand_in_front_px": 331,
+      "glove_in_front_px": 147
+     },
+     "camera_error_px": 8.2277564488438e-05,
+     "unique_glove_positions": 2072,
+     "inside": 671,
+     "source_tick": 211,
+     "oath": [
+      "idle",
+      51
+     ],
+     "echo": [
+      "guard",
+      45
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 227,
+    "fingers.R": 155,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.4599784556056232,
+     0.2988958858506806,
+     1.4599784556056232
+    ],
+    "hand": [
+     1.2254731794843918,
+     0.2543902717131221,
+     1.2254731794843918
+    ],
+    "upper_lower": [
+     406.10949974950813,
+     366.67407294950414
+    ],
+    "angle": 49.27435633154824
+   },
+   "vertex_10956": {
+    "position": [
+     5193.700985790463,
+     1320.8625843765915,
+     -26.765398057946754
+    ],
+    "nearest": [
+     5247.937578049071,
+     1367.6063500117539,
+     30.54333703716192
+    ],
+    "inside_mm": 91.71084278198951
+   }
+  },
+  "212": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 485,
+      "hand_in_front_px": 338,
+      "glove_in_front_px": 147
+     },
+     "camera_error_px": 7.794367496443964e-05,
+     "unique_glove_positions": 2072,
+     "inside": 683,
+     "source_tick": 212,
+     "oath": [
+      "idle",
+      52
+     ],
+     "echo": [
+      "guard",
+      46
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 485,
+      "hand_in_front_px": 338,
+      "glove_in_front_px": 147
+     },
+     "camera_error_px": 8.811490706708302e-05,
+     "unique_glove_positions": 2072,
+     "inside": 683,
+     "source_tick": 212,
+     "oath": [
+      "idle",
+      52
+     ],
+     "echo": [
+      "guard",
+      46
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 235,
+    "fingers.R": 159,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.4515218582624014,
+     0.29778838191087365,
+     1.4515218582624014
+    ],
+    "hand": [
+     1.1316399977700347,
+     0.23689856922785196,
+     1.1316399977700347
+    ],
+    "upper_lower": [
+     406.1095073310161,
+     366.67393938407207
+    ],
+    "angle": 49.27434618288031
+   },
+   "vertex_10956": {
+    "position": [
+     5191.8851117379,
+     1320.9678276971247,
+     -26.448609444368998
+    ],
+    "nearest": [
+     5243.398699949391,
+     1370.2480544779614,
+     32.136941608642026
+    ],
+    "inside_mm": 92.27381705651243
+   }
+  },
+  "213": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 491,
+      "hand_in_front_px": 342,
+      "glove_in_front_px": 149
+     },
+     "camera_error_px": 7.6578180142792e-05,
+     "unique_glove_positions": 2072,
+     "inside": 693,
+     "source_tick": 213,
+     "oath": [
+      "idle",
+      53
+     ],
+     "echo": [
+      "guard",
+      47
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 491,
+      "hand_in_front_px": 342,
+      "glove_in_front_px": 149
+     },
+     "camera_error_px": 6.924719518517988e-05,
+     "unique_glove_positions": 2072,
+     "inside": 693,
+     "source_tick": 213,
+     "oath": [
+      "idle",
+      53
+     ],
+     "echo": [
+      "guard",
+      47
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 241,
+    "fingers.R": 163,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.4473221645009091,
+     0.2965629342882938,
+     1.4473221645009091
+    ],
+    "hand": [
+     1.0392253145834442,
+     0.21808646246949231,
+     1.0392253145834442
+    ],
+    "upper_lower": [
+     406.10951530825935,
+     366.6741005131991
+    ],
+    "angle": 49.27435842517338
+   },
+   "vertex_10956": {
+    "position": [
+     5190.091905171465,
+     1321.241275526095,
+     -26.13540092924893
+    ],
+    "nearest": [
+     5241.815716954445,
+     1370.8910227121723,
+     32.8113848505527
+    ],
+    "inside_mm": 92.81795976411183
+   }
+  },
+  "214": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 502,
+      "hand_in_front_px": 344,
+      "glove_in_front_px": 158
+     },
+     "camera_error_px": 6.72212192769843e-05,
+     "unique_glove_positions": 2072,
+     "inside": 711,
+     "source_tick": 214,
+     "oath": [
+      "idle",
+      54
+     ],
+     "echo": [
+      "guard",
+      48
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 502,
+      "hand_in_front_px": 344,
+      "glove_in_front_px": 158
+     },
+     "camera_error_px": 7.950503211918273e-05,
+     "unique_glove_positions": 2072,
+     "inside": 711,
+     "source_tick": 214,
+     "oath": [
+      "idle",
+      54
+     ],
+     "echo": [
+      "guard",
+      48
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 250,
+    "fingers.R": 172,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.448233666140292,
+     0.2956330333469068,
+     1.448233666140292
+    ],
+    "hand": [
+     0.9511155623397513,
+     0.1986647199549127,
+     0.9511155623397513
+    ],
+    "upper_lower": [
+     406.1094141560225,
+     366.6741051540617
+    ],
+    "angle": 49.274333965092616
+   },
+   "vertex_10956": {
+    "position": [
+     5188.340304303818,
+     1321.6804608300592,
+     -25.829913231600443
+    ],
+    "nearest": [
+     5240.272146494746,
+     1371.726251694133,
+     33.48783160363972
+    ],
+    "inside_mm": 93.38143428376304
+   }
+  },
+  "215": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 511,
+      "hand_in_front_px": 342,
+      "glove_in_front_px": 169
+     },
+     "camera_error_px": 7.502126556396783e-05,
+     "unique_glove_positions": 2072,
+     "inside": 726,
+     "source_tick": 215,
+     "oath": [
+      "idle",
+      55
+     ],
+     "echo": [
+      "guard",
+      49
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 511,
+      "hand_in_front_px": 342,
+      "glove_in_front_px": 169
+     },
+     "camera_error_px": 8.626473529916921e-05,
+     "unique_glove_positions": 2072,
+     "inside": 726,
+     "source_tick": 215,
+     "oath": [
+      "idle",
+      55
+     ],
+     "echo": [
+      "guard",
+      49
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 257,
+    "fingers.R": 180,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.4543026970037556,
+     0.295062871411976,
+     1.4543026970037556
+    ],
+    "hand": [
+     0.871747754067707,
+     0.17947902454764314,
+     0.871747754067707
+    ],
+    "upper_lower": [
+     406.1093747078454,
+     366.6740756542859
+    ],
+    "angle": 49.27432868642999
+   },
+   "vertex_10956": {
+    "position": [
+     5186.6510978532715,
+     1322.2801066749596,
+     -25.53488404147153
+    ],
+    "nearest": [
+     5238.783768954706,
+     1372.743284916153,
+     34.15760957695111
+    ],
+    "inside_mm": 93.95499746558572
+   }
+  },
+  "216": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 519,
+      "hand_in_front_px": 351,
+      "glove_in_front_px": 168
+     },
+     "camera_error_px": 6.759627884004431e-05,
+     "unique_glove_positions": 2072,
+     "inside": 742,
+     "source_tick": 216,
+     "oath": [
+      "idle",
+      56
+     ],
+     "echo": [
+      "guard",
+      50
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 519,
+      "hand_in_front_px": 351,
+      "glove_in_front_px": 168
+     },
+     "camera_error_px": 7.40617562796605e-05,
+     "unique_glove_positions": 2072,
+     "inside": 742,
+     "source_tick": 216,
+     "oath": [
+      "idle",
+      56
+     ],
+     "echo": [
+      "guard",
+      50
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 263,
+    "fingers.R": 190,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.4653893649133394,
+     0.2947945051328981,
+     1.4653893649133394
+    ],
+    "hand": [
+     0.8046877606561591,
+     0.16124120592193464,
+     0.8046877606561591
+    ],
+    "upper_lower": [
+     406.1095579174303,
+     366.67396621975445
+    ],
+    "angle": 49.2743735230216
+   },
+   "vertex_10956": {
+    "position": [
+     5185.041245991778,
+     1323.0338256130701,
+     -25.253967442310454
+    ],
+    "nearest": [
+     5235.755739141058,
+     1374.111843041151,
+     36.008363654445674
+    ],
+    "inside_mm": 94.51982274200633
+   }
+  },
+  "217": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 526,
+      "hand_in_front_px": 354,
+      "glove_in_front_px": 172
+     },
+     "camera_error_px": 6.633907930876964e-05,
+     "unique_glove_positions": 2072,
+     "inside": 754,
+     "source_tick": 217,
+     "oath": [
+      "idle",
+      57
+     ],
+     "echo": [
+      "guard",
+      51
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 526,
+      "hand_in_front_px": 354,
+      "glove_in_front_px": 172
+     },
+     "camera_error_px": 6.069629039387944e-05,
+     "unique_glove_positions": 2072,
+     "inside": 754,
+     "source_tick": 217,
+     "oath": [
+      "idle",
+      57
+     ],
+     "echo": [
+      "guard",
+      51
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 270,
+    "fingers.R": 195,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.4810850463174294,
+     0.2950721651469725,
+     1.4810850463174294
+    ],
+    "hand": [
+     0.7552225528585346,
+     0.14524193929741624,
+     0.7552225528585346
+    ],
+    "upper_lower": [
+     406.10947980744885,
+     366.67403546178804
+    ],
+    "angle": 49.274340569589455
+   },
+   "vertex_10956": {
+    "position": [
+     5183.529200278978,
+     1323.9333400269863,
+     -24.990119430043478
+    ],
+    "nearest": [
+     5234.3972287319075,
+     1375.4475540157157,
+     36.63293501728604
+    ],
+    "inside_mm": 95.0719275127161
+   }
+  },
+  "218": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 531,
+      "hand_in_front_px": 362,
+      "glove_in_front_px": 169
+     },
+     "camera_error_px": 8.604325624648599e-05,
+     "unique_glove_positions": 2072,
+     "inside": 769,
+     "source_tick": 218,
+     "oath": [
+      "idle",
+      58
+     ],
+     "echo": [
+      "guard",
+      52
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 531,
+      "hand_in_front_px": 362,
+      "glove_in_front_px": 169
+     },
+     "camera_error_px": 7.504760062064098e-05,
+     "unique_glove_positions": 2072,
+     "inside": 769,
+     "source_tick": 218,
+     "oath": [
+      "idle",
+      58
+     ],
+     "echo": [
+      "guard",
+      52
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 277,
+    "fingers.R": 203,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.5025456878619026,
+     0.2958539120376524,
+     1.5025456878619026
+    ],
+    "hand": [
+     0.7295021777387566,
+     0.13292273336487398,
+     0.7295021777387566
+    ],
+    "upper_lower": [
+     406.1095821455235,
+     366.6741233649861
+    ],
+    "angle": 49.274415222070644
+   },
+   "vertex_10956": {
+    "position": [
+     5182.131407666855,
+     1324.9682530358698,
+     -24.74618158029429
+    ],
+    "nearest": [
+     5233.140632216934,
+     1376.9324998332618,
+     37.23378323652314
+    ],
+    "inside_mm": 95.62290506523311
+   }
+  },
+  "219": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 538,
+      "hand_in_front_px": 363,
+      "glove_in_front_px": 175
+     },
+     "camera_error_px": 7.078348195030465e-05,
+     "unique_glove_positions": 2072,
+     "inside": 779,
+     "source_tick": 219,
+     "oath": [
+      "idle",
+      59
+     ],
+     "echo": [
+      "guard",
+      53
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 538,
+      "hand_in_front_px": 363,
+      "glove_in_front_px": 175
+     },
+     "camera_error_px": 7.857614569689471e-05,
+     "unique_glove_positions": 2072,
+     "inside": 779,
+     "source_tick": 219,
+     "oath": [
+      "idle",
+      59
+     ],
+     "echo": [
+      "guard",
+      53
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 283,
+    "fingers.R": 207,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.5276037896392611,
+     0.2972544281388477,
+     1.5276037896392611
+    ],
+    "hand": [
+     0.7288374559542478,
+     0.12565969567482926,
+     0.7288374559542478
+    ],
+    "upper_lower": [
+     406.10940399043494,
+     366.6741924732521
+    ],
+    "angle": 49.27437333503829
+   },
+   "vertex_10956": {
+    "position": [
+     5180.864052654477,
+     1326.1278202774704,
+     -24.52497867012937
+    ],
+    "nearest": [
+     5232.088729455656,
+     1378.586645526227,
+     37.70587081776148
+    ],
+    "inside_mm": 96.16950913802857
+   }
+  },
+  "220": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 543,
+      "hand_in_front_px": 365,
+      "glove_in_front_px": 178
+     },
+     "camera_error_px": 8.107514256105871e-05,
+     "unique_glove_positions": 2072,
+     "inside": 788,
+     "source_tick": 220,
+     "oath": [
+      "idle",
+      60
+     ],
+     "echo": [
+      "guard",
+      54
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 543,
+      "hand_in_front_px": 365,
+      "glove_in_front_px": 178
+     },
+     "camera_error_px": 6.950324718592033e-05,
+     "unique_glove_positions": 2072,
+     "inside": 788,
+     "source_tick": 220,
+     "oath": [
+      "idle",
+      60
+     ],
+     "echo": [
+      "guard",
+      54
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 288,
+    "fingers.R": 211,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.5581150768588747,
+     0.29956440818182056,
+     1.5581150768588747
+    ],
+    "hand": [
+     0.7558657508631431,
+     0.125164240732025,
+     0.7558657508631431
+    ],
+    "upper_lower": [
+     406.10953543946863,
+     366.67408956241354
+    ],
+    "angle": 49.27441625053294
+   },
+   "vertex_10956": {
+    "position": [
+     5179.740773756592,
+     1327.3989535682701,
+     -24.328843659086274
+    ],
+    "nearest": [
+     5231.164001384254,
+     1380.36188977513,
+     38.1512460045938
+    ],
+    "inside_mm": 96.71185323257853
+   }
+  },
+  "221": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 553,
+      "hand_in_front_px": 372,
+      "glove_in_front_px": 181
+     },
+     "camera_error_px": 7.363078116352145e-05,
+     "unique_glove_positions": 2072,
+     "inside": 795,
+     "source_tick": 221,
+     "oath": [
+      "idle",
+      61
+     ],
+     "echo": [
+      "guard",
+      55
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 553,
+      "hand_in_front_px": 372,
+      "glove_in_front_px": 181
+     },
+     "camera_error_px": 7.101607641922332e-05,
+     "unique_glove_positions": 2072,
+     "inside": 795,
+     "source_tick": 221,
+     "oath": [
+      "idle",
+      61
+     ],
+     "echo": [
+      "guard",
+      55
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 292,
+    "fingers.R": 214,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.5905355602963518,
+     0.30199971425638195,
+     1.5905355602963518
+    ],
+    "hand": [
+     0.8059241080652276,
+     0.1311729609516625,
+     0.8059241080652276
+    ],
+    "upper_lower": [
+     406.10942059391687,
+     366.6742248638104
+    ],
+    "angle": 49.27438001147609
+   },
+   "vertex_10956": {
+    "position": [
+     5178.772704520074,
+     1328.7680046295911,
+     -24.160153349182423
+    ],
+    "nearest": [
+     5230.298045796136,
+     1382.212926106113,
+     38.656342444645496
+    ],
+    "inside_mm": 97.24778953303903
+   }
+  },
+  "222": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 555,
+      "hand_in_front_px": 379,
+      "glove_in_front_px": 176
+     },
+     "camera_error_px": 6.941186296747168e-05,
+     "unique_glove_positions": 2072,
+     "inside": 808,
+     "source_tick": 222,
+     "oath": [
+      "idle",
+      62
+     ],
+     "echo": [
+      "guard",
+      56
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 555,
+      "hand_in_front_px": 379,
+      "glove_in_front_px": 176
+     },
+     "camera_error_px": 7.615371029432737e-05,
+     "unique_glove_positions": 2072,
+     "inside": 808,
+     "source_tick": 222,
+     "oath": [
+      "idle",
+      62
+     ],
+     "echo": [
+      "guard",
+      56
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 300,
+    "fingers.R": 219,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.6272638176878251,
+     0.30543471680932927,
+     1.6272638176878251
+    ],
+    "hand": [
+     0.8755969592300162,
+     0.1432881540873142,
+     0.8755969592300162
+    ],
+    "upper_lower": [
+     406.10958551637526,
+     366.6741345248745
+    ],
+    "angle": 49.27439371808724
+   },
+   "vertex_10956": {
+    "position": [
+     5177.971957135849,
+     1330.219064612713,
+     -24.020316216219584
+    ],
+    "nearest": [
+     5229.586777936264,
+     1384.1542083821766,
+     39.12523322303073
+    ],
+    "inside_mm": 97.7775530153853
+   }
+  },
+  "223": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 560,
+      "hand_in_front_px": 379,
+      "glove_in_front_px": 181
+     },
+     "camera_error_px": 6.968671335647976e-05,
+     "unique_glove_positions": 2072,
+     "inside": 823,
+     "source_tick": 223,
+     "oath": [
+      "idle",
+      63
+     ],
+     "echo": [
+      "guard",
+      57
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 560,
+      "hand_in_front_px": 379,
+      "glove_in_front_px": 181
+     },
+     "camera_error_px": 6.968671335647976e-05,
+     "unique_glove_positions": 2072,
+     "inside": 823,
+     "source_tick": 223,
+     "oath": [
+      "idle",
+      63
+     ],
+     "echo": [
+      "guard",
+      57
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 308,
+    "fingers.R": 226,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.6656881290639798,
+     0.30927213665042075,
+     1.6656881290639798
+    ],
+    "hand": [
+     0.9589784445404315,
+     0.15957727685529458,
+     0.9589784445404315
+    ],
+    "upper_lower": [
+     406.10946801376986,
+     366.6740814746323
+    ],
+    "angle": 49.27438920911687
+   },
+   "vertex_10956": {
+    "position": [
+     5177.346823621445,
+     1331.7370757058527,
+     -23.911120506991068
+    ],
+    "nearest": [
+     5227.463941846154,
+     1386.3956061155404,
+     40.60260810583682
+    ],
+    "inside_mm": 98.29192065081352
+   }
+  },
+  "224": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 563,
+      "hand_in_front_px": 380,
+      "glove_in_front_px": 183
+     },
+     "camera_error_px": 8.620837825618119e-05,
+     "unique_glove_positions": 2072,
+     "inside": 836,
+     "source_tick": 224,
+     "oath": [
+      "idle",
+      64
+     ],
+     "echo": [
+      "guard",
+      58
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 563,
+      "hand_in_front_px": 380,
+      "glove_in_front_px": 183
+     },
+     "camera_error_px": 7.195961099557277e-05,
+     "unique_glove_positions": 2072,
+     "inside": 836,
+     "source_tick": 224,
+     "oath": [
+      "idle",
+      64
+     ],
+     "echo": [
+      "guard",
+      58
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 312,
+    "fingers.R": 235,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.7057002417515141,
+     0.3136374351934278,
+     1.7057002417515141
+    ],
+    "hand": [
+     1.051804983913169,
+     0.17901752834235513,
+     1.051804983913169
+    ],
+    "upper_lower": [
+     406.10947692074166,
+     366.6741140905002
+    ],
+    "angle": 49.2744074803918
+   },
+   "vertex_10956": {
+    "position": [
+     5176.904396892758,
+     1333.3048155548752,
+     -23.833922418603493
+    ],
+    "nearest": [
+     5227.076265039206,
+     1388.463209540507,
+     40.99590144139714
+    ],
+    "inside_mm": 98.80572271937223
+   }
+  },
+  "225": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 565,
+      "hand_in_front_px": 385,
+      "glove_in_front_px": 180
+     },
+     "camera_error_px": 6.75292331557619e-05,
+     "unique_glove_positions": 2072,
+     "inside": 843,
+     "source_tick": 225,
+     "oath": [
+      "idle",
+      65
+     ],
+     "echo": [
+      "guard",
+      59
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 565,
+      "hand_in_front_px": 385,
+      "glove_in_front_px": 180
+     },
+     "camera_error_px": 7.523444543926192e-05,
+     "unique_glove_positions": 2072,
+     "inside": 843,
+     "source_tick": 225,
+     "oath": [
+      "idle",
+      65
+     ],
+     "echo": [
+      "guard",
+      59
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 313,
+    "fingers.R": 241,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.7470865808162013,
+     0.3184298630361116,
+     1.7470865808162013
+    ],
+    "hand": [
+     1.150119716049367,
+     0.20012773443185036,
+     1.150119716049367
+    ],
+    "upper_lower": [
+     406.1093979175227,
+     366.67402687041346
+    ],
+    "angle": 49.27440045950737
+   },
+   "vertex_10956": {
+    "position": [
+     5176.649388844561,
+     1334.9051635036951,
+     -23.789242901600005
+    ],
+    "nearest": [
+     5226.871039488664,
+     1390.5742835380415,
+     41.356332977732094
+    ],
+    "inside_mm": 99.32376943847122
+   }
+  },
+  "226": {
+   "poses": [
+    {
+     "projection": {
+      "overlap_px": 569,
+      "hand_in_front_px": 387,
+      "glove_in_front_px": 182
+     },
+     "camera_error_px": 7.818450246747714e-05,
+     "unique_glove_positions": 2072,
+     "inside": 852,
+     "source_tick": 226,
+     "oath": [
+      "idle",
+      66
+     ],
+     "echo": [
+      "guard",
+      60
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 569,
+      "hand_in_front_px": 387,
+      "glove_in_front_px": 182
+     },
+     "camera_error_px": 7.308922126939891e-05,
+     "unique_glove_positions": 2072,
+     "inside": 852,
+     "source_tick": 226,
+     "oath": [
+      "idle",
+      66
+     ],
+     "echo": [
+      "guard",
+      60
+     ]
+    }
+   ],
+   "bones_inside": {
+    "hand.R": 315,
+    "fingers.R": 248,
+    "thumb.R": 289
+   },
+   "arm": {
+    "elbow": [
+     1.7874078607977852,
+     0.323437646045744,
+     1.7874078607977852
+    ],
+    "hand": [
+     1.2506859419003122,
+     0.2222602820131342,
+     1.2506859419003122
+    ],
+    "upper_lower": [
+     406.10950858811896,
+     366.6741307163377
+    ],
+    "angle": 49.27436004041405
+   },
+   "vertex_10956": {
+    "position": [
+     5176.584021963921,
+     1336.5204231476575,
+     -23.77820678546172
+    ],
+    "nearest": [
+     5226.1482894571855,
+     1394.459029829482,
+     40.69145931893691
+    ],
+    "inside_mm": 99.84906911928447
+   }
+  }
+ }
+}

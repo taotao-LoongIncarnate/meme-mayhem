@@ -1,0 +1,206 @@
+[
+ {
+  "file": "final.tsv.wall_0_0.1.json",
+  "motion": "0cb44f2bd11cfcba18098c5b6ff0caa9b5475d7475746cb4a8b8e6c1a4e8e329",
+  "role": "held out throw",
+  "angle": 88.57593488320731,
+  "weights": [
+   0.7765146219847514,
+   0.0
+  ],
+  "D": {
+   "self_all": 0,
+   "self_lower": 0,
+   "opposed": [
+    [
+     4,
+     11796
+    ]
+   ],
+   "seam_3d": 17.634,
+   "seam_screen": 16.61,
+   "volume_cm3": [
+    6442.02,
+    4458.47,
+    6546.77
+   ],
+   "gap_knee_mm": [
+    19.4,
+    30.5,
+    52.2
+   ],
+   "gap_side_mm": [
+    16.5,
+    17.5,
+    30.2
+   ],
+   "cord_pairs": 0,
+   "floor_mm": 0.0002
+  },
+  "keys": {
+   "self_all": 0,
+   "self_lower": 0,
+   "opposed": [
+    [
+     4,
+     11796
+    ]
+   ],
+   "seam_3d": 17.633,
+   "seam_screen": 16.9,
+   "volume_cm3": [
+    6754.17,
+    4707.25,
+    6671.82
+   ],
+   "gap_knee_mm": [
+    21.8,
+    33.5,
+    55.1
+   ],
+   "gap_side_mm": [
+    18.7,
+    19.5,
+    32.5
+   ],
+   "cord_pairs": 0,
+   "floor_mm": 0.0002
+  }
+ },
+ {
+  "file": "final.tsv.wall_0_0.4.json",
+  "motion": "faf01835ee34de29447dfc7e5d99ebad789589a50b25632cc736fd0accc44267",
+  "role": "held out throw",
+  "angle": 97.32852977169227,
+  "weights": [
+   0.9687636602772607,
+   0.031236339722739346
+  ],
+  "D": {
+   "self_all": 0,
+   "self_lower": 0,
+   "opposed": [
+    [
+     4,
+     11796
+    ]
+   ],
+   "seam_3d": 17.987,
+   "seam_screen": 18.44,
+   "volume_cm3": [
+    6475.42,
+    4136.74,
+    6438.86
+   ],
+   "gap_knee_mm": [
+    1.3,
+    6.3,
+    20.9
+   ],
+   "gap_side_mm": [
+    0.0,
+    0.0,
+    2.1
+   ],
+   "cord_pairs": 0,
+   "floor_mm": 0.0004
+  },
+  "keys": {
+   "self_all": 0,
+   "self_lower": 0,
+   "opposed": [
+    [
+     4,
+     11796
+    ]
+   ],
+   "seam_3d": 17.985,
+   "seam_screen": 19.49,
+   "volume_cm3": [
+    6873.88,
+    4468.79,
+    6587.68
+   ],
+   "gap_knee_mm": [
+    4.9,
+    11.6,
+    26.5
+   ],
+   "gap_side_mm": [
+    3.4,
+    0.0,
+    6.6
+   ],
+   "cord_pairs": 0,
+   "floor_mm": 0.0004
+  }
+ },
+ {
+  "file": "final.tsv.wall_0_0.9.json",
+  "motion": "a0723e57d34030678bd63fbf8578d4b18ff6001b1a33245fe2eb1eaf0017046c",
+  "role": "held out throw",
+  "angle": 77.40800712436295,
+  "weights": [
+   0.07046211080473648,
+   0.0
+  ],
+  "D": {
+   "self_all": 0,
+   "self_lower": 0,
+   "opposed": [
+    [
+     4,
+     11796
+    ]
+   ],
+   "seam_3d": 16.479,
+   "seam_screen": 18.63,
+   "volume_cm3": [
+    6390.47,
+    4851.45,
+    6627.25
+   ],
+   "gap_knee_mm": [
+    40.6,
+    60.3,
+    92.0
+   ],
+   "gap_side_mm": [
+    35.4,
+    47.8,
+    68.6
+   ],
+   "cord_pairs": 0,
+   "floor_mm": -0.0001
+  },
+  "keys": {
+   "self_all": 0,
+   "self_lower": 0,
+   "opposed": [
+    [
+     4,
+     11796
+    ]
+   ],
+   "seam_3d": 16.479,
+   "seam_screen": 18.64,
+   "volume_cm3": [
+    6417.84,
+    4874.46,
+    6638.65
+   ],
+   "gap_knee_mm": [
+    40.9,
+    60.6,
+    92.3
+   ],
+   "gap_side_mm": [
+    35.6,
+    48.0,
+    68.8
+   ],
+   "cord_pairs": 0,
+   "floor_mm": -0.0001
+  }
+ }
+]

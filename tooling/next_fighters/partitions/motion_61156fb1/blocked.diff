@@ -1,0 +1,16 @@
+--- before/visual/fighter_motion.gd
++++ after/visual/fighter_motion.gd
+@@ -279,6 +279,13 @@
+ 						var recover := smoothstep(5.0,10.0,float(f.frame))
+ 						p.guard_lane = crowded*recover
+ 						margin = lerpf(margin,maxf(margin,.321),p.guard_lane)
++				# On a blocked jab the palm stays up as the other hand opens.
++				# Clear it during recovery, after the last active frame.
++				if f.move=="light" and f.touched and not f.connected and other.id=="echo" and other.state in ["guard","lowguard","block"]:
++					var jab: Array = MOVES["light"]
++					var recovery := float(f.frame)-float(jab[0]+jab[1]-1)
++					var pull := smoothstep(0.,3.0,recovery)
++					p.guard_lane = pull*(1.0-smoothstep(1.54,1.84,gap))
+ 				p.lane_frame = f.frame
+ 				p.lane_state = f.state
+ 				p.lane_target = p.guard_lane

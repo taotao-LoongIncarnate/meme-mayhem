@@ -1,0 +1,41 @@
+{
+ "pose": {
+  "sha256": "1a9927ca6f60118f0826dd55e352aa0e2c4bc99b164dc62c42a21a5d196b0fc6",
+  "bytes": 256665,
+  "utc": "2026-12-27T17:22:18.727682+00:00"
+ },
+ "glb": {
+  "sha256": "91b0634ce87e86ea3738409ff30dbb46eb1a9161f26e25476adb184fc6e157ad",
+  "bytes": 6313056,
+  "utc": "2026-12-27T17:19:45.864776+00:00"
+ },
+ "skin_vs_armor": {
+  "candidates": 16777,
+  "crossings": 1148,
+  "sample": [
+   [
+    11218,
+    6193
+   ],
+   [
+    11218,
+    7816
+   ]
+  ]
+ },
+ "proximal_skin_vs_armor": {
+  "candidates": 7909,
+  "crossings": 513,
+  "sample": [
+   [
+    11218,
+    6193
+   ],
+   [
+    11218,
+    7816
+   ]
+  ]
+ },
+ "camera_residual": 6.387697945151109e-05
+}

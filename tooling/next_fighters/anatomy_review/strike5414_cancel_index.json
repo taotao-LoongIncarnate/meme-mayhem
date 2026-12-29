@@ -1,0 +1,134 @@
+{
+ "5414d48c    /  link12_0_31    /   tick 43": {
+  "camera_residual_px": 0.00010375487655843511,
+  "camera_crop": [
+   537,
+   191,
+   416,
+   220
+  ],
+  "file": "links_final.tsv.link12_0_31.43.json",
+  "sha256": "f221f7c2306e371a68558848e85de0beac1aa17390fa7aa65c5dda499e3fc7ad"
+ },
+ "5414d48c    /  link12_1_31    /   tick 43": {
+  "camera_residual_px": 7.669676902729257e-05,
+  "camera_crop": [
+   327,
+   191,
+   416,
+   220
+  ],
+  "file": "links_final.tsv.link12_1_31.43.json",
+  "sha256": "31ff76d7801f02dc098696bea8071dc490684acb0c4b6aae8fa171ab04045468"
+ },
+ "5414d48c    /  link12_0_31    /   tick 44": {
+  "camera_residual_px": 8.71475745265785e-05,
+  "camera_crop": [
+   517,
+   191,
+   416,
+   220
+  ],
+  "file": "links_final.tsv.link12_0_31.44.json",
+  "sha256": "787e060c1668b6d985c4f91568f053ec0fc139c1e809a4420844b8016af41020"
+ },
+ "5414d48c    /  link12_1_31    /   tick 44": {
+  "camera_residual_px": 8.161510556691786e-05,
+  "camera_crop": [
+   347,
+   191,
+   416,
+   220
+  ],
+  "file": "links_final.tsv.link12_1_31.44.json",
+  "sha256": "eba663b78c45d9ffd6a1af3dbcb1647ec593af91a86506e632f93e56279aef1b"
+ },
+ "5414d48c    /  link12_0_31    /   tick 45": {
+  "camera_residual_px": 9.312780581713732e-05,
+  "camera_crop": [
+   500,
+   193,
+   416,
+   220
+  ],
+  "file": "links_final.tsv.link12_0_31.45.json",
+  "sha256": "c8ef15e62a6c079f87982621f0433cb88dde328229a8d4ded890a599ea75288a"
+ },
+ "5414d48c    /  link12_1_31    /   tick 45": {
+  "camera_residual_px": 8.833188491949488e-05,
+  "camera_crop": [
+   364,
+   193,
+   416,
+   220
+  ],
+  "file": "links_final.tsv.link12_1_31.45.json",
+  "sha256": "98c914784580a5eb0dac951316e57d60129c17ed548f7999b94ca6d9e7082fe7"
+ },
+ "5414d48c    /  link13_0_31    /   tick 44": {
+  "camera_residual_px": 8.18525583208203e-05,
+  "camera_crop": [
+   528,
+   193,
+   416,
+   220
+  ],
+  "file": "links_final.tsv.link13_0_31.44.json",
+  "sha256": "bda025a144f92213979b8b62aca6d31efce81b2ae69f390424b24fa7fdeb6b7b"
+ },
+ "5414d48c    /  link13_1_31    /   tick 44": {
+  "camera_residual_px": 9.251554653182935e-05,
+  "camera_crop": [
+   336,
+   193,
+   416,
+   220
+  ],
+  "file": "links_final.tsv.link13_1_31.44.json",
+  "sha256": "19bcca6e18eab0b93455cf79ecdb5a81ad174c8404bed0653ce9fac1f9ff1283"
+ },
+ "5414d48c    /  link13_0_31    /   tick 45": {
+  "camera_residual_px": 7.846545525677133e-05,
+  "camera_crop": [
+   509,
+   192,
+   416,
+   220
+  ],
+  "file": "links_final.tsv.link13_0_31.45.json",
+  "sha256": "e9a3f4ff00d73c45c5c249eccd1c7ee5d981208f8f9cd8b4672d1cd85d14c8d2"
+ },
+ "5414d48c    /  link13_1_31    /   tick 45": {
+  "camera_residual_px": 8.230124102062284e-05,
+  "camera_crop": [
+   355,
+   192,
+   416,
+   220
+  ],
+  "file": "links_final.tsv.link13_1_31.45.json",
+  "sha256": "fa094647c352eb554729714186e115abf1b0161d7bb0f2adb16d94db1d6cbff2"
+ },
+ "5414d48c    /  link13_0_31    /   tick 46": {
+  "camera_residual_px": 7.428766994657217e-05,
+  "camera_crop": [
+   492,
+   193,
+   416,
+   220
+  ],
+  "file": "links_final.tsv.link13_0_31.46.json",
+  "sha256": "7ff7b47be30f4c73962a314894b73019b128bb3df6f700fa6c71ae13ed9163b3"
+ },
+ "5414d48c    /  link13_1_31    /   tick 46": {
+  "camera_residual_px": 9.16030346076581e-05,
+  "camera_crop": [
+   372,
+   193,
+   416,
+   220
+  ],
+  "file": "links_final.tsv.link13_1_31.46.json",
+  "sha256": "1827217b5721dd1a3502e7a862ddaf9d47c3a1d217929af62957ffe3b93852a8"
+ }
+}

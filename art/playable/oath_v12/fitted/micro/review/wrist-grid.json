@@ -1,0 +1,53 @@
+[
+  {
+    "file": "../../../oath_v11/oath.glb",
+    "sha256": "d295dc1783dea563e79d9a889ccc8e637962d5a26dc324dd8bb784707b922de0",
+    "grid": 9920,
+    "roi": 741,
+    "exposed": 0,
+    "roi_exposed": 0,
+    "peak": {
+      "T": 1380,
+      "S": 86,
+      "skin": 93.71356406518521,
+      "leather": 104.3691824189807,
+      "delta": -10.65561835379549,
+      "skin_triangle": 11077,
+      "leather_triangle": 16839
+    }
+  },
+  {
+    "file": "../../oath.glb",
+    "sha256": "97c598228d99802befd2da2b48bb77d9e789fcff5ce2bfb5bf906096ae3855d3",
+    "grid": 9920,
+    "roi": 741,
+    "exposed": 453,
+    "roi_exposed": 453,
+    "peak": {
+      "T": 1402,
+      "S": 71,
+      "skin": 93.60726172989818,
+      "leather": 86.50239131548578,
+      "delta": 7.104870414412403,
+      "skin_triangle": 11164,
+      "leather_triangle": 16970
+    }
+  },
+  {
+    "file": "oath.glb",
+    "sha256": "91b0634ce87e86ea3738409ff30dbb46eb1a9161f26e25476adb184fc6e157ad",
+    "grid": 9920,
+    "roi": 741,
+    "exposed": 0,
+    "roi_exposed": 0,
+    "peak": {
+      "T": 1402,
+      "S": 74,
+      "skin": 74.29638667265984,
+      "leather": 88.30900934893191,
+      "delta": -14.012622676272073,
+      "skin_triangle": 11165,
+      "leather_triangle": 16898
+    }
+  }
+]

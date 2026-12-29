@@ -1,0 +1,375 @@
+{
+  "files": {
+    "art/maquette_refinements/04_hands/wrist/closeup/knuckle/manifest.json": {
+      "role": "04.knuckle",
+      "bytes": 2432,
+      "sha256": "4ea2bcac2b54d505dff37e594657430c3b1dc503286959496c027bd628190f4c"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/knuckle/angle.png": {
+      "role": "04.knuckle",
+      "bytes": 39063,
+      "sha256": "1af1605d5fb22e507e4ed60d3eb309de5f2d5c9d286e5d9d4b331545f2418260"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/knuckle/back.png": {
+      "role": "04.knuckle",
+      "bytes": 41304,
+      "sha256": "982136559950349080cf6de4b5a2b54a7800118ad0fc5b1318eae6b1f5fa96ca"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/knuckle/binary_check.json": {
+      "role": "04.knuckle",
+      "bytes": 3117,
+      "sha256": "83d508f6e11856e26924bc17cd38f59d48778113c39b717232ae7e1348a07937"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/knuckle/Bolt.blend": {
+      "role": "preferred",
+      "bytes": 21421540,
+      "sha256": "b4d45c7cfcbc50d4c8d3e051e01423f1ec9c58d751c7bbb290f7178c36a8f329"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/knuckle/Bolt.glb": {
+      "role": "preferred",
+      "bytes": 36677368,
+      "sha256": "b51f875fb5c7700ca8d4992d5d87132c3dc7b43ebbd6d2fa657aa960ea9c11fe"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/knuckle/check.py": {
+      "role": "04.knuckle",
+      "bytes": 7123,
+      "sha256": "ed07d0b7e7bc636967f810d5d14907e620158263797762c5a96fc8c683d84ac0"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/knuckle/checks.json": {
+      "role": "04.knuckle",
+      "bytes": 4849,
+      "sha256": "7711d0ec440074595526b1ca17eb644421a514c242c61dbd460ce8ab8d02999b"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/knuckle/clay.png": {
+      "role": "04.knuckle",
+      "bytes": 247255,
+      "sha256": "85292a752f97f177935a7a39c144cd960f5a76ba73ec6a89b90d2ae65cbab9de"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/knuckle/compare.py": {
+      "role": "04.knuckle",
+      "bytes": 8999,
+      "sha256": "1fd77560c7a5b063d6dcb4f72b6929c30ca563f120524e3b5b92b77bdc2150d2"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/knuckle/index.html": {
+      "role": "04.knuckle",
+      "bytes": 4020,
+      "sha256": "e936ac8845afc02f994045fba84bade145488a01bc7c6dcc0d07c65e81c0b7ed"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/knuckle/knuckle.json": {
+      "role": "04.knuckle",
+      "bytes": 798,
+      "sha256": "57d0bc5e23e0d27f563f063520921aa807337880778d6cc9a460e4ba94b13fd6"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/knuckle/material.png": {
+      "role": "04.knuckle",
+      "bytes": 428595,
+      "sha256": "a7c535b3ae89e97fc9780bf7d305db2376713541d66ea44e0ef583e3fb08e015"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/knuckle/old-angle.png": {
+      "role": "04.knuckle",
+      "bytes": 40882,
+      "sha256": "3f5dbf5106ea171d387b3d7db32cc5938df31f9746fc098c070b32a77e91b2f1"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/knuckle/old-back.png": {
+      "role": "04.knuckle",
+      "bytes": 42649,
+      "sha256": "8c31a0c4a845988cc693c69ce6a224e179e1c765ccef0fc7b3932f42f0ae8be0"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/knuckle/old-palm.png": {
+      "role": "04.knuckle",
+      "bytes": 44277,
+      "sha256": "56afb9e43c198c2c4bc808c89b23b7d4cb2cb7f3e2037561197f4edb6edd8a56"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/knuckle/page.py": {
+      "role": "04.knuckle",
+      "bytes": 5512,
+      "sha256": "4465ecae7b777f06ac6ec54d5f275b92a44a92d3bac9546f159d923eed12fd37"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/knuckle/palm.png": {
+      "role": "04.knuckle",
+      "bytes": 42308,
+      "sha256": "b0d09bb9cc0c0325abd21cdb3bed057c692c58ef22434cc15b2ef6b27a38b23d"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/knuckle/README.md": {
+      "role": "04.knuckle",
+      "bytes": 4246,
+      "sha256": "70aea0cf03138edc0e6ad5cc16e5e803e155e13981c2dff40683e0a6381f8dee"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/knuckle/sections.json": {
+      "role": "04.knuckle",
+      "bytes": 8368,
+      "sha256": "abee4e2e1a178ae1417381cdab8902a7e44c41182a13f0591f1cad082a712230"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/knuckle/sections.png": {
+      "role": "04.knuckle",
+      "bytes": 30961,
+      "sha256": "e98e450129c96fc4ba3e9e879a7afca05dcf26ba6a3f98949811fb1b5ad0d3a8"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/knuckle/sections.py": {
+      "role": "04.knuckle",
+      "bytes": 2893,
+      "sha256": "77ee6620ea49a85b04d9db827ec2664746d72b5feeb0f9804757875fa40ffbbe"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/knuckle/trial.png": {
+      "role": "04.knuckle",
+      "bytes": 428092,
+      "sha256": "039f999bd2bf808b166806fb36e8529801f34d1ebedc2120aebc7c770e6333cc"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/knuckle/trial_b.png": {
+      "role": "04.knuckle",
+      "bytes": 428578,
+      "sha256": "5603112a1a3b7d42287817912196b2f15bf4c40e08942bdfb5b02c200f0194f2"
+    },
+    "art/maquette_refinements/04_hands/knuckle.py": {
+      "role": "04.knuckle",
+      "bytes": 13882,
+      "sha256": "0d5bff0b03294bdf616a46305216934bb17749b81659e01a801bc4e294c2e341"
+    },
+    "art/maquette_refinements/04_hands/fingers.py": {
+      "role": "04.knuckle",
+      "bytes": 12699,
+      "sha256": "3d783827c332cf18ad027447a8d66af621c269cd945c499ea4ed6422139bee2a"
+    },
+    "art/maquette_refinements/04_hands/knuckle_study.py": {
+      "role": "04.knuckle",
+      "bytes": 13324,
+      "sha256": "2bf8682160063917439ae6107cf6b7ed7031678d69774c623cfd4504547ee41e"
+    },
+    "art/maquette_refinements/04_hands/knuckle_study_b.py": {
+      "role": "04.knuckle",
+      "bytes": 13549,
+      "sha256": "b106aafee898434e1777da74bf4fe738106b9779b23dde22c614690f5b7ba7c5"
+    },
+    "art/maquette_refinements/14/v5/fingerprints.json": {
+      "role": "14.V5",
+      "bytes": 3835,
+      "sha256": "a873a9b1b014b897da74493d7a9e89b824e356c1e96d1368170830dec68cc4bb"
+    },
+    "art/maquette_refinements/14/v5/Ronaldo.blend": {
+      "role": "preferred",
+      "bytes": 30429155,
+      "sha256": "3e5d8fda17811b4f4ccd742c8d643124371fea5becf0f81f542717f4051d4140"
+    },
+    "art/maquette_refinements/14/v5/Ronaldo.glb": {
+      "role": "preferred",
+      "bytes": 15188956,
+      "sha256": "fa527020a2650521c9bbbbcaade20215d498f76bac652598176ccef34dba01e3"
+    },
+    "art/maquette_refinements/14/v5/proof/Right.npz": {
+      "role": "private.intermediate",
+      "bytes": 4624514,
+      "sha256": "ff81fb2e85d01e8f6fab28436d516757856596ee5df5bb6190cddee814a58381"
+    },
+    "art/maquette_refinements/14/v5/proof/Left.npz": {
+      "role": "private.intermediate",
+      "bytes": 4618826,
+      "sha256": "3157b8f4236eaa32a3a215f3526377b11ba7a3c378cb500860120cb245ef943b"
+    },
+    "art/maquette_refinements/14/v5/proof/assembled.blend": {
+      "role": "private.intermediate",
+      "bytes": 30429155,
+      "sha256": "49d56369c9af7025a481feb130801162971a1da78b7de63bb40f558a9604f9ab"
+    },
+    "art/maquette_refinements/14/v5/单侧阶段.md": {
+      "role": "private.history",
+      "bytes": 5228,
+      "sha256": "274da996524faa5d343a314bc4b39ac73e467ef05707d24e71c8eab0ca2beb33"
+    },
+    "art/maquette_refinements/14/v5/复验阶段.md": {
+      "role": "private.history",
+      "bytes": 2678,
+      "sha256": "e87dcf4a96d7a870421fa439c6e054dd1fecb6f19b10e733fbfd4823902421e1"
+    },
+    "art/maquette_refinements/14/v5/Body.png": {
+      "role": "14.V5",
+      "bytes": 1039336,
+      "sha256": "eb5697453d98253da997b25adcfed0a7ce70af2d8785bad55e54fdc78cce2132"
+    },
+    "art/maquette_refinements/14/v5/body.py": {
+      "role": "14.V5",
+      "bytes": 4625,
+      "sha256": "51dcdca349160d5e84276abd297219f7e21b3b7255718f45135ffb6080b4ae82"
+    },
+    "art/maquette_refinements/14/v5/control.py": {
+      "role": "14.V5",
+      "bytes": 11215,
+      "sha256": "7a61c0190647db60d999195963f47a8f667c0d48fdf2f1660ff3df0cc1e7f27e"
+    },
+    "art/maquette_refinements/14/v5/CPU审查.md": {
+      "role": "private.history",
+      "bytes": 6664,
+      "sha256": "733a3d8d27badcd01ea252b6ae103ab61ecdc54aa0c95f04506aa1d816269f43"
+    },
+    "art/maquette_refinements/14/v5/evidence.py": {
+      "role": "14.V5",
+      "bytes": 4371,
+      "sha256": "d613070578e1e26eaaea81dae95a2ad45b66af5546e3140793692a9f5ad12590"
+    },
+    "art/maquette_refinements/14/v5/Hand_Left.png": {
+      "role": "14.V5",
+      "bytes": 1144794,
+      "sha256": "efd79df7dfdbaac6b94d8dced13d5d8ef9b3c89773327c09fd8ab4ac70b6b721"
+    },
+    "art/maquette_refinements/14/v5/Hand_Right.png": {
+      "role": "14.V5",
+      "bytes": 1130727,
+      "sha256": "f9208c8a4cad7a35f63a0567671237e7c3c372e018c938c17a9448479f983ed4"
+    },
+    "art/maquette_refinements/14/v5/layout.ps1": {
+      "role": "14.V5",
+      "bytes": 1766,
+      "sha256": "bbf15beb41cf5d3c507e5006ce2de0e51e6b109acec606696a5391e617ed0f66"
+    },
+    "art/maquette_refinements/14/v5/merge.py": {
+      "role": "14.V5",
+      "bytes": 3581,
+      "sha256": "97f39578095a42ac6a1f21c3bcc4f1b19572728e982e370191fc6a478d15529a"
+    },
+    "art/maquette_refinements/14/v5/plates.py": {
+      "role": "14.V5",
+      "bytes": 3484,
+      "sha256": "6380a3324ce8d31bbc1f3c0432d524997428f08f9796f5d0cd2eb62e0ae68088"
+    },
+    "art/maquette_refinements/14/v5/publish.py": {
+      "role": "14.V5",
+      "bytes": 5772,
+      "sha256": "170c926c874546190f08dad1e421bd8a00bef1c6fb1210a68a4c60c2f1cd54dd"
+    },
+    "art/maquette_refinements/14/v5/readback.py": {
+      "role": "14.V5",
+      "bytes": 18313,
+      "sha256": "dccb5815aa166771d1cc4d3aea4914ffc711ad7507ac56fe9dba4876fa7a3123"
+    },
+    "art/maquette_refinements/14/v5/README.md": {
+      "role": "14.V5",
+      "bytes": 5665,
+      "sha256": "14691650329d7764d5eb41875726fd54da47c6f31ce66878cca303fa0d1a50f2"
+    },
+    "art/maquette_refinements/14/v5/sculpt.py": {
+      "role": "14.V5",
+      "bytes": 19853,
+      "sha256": "6c37d0db17b0d62887d32f361195da062b6b432f84ae41736bd462ff9a6a8442"
+    },
+    "art/maquette_refinements/14/v5/single.py": {
+      "role": "14.V5",
+      "bytes": 17158,
+      "sha256": "ddd5446f2cf084a257e23e08ea668f41295aef06034b5e805bea9e7e1decb9c7"
+    },
+    "art/maquette_refinements/14/v5/stream.py": {
+      "role": "14.V5",
+      "bytes": 4689,
+      "sha256": "3ebe5b5e9be60f8687ad4997e8671d2a4017fdf8d3b75be8ce68e37b19daf63f"
+    },
+    "art/maquette_refinements/14/v5/verify.py": {
+      "role": "14.V5",
+      "bytes": 18694,
+      "sha256": "6bb63368b681803d41de198ab5fd58f7e8fe2c5b73a0d389fd1088ae5cd29fac"
+    },
+    "art/maquette_refinements/14/v5/proof/cage.json": {
+      "role": "14.V5",
+      "bytes": 344,
+      "sha256": "9b951bdd342fa4426c1cd5933b72c864d9a529cdc931b52e5f786ef9ffc9b5ec"
+    },
+    "art/maquette_refinements/14/v5/proof/Left.json": {
+      "role": "14.V5",
+      "bytes": 443,
+      "sha256": "f6aa0fb0e1223a3c33ba29825bbe409d6f855627bcdf6f3e61b951ebb18aa5b4"
+    },
+    "art/maquette_refinements/14/v5/proof/Right.json": {
+      "role": "14.V5",
+      "bytes": 444,
+      "sha256": "7ba68c33066ecb5d7e04d65891aa09eefff49f0b1d12046f2aea5ec53e72b88a"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/binary_check.json": {
+      "role": "04.left",
+      "bytes": 3117,
+      "sha256": "53fdd164019e50fa44cecd142a3d54457b2717baf3b6704680be56d7608b7bb9"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/root_L.json": {
+      "role": "04.left",
+      "bytes": 649,
+      "sha256": "8ebc3ff8424df08104097b70caada91b6eff7e3771d193350229bd3aeaec308a"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/diff_L.json": {
+      "role": "04.left",
+      "bytes": 657,
+      "sha256": "8273b7d97158e6dacffab5e94ae3e29111f59301ef2782907399969d6a05d45e"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/compare_L.png": {
+      "role": "04.left",
+      "bytes": 628606,
+      "sha256": "c258955fdb75d2cbe5a20a4e2766952c8407c4231807473cf960de338cffc530"
+    },
+    "art/maquette_refinements/04_hands/wrist/closeup/cut_L.png": {
+      "role": "04.left",
+      "bytes": 11813,
+      "sha256": "7614a0b5e1b889513459cdb2769beeba90a7df2d457ca3452c45b528010c5fc3"
+    },
+    "tooling/next_fighters/anatomy_review/fourteen5.py": {
+      "role": "14.review",
+      "bytes": 1984,
+      "sha256": "552e69f13d244e84a0e4e2f1f8b340919a0e7f5b55f601ac3e64d3fee4c3c683"
+    },
+    "tooling/next_fighters/anatomy_review/fourteen5_edges.py": {
+      "role": "14.review",
+      "bytes": 3263,
+      "sha256": "002c295e1b92e655cf1feee5f3c7edb12f47ec4ce66d04a6fe9202a8c00ed703"
+    },
+    "tooling/next_fighters/anatomy_review/fourteen5_nails.py": {
+      "role": "14.review",
+      "bytes": 2589,
+      "sha256": "ec95820df9e57d7e2690045eae3ea5b3253d9deb3384535c945fa6f478cacc0f"
+    },
+    "tooling/next_fighters/anatomy_review/fourteen5_profiles.py": {
+      "role": "14.review",
+      "bytes": 3278,
+      "sha256": "2c3957c6246c1e53e34d31d2d91f6cf0b7be6a8848afc1e7d42aa2fc372095dc"
+    },
+    "tooling/next_fighters/anatomy_review/14_V5_静态双手.md": {
+      "role": "14.review",
+      "bytes": 4698,
+      "sha256": "6e84a0e282dc896a41d391fdf27affaacea3cd59b916969b98c948b219c51b41"
+    },
+    "tooling/next_fighters/anatomy_review/fourteen_edges_fa527020.json": {
+      "role": "14.review",
+      "bytes": 11340,
+      "sha256": "200af508c3bc9a8fdb6a8512f24a862cd115e993a441b4b7915f67adb2285aab"
+    },
+    "tooling/next_fighters/anatomy_review/fourteen_nails_fa527020.json": {
+      "role": "14.review",
+      "bytes": 9354,
+      "sha256": "8597ef54f9494ad1897ed71aa5e16d25e487e9ce6bf763ddcd6f375138509a73"
+    },
+    "tooling/next_fighters/anatomy_review/fourteen_profiles_fa527020.png": {
+      "role": "14.review",
+      "bytes": 38925,
+      "sha256": "e5e5ed9e77c820a4a39c6efc819cf91d1a544f0371ef3c1425df78bab8b72c05"
+    },
+    "tooling/next_fighters/anatomy_review/fourteen_sections_fa527020.json": {
+      "role": "14.review",
+      "bytes": 20081,
+      "sha256": "33bbf881e892256eb1fd64e1d30b2c6a86ec8e2a5c7b43a7e073cdb81121d4b4"
+    },
+    "tooling/next_fighters/anatomy_review/fourteen_sharp_fa527020.json": {
+      "role": "14.review",
+      "bytes": 8060,
+      "sha256": "84c09650b0fce617031e57064449441117822c9082903033291a15baf6102c4b"
+    }
+  },
+  "prior_sha256_not_rehashed": {
+    "art/maquette_refinements/14/v4/Ronaldo.blend": "3942e76f92b109af5011b22aa64e60834925cab4b52557c9b3e6857fa0d3d91d",
+    "art/maquette_refinements/14/v4/Ronaldo.glb": "27ca69d089a5b64d9ecf7e4758f093840e708d197a193d3bdd6c420b4311159b",
+    "tooling/skills/fighter-sculpt-review/scripts/review.py": "e6232657b9deae03417f0a91ee576f90cf1ffe9b88d4b7be633a36053778d3ad",
+    "art/maquette_refinements/04_hands/wrist/closeup/Bolt.glb": "774728c79efd580ef540414d3af11424b56173b36d1a344f009b1245a0f0e577",
+    "art/maquette_refinements/04_hands/wrist/closeup/Bolt.blend": "f91dc5e775632d8e7f0f5f89f5674cb5bfff71ade9558622ee66ea0bc08b6b63"
+  },
+  "references_only": [
+    "art/maquette_refinements/04_hands/study/arm_R.npz",
+    "art/playable/review/v12/tiles/bolt/palm.png",
+    "art/playable/review/v12/tiles/bolt/angle.png",
+    "art/playable/review/v12/tiles/bolt/back.png",
+    "art/playable/review/v12/tiles/bolt/evidence.json",
+    "tooling/next_fighters/anatomy_review/fourteen_sections_27ca69d0.json",
+    "art/maquette_refinements/04_hands/wrist/closeup/manifest.json"
+  ]
+}

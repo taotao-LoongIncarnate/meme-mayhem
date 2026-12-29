@@ -1,0 +1,27 @@
+
+00 Warm color=true texture=true roughness=0.58999997377396 metal=0.0
+04 Enamel color=true texture=false roughness=0.25999999046326 metal=0.0
+06 Stubble color=true texture=true roughness=0.6700000166893 metal=0.0
+05 Chestnut color=true texture=true roughness=0.56000000238419 metal=0.0
+01 Twill color=true texture=true roughness=0.75999999046326 metal=0.0
+03 Brushed color=true texture=true roughness=0.38400000333786 metal=0.74000000953674
+02 Hide color=true texture=true roughness=0.46999999880791 metal=0.03500000014901
+face=1 extension=-0.06 socket=(0.274092, 0.862694, -1.134544)
+face=1 extension=0.04 socket=(0.303376, 0.798592, -1.20549)
+face=1 extension=0.12 socket=(0.326803, 0.74731, -1.262247)
+face=1 extension=0.18 socket=(0.344373, 0.708849, -1.304815)
+face=1 extension=0.24 socket=(0.361943, 0.670388, -1.347382)
+face=1 extension=0.60875839 socket=(0.469929, 0.434006, -1.609003)
+face=1 extension=0.8 socket=(0.525932, 0.311416, -1.744682)
+face=1 extension=1.0 socket=(0.584499, 0.183212, -1.886575)
+face=1 extension=0.0 socket=(0.291662, 0.824233, -1.177111)
+face=-1 extension=-0.06 socket=(-0.274092, 0.862694, -1.134544)
+face=-1 extension=0.04 socket=(-0.303376, 0.798592, -1.20549)
+face=-1 extension=0.12 socket=(-0.326803, 0.74731, -1.262247)
+face=-1 extension=0.18 socket=(-0.344373, 0.708849, -1.304815)
+face=-1 extension=0.24 socket=(-0.361943, 0.670388, -1.347382)
+face=-1 extension=0.60875839 socket=(-0.469929, 0.434006, -1.609003)
+face=-1 extension=0.8 socket=(-0.525932, 0.311416, -1.744682)
+face=-1 extension=1.0 socket=(-0.584499, 0.183212, -1.886575)
+face=-1 extension=0.0 socket=(-0.291662, 0.824233, -1.177111)
+bones=45 triangles=104474 surfaces=7 textures=6 failures=0

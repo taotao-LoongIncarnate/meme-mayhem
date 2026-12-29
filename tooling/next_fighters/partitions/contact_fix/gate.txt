@@ -1,0 +1,6 @@
+CAPTURE 88 vow poses | 22 full projections | 210 steam draws + 4 whiffs | 136 sole pairs
+REVIEW grounded vertex echo 1 34 -0.00023841858000000002 0.00029802322 mm
+REVIEW grounded vertex echo -1 34 -0.00047683716000000004 0.00023841858000000002 mm
+REVIEW grounded vertex oath 1 34 -0.00035762787 0.00023841858000000002 mm
+REVIEW grounded vertex oath -1 34 -0.00023841858000000002 0.00035762787 mm
+VIOLATIONS 0

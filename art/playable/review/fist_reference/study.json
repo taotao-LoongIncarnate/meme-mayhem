@@ -1,0 +1,748 @@
+{
+  "source": "snow_v4.3.blend",
+  "sha256": "65fa84021fce4dff4d149a6b1c4a6e133f2c3c3dd3dfdcf37c54a1a745b05701",
+  "reader_sha256": "09242f2ba1635ebfcd71651a4d68736d60e934450b89549ade4669bfbc75a29b",
+  "blender": "5.3.1",
+  "build": "6dba84d904e6",
+  "saved_version": [
+    5,
+    2,
+    45
+  ],
+  "offline": true,
+  "autoexec": false,
+  "warning": true,
+  "unit": 1.0,
+  "body_modifiers": [
+    [
+      "Armature",
+      "ARMATURE",
+      true
+    ],
+    [
+      "CorrectiveSmooth",
+      "CORRECTIVE_SMOOTH",
+      true
+    ],
+    [
+      "Mask Body",
+      "MASK",
+      true
+    ],
+    [
+      "Mask Left Arm",
+      "MASK",
+      false
+    ],
+    [
+      "Mask Right Arm",
+      "MASK",
+      false
+    ],
+    [
+      "Subdivision",
+      "SUBSURF",
+      true
+    ]
+  ],
+  "active": null,
+  "candidates": [
+    "Hand Fist"
+  ],
+  "stage": "complete",
+  "asset": true,
+  "slots": [
+    "OBLegacy Slot"
+  ],
+  "layers": 1,
+  "range": [
+    40.0,
+    40.0
+  ],
+  "paths": [
+    "pose.bones[\"FK-Finger_Index1.L\"].bbone_curveinx",
+    "pose.bones[\"FK-Finger_Index1.L\"].bbone_curveinz",
+    "pose.bones[\"FK-Finger_Index1.L\"].bbone_curveoutx",
+    "pose.bones[\"FK-Finger_Index1.L\"].bbone_curveoutz",
+    "pose.bones[\"FK-Finger_Index1.L\"].bbone_easein",
+    "pose.bones[\"FK-Finger_Index1.L\"].bbone_easeout",
+    "pose.bones[\"FK-Finger_Index1.L\"].bbone_rollin",
+    "pose.bones[\"FK-Finger_Index1.L\"].bbone_rollout",
+    "pose.bones[\"FK-Finger_Index1.L\"].bbone_scalein",
+    "pose.bones[\"FK-Finger_Index1.L\"].bbone_scaleout",
+    "pose.bones[\"FK-Finger_Index1.L\"].location",
+    "pose.bones[\"FK-Finger_Index1.L\"].rotation_euler",
+    "pose.bones[\"FK-Finger_Index1.L\"].scale",
+    "pose.bones[\"FK-Finger_Index2.L\"].bbone_curveinx",
+    "pose.bones[\"FK-Finger_Index2.L\"].bbone_curveinz",
+    "pose.bones[\"FK-Finger_Index2.L\"].bbone_curveoutx",
+    "pose.bones[\"FK-Finger_Index2.L\"].bbone_curveoutz",
+    "pose.bones[\"FK-Finger_Index2.L\"].bbone_easein",
+    "pose.bones[\"FK-Finger_Index2.L\"].bbone_easeout",
+    "pose.bones[\"FK-Finger_Index2.L\"].bbone_rollin",
+    "pose.bones[\"FK-Finger_Index2.L\"].bbone_rollout",
+    "pose.bones[\"FK-Finger_Index2.L\"].bbone_scalein",
+    "pose.bones[\"FK-Finger_Index2.L\"].bbone_scaleout",
+    "pose.bones[\"FK-Finger_Index2.L\"].location",
+    "pose.bones[\"FK-Finger_Index2.L\"].rotation_euler",
+    "pose.bones[\"FK-Finger_Index2.L\"].scale",
+    "pose.bones[\"FK-Finger_Index3.L\"].bbone_curveinx",
+    "pose.bones[\"FK-Finger_Index3.L\"].bbone_curveinz",
+    "pose.bones[\"FK-Finger_Index3.L\"].bbone_curveoutx",
+    "pose.bones[\"FK-Finger_Index3.L\"].bbone_curveoutz",
+    "pose.bones[\"FK-Finger_Index3.L\"].bbone_easein",
+    "pose.bones[\"FK-Finger_Index3.L\"].bbone_easeout",
+    "pose.bones[\"FK-Finger_Index3.L\"].bbone_rollin",
+    "pose.bones[\"FK-Finger_Index3.L\"].bbone_rollout",
+    "pose.bones[\"FK-Finger_Index3.L\"].bbone_scalein",
+    "pose.bones[\"FK-Finger_Index3.L\"].bbone_scaleout",
+    "pose.bones[\"FK-Finger_Index3.L\"].location",
+    "pose.bones[\"FK-Finger_Index3.L\"].rotation_euler",
+    "pose.bones[\"FK-Finger_Index3.L\"].scale",
+    "pose.bones[\"FK-Finger_Index_Carpal.L\"].bbone_curveinx",
+    "pose.bones[\"FK-Finger_Index_Carpal.L\"].bbone_curveinz",
+    "pose.bones[\"FK-Finger_Index_Carpal.L\"].bbone_curveoutx",
+    "pose.bones[\"FK-Finger_Index_Carpal.L\"].bbone_curveoutz",
+    "pose.bones[\"FK-Finger_Index_Carpal.L\"].bbone_easein",
+    "pose.bones[\"FK-Finger_Index_Carpal.L\"].bbone_easeout",
+    "pose.bones[\"FK-Finger_Index_Carpal.L\"].bbone_rollin",
+    "pose.bones[\"FK-Finger_Index_Carpal.L\"].bbone_rollout",
+    "pose.bones[\"FK-Finger_Index_Carpal.L\"].bbone_scalein",
+    "pose.bones[\"FK-Finger_Index_Carpal.L\"].bbone_scaleout",
+    "pose.bones[\"FK-Finger_Index_Carpal.L\"].location",
+    "pose.bones[\"FK-Finger_Index_Carpal.L\"].rotation_euler",
+    "pose.bones[\"FK-Finger_Index_Carpal.L\"].scale",
+    "pose.bones[\"FK-Finger_Middle1.L\"].bbone_curveinx",
+    "pose.bones[\"FK-Finger_Middle1.L\"].bbone_curveinz",
+    "pose.bones[\"FK-Finger_Middle1.L\"].bbone_curveoutx",
+    "pose.bones[\"FK-Finger_Middle1.L\"].bbone_curveoutz",
+    "pose.bones[\"FK-Finger_Middle1.L\"].bbone_easein",
+    "pose.bones[\"FK-Finger_Middle1.L\"].bbone_easeout",
+    "pose.bones[\"FK-Finger_Middle1.L\"].bbone_rollin",
+    "pose.bones[\"FK-Finger_Middle1.L\"].bbone_rollout",
+    "pose.bones[\"FK-Finger_Middle1.L\"].bbone_scalein",
+    "pose.bones[\"FK-Finger_Middle1.L\"].bbone_scaleout",
+    "pose.bones[\"FK-Finger_Middle1.L\"].location",
+    "pose.bones[\"FK-Finger_Middle1.L\"].rotation_euler",
+    "pose.bones[\"FK-Finger_Middle1.L\"].scale",
+    "pose.bones[\"FK-Finger_Middle2.L\"].bbone_curveinx",
+    "pose.bones[\"FK-Finger_Middle2.L\"].bbone_curveinz",
+    "pose.bones[\"FK-Finger_Middle2.L\"].bbone_curveoutx",
+    "pose.bones[\"FK-Finger_Middle2.L\"].bbone_curveoutz",
+    "pose.bones[\"FK-Finger_Middle2.L\"].bbone_easein",
+    "pose.bones[\"FK-Finger_Middle2.L\"].bbone_easeout",
+    "pose.bones[\"FK-Finger_Middle2.L\"].bbone_rollin",
+    "pose.bones[\"FK-Finger_Middle2.L\"].bbone_rollout",
+    "pose.bones[\"FK-Finger_Middle2.L\"].bbone_scalein",
+    "pose.bones[\"FK-Finger_Middle2.L\"].bbone_scaleout",
+    "pose.bones[\"FK-Finger_Middle2.L\"].location",
+    "pose.bones[\"FK-Finger_Middle2.L\"].rotation_euler",
+    "pose.bones[\"FK-Finger_Middle2.L\"].scale",
+    "pose.bones[\"FK-Finger_Middle3.L\"].bbone_curveinx",
+    "pose.bones[\"FK-Finger_Middle3.L\"].bbone_curveinz",
+    "pose.bones[\"FK-Finger_Middle3.L\"].bbone_curveoutx",
+    "pose.bones[\"FK-Finger_Middle3.L\"].bbone_curveoutz",
+    "pose.bones[\"FK-Finger_Middle3.L\"].bbone_easein",
+    "pose.bones[\"FK-Finger_Middle3.L\"].bbone_easeout",
+    "pose.bones[\"FK-Finger_Middle3.L\"].bbone_rollin",
+    "pose.bones[\"FK-Finger_Middle3.L\"].bbone_rollout",
+    "pose.bones[\"FK-Finger_Middle3.L\"].bbone_scalein",
+    "pose.bones[\"FK-Finger_Middle3.L\"].bbone_scaleout",
+    "pose.bones[\"FK-Finger_Middle3.L\"].location",
+    "pose.bones[\"FK-Finger_Middle3.L\"].rotation_euler",
+    "pose.bones[\"FK-Finger_Middle3.L\"].scale",
+    "pose.bones[\"FK-Finger_Middle_Carpal.L\"].bbone_curveinx",
+    "pose.bones[\"FK-Finger_Middle_Carpal.L\"].bbone_curveinz",
+    "pose.bones[\"FK-Finger_Middle_Carpal.L\"].bbone_curveoutx",
+    "pose.bones[\"FK-Finger_Middle_Carpal.L\"].bbone_curveoutz",
+    "pose.bones[\"FK-Finger_Middle_Carpal.L\"].bbone_easein",
+    "pose.bones[\"FK-Finger_Middle_Carpal.L\"].bbone_easeout",
+    "pose.bones[\"FK-Finger_Middle_Carpal.L\"].bbone_rollin",
+    "pose.bones[\"FK-Finger_Middle_Carpal.L\"].bbone_rollout",
+    "pose.bones[\"FK-Finger_Middle_Carpal.L\"].bbone_scalein",
+    "pose.bones[\"FK-Finger_Middle_Carpal.L\"].bbone_scaleout",
+    "pose.bones[\"FK-Finger_Middle_Carpal.L\"].location",
+    "pose.bones[\"FK-Finger_Middle_Carpal.L\"].rotation_euler",
+    "pose.bones[\"FK-Finger_Middle_Carpal.L\"].scale",
+    "pose.bones[\"FK-Finger_Pinky1.L\"].bbone_curveinx",
+    "pose.bones[\"FK-Finger_Pinky1.L\"].bbone_curveinz",
+    "pose.bones[\"FK-Finger_Pinky1.L\"].bbone_curveoutx",
+    "pose.bones[\"FK-Finger_Pinky1.L\"].bbone_curveoutz",
+    "pose.bones[\"FK-Finger_Pinky1.L\"].bbone_easein",
+    "pose.bones[\"FK-Finger_Pinky1.L\"].bbone_easeout",
+    "pose.bones[\"FK-Finger_Pinky1.L\"].bbone_rollin",
+    "pose.bones[\"FK-Finger_Pinky1.L\"].bbone_rollout",
+    "pose.bones[\"FK-Finger_Pinky1.L\"].bbone_scalein",
+    "pose.bones[\"FK-Finger_Pinky1.L\"].bbone_scaleout",
+    "pose.bones[\"FK-Finger_Pinky1.L\"].location",
+    "pose.bones[\"FK-Finger_Pinky1.L\"].rotation_euler",
+    "pose.bones[\"FK-Finger_Pinky1.L\"].scale",
+    "pose.bones[\"FK-Finger_Pinky2.L\"].bbone_curveinx",
+    "pose.bones[\"FK-Finger_Pinky2.L\"].bbone_curveinz",
+    "pose.bones[\"FK-Finger_Pinky2.L\"].bbone_curveoutx",
+    "pose.bones[\"FK-Finger_Pinky2.L\"].bbone_curveoutz",
+    "pose.bones[\"FK-Finger_Pinky2.L\"].bbone_easein",
+    "pose.bones[\"FK-Finger_Pinky2.L\"].bbone_easeout",
+    "pose.bones[\"FK-Finger_Pinky2.L\"].bbone_rollin",
+    "pose.bones[\"FK-Finger_Pinky2.L\"].bbone_rollout",
+    "pose.bones[\"FK-Finger_Pinky2.L\"].bbone_scalein",
+    "pose.bones[\"FK-Finger_Pinky2.L\"].bbone_scaleout",
+    "pose.bones[\"FK-Finger_Pinky2.L\"].location",
+    "pose.bones[\"FK-Finger_Pinky2.L\"].rotation_euler",
+    "pose.bones[\"FK-Finger_Pinky2.L\"].scale",
+    "pose.bones[\"FK-Finger_Pinky3.L\"].bbone_curveinx",
+    "pose.bones[\"FK-Finger_Pinky3.L\"].bbone_curveinz",
+    "pose.bones[\"FK-Finger_Pinky3.L\"].bbone_curveoutx",
+    "pose.bones[\"FK-Finger_Pinky3.L\"].bbone_curveoutz",
+    "pose.bones[\"FK-Finger_Pinky3.L\"].bbone_easein",
+    "pose.bones[\"FK-Finger_Pinky3.L\"].bbone_easeout",
+    "pose.bones[\"FK-Finger_Pinky3.L\"].bbone_rollin",
+    "pose.bones[\"FK-Finger_Pinky3.L\"].bbone_rollout",
+    "pose.bones[\"FK-Finger_Pinky3.L\"].bbone_scalein",
+    "pose.bones[\"FK-Finger_Pinky3.L\"].bbone_scaleout",
+    "pose.bones[\"FK-Finger_Pinky3.L\"].location",
+    "pose.bones[\"FK-Finger_Pinky3.L\"].rotation_euler",
+    "pose.bones[\"FK-Finger_Pinky3.L\"].scale",
+    "pose.bones[\"FK-Finger_Pinky_Carpal.L\"].bbone_curveinx",
+    "pose.bones[\"FK-Finger_Pinky_Carpal.L\"].bbone_curveinz",
+    "pose.bones[\"FK-Finger_Pinky_Carpal.L\"].bbone_curveoutx",
+    "pose.bones[\"FK-Finger_Pinky_Carpal.L\"].bbone_curveoutz",
+    "pose.bones[\"FK-Finger_Pinky_Carpal.L\"].bbone_easein",
+    "pose.bones[\"FK-Finger_Pinky_Carpal.L\"].bbone_easeout",
+    "pose.bones[\"FK-Finger_Pinky_Carpal.L\"].bbone_rollin",
+    "pose.bones[\"FK-Finger_Pinky_Carpal.L\"].bbone_rollout",
+    "pose.bones[\"FK-Finger_Pinky_Carpal.L\"].bbone_scalein",
+    "pose.bones[\"FK-Finger_Pinky_Carpal.L\"].bbone_scaleout",
+    "pose.bones[\"FK-Finger_Pinky_Carpal.L\"].location",
+    "pose.bones[\"FK-Finger_Pinky_Carpal.L\"].rotation_euler",
+    "pose.bones[\"FK-Finger_Pinky_Carpal.L\"].scale",
+    "pose.bones[\"FK-Finger_Ring1.L\"].bbone_curveinx",
+    "pose.bones[\"FK-Finger_Ring1.L\"].bbone_curveinz",
+    "pose.bones[\"FK-Finger_Ring1.L\"].bbone_curveoutx",
+    "pose.bones[\"FK-Finger_Ring1.L\"].bbone_curveoutz",
+    "pose.bones[\"FK-Finger_Ring1.L\"].bbone_easein",
+    "pose.bones[\"FK-Finger_Ring1.L\"].bbone_easeout",
+    "pose.bones[\"FK-Finger_Ring1.L\"].bbone_rollin",
+    "pose.bones[\"FK-Finger_Ring1.L\"].bbone_rollout",
+    "pose.bones[\"FK-Finger_Ring1.L\"].bbone_scalein",
+    "pose.bones[\"FK-Finger_Ring1.L\"].bbone_scaleout",
+    "pose.bones[\"FK-Finger_Ring1.L\"].location",
+    "pose.bones[\"FK-Finger_Ring1.L\"].rotation_euler",
+    "pose.bones[\"FK-Finger_Ring1.L\"].scale",
+    "pose.bones[\"FK-Finger_Ring2.L\"].bbone_curveinx",
+    "pose.bones[\"FK-Finger_Ring2.L\"].bbone_curveinz",
+    "pose.bones[\"FK-Finger_Ring2.L\"].bbone_curveoutx",
+    "pose.bones[\"FK-Finger_Ring2.L\"].bbone_curveoutz",
+    "pose.bones[\"FK-Finger_Ring2.L\"].bbone_easein",
+    "pose.bones[\"FK-Finger_Ring2.L\"].bbone_easeout",
+    "pose.bones[\"FK-Finger_Ring2.L\"].bbone_rollin",
+    "pose.bones[\"FK-Finger_Ring2.L\"].bbone_rollout",
+    "pose.bones[\"FK-Finger_Ring2.L\"].bbone_scalein",
+    "pose.bones[\"FK-Finger_Ring2.L\"].bbone_scaleout",
+    "pose.bones[\"FK-Finger_Ring2.L\"].location",
+    "pose.bones[\"FK-Finger_Ring2.L\"].rotation_euler",
+    "pose.bones[\"FK-Finger_Ring2.L\"].scale",
+    "pose.bones[\"FK-Finger_Ring3.L\"].bbone_curveinx",
+    "pose.bones[\"FK-Finger_Ring3.L\"].bbone_curveinz",
+    "pose.bones[\"FK-Finger_Ring3.L\"].bbone_curveoutx",
+    "pose.bones[\"FK-Finger_Ring3.L\"].bbone_curveoutz",
+    "pose.bones[\"FK-Finger_Ring3.L\"].bbone_easein",
+    "pose.bones[\"FK-Finger_Ring3.L\"].bbone_easeout",
+    "pose.bones[\"FK-Finger_Ring3.L\"].bbone_rollin",
+    "pose.bones[\"FK-Finger_Ring3.L\"].bbone_rollout",
+    "pose.bones[\"FK-Finger_Ring3.L\"].bbone_scalein",
+    "pose.bones[\"FK-Finger_Ring3.L\"].bbone_scaleout",
+    "pose.bones[\"FK-Finger_Ring3.L\"].location",
+    "pose.bones[\"FK-Finger_Ring3.L\"].rotation_euler",
+    "pose.bones[\"FK-Finger_Ring3.L\"].scale",
+    "pose.bones[\"FK-Finger_Ring_Carpal.L\"].bbone_curveinx",
+    "pose.bones[\"FK-Finger_Ring_Carpal.L\"].bbone_curveinz",
+    "pose.bones[\"FK-Finger_Ring_Carpal.L\"].bbone_curveoutx",
+    "pose.bones[\"FK-Finger_Ring_Carpal.L\"].bbone_curveoutz",
+    "pose.bones[\"FK-Finger_Ring_Carpal.L\"].bbone_easein",
+    "pose.bones[\"FK-Finger_Ring_Carpal.L\"].bbone_easeout",
+    "pose.bones[\"FK-Finger_Ring_Carpal.L\"].bbone_rollin",
+    "pose.bones[\"FK-Finger_Ring_Carpal.L\"].bbone_rollout",
+    "pose.bones[\"FK-Finger_Ring_Carpal.L\"].bbone_scalein",
+    "pose.bones[\"FK-Finger_Ring_Carpal.L\"].bbone_scaleout",
+    "pose.bones[\"FK-Finger_Ring_Carpal.L\"].location",
+    "pose.bones[\"FK-Finger_Ring_Carpal.L\"].rotation_euler",
+    "pose.bones[\"FK-Finger_Ring_Carpal.L\"].scale",
+    "pose.bones[\"FK-Finger_Thumb1.L\"].bbone_curveinx",
+    "pose.bones[\"FK-Finger_Thumb1.L\"].bbone_curveinz",
+    "pose.bones[\"FK-Finger_Thumb1.L\"].bbone_curveoutx",
+    "pose.bones[\"FK-Finger_Thumb1.L\"].bbone_curveoutz",
+    "pose.bones[\"FK-Finger_Thumb1.L\"].bbone_easein",
+    "pose.bones[\"FK-Finger_Thumb1.L\"].bbone_easeout",
+    "pose.bones[\"FK-Finger_Thumb1.L\"].bbone_rollin",
+    "pose.bones[\"FK-Finger_Thumb1.L\"].bbone_rollout",
+    "pose.bones[\"FK-Finger_Thumb1.L\"].bbone_scalein",
+    "pose.bones[\"FK-Finger_Thumb1.L\"].bbone_scaleout",
+    "pose.bones[\"FK-Finger_Thumb1.L\"].location",
+    "pose.bones[\"FK-Finger_Thumb1.L\"].rotation_euler",
+    "pose.bones[\"FK-Finger_Thumb1.L\"].scale",
+    "pose.bones[\"FK-Finger_Thumb2.L\"].bbone_curveinx",
+    "pose.bones[\"FK-Finger_Thumb2.L\"].bbone_curveinz",
+    "pose.bones[\"FK-Finger_Thumb2.L\"].bbone_curveoutx",
+    "pose.bones[\"FK-Finger_Thumb2.L\"].bbone_curveoutz",
+    "pose.bones[\"FK-Finger_Thumb2.L\"].bbone_easein",
+    "pose.bones[\"FK-Finger_Thumb2.L\"].bbone_easeout",
+    "pose.bones[\"FK-Finger_Thumb2.L\"].bbone_rollin",
+    "pose.bones[\"FK-Finger_Thumb2.L\"].bbone_rollout",
+    "pose.bones[\"FK-Finger_Thumb2.L\"].bbone_scalein",
+    "pose.bones[\"FK-Finger_Thumb2.L\"].bbone_scaleout",
+    "pose.bones[\"FK-Finger_Thumb2.L\"].location",
+    "pose.bones[\"FK-Finger_Thumb2.L\"].rotation_euler",
+    "pose.bones[\"FK-Finger_Thumb2.L\"].scale",
+    "pose.bones[\"FK-Finger_Thumb3.L\"].bbone_curveinx",
+    "pose.bones[\"FK-Finger_Thumb3.L\"].bbone_curveinz",
+    "pose.bones[\"FK-Finger_Thumb3.L\"].bbone_curveoutx",
+    "pose.bones[\"FK-Finger_Thumb3.L\"].bbone_curveoutz",
+    "pose.bones[\"FK-Finger_Thumb3.L\"].bbone_easein",
+    "pose.bones[\"FK-Finger_Thumb3.L\"].bbone_easeout",
+    "pose.bones[\"FK-Finger_Thumb3.L\"].bbone_rollin",
+    "pose.bones[\"FK-Finger_Thumb3.L\"].bbone_rollout",
+    "pose.bones[\"FK-Finger_Thumb3.L\"].bbone_scalein",
+    "pose.bones[\"FK-Finger_Thumb3.L\"].bbone_scaleout",
+    "pose.bones[\"FK-Finger_Thumb3.L\"].location",
+    "pose.bones[\"FK-Finger_Thumb3.L\"].rotation_euler",
+    "pose.bones[\"FK-Finger_Thumb3.L\"].scale",
+    "pose.bones[\"PalmCurl.L\"].bbone_curveinx",
+    "pose.bones[\"PalmCurl.L\"].bbone_curveinz",
+    "pose.bones[\"PalmCurl.L\"].bbone_curveoutx",
+    "pose.bones[\"PalmCurl.L\"].bbone_curveoutz",
+    "pose.bones[\"PalmCurl.L\"].bbone_easein",
+    "pose.bones[\"PalmCurl.L\"].bbone_easeout",
+    "pose.bones[\"PalmCurl.L\"].bbone_rollin",
+    "pose.bones[\"PalmCurl.L\"].bbone_rollout",
+    "pose.bones[\"PalmCurl.L\"].bbone_scalein",
+    "pose.bones[\"PalmCurl.L\"].bbone_scaleout",
+    "pose.bones[\"PalmCurl.L\"].location",
+    "pose.bones[\"PalmCurl.L\"].rotation_euler",
+    "pose.bones[\"PalmCurl.L\"].scale"
+  ],
+  "key_times": [
+    40.0
+  ],
+  "curves": 460,
+  "side": ".L",
+  "assigned": 460,
+  "pose_error": 0.0,
+  "evaluated_channel_error": 0.0,
+  "finger_metrics": {
+    "Index": {
+      "root_forward_mm": 61.53,
+      "root_height_mm": -3.14,
+      "first_joint_forward_mm": 75.24,
+      "tip_below_palm_mm": 14.94,
+      "bend_deg": [
+        102.36,
+        106.96
+      ],
+      "chord_ratio": 0.1536,
+      "distal_group_vertices": 67,
+      "distal_dorsal_proxy_mm": [
+        39.63,
+        28.5,
+        -16.02
+      ],
+      "knuckle_surface_forward_mm": 83.2,
+      "distal_cap_forward_mm": 57.98,
+      "distal_cap_height_mm": -11.97,
+      "distal_axis_height_deg": 72.7
+    },
+    "Middle": {
+      "root_forward_mm": 60.29,
+      "root_height_mm": 2.64,
+      "first_joint_forward_mm": 65.14,
+      "tip_below_palm_mm": 14.61,
+      "bend_deg": [
+        99.01,
+        91.71
+      ],
+      "chord_ratio": 0.2632,
+      "distal_group_vertices": 67,
+      "distal_dorsal_proxy_mm": [
+        23.42,
+        3.89,
+        -16.65
+      ],
+      "knuckle_surface_forward_mm": 75.64,
+      "distal_cap_forward_mm": 42.64,
+      "distal_cap_height_mm": -12.1,
+      "distal_axis_height_deg": 74.29
+    },
+    "Ring": {
+      "root_forward_mm": 57.3,
+      "root_height_mm": 3.65,
+      "first_joint_forward_mm": 53.92,
+      "tip_below_palm_mm": 4.93,
+      "bend_deg": [
+        105.58,
+        93.1
+      ],
+      "chord_ratio": 0.215,
+      "distal_group_vertices": 67,
+      "distal_dorsal_proxy_mm": [
+        24.5,
+        -5.25,
+        -4.53
+      ],
+      "knuckle_surface_forward_mm": 50.32,
+      "distal_cap_forward_mm": 39.03,
+      "distal_cap_height_mm": -1.2,
+      "distal_axis_height_deg": 62.26
+    },
+    "Pinky": {
+      "root_forward_mm": 49.89,
+      "root_height_mm": -3.14,
+      "first_joint_forward_mm": 34.82,
+      "tip_below_palm_mm": 9.07,
+      "bend_deg": [
+        92.54,
+        109.43
+      ],
+      "chord_ratio": 0.1905,
+      "distal_group_vertices": 67,
+      "distal_dorsal_proxy_mm": [
+        27.1,
+        -34.79,
+        -3.38
+      ],
+      "knuckle_surface_forward_mm": 48.65,
+      "distal_cap_forward_mm": 34.23,
+      "distal_cap_height_mm": -3.38,
+      "distal_axis_height_deg": 41.17
+    },
+    "Thumb": {
+      "root_forward_mm": -15.54,
+      "root_height_mm": -28.66,
+      "first_joint_forward_mm": 21.7,
+      "tip_below_palm_mm": 66.09,
+      "bend_deg": [
+        37.22,
+        96.18
+      ],
+      "chord_ratio": 0.5611,
+      "distal_group_vertices": 114,
+      "distal_dorsal_proxy_mm": [
+        53.68,
+        9.49,
+        -55.92
+      ],
+      "knuckle_surface_forward_mm": 62.21,
+      "distal_cap_forward_mm": 62.21,
+      "distal_cap_height_mm": -52.45,
+      "distal_axis_height_deg": 0.94
+    }
+  },
+  "included_triangles": 2571,
+  "vertex_count": 1297,
+  "subdiv": [
+    [
+      0,
+      true
+    ]
+  ],
+  "nail_groups": [],
+  "tip_vertex_gap_mm": {
+    "Thumb-Index": 22.06999969482422,
+    "Thumb-Middle": 25.760000228881836,
+    "Thumb-Ring": 41.060001373291016,
+    "Thumb-Pinky": 53.040000915527344,
+    "Index-Middle": 5.949999809265137,
+    "Middle-Ring": 1.2000000476837158,
+    "Ring-Pinky": 3.4000000953674316
+  },
+  "thumb_to_finger_vertex_gap_mm": {
+    "Index": 5.929999828338623,
+    "Middle": 2.5799999237060547,
+    "Ring": 18.850000381469727,
+    "Pinky": 47.02000045776367
+  },
+  "span_mm": 150.0,
+  "views": {
+    "palm": {
+      "projected_mm2": 10341.85,
+      "tips": {
+        "Index": [
+          270.5,
+          288.8
+        ],
+        "Middle": [
+          416.9,
+          384.2
+        ],
+        "Ring": [
+          518.1,
+          378.5
+        ],
+        "Pinky": [
+          661.9,
+          376.8
+        ],
+        "Thumb": [
+          452.1,
+          342.3
+        ]
+      },
+      "mcp": {
+        "Index": [
+          251.4,
+          224.1
+        ],
+        "Middle": [
+          386.9,
+          231.2
+        ],
+        "Ring": [
+          512.5,
+          248.4
+        ],
+        "Pinky": [
+          643.6,
+          290.9
+        ],
+        "Thumb": [
+          353.2,
+          666.0
+        ]
+      }
+    },
+    "back": {
+      "projected_mm2": 10341.85,
+      "tips": {
+        "Index": [
+          589.5,
+          288.8
+        ],
+        "Middle": [
+          443.1,
+          384.2
+        ],
+        "Ring": [
+          341.9,
+          378.5
+        ],
+        "Pinky": [
+          198.1,
+          376.8
+        ],
+        "Thumb": [
+          407.9,
+          342.3
+        ]
+      },
+      "mcp": {
+        "Index": [
+          608.6,
+          224.1
+        ],
+        "Middle": [
+          473.1,
+          231.2
+        ],
+        "Ring": [
+          347.5,
+          248.4
+        ],
+        "Pinky": [
+          216.4,
+          290.9
+        ],
+        "Thumb": [
+          506.8,
+          666.0
+        ]
+      }
+    },
+    "knuckles": {
+      "projected_mm2": 8404.4,
+      "tips": {
+        "Index": [
+          270.5,
+          333.6
+        ],
+        "Middle": [
+          416.9,
+          331.7
+        ],
+        "Ring": [
+          518.1,
+          276.2
+        ],
+        "Pinky": [
+          661.9,
+          300.0
+        ],
+        "Thumb": [
+          452.1,
+          626.8
+        ]
+      },
+      "mcp": {
+        "Index": [
+          251.4,
+          266.0
+        ],
+        "Middle": [
+          386.9,
+          232.8
+        ],
+        "Ring": [
+          512.5,
+          227.0
+        ],
+        "Pinky": [
+          643.6,
+          266.0
+        ],
+        "Thumb": [
+          353.2,
+          412.3
+        ]
+      }
+    },
+    "thumb": {
+      "projected_mm2": 9095.22,
+      "tips": {
+        "Index": [
+          571.2,
+          333.6
+        ],
+        "Middle": [
+          475.8,
+          331.7
+        ],
+        "Ring": [
+          481.5,
+          276.2
+        ],
+        "Pinky": [
+          483.2,
+          300.0
+        ],
+        "Thumb": [
+          517.7,
+          626.8
+        ]
+      },
+      "mcp": {
+        "Index": [
+          635.9,
+          266.0
+        ],
+        "Middle": [
+          628.8,
+          232.8
+        ],
+        "Ring": [
+          611.6,
+          227.0
+        ],
+        "Pinky": [
+          569.1,
+          266.0
+        ],
+        "Thumb": [
+          194.0,
+          412.3
+        ]
+      }
+    },
+    "ulnar": {
+      "projected_mm2": 9095.22,
+      "tips": {
+        "Index": [
+          288.8,
+          333.6
+        ],
+        "Middle": [
+          384.2,
+          331.7
+        ],
+        "Ring": [
+          378.5,
+          276.2
+        ],
+        "Pinky": [
+          376.8,
+          300.0
+        ],
+        "Thumb": [
+          342.3,
+          626.8
+        ]
+      },
+      "mcp": {
+        "Index": [
+          224.1,
+          266.0
+        ],
+        "Middle": [
+          231.2,
+          232.8
+        ],
+        "Ring": [
+          248.4,
+          227.0
+        ],
+        "Pinky": [
+          290.9,
+          266.0
+        ],
+        "Thumb": [
+          666.0,
+          412.3
+        ]
+      }
+    },
+    "oblique": {
+      "projected_mm2": 8698.79,
+      "tips": {
+        "Index": [
+          383.0,
+          270.5
+        ],
+        "Middle": [
+          446.1,
+          322.5
+        ],
+        "Ring": [
+          531.6,
+          288.0
+        ],
+        "Pinky": [
+          649.3,
+          337.6
+        ],
+        "Thumb": [
+          499.1,
+          596.7
+        ]
+      },
+      "mcp": {
+        "Index": [
+          405.4,
+          185.7
+        ],
+        "Middle": [
+          511.1,
+          182.4
+        ],
+        "Ring": [
+          603.1,
+          205.7
+        ],
+        "Pinky": [
+          684.7,
+          279.0
+        ],
+        "Thumb": [
+          229.8,
+          461.6
+        ]
+      }
+    }
+  }
+}

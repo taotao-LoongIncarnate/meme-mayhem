@@ -1,0 +1,90 @@
+{
+ "Prior  /  wall_0_0  /  f9": {
+  "camera_residual_px": 8.100948484198566e-05,
+  "camera_crop": [
+   477,
+   200,
+   424,
+   262
+  ],
+  "file": "original.tsv.wall_0_0.9.json",
+  "sha256": "31cf45fdf4db87f30a0db7389732d0fbb138372983b9ca63570e43b48dde9c5d"
+ },
+ "5414d48c  /  wall_0_0  /  f9": {
+  "camera_residual_px": 8.100948484198566e-05,
+  "camera_crop": [
+   451,
+   198,
+   424,
+   262
+  ],
+  "file": "final.tsv.wall_0_0.9.json",
+  "sha256": "a0723e57d34030678bd63fbf8578d4b18ff6001b1a33245fe2eb1eaf0017046c"
+ },
+ "Prior  /  wall_0_0  /  f10": {
+  "camera_residual_px": 7.04870305132142e-05,
+  "camera_crop": [
+   471,
+   194,
+   424,
+   262
+  ],
+  "file": "original.tsv.wall_0_0.10.json",
+  "sha256": "eb3eba80a11000f945bed4b7c861173c4221385129448ef4fa54873973e5d632"
+ },
+ "5414d48c  /  wall_0_0  /  f10": {
+  "camera_residual_px": 7.684012173186973e-05,
+  "camera_crop": [
+   447,
+   195,
+   424,
+   262
+  ],
+  "file": "final.tsv.wall_0_0.10.json",
+  "sha256": "7d3da478af180383aa7d3a24be1fe337a3209f3731267281ec5572694c478661"
+ },
+ "Prior  /  wall_0_0  /  f11": {
+  "camera_residual_px": 6.243635682139528e-05,
+  "camera_crop": [
+   466,
+   190,
+   424,
+   262
+  ],
+  "file": "original.tsv.wall_0_0.11.json",
+  "sha256": "aeb5c6301333b1274f2d27da055aab3387921f6310eb91c5344f5e02b83d1d82"
+ },
+ "5414d48c  /  wall_0_0  /  f11": {
+  "camera_residual_px": 6.750106376660105e-05,
+  "camera_crop": [
+   442,
+   192,
+   424,
+   262
+  ],
+  "file": "final.tsv.wall_0_0.11.json",
+  "sha256": "44cc2682f301e69b3edb3508a153aa9419bd6ae01d5230dc1a3e5ceefb29eaff"
+ },
+ "Prior  /  wall_0_0  /  f12": {
+  "camera_residual_px": 6.27511425605937e-05,
+  "camera_crop": [
+   460,
+   186,
+   424,
+   262
+  ],
+  "file": "original.tsv.wall_0_0.12.json",
+  "sha256": "ce80f0df18176b1c8aae29c9ab8c4185dbf6ce7d7637f76c43e8c0cf52d1805d"
+ },
+ "5414d48c  /  wall_0_0  /  f12": {
+  "camera_residual_px": 7.074741387498594e-05,
+  "camera_crop": [
+   437,
+   189,
+   424,
+   262
+  ],
+  "file": "final.tsv.wall_0_0.12.json",
+  "sha256": "33f097c66fc187104937b8ccc5fd9663c4465a5ec6a34c6d7754aefe15093be5"
+ }
+}

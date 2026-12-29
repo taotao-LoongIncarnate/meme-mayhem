@@ -1,0 +1,96 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>形体对读 · 七件原模型的静态对照</title>
+<style>
+*{box-sizing:border-box}html{background:#eef1ef;color:#142335;font:16px/1.75 "Microsoft YaHei UI","Microsoft YaHei",sans-serif;scroll-behavior:smooth}body{margin:0}main,header>div,footer>div{max-width:1580px;margin:auto;padding:0 4vw}
+header,footer,.deck{background:#101e2e;color:#edf5f7}header>div{padding-block:42px 48px}b,th{font-weight:700}header h1{font-size:clamp(32px,4vw,62px);letter-spacing:-.025em;margin:10px 0 6px;line-height:1.32}header p{max-width:920px;color:#b7c6d0;font-size:17px}.tag{font:700 13px/1.4 Consolas,monospace;letter-spacing:.14em;color:#8ce0d1}nav,.bar,.opts{display:flex;gap:8px;flex-wrap:wrap;align-items:center}nav{margin-top:26px}a{color:#12685d;text-underline-offset:4px;overflow-wrap:anywhere}nav a,button,select{font:inherit;font-size:15px;cursor:pointer;background:#203548;color:#eaf5f4;border-radius:7px;border:1px solid #466071;padding:7px 14px;text-decoration:none}select{max-width:44%}nav a:hover,button:hover,button.active{background:#a4ebdc;color:#122235}h2{font-size:clamp(23px,2.4vw,35px);line-height:1.3;margin:0 0 16px}h3{margin:0 0 8px;font-size:20px}section{margin:48px 0}h2 small{color:#128275;font:600 16px Consolas;margin-right:14px}p{margin:6px 0 14px}.deck{padding:20px;border-radius:14px}.bar{margin:12px 0 20px;justify-content:space-between}.dock{display:grid;grid-template-columns:1fr 1fr;gap:6px;max-width:1060px;margin:auto}.dock img,.plate img{display:block;width:100%}.dock a{position:relative;background:#1f2a36;text-decoration:none;color:#dae6eb}.dock b{display:block;padding:8px 13px;background:#263c4d}.dock a:first-child b{color:#a4ebdc}.dock a:nth-child(2) b{color:#ffd8a4}#lens{color:#bbccda;margin:10px auto 0;font-size:14px;max-width:1060px}.plate{display:block;border-radius:9px;overflow:hidden;background:#0e1926}.brief{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:20px 0}article,details{background:white;padding:22px;border-radius:10px;border:1px solid #dae2e0}article p:last-child{margin-bottom:0}article strong{color:#116e65}.small,figcaption{font-size:14px;color:#455c64;margin:10px 0}table{width:100%;border-collapse:collapse;background:white}td,th{text-align:left;padding:12px 15px;vertical-align:top;border-bottom:1px solid #d9e1e2}th{background:#dce6e5}td:first-child{white-space:nowrap}.scroll{overflow:auto}summary{cursor:pointer;font-weight:700}footer>div{padding-block:30px}footer a,.deck a{color:#9ee5d5}footer{font-size:14px}code{font-family:Consolas,monospace;overflow-wrap:anywhere}ol{padding-left:1.3em}li{margin:10px 0}#views button{padding:6px 11px}.credit{font-size:13px;color:#b1c6d1;padding-top:16px}.mini{font-size:13px;color:#597073}
+@media(max-width:840px){.brief{grid-template-columns:1fr;gap:7px}section{margin:30px 0}.deck{padding:10px}.bar{justify-content:flex-start}.dock b{font-size:13px}.opts{gap:5px}nav a,button,select{font-size:14px;padding:6px 9px}td{min-width:145px}}
+</style>
+<header><div><div class="tag">FORM STUDIES　 /　 03 STUDIO　 ×　 04 LOCAL</div><h1>七件原模型，放到同一束光下</h1>
+<p>每一格都从本地三维数据重新正交投影。对齐掌宽、面宽或全身高度，保留源文件自己的姿势和装束。先看体块怎样连接，再看线框能解释什么。</p>
+<nav><a href="#compare">双栏放大</a><a href="#hands">手与指蹼</a><a href="#faces">眼睑与口角</a><a href="#forms">全身与衣褶</a><a href="#how">取景与复做</a><a href="#source">出处</a></nav></div></header>
+<main>
+<section id="compare"><h2><small>01</small>并排查看同一部位</h2>
+<div class="deck"><div class="opts" id="views"></div><div class="bar"><div class="opts"><select id="left" aria-label="左侧模型"></select><select id="right" aria-label="右侧模型"></select></div><div class="opts"><button data-pair="snow,04,palm">并指与分指</button><button data-pair="rain,echo,eye">眼睑与镜框</button><button data-pair="ellie,oath,chest">肩袖分层</button></div></div>
+<div class="dock"><a id="a" target="_blank"><b></b><img alt=""></a><a id="b" target="_blank"><b></b><img alt=""></a></div>
+<p id="lens"></p><p id="pin" style="max-width:1060px;margin:6px auto;color:#9ee5d5"></p><div class="credit">Rain Rig (CC) Blender Foundation | studio.blender.org　 ·　 Snow Rig (CC) Blender Foundation | studio.blender.org　 ·　 Ellie — Sprite Fright, Blender Studio, © Blender Foundation　 ·　 <a href="#source">CC BY 4.0 与改动</a></div></div>
+<p class="small">点击任一方看原尺寸。下方三张总图可独立打开。大型影视绑定、手办和可动战斗模型的预算、姿态、可见距离各异，本页比较可读性和造型手法。</p></section>
+<section id="hands"><h2><small>02</small>先改指根和掌腕之间的体积</h2>
+<p>这些模型都有五指，外轮廓分开只是第一步。沿近侧指根看过去，掌背的坡度、蹼的凹口和手指侧壁能否接成一个完整转折，决定了手看起来是能弯曲的，还是几根指头插进一块掌板。</p>
+<a class="plate" href="hand.png" target="_blank"><img alt="三套工作室网格与四套项目模型的右手五排正交对照" src="hand.png"></a>
+<p class="small">右手，原姿。画面上方朝指尖，掌心图的拇指在右。腕部延伸到画幅下沿。指根斜看会压缩指缝。线框只描可见表面，隐藏的重叠与背面连通性仍需单独查。</p>
+<div class="brief">
+<article><h3>Rain 与 Snow　/　掌弓</h3><p>Rain 从小指侧到腕口逐渐收窄，拇指根有一块斜向隆起。Snow 指节更粗，四指看上去并得很近，掌面仍能读出两边的肉垫和中间的斜坡。侧壁线框在指根处转向掌面。</p><p><strong>可以借用</strong>　先做掌骨扇面与斜向的拇指根，再安排四个不同高度的出指位置。放松手不必刻意撑开四条黑缝。</p></article>
+<article><h3>Ellie 与 Echo　/　简化的边界</h3><p>Ellie 的指端很圆，指蹼窄，但指侧顺着掌缘往下走。Echo 正面能数清五指，斜看时四指根前方出现一条抬高的掌缘，平直指身上还有细横线。指间空白再多也解决不了台阶。</p><p><strong>优先重建</strong>　保留现有指长和张角，把掌缘拆成起伏的四个关节座。每个指根的两侧分别接相邻蹼谷，指腹加厚，指背收薄。细横线先查是独立饰条、法线缝还是几何高差。</p></article>
+<article><h3>04 与 14　/　两种过度</h3><p>04 手腕近似直筒，在掌心下缘突然变宽，掌轮廓偏球形，拇指根另起一块。14 的腕、掌、指更易区分，但多个指节外鼓、段间急收，掌心横沟很深。握持或屈指不能靠等距的节瘤来表现。</p><p><strong>分开处理</strong>　04 先铺斜楔形掌体，让小鱼际和拇指根分别回接腕口。14 保留弯指与长短差，减小每节半径反复变化，把褶沟局限在实际屈曲侧。</p></article></div>
+<h3>重点复核　/　Echo 的指根确实相交，交点在哪里？</h3>
+<div class="brief"><article><a href="images/rain-mesh.png"><img style="width:100%" alt="Rain 四指根求值网格" src="images/rain-mesh.png"></a><strong>Rain　·　边线随蹼谷转折</strong><p>从小指一侧向内看，指侧的长边逐渐变向，下方掌面横边也随指根高低错开。</p></article>
+<article><a href="images/echo-web.png"><img style="width:100%" alt="Echo 掌体和指根的侧缘" src="images/echo-web.png"></a><strong>Echo　·　掌面在指根前隆起</strong><p>注意左下方近侧手指的根部。掌缘和指侧形成突然的折角，关节处的短横条突出指身。</p></article>
+<article><a href="images/echo-mesh.png"><img style="width:100%" alt="Echo 对应三角边" src="images/echo-mesh.png"></a><strong>Echo　·　同角度叠线</strong><p>指身的三角带与掌面没有连续过渡。要修的是外轮廓上这段台阶。单独提高细分不能给两块网格补上共同的连接面。</p></article></div>
+<p>对 Echo 1.0 的 <code>echo.Skin</code> 另做了小范围三维复核。按顶点坐标归并，掌腕为一块，五根手指各为独立分件。五指均切入掌体，三个相邻指对也有表面交线。<strong>所查相邻指交点都落在掌体内部。</strong> 这是根部内嵌的证据，不能据此给外露指段判穿模。</p>
+<div class="scroll"><table><thead><tr><th>邻指对</th><th>严格交叉三角对</th><th>距腕参考点的轴向投影</th><th>掌体内的交点样本</th></tr></thead><tbody><tr><td>小指与无名指</td><td>37</td><td>90.76–106.00 mm</td><td>37 / 37</td></tr><tr><td>无名指与中指</td><td>36</td><td>94.52–113.87 mm</td><td>36 / 36</td></tr><tr><td>中指与食指</td><td>32</td><td>94.67–112.95 mm</td><td>32 / 32</td></tr></tbody></table></div>
+<p class="small">只查基准姿右手。先以 1 和 10 微米网格分别归并顶点，两档结果一致。相交统计按边严格穿过另一三角形内部计，忽略共面、沿边或端点接触。掌体每边有两个关联面后，用三向射线奇偶一致性复核去重交点。数值是沿手轴的位置，不是穿入深度。未证明整条交线和所有动作都在掌内。<a href="echo-sections.json">明细</a> · <a href="process/echo_sections.py">复核脚本</a></p>
+<details open><summary>Oath 单独验拳型　/　需要什么证据才能判定穿插</summary><p>背侧能读到指节排布，掌侧被拇指、半指手套和弯指覆盖。斜视看大拇指横压的位置与拳峰之间很近，露出的指尖长短不同。先核实拇指是否包在食指和中指的外侧，再调指腹压扁量与手套开口厚度。不要为了让五指都露出来而拆散拳型。</p>
+<p>在原工程中沿食指与中指间做两至三刀截面，标记手套、掌、各指及指甲的归属。检查连通边、非邻接三角面交线和内外关系，再对照掌心、掌背及斜视。拇指贴指侧、指甲嵌指腹和袖口包腕先视为设计接触。只有非预期跨面或连续错误连桥才列为结构问题。此页没有替这一步给出通过结论。</p></details></section>
+<section id="faces"><h2><small>03</small>眼皮需要厚度，笑容需要脸颊一起抬起</h2><p>同一脸宽下，对照眉下平面、眼球包覆、口角回折和下颌侧影。深眼窝、闭眼和夸张表情都可能是设计。先沿轮廓找体积变化，再检查暗线从哪里来。</p>
+<a class="plate" href="face.png" target="_blank"><img loading="lazy" alt="七个角色的正脸、侧脸、眼睑和口角" src="face.png"></a><p class="small">根据头部朝向调整相机。局部按脸宽定尺度，头顶发束会超出脸部画幅，全身图保留完整轮廓。镜片和角膜不作不透明遮挡。眼内图案的有无不能用来评判表情完成度。</p>
+<div class="brief">
+<article><h3>上睑接眉弓</h3><p>Rain 上眼皮有可见厚度，下睑外侧渐入脸颊。Snow 眼窝更深，眼球周围的形体比眉毛下面的单条线更宽。Ellie 只用大眼面和细边界，同样能读出眉眼关系。</p><p><strong>04、14</strong>　两端收尖的细边和上方的多条平行线抢眼。先以眼球曲率做上下睑弧面，外眼角埋进眶侧，闭眼时让下睑和颧部一起抬升。检查斜视下有没有独立浮起的线。</p></article>
+<article><h3>镜框与眼型</h3><p>Echo 的圆框套着尖长眼型，侧面镜框与鼻尖距离很显眼。Oath 粗眉、眼睑和胡须把面中部压得很紧。两人都有明确个性，但一只眼周围的层层硬边容易互相抵消。</p><p><strong>先调主块</strong>　保持镜框与眉斜率，先查眼球、眶下缘到颊峰的连续剖线。用低角度侧光复核眼尾上翘是否真的带起脸颊。再恢复材质判断线条是否需要减弱。</p></article>
+<article><h3>口角和下颌</h3><p>Echo 的笑口轮廓像规整的弧形带。Oath 从侧面看，下巴大幅向前伸，正面上下排牙像两条平行块带。04 的笑口和 14 的张口状态差异很大，不能拿工作室中性嘴的开合量作标准。</p><p><strong>保留夸张</strong>　先让牙弓回转，后牙逐步藏入口角。口轮匝肌外侧过渡到被挤起的颊肉，用下唇下方的凹面分开下巴与嘴。以侧影和三分之四视角检查笑容，无需改成写实脸。</p></article></div></section>
+<section id="forms"><h2><small>04</small>肩、肘、膝，先让关节有明确方向</h2><p>前三列接近横展基准姿。正侧背按原文件坐标命名，04 正面图是横向跑姿，14 是站定庆祝，Echo 和 Oath 是可动模型的静态基准姿。姿态不同，比较的是体块如何组织，不能推断动作中的受力或稳定性。</p>
+<a class="plate" href="body.png" target="_blank"><img loading="lazy" alt="完整着装的正面、侧面、背面与肩胸髋膝局部" src="body.png"></a>
+<div class="brief">
+<article><h3>肩颈、胸廓与装备</h3><p>Rain 围巾垂线、Snow 领口到胸廓的坡面和 Ellie 衣领与腰包分出不同层次。Oath 的背箱侧面突出，颈部又被下颌遮住，正面两边肩块与带扣争夺视线。</p><p><strong>Oath</strong>　把胸廓、肩峰、三角肌分别定位，留出颈侧到锁骨的斜坡。背带跟胸廓弯，扣件留厚度。用侧面核对箱体贴背位置和肩带受力，不靠正面加明暗线。</p></article>
+<article><h3>袖子与肘的方向</h3><p>Ellie 的大袖口和细手臂分界鲜明。Echo 的宽袖沿手臂出现几段相近的圆鼓，袖口附近也较厚，肘尖和肘窝不易分辨。Oath 的袖缘、护臂和腕套能分辨，但外轮廓容易连成一排环形件。</p><p><strong>Echo</strong>　先定肘尖和内侧折点，外侧布料从肩峰向肘尖拉直，内侧只留一组压褶。预留袖口包腕的实体厚度，再检查放下和抬起手臂时是否挤穿。</p></article>
+<article><h3>髋膝、脚与读图</h3><p>14 的腹部和裤裆有明显对角褶，膝部和袜口也有连续硬折。Echo 的腿袋、鼓裤、膝下收束挤在一起。04 在正面有大跨步，转到侧面两腿投影大幅重合。Ellie 腿极细，不能当作写实膝盖标准。</p><p><strong>先验侧影</strong>　用髂嵴、膝盖骨、踝骨确定大腿和小腿的朝向。让布料顺拉力点出褶，腿袋下缘避开膝窝。着地检查另取鞋底最低点和支撑面，跑姿不能按双脚落地判定。</p></article></div>
+<p class="small">主要返工顺序建议为 Echo 指根与掌体、04 掌腕、Oath 嘴角与下颌。随后处理 Echo 宽袖的弯折与 Oath 肩带。先用同一组镜头复看，再在项目目标距离和真实姿态验证。没有对任何模型执行修改。</p></section>
+
+<section id="how"><h2><small>05</small>量尺、取景和可复核范围</h2>
+<div class="scroll"><table><thead><tr><th>本地数据</th><th>掌宽 W</th><th>面宽 F</th><th>高度 H</th><th>可比范围</th></tr></thead><tbody><tr><td>Rain</td><td>≈ 79</td><td>≈ 239</td><td>1648.8</td><td>围巾遮颈，手为静态原姿</td></tr><tr><td>Snow</td><td>≈ 97</td><td>≈ 255</td><td>1861.3</td><td>衬衫遮肩，不调整绑定</td></tr><tr><td>Ellie</td><td>≈ 66</td><td>≈ 299</td><td>1560.4</td><td>旧版角色，不评粒子发</td></tr><tr><td>04 Bolt</td><td>≈ 98</td><td>≈ 160</td><td>1848.5</td><td>回头姿态，不和张掌同分</td></tr><tr><td>14 v4</td><td>≈ 97</td><td>≈ 179</td><td>1843.6</td><td>举臂庆祝定格，不测变形</td></tr><tr><td>Echo</td><td>≈ 96</td><td>≈ 302</td><td>2000.3</td><td>忽略透明镜片，保留框体</td></tr><tr><td>Oath</td><td>≈ 200</td><td>≈ 354</td><td>2258.6</td><td>戴套握拳，不评张指间隙</td></tr></tbody></table></div>
+<p class="small">量尺单位为源数据的毫米换算值，不能当作真人尺寸。W、F 是用于构图的近似标尺，H 取着装网格竖直包围盒，包含鞋底和头顶可见分件。每个视角的中心、正交宽度、基向量及文件摘要都收在 <a href="manifest.json">取景清单</a>。</p>
+<details open><summary>同尺度怎样实现</summary><ol>
+<li>统一坐标为 Y 向上、Z 朝前。外模用静态求值网格，内模用 GLB 本地基准顶点，保持原始表情和穿戴。右手以腕至中指根为上方向，掌心朝观察者时拇指侧在画面右方。用手骨位置或模型定位点定轴，按指根后方的掌缘估宽。在四指根部附近取横截，避开侧出的拇指。04 窄缝之前的掌缘跨度约 0.531 W + 0.470 W，Echo 约 0.501 W + 0.505 W。14 原参考点左右不均，画面中心沿横轴平移约 0.237 W。Oath 取包手外宽，误差更大。截面仅为定标辅助，抽样点分段不代表独立手指数量。</li>
+<li>整手正交边长 2.64 W，掌心、掌背、斜视 42° 同一中心。局部切换到 1.03 W，线框复用对应指根视图的同一深度缓冲算法。只在局部使用深度窗口隔开身体，腕口裁切不要当成断面。</li>
+<li>正侧脸以面部朝向校准，保留表情。眼与嘴分别用 0.55 F 和 0.63 F，不随局部大小重缩放。全身正侧背用 1.30 H，肩胸与髋膝用 0.51 H 和 0.53 H。站姿、头身比和鞋底高度都不改。</li>
+<li>同一相机空间左上主光、右侧轮廓光、插值法线和轻度屏幕空间接触明暗。无贴图、真实阴影或物理透明。灰模能看形体转折，深色线也可能来自法线、阴影增强、边界与遮挡。无法仅据此裁定凹陷、粘连、穿模、权重或动作质量。</li>
+<li>外模取视口求值边，细分限一级，保留服装遮罩。未执行脚本驱动，原作的动态细节、粒子发、角膜和高光未完整呈现。GLB 画导出三角边，包含三角化对角线和分件边界。两者的线密度不能直接比较。</li>
+</ol></details>
+<p><a href="process/README.md">本机复做步骤</a>　·　<a href="process/extract.py">静态抽取</a>　·　<a href="process/geometry.py">正交与深度计算</a>　·　<a href="process/sheet.py">拼版</a></p></section></main>
+<footer id="source"><div><h2>本地来源与署名</h2>
+<p>作品作者元数据为 Blender Studio，发布人为 Demeter Dzadik。以下工作室图为 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权下的本地衍生检视图。变更包含静态求值、轴向换算、灰模投影、局部裁切、线框及并排排版。原工程未改动，工作室未为本评审背书。<a href="https://studio.blender.org/remixing/">工作室使用说明</a> · <a href="../../../../.runs/next_fighters/pro_reference/README.md">本机原件索引及核验</a></p>
+<p><a href="https://studio.blender.org/characters/rain/v4/">Rain Rig (CC) Blender Foundation | studio.blender.org</a>　·　rain_v34.blend　·　<a href="https://studio.blender.org/blog/introducing-rain/">Julien Kaspar 建模，Demeter Dzadik 绑定</a></p>
+<p><a href="https://studio.blender.org/characters/snow/v5/">Snow Rig (CC) Blender Foundation | studio.blender.org</a>　·　Snow v4.3/snow_v4.3.blend 与 33 张同级纹理　·　<a href="https://studio.blender.org/blog/introducing-snow/">Julien Kaspar 设计建模，Demeter Dzadik 绑定</a></p>
+<p><a href="https://studio.blender.org/characters/ellie/v1/">Ellie — Sprite Fright, Blender Studio, © Blender Foundation, CC BY 4.0</a>　·　ellie_v01.blend　·　<a href="https://studio.blender.org/projects/sprite-fright/production-log/122/">Ricky Nierva 早期设计</a>，<a href="https://studio.blender.org/blog/no-fingernails-3d-artist-julien-kaspar-on-character-design/">Julien Kaspar 造型访谈</a>。官方建议 3.3–3.6，本页用 5.3.1 读取，发型与驱动表现不作原作质量判断。</p>
+<p>项目对照为 04 ready 旧 Bolt、14/v4 Ronaldo、Echo 与 Oath 正式 1.0。前两者仅为独立静态作品。全部原件仅在本地读取，页面无需网络，不含模型或可动数据。</p></div></footer>
+<script>
+const labels={rain:'Rain',snow:'Snow',ellie:'Ellie','04':'04 · Bolt 旧版','14':'14 · Ronaldo v4',echo:'Echo 1.0',oath:'Oath 1.0'};
+const views={back:'掌背',palm:'掌心',angle:'斜视',web:'指根',mesh:'同位线框',face:'正脸',profile:'侧脸',eye:'眼睑',lip:'口角',front:'全身',side:'侧面',rear:'背面',chest:'肩胸',knee:'髋膝'};
+const el=id=>document.getElementById(id);
+let active='palm';
+const tips={
+back:'2.64 W　·　沿四指背的中线往下找掌骨，再看尺侧能否顺着掌缘收进手腕。',
+palm:'2.64 W　·　看拇指根与小指侧肉垫是否围出掌心浅窝。折痕本身不能代替这个体积。',
+angle:'2.64 W　·　从拇指侧看指腹的高度差。这里会有正常遮挡，须与掌心图联读。',
+web:'1.03 W　·　从小指侧斜看向指根。看指侧如何进入蹼底，注意内侧手指会被近侧挡住。',
+mesh:'1.03 W　·　与上一格同机位。先找指根处的转向和收束，线条挤成一片时只读外轮廓。',
+face:'1.70 F　·　比较眉弓到眼睑、颊峰到嘴角的高低，勿用头饰大小判断面宽。',
+profile:'1.70 F　·　沿唇峰、下唇凹面、下巴走一遍。确认夸张轮廓有连续的下颌支撑。',
+eye:'0.55 F　·　找内外眼角收口的地方，辨认厚实的眼皮和只靠线条勾出的边。',
+lip:'0.63 F　·　看牙弓如何隐入口角。大笑模型的嘴角可能超出统一画幅，请连同正脸查看。',
+front:'1.30 H　·　正侧背是模型坐标，04 的跑动方向横过画面。看第一眼能否找到双手、双脚与重心。',
+side:'1.30 H　·　画面深度被压平，04 的跨步及配件会重叠。结合正面和背面确认。',
+rear:'1.30 H　·　比较肩背外缘、腰线和道具的覆盖范围。头发和背箱均计入轮廓。',
+chest:'0.51 H　·　从颈窝、肩峰到袖口逐段看，检查装备是否盖住肩臂关节。',
+knee:'0.53 H　·　先看布料受力方向，再看口袋下方的膝盖是否有弯曲空间。'};
+function show(){el('pin').textContent=tips[active];for(const [key,where] of [['left','a'],['right','b']]){
+ const k=el(key).value,p=el(where),t=labels[k]+'　·　'+views[active];
+ p.href='images/'+k+'-'+active+'.png';p.children[0].textContent=t;p.children[1].alt=t;p.children[1].src=p.href;
+}
+for(const b of el('views').children){b.classList.toggle('active',b.dataset.view===active);b.setAttribute('aria-pressed',b.dataset.view===active)}
+el('lens').textContent=active==='mesh'?'同位可见边。电影模型为求值网格边，GLB 为导出三角边。不能以此还原控制笼。':(['palm','back','angle','web'].includes(active)?'右手按近似掌宽对齐。Oath 为带套握拳，不能和张掌逐指比较。':(['face','profile','eye','lip'].includes(active)?'以近似脸宽对齐。表情、年龄、比例和遮挡不同。':'按可见高度对齐。保留各自静态姿态，无地面和运动轨迹。'));
+}
+for(const side of ['left','right']){for(const k of ['rain','snow','ellie','04','14','echo','oath'])el(side).add(new Option(labels[k],k));el(side).onchange=show}
+for(const [k,v] of Object.entries(views)){let b=document.createElement('button');b.dataset.view=k;b.textContent=v;b.onclick=()=>{active=k;show()};el('views').appendChild(b)}
+for(const b of document.querySelectorAll('[data-pair]'))b.onclick=()=>{[el('left').value,el('right').value,active]=b.dataset.pair.split(',');show()};
+el('left').value='snow';el('right').value='04';show();
+</script></html>

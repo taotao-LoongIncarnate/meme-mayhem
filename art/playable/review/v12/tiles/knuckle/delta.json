@@ -1,0 +1,473 @@
+{
+ "old": "774728c79efd580ef540414d3af11424b56173b36d1a344f009b1245a0f0e577",
+ "current": "b51f875fb5c7700ca8d4992d5d87132c3dc7b43ebbd6d2fa657aa960ea9c11fe",
+ "old_meshes": {
+  "0": [
+   "01 • Malar plane, sockets, nose, chin",
+   "42bab033680b5cea08073aad30c1f2b8df300643ecf57d7df60021792a013255"
+  ],
+  "1": [
+   "02 • Helix and antihelix",
+   "854288ab7f871095970df0a27a4e306812bfa0306d81668e3f4d87ce52449b8c"
+  ],
+  "2": [
+   "03 • Smile creases and raised brows",
+   "32f879829651d1a1e015ef37ff06eb7c1cd8e24813526113138b9e661a94f754"
+  ],
+  "3": [
+   "04 • Laugh",
+   "33a028276878efbea155db0cb2d2fc0dcacbc2987315c4cfde8d2e28efcbba9c"
+  ],
+  "4": [
+   "05 • Enamel",
+   "7be0731c5136f9c12109e6864402467aa99ff82325ecec28f0a54ad65e27cfd0"
+  ],
+  "5": [
+   "06 • Hairline",
+   "af30c1ac047ed4ed08f4400a8d66b41cf0445cfb8a01a8c7d1a1384eac83caff"
+  ],
+  "6": [
+   "07 • Short coils",
+   "ad0937457c688810ebe1cf33a29f119761fcafcf7833f81001fb44df6ce52281"
+  ],
+  "7": [
+   "08 • Tapered chin and moustache",
+   "8bc10263b1d5182a6795b4f8ce91512a38843df09cb8cb2996216ff46a9ebaa7"
+  ],
+  "8": [
+   "09 • Trapezius and neck",
+   "0732e3d7df40f2f1f6fc4c4cb8eec4ac7e6fbb924a266d65a0cfc683af05313a"
+  ],
+  "9": [
+   "10 • Sprinter singlet",
+   "ed5b6dcf2a1fad10a974863df24381db515872358558dd7ed489ca53580fde2c"
+  ],
+  "10": [
+   "11 • Taped neckline and arm openings",
+   "3f7a6e1d774e81f88fe2e2187893cb77d214a9303459c9781c525716c40abcdf"
+  ],
+  "11": [
+   "12 • Side gussets and sprint slashes",
+   "aac55f74153ac98b86b77b93acb98f541f1cb996b81a71d7a2156d975eba9506"
+  ],
+  "12": [
+   "13 • Race paper and emerald strip",
+   "fb5adfdd7f0c1336c4275f11b4ea60f89e993f8d434831e1e779c9cb5470386b"
+  ],
+  "13": [
+   "14 • Pins and BOLT lettering",
+   "dc2e2612431072b7537c64a5b2879090051c8ad580d39346e3b1d3d33281b547"
+  ],
+  "14": [
+   "15 • Right arm, triceps and trailing hand",
+   "2a70e85763db995b04a60a7b8ca2fef679234eeb14fa330b16f6339a061adb79"
+  ],
+  "15": [
+   "17 • Left arm and loose fist",
+   "25b07ae897d19b3f3f05c96e02866543fcf4b53972c1cbd7df30244e056a849c"
+  ],
+  "16": [
+   "19 • High knee and medial calf",
+   "b485ef68f56d5d4e054e9444d94c4f4680da3a53dbc16c77ab511ee551a6c446"
+  ],
+  "17": [
+   "20 • Extended thigh, calf and Achilles",
+   "a31cf1614b69d2503d7a7bc1863ded095976d633e257b14ae4a505e45b7b1c3b"
+  ],
+  "18": [
+   "21 • Racing shorts",
+   "29e9a1ab2d0bb1cf350d5e4becf38ca0bbd7fdb8386bc12501c407e2885c5e5b"
+  ],
+  "19": [
+   "22 • Cuff -1",
+   "b4634099cbc0c4512132810e3602356c822cb2a22aeb951c10dd0ae0cfd2b53b"
+  ],
+  "20": [
+   "23 • Fast stripe -1",
+   "6e323a1c67616bbd3eac7fc5bc861ed84c5481a7112cf6db6f12aeec77cd5e8e"
+  ],
+  "21": [
+   "22 • Cuff 1",
+   "23fe82a6c4628efdad42f1801657235411d9b9472034621fd0117574bc8258a0"
+  ],
+  "22": [
+   "23 • Fast stripe 1",
+   "0cd2faa64a70e62c6cfa4937966b66babca6e9b9b20beee8385991506191ced3"
+  ],
+  "23": [
+   "24 • Spike plate -1",
+   "1f4b39fb9510825f69e177a474ef450683b9395e944ade3518a3091d5b1db344"
+  ],
+  "24": [
+   "25 • Red mesh upper -1",
+   "172fdaa0ddb7c1fe139e1541172a70e24d6dea3e6195e577ad08005adb86e973"
+  ],
+  "25": [
+   "26 • Heel, vamp and contrast wings -1",
+   "ca111c59136b9c95d35025d91213adda4622af315848737b88edbf9aea58b822"
+  ],
+  "26": [
+   "27 • Tongue and crossed laces -1",
+   "84f5f3757b48eead9ecd2320d6bbe5428c71c57a67b71a99cc1d69403862c762"
+  ],
+  "27": [
+   "28 • Pins -1",
+   "fa9b323ed6475801ef91e5d07cc87f37be1a2cc2fa735030f726144c905ac886"
+  ],
+  "28": [
+   "24 • Spike plate 1",
+   "fc081d05d3a9bdc8ce273b53d3c43692f3e5f7fee69cf3e4cba8701f254459da"
+  ],
+  "29": [
+   "25 • Red mesh upper 1",
+   "970a94471745b7d66beaa88ff9104b6b769f1ebac40a86ddfaf22a1f85473957"
+  ],
+  "30": [
+   "26 • Heel, vamp and contrast wings 1",
+   "c1a43a180e413c3d44ea0dfd4c7bce130d0bd96a1580517531374c388adc05bb"
+  ],
+  "31": [
+   "27 • Tongue and crossed laces 1",
+   "04bfd6d76b0489aac2c26583c32c436e07bfd8d6450fce4c0d4ad8fe3708070b"
+  ],
+  "32": [
+   "28 • Pins 1",
+   "bbd1d517a117ba8c321876d02807dfc19c1961654d6f0cfd572a1a83cb7600a6"
+  ]
+ },
+ "meshes": {
+  "0": [
+   "01 • Malar plane, sockets, nose, chin",
+   "42bab033680b5cea08073aad30c1f2b8df300643ecf57d7df60021792a013255"
+  ],
+  "1": [
+   "02 • Helix and antihelix",
+   "854288ab7f871095970df0a27a4e306812bfa0306d81668e3f4d87ce52449b8c"
+  ],
+  "2": [
+   "03 • Smile creases and raised brows",
+   "32f879829651d1a1e015ef37ff06eb7c1cd8e24813526113138b9e661a94f754"
+  ],
+  "3": [
+   "04 • Laugh",
+   "33a028276878efbea155db0cb2d2fc0dcacbc2987315c4cfde8d2e28efcbba9c"
+  ],
+  "4": [
+   "05 • Enamel",
+   "7be0731c5136f9c12109e6864402467aa99ff82325ecec28f0a54ad65e27cfd0"
+  ],
+  "5": [
+   "06 • Hairline",
+   "af30c1ac047ed4ed08f4400a8d66b41cf0445cfb8a01a8c7d1a1384eac83caff"
+  ],
+  "6": [
+   "07 • Short coils",
+   "ad0937457c688810ebe1cf33a29f119761fcafcf7833f81001fb44df6ce52281"
+  ],
+  "7": [
+   "08 • Tapered chin and moustache",
+   "8bc10263b1d5182a6795b4f8ce91512a38843df09cb8cb2996216ff46a9ebaa7"
+  ],
+  "8": [
+   "09 • Trapezius and neck",
+   "0732e3d7df40f2f1f6fc4c4cb8eec4ac7e6fbb924a266d65a0cfc683af05313a"
+  ],
+  "9": [
+   "10 • Sprinter singlet",
+   "ed5b6dcf2a1fad10a974863df24381db515872358558dd7ed489ca53580fde2c"
+  ],
+  "10": [
+   "11 • Taped neckline and arm openings",
+   "3f7a6e1d774e81f88fe2e2187893cb77d214a9303459c9781c525716c40abcdf"
+  ],
+  "11": [
+   "12 • Side gussets and sprint slashes",
+   "aac55f74153ac98b86b77b93acb98f541f1cb996b81a71d7a2156d975eba9506"
+  ],
+  "12": [
+   "13 • Race paper and emerald strip",
+   "fb5adfdd7f0c1336c4275f11b4ea60f89e993f8d434831e1e779c9cb5470386b"
+  ],
+  "13": [
+   "14 • Pins and BOLT lettering",
+   "dc2e2612431072b7537c64a5b2879090051c8ad580d39346e3b1d3d33281b547"
+  ],
+  "14": [
+   "15 • Right arm, triceps and trailing hand",
+   "83b185d584f09533da28ab323c44b16496eb17acc3a6d5e7c6541228b52f8602"
+  ],
+  "15": [
+   "17 • Left arm and loose fist",
+   "25b07ae897d19b3f3f05c96e02866543fcf4b53972c1cbd7df30244e056a849c"
+  ],
+  "16": [
+   "19 • High knee and medial calf",
+   "b485ef68f56d5d4e054e9444d94c4f4680da3a53dbc16c77ab511ee551a6c446"
+  ],
+  "17": [
+   "20 • Extended thigh, calf and Achilles",
+   "a31cf1614b69d2503d7a7bc1863ded095976d633e257b14ae4a505e45b7b1c3b"
+  ],
+  "18": [
+   "21 • Racing shorts",
+   "29e9a1ab2d0bb1cf350d5e4becf38ca0bbd7fdb8386bc12501c407e2885c5e5b"
+  ],
+  "19": [
+   "22 • Cuff -1",
+   "b4634099cbc0c4512132810e3602356c822cb2a22aeb951c10dd0ae0cfd2b53b"
+  ],
+  "20": [
+   "23 • Fast stripe -1",
+   "6e323a1c67616bbd3eac7fc5bc861ed84c5481a7112cf6db6f12aeec77cd5e8e"
+  ],
+  "21": [
+   "22 • Cuff 1",
+   "23fe82a6c4628efdad42f1801657235411d9b9472034621fd0117574bc8258a0"
+  ],
+  "22": [
+   "23 • Fast stripe 1",
+   "0cd2faa64a70e62c6cfa4937966b66babca6e9b9b20beee8385991506191ced3"
+  ],
+  "23": [
+   "24 • Spike plate -1",
+   "1f4b39fb9510825f69e177a474ef450683b9395e944ade3518a3091d5b1db344"
+  ],
+  "24": [
+   "25 • Red mesh upper -1",
+   "172fdaa0ddb7c1fe139e1541172a70e24d6dea3e6195e577ad08005adb86e973"
+  ],
+  "25": [
+   "26 • Heel, vamp and contrast wings -1",
+   "ca111c59136b9c95d35025d91213adda4622af315848737b88edbf9aea58b822"
+  ],
+  "26": [
+   "27 • Tongue and crossed laces -1",
+   "84f5f3757b48eead9ecd2320d6bbe5428c71c57a67b71a99cc1d69403862c762"
+  ],
+  "27": [
+   "28 • Pins -1",
+   "fa9b323ed6475801ef91e5d07cc87f37be1a2cc2fa735030f726144c905ac886"
+  ],
+  "28": [
+   "24 • Spike plate 1",
+   "fc081d05d3a9bdc8ce273b53d3c43692f3e5f7fee69cf3e4cba8701f254459da"
+  ],
+  "29": [
+   "25 • Red mesh upper 1",
+   "970a94471745b7d66beaa88ff9104b6b769f1ebac40a86ddfaf22a1f85473957"
+  ],
+  "30": [
+   "26 • Heel, vamp and contrast wings 1",
+   "c1a43a180e413c3d44ea0dfd4c7bce130d0bd96a1580517531374c388adc05bb"
+  ],
+  "31": [
+   "27 • Tongue and crossed laces 1",
+   "04bfd6d76b0489aac2c26583c32c436e07bfd8d6450fce4c0d4ad8fe3708070b"
+  ],
+  "32": [
+   "28 • Pins 1",
+   "bbd1d517a117ba8c321876d02807dfc19c1961654d6f0cfd572a1a83cb7600a6"
+  ]
+ },
+ "changed": [
+  14
+ ],
+ "views": {
+  "web": {
+   "center": [
+    -0.35672744078232044,
+    1.0212144887463301,
+    0.2678248055466456
+   ],
+   "span": 0.10094,
+   "axes": [
+    [
+     0.5369178460289267,
+     -0.2794973567304181,
+     -0.7959902349880728
+    ],
+    [
+     -0.10427822438306245,
+     -0.9582766516471476,
+     0.2661426512745508
+    ],
+    [
+     -0.837165024672659,
+     -0.059892290727946725,
+     -0.543661323781806
+    ]
+   ],
+   "z_limit": 0.13132000000000002,
+   "sha256": "ef74a3cda00b8067a2e2febfdbeb2dc11768fbf275f63e8413ffec0402158d03",
+   "actual_sha256": "28984f9c457b0a38f1c30ed297b0578cb40be29149dc88e73ab50c60798af0b9"
+  },
+  "mesh": {
+   "center": [
+    -0.35672744078232044,
+    1.0212144887463301,
+    0.2678248055466456
+   ],
+   "span": 0.10094,
+   "axes": [
+    [
+     0.5369178460289267,
+     -0.2794973567304181,
+     -0.7959902349880728
+    ],
+    [
+     -0.10427822438306245,
+     -0.9582766516471476,
+     0.2661426512745508
+    ],
+    [
+     -0.837165024672659,
+     -0.059892290727946725,
+     -0.543661323781806
+    ]
+   ],
+   "z_limit": 0.13132000000000002,
+   "sha256": "cc83019a60cb9a9bd9adaddc0c0b5adadc935f6bf04c923476d6c2e2d42ea42d",
+   "actual_sha256": "a93bee1ec501b8f82a2f1ae9a1bf1746e5d60beadfa47dff751941c220602157"
+  },
+  "front": {
+   "center": [
+    -0.1484021544456482,
+    0.9242522716522217,
+    0.017057716846466064
+   ],
+   "span": 2.4030559062957764,
+   "axes": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "z_limit": 20.0,
+   "sha256": "44511bb2950d37fb97e39913ae15cb38c3ad0d16d1230b82c488f1f3b8b57680",
+   "actual_sha256": "9f41b0d43494cabd94812b0d011951df13659945926ab851e11db7866efae13c"
+  },
+  "side": {
+   "center": [
+    -0.1484021544456482,
+    0.9242522716522217,
+    0.017057716846466064
+   ],
+   "span": 2.4030559062957764,
+   "axes": [
+    [
+     6.123233995736766e-17,
+     0.0,
+     -1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     6.123233995736766e-17
+    ]
+   ],
+   "z_limit": 20.0,
+   "sha256": "6f49de1f854de9658943bd207e424c744e7d10d82c25ddccabf30a116cbeb710",
+   "actual_sha256": "3409334505245f0e267608135a2b1596c8238d6f4152a7df13891a23167dc19e"
+  },
+  "rear": {
+   "center": [
+    -0.1484021544456482,
+    0.9242522716522217,
+    0.017057716846466064
+   ],
+   "span": 2.4030559062957764,
+   "axes": [
+    [
+     -1.0,
+     0.0,
+     1.2246467991473532e-16
+    ],
+    [
+     -0.0,
+     1.0,
+     0.0
+    ],
+    [
+     -1.2246467991473532e-16,
+     0.0,
+     -1.0
+    ]
+   ],
+   "z_limit": 20.0,
+   "sha256": "9227b771e5ff17a27f5457f7ab6209d3c3b22a3afa48eaff2c052d8d73f168fd",
+   "actual_sha256": "f5a7eab33f1dd684d265bc2b5d0f0df296054e81cf833e821e23d73e39d34e66"
+  },
+  "chest": {
+   "center": [
+    0.055,
+    1.2495890855789185,
+    0.017057716846466064
+   ],
+   "span": 0.9427373170852661,
+   "axes": [
+    [
+     0.9271838545667874,
+     0.0,
+     -0.374606593415912
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.374606593415912,
+     0.0,
+     0.9271838545667874
+    ]
+   ],
+   "z_limit": 20.0,
+   "sha256": "316927bef2eafe4c445e0ab322924b7f328c223667c3a78468fd8e479c1eaf4b",
+   "actual_sha256": "b7491105157a1beb8c00cde436831b92f9d0c3bbfe4d5c6c8161bd02219a486f"
+  },
+  "knee": {
+   "center": [
+    0.055,
+    0.6654616594314575,
+    0.017057716846466064
+   ],
+   "span": 0.979707407951355,
+   "axes": [
+    [
+     0.9510565162951535,
+     0.0,
+     0.3090169943749474
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     -0.3090169943749474,
+     0.0,
+     0.9510565162951535
+    ]
+   ],
+   "z_limit": 20.0,
+   "sha256": "afdfcddb33e5a53e6126f1fda7b414a033a3e9c8133770f4feffae44f31bce0d",
+   "actual_sha256": "82f7a0ae65e718f8adc48f1e4cee38f6a391bd279d6f2db9750c929722f2073e"
+  }
+ }
+}

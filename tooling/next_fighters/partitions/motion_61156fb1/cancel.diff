@@ -1,0 +1,21 @@
+--- before/visual/fighter_motion.gd
++++ after/visual/fighter_motion.gd
+@@ -330,6 +330,18 @@
+ 					limit = .31+.018*brace
+ 		p.stop = minf(p.stop,maxf(limit,gap-margin))
+ 	_reaction(p,f,dt)
++	# Take the mitt off the cheek on a close cancel. Let the elbow
++	# follow the returning glove over two beats. Hold the lane during
++	# the non-striking vow; unwind before a rushing punch goes live.
++	if _oath and f.chain>0 and f.move in ["vow","rush"] and gap<1.62 and is_finite(p.stop):
++		var wind := float(MOVES[f.move][0])
++		var fold := 1.0-smoothstep(1.03,1.62,gap)
++		if f.move=="rush":
++			fold *= 1.0-smoothstep(.25,.95,float(f.frame)/wind)
++		var tuck := lerpf(0.56,1.0,smoothstep(0.0,2.65,float(f.frame)))*fold
++		p.stop = lerpf(p.stop,minf(p.stop,maxf(0.535,gap-.398)),fold)
++		p.inside = maxf(p.inside,0.86*tuck)
++		p.guard_lane = maxf(p.guard_lane,tuck)
+ 	_solve(p)
+ 	_face(p)
+ 

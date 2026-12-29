@@ -1,0 +1,2919 @@
+{
+ "versions": {
+  "sixth": "25aae6aa1f96b0344e2c7299fad3892abd1c6088fcaee72ed8aa7e4462bffb0a",
+  "eighth": "52d977132a92420d2c80650df52d9c1462657d3e852626d089438217dbc1eac4"
+ },
+ "samples": {
+  "eighth_lightnext_195": {
+   "source": [
+    [
+     "eighth.tsv.lightnext_0_0.195.json",
+     "e7f944f09c1aced2cdebc516ec6d6775e92aa27b5ef7f6742648c41d33ef5d17"
+    ],
+    [
+     "eighth.tsv.lightnext_1_0.195.json",
+     "6274d2dcbf5884e1c316d19654fba6e0edcb59ed75f4378fd80b1c9ed5f3a361"
+    ]
+   ],
+   "state": [
+    [
+     "light",
+     0
+    ],
+    [
+     "guard",
+     29
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 414,
+      "hand_in_front_px": 325,
+      "glove_in_front_px": 89
+     },
+     "camera_error_px": 8.197116786167274e-05,
+     "unique_glove_positions": 2072,
+     "inside": 401,
+     "source_tick": 195,
+     "oath": [
+      "light",
+      0
+     ],
+     "echo": [
+      "guard",
+      29
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 414,
+      "hand_in_front_px": 325,
+      "glove_in_front_px": 89
+     },
+     "camera_error_px": 8.294237937674575e-05,
+     "unique_glove_positions": 2072,
+     "inside": 401,
+     "source_tick": 195,
+     "oath": [
+      "light",
+      0
+     ],
+     "echo": [
+      "guard",
+      29
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {
+    "hand.R": 112,
+    "thumb.R": 289
+   },
+   "deepest_checked": {
+    "vertex": 10944,
+    "region": "thumb.R",
+    "all_inside_tested": false,
+    "samples": 81,
+    "depth": 77.77588212061548,
+    "point0": [
+     5215.837969452659,
+     1328.29518592051,
+     -38.25849001294035
+    ],
+    "nearest0": [
+     5265.234643319361,
+     1364.1877077659606,
+     9.916019077661417
+    ],
+    "pixel0": [
+     671.6895100921155,
+     314.03203932228763
+    ],
+    "pixel1": [
+     608.3104899078845,
+     314.03203932228763
+    ]
+   }
+  },
+  "eighth_lightnext_199": {
+   "source": [
+    [
+     "eighth.tsv.lightnext_0_0.199.json",
+     "d71fc24e7dc3ccab8e41c43f7284897ff947a8e25c0651e25fd5d1649c5e329c"
+    ],
+    [
+     "eighth.tsv.lightnext_1_0.199.json",
+     "de4f33afa4698aa7af7391a64062d0345698348da0f0f75442d74fef1a37082e"
+    ]
+   ],
+   "state": [
+    [
+     "light",
+     4
+    ],
+    [
+     "guard",
+     33
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 621,
+      "hand_in_front_px": 532,
+      "glove_in_front_px": 89
+     },
+     "camera_error_px": 6.689257979119823e-05,
+     "unique_glove_positions": 2072,
+     "inside": 403,
+     "source_tick": 199,
+     "oath": [
+      "light",
+      4
+     ],
+     "echo": [
+      "guard",
+      33
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 621,
+      "hand_in_front_px": 532,
+      "glove_in_front_px": 89
+     },
+     "camera_error_px": 7.70901290824396e-05,
+     "unique_glove_positions": 2072,
+     "inside": 403,
+     "source_tick": 199,
+     "oath": [
+      "light",
+      4
+     ],
+     "echo": [
+      "guard",
+      33
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {
+    "hand.R": 114,
+    "thumb.R": 289
+   },
+   "deepest_checked": {
+    "vertex": 10912,
+    "region": "thumb.R",
+    "all_inside_tested": false,
+    "samples": 81,
+    "depth": 66.52015604585085,
+    "point0": [
+     5216.11979805659,
+     1313.7385813741353,
+     -33.980778630339884
+    ],
+    "nearest0": [
+     5257.164230706975,
+     1346.547907602339,
+     6.80934053133555
+    ],
+    "pixel0": [
+     671.9627884405581,
+     314.8156352334632
+    ],
+    "pixel1": [
+     608.0372115594419,
+     314.8156352334632
+    ]
+   }
+  },
+  "eighth_lightnext_200": {
+   "source": [
+    [
+     "eighth.tsv.lightnext_0_0.200.json",
+     "a3b6fb3d182548d83476875e0ccee2f05f8f5338e4cffe2efbb499e9cf9b7bed"
+    ],
+    [
+     "eighth.tsv.lightnext_1_0.200.json",
+     "174aacf1fef62fa577db146b36aa29cb88168cf856e2e627434a0bdd922fa86c"
+    ]
+   ],
+   "state": [
+    [
+     "light",
+     5
+    ],
+    [
+     "block",
+     0
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 600,
+      "hand_in_front_px": 426,
+      "glove_in_front_px": 174
+     },
+     "camera_error_px": 7.585470113955647e-05,
+     "unique_glove_positions": 2072,
+     "inside": 891,
+     "source_tick": 200,
+     "oath": [
+      "light",
+      5
+     ],
+     "echo": [
+      "block",
+      0
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 601,
+      "hand_in_front_px": 429,
+      "glove_in_front_px": 172
+     },
+     "camera_error_px": 8.325034458479057e-05,
+     "unique_glove_positions": 2072,
+     "inside": 891,
+     "source_tick": 200,
+     "oath": [
+      "light",
+      5
+     ],
+     "echo": [
+      "block",
+      0
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 4,
+   "regions_inside": {
+    "hand.R": 311,
+    "fingers.R": 291,
+    "thumb.R": 289
+   },
+   "deepest_checked": {
+    "vertex": 10912,
+    "region": "thumb.R",
+    "all_inside_tested": false,
+    "samples": 81,
+    "depth": 105.70677239220461,
+    "point0": [
+     5181.953913803689,
+     1211.1933278878091,
+     -27.468613981989076
+    ],
+    "nearest0": [
+     5247.153037243227,
+     1246.9837268251408,
+     47.6449225889903
+    ],
+    "pixel0": [
+     660.9401595172928,
+     335.4816434510386
+    ],
+    "pixel1": [
+     617.057207708661,
+     335.16492400933413
+    ]
+   }
+  },
+  "eighth_lightnext_204": {
+   "source": [
+    [
+     "eighth.tsv.lightnext_0_0.204.json",
+     "252e194f9dac8a7dccc44bb07c88840252934ac055276cb0c3a0dd34984d4fa4"
+    ],
+    [
+     "eighth.tsv.lightnext_1_0.204.json",
+     "aaf92a93c41926b263c269e57bc2cb8e3a17aadd9ef5a5a2b6f446f0b8122c7c"
+    ]
+   ],
+   "state": [
+    [
+     "light",
+     5
+    ],
+    [
+     "block",
+     0
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 605,
+      "hand_in_front_px": 430,
+      "glove_in_front_px": 175
+     },
+     "camera_error_px": 8.80527266417657e-05,
+     "unique_glove_positions": 2072,
+     "inside": 891,
+     "source_tick": 204,
+     "oath": [
+      "light",
+      5
+     ],
+     "echo": [
+      "block",
+      0
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 605,
+      "hand_in_front_px": 430,
+      "glove_in_front_px": 175
+     },
+     "camera_error_px": 6.691698422645046e-05,
+     "unique_glove_positions": 2072,
+     "inside": 891,
+     "source_tick": 204,
+     "oath": [
+      "light",
+      5
+     ],
+     "echo": [
+      "block",
+      0
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {
+    "hand.R": 311,
+    "fingers.R": 291,
+    "thumb.R": 289
+   },
+   "deepest_checked": {
+    "vertex": 10912,
+    "region": "thumb.R",
+    "all_inside_tested": false,
+    "samples": 81,
+    "depth": 105.70677239220461,
+    "point0": [
+     5181.953913803689,
+     1211.1933278878091,
+     -27.468613981989076
+    ],
+    "nearest0": [
+     5247.153037243227,
+     1246.9837268251408,
+     47.6449225889903
+    ],
+    "pixel0": [
+     664.5715880120432,
+     336.3285372887594
+    ],
+    "pixel1": [
+     615.4284119879568,
+     336.3285372887594
+    ]
+   }
+  },
+  "eighth_lightnext_211": {
+   "source": [
+    [
+     "eighth.tsv.lightnext_0_0.211.json",
+     "dee188cb5694eb83de8670039c0778075cd2134f175ac6e991ab52f4dafe3c71"
+    ],
+    [
+     "eighth.tsv.lightnext_1_0.211.json",
+     "6aa567102e0dbbb3c671b660317688a9ad76695d5216b31b9528c3eadfe71d62"
+    ]
+   ],
+   "state": [
+    [
+     "light",
+     12
+    ],
+    [
+     "block",
+     7
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 504,
+      "hand_in_front_px": 62,
+      "glove_in_front_px": 442
+     },
+     "camera_error_px": 7.820569583471262e-05,
+     "unique_glove_positions": 2072,
+     "inside": 1911,
+     "source_tick": 211,
+     "oath": [
+      "light",
+      12
+     ],
+     "echo": [
+      "block",
+      7
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 504,
+      "hand_in_front_px": 62,
+      "glove_in_front_px": 442
+     },
+     "camera_error_px": 7.378179809042136e-05,
+     "unique_glove_positions": 2072,
+     "inside": 1911,
+     "source_tick": 211,
+     "oath": [
+      "light",
+      12
+     ],
+     "echo": [
+      "block",
+      7
+     ]
+    }
+   ],
+   "gap_mm": 958.5806368963877,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {
+    "hand.R": 596,
+    "fingers.R": 1026,
+    "thumb.R": 289
+   },
+   "deepest_checked": {
+    "vertex": 10906,
+    "region": "thumb.R",
+    "all_inside_tested": false,
+    "samples": 84,
+    "depth": 96.12080997994487,
+    "point0": [
+     5178.262039350969,
+     1308.5133724348914,
+     -5.663642843532157
+    ],
+    "nearest0": [
+     5174.898822958407,
+     1227.5740830131715,
+     -57.40076988596214
+    ],
+    "pixel0": [
+     669.6210470499196,
+     315.3802305941111
+    ],
+    "pixel1": [
+     610.3789529500804,
+     315.3802305941111
+    ]
+   }
+  },
+  "eighth_lightnext_213": {
+   "source": [
+    [
+     "eighth.tsv.lightnext_0_0.213.json",
+     "bf704e9206d6850fa860304ff86ca8cdbe3f37c5b4bcee8868df8251d1939b5b"
+    ],
+    [
+     "eighth.tsv.lightnext_1_0.213.json",
+     "29062252e1dd468a2888b7f1ae4bd12dbcf6babf94b4a7ec8bd1dd2d2e659dfe"
+    ]
+   ],
+   "state": [
+    [
+     "light",
+     14
+    ],
+    [
+     "block",
+     9
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 464,
+      "hand_in_front_px": 138,
+      "glove_in_front_px": 326
+     },
+     "camera_error_px": 8.411861067803338e-05,
+     "unique_glove_positions": 2072,
+     "inside": 1738,
+     "source_tick": 213,
+     "oath": [
+      "light",
+      14
+     ],
+     "echo": [
+      "block",
+      9
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 464,
+      "hand_in_front_px": 138,
+      "glove_in_front_px": 326
+     },
+     "camera_error_px": 7.731336748726348e-05,
+     "unique_glove_positions": 2072,
+     "inside": 1738,
+     "source_tick": 213,
+     "oath": [
+      "light",
+      14
+     ],
+     "echo": [
+      "block",
+      9
+     ]
+    }
+   ],
+   "gap_mm": 970.0022007579214,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {
+    "hand.R": 501,
+    "fingers.R": 948,
+    "thumb.R": 289
+   },
+   "deepest_checked": {
+    "vertex": 10398,
+    "region": "fingers.R",
+    "all_inside_tested": false,
+    "samples": 83,
+    "depth": 88.7489423450373,
+    "point0": [
+     5201.032379025815,
+     1383.4863157784073,
+     32.459982912694464
+    ],
+    "nearest0": [
+     5248.011061327059,
+     1433.7694809416103,
+     88.5044427439001
+    ],
+    "pixel0": [
+     676.7789129123074,
+     299.5189819371424
+    ],
+    "pixel1": [
+     603.2210870876926,
+     299.5189819371424
+    ]
+   }
+  },
+  "eighth_lightnext_214": {
+   "source": [
+    [
+     "eighth.tsv.lightnext_0_0.214.json",
+     "998d3ccf0f1f5432a4feb80ac0342e653e31c7e3d5239edc2e684b0c36e41870"
+    ],
+    [
+     "eighth.tsv.lightnext_1_0.214.json",
+     "f933f17a8217bd217deb9ed9cddb67696b062d2d2913da5bf1215e682a84ef17"
+    ]
+   ],
+   "state": [
+    [
+     "light",
+     15
+    ],
+    [
+     "guard",
+     10
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 510,
+      "hand_in_front_px": 152,
+      "glove_in_front_px": 358
+     },
+     "camera_error_px": 8.324268909837041e-05,
+     "unique_glove_positions": 2072,
+     "inside": 1733,
+     "source_tick": 214,
+     "oath": [
+      "light",
+      15
+     ],
+     "echo": [
+      "guard",
+      10
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 510,
+      "hand_in_front_px": 152,
+      "glove_in_front_px": 358
+     },
+     "camera_error_px": 7.065706559289608e-05,
+     "unique_glove_positions": 2072,
+     "inside": 1733,
+     "source_tick": 214,
+     "oath": [
+      "light",
+      15
+     ],
+     "echo": [
+      "guard",
+      10
+     ]
+    }
+   ],
+   "gap_mm": 974.3018266290751,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {
+    "hand.R": 557,
+    "fingers.R": 887,
+    "thumb.R": 289
+   },
+   "deepest_checked": {
+    "vertex": 10970,
+    "region": "thumb.R",
+    "all_inside_tested": false,
+    "samples": 83,
+    "depth": 98.61566454238968,
+    "point0": [
+     5172.105403564507,
+     1353.6405203958109,
+     -21.071394983206424
+    ],
+    "nearest0": [
+     5167.762696601683,
+     1266.9904010260104,
+     -67.95366244726485
+    ],
+    "pixel0": [
+     670.7773067164676,
+     305.1259972308317
+    ],
+    "pixel1": [
+     609.2226932835324,
+     305.1259972308317
+    ]
+   }
+  },
+  "eighth_lightnext_215": {
+   "source": [
+    [
+     "eighth.tsv.lightnext_0_0.215.json",
+     "638a9c05833b71eafb721402f93a3f479925310775fbd93dd42c07e039cd8624"
+    ],
+    [
+     "eighth.tsv.lightnext_1_0.215.json",
+     "b1d884910a85757dffbd9ec7ff7b236d7d3532a743cb1af091d9fd7c06ce3b01"
+    ]
+   ],
+   "state": [
+    [
+     "light",
+     16
+    ],
+    [
+     "guard",
+     11
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 524,
+      "hand_in_front_px": 147,
+      "glove_in_front_px": 377
+     },
+     "camera_error_px": 7.472009497868204e-05,
+     "unique_glove_positions": 2072,
+     "inside": 1701,
+     "source_tick": 215,
+     "oath": [
+      "light",
+      16
+     ],
+     "echo": [
+      "guard",
+      11
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 524,
+      "hand_in_front_px": 147,
+      "glove_in_front_px": 377
+     },
+     "camera_error_px": 7.508137469786645e-05,
+     "unique_glove_positions": 2072,
+     "inside": 1701,
+     "source_tick": 215,
+     "oath": [
+      "light",
+      16
+     ],
+     "echo": [
+      "guard",
+      11
+     ]
+    }
+   ],
+   "gap_mm": 977.8705161021328,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {
+    "hand.R": 580,
+    "fingers.R": 832,
+    "thumb.R": 289
+   },
+   "deepest_checked": {
+    "vertex": 10939,
+    "region": "thumb.R",
+    "all_inside_tested": false,
+    "samples": 81,
+    "depth": 104.0889020406279,
+    "point0": [
+     5169.673151773224,
+     1349.6335340298629,
+     -14.057054791119405
+    ],
+    "nearest0": [
+     5163.278794304604,
+     1258.5892253757668,
+     -64.10248997041042
+    ],
+    "pixel0": [
+     671.0176316334226,
+     306.1430125438446
+    ],
+    "pixel1": [
+     608.9823683665774,
+     306.1430125438446
+    ]
+   }
+  },
+  "eighth_lightnext_216": {
+   "source": [
+    [
+     "eighth.tsv.lightnext_0_0.216.json",
+     "239f6a47b6e0b008bf79e716bc5720ae404d3e178d72644dd185ebbcaa6a8d3e"
+    ],
+    [
+     "eighth.tsv.lightnext_1_0.216.json",
+     "5cfe268819ae2e0a6335f8fd610d342beb27dfe93467330b7b6376f0ef51c700"
+    ]
+   ],
+   "state": [
+    [
+     "light",
+     17
+    ],
+    [
+     "guard",
+     12
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 530,
+      "hand_in_front_px": 154,
+      "glove_in_front_px": 376
+     },
+     "camera_error_px": 9.651941201750945e-05,
+     "unique_glove_positions": 2072,
+     "inside": 1671,
+     "source_tick": 216,
+     "oath": [
+      "light",
+      17
+     ],
+     "echo": [
+      "guard",
+      12
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 530,
+      "hand_in_front_px": 154,
+      "glove_in_front_px": 376
+     },
+     "camera_error_px": 6.180958257027093e-05,
+     "unique_glove_positions": 2072,
+     "inside": 1671,
+     "source_tick": 216,
+     "oath": [
+      "light",
+      17
+     ],
+     "echo": [
+      "guard",
+      12
+     ]
+    }
+   ],
+   "gap_mm": 980.83252836477,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {
+    "hand.R": 584,
+    "fingers.R": 798,
+    "thumb.R": 289
+   },
+   "deepest_checked": {
+    "vertex": 10952,
+    "region": "thumb.R",
+    "all_inside_tested": false,
+    "samples": 84,
+    "depth": 111.25840621911087,
+    "point0": [
+     5180.778221691291,
+     1357.236912813618,
+     -19.50994723427657
+    ],
+    "nearest0": [
+     5177.048808982088,
+     1261.8438587906699,
+     -76.64741024617484
+    ],
+    "pixel0": [
+     674.1186048793907,
+     304.36290719567376
+    ],
+    "pixel1": [
+     605.8813951206093,
+     304.36290719567376
+    ]
+   }
+  },
+  "eighth_lightnext_217": {
+   "source": [
+    [
+     "eighth.tsv.lightnext_0_0.217.json",
+     "18834f243765d1fea84ea567d85b4e9c347550f4be5ae632649f680835e95c7a"
+    ],
+    [
+     "eighth.tsv.lightnext_1_0.217.json",
+     "057e189089686cea46c7546be263dc61037ca1a243a89a042bdf84b5cf334908"
+    ]
+   ],
+   "state": [
+    [
+     "idle",
+     19
+    ],
+    [
+     "guard",
+     13
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 257,
+      "hand_in_front_px": 257,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.395612379171248e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 217,
+     "oath": [
+      "idle",
+      19
+     ],
+     "echo": [
+      "guard",
+      13
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 257,
+      "hand_in_front_px": 257,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.278345314568331e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 217,
+     "oath": [
+      "idle",
+      19
+     ],
+     "echo": [
+      "guard",
+      13
+     ]
+    }
+   ],
+   "gap_mm": 983.2909985427589,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    13.704267748514198,
+    14.580803060526781
+   ]
+  },
+  "eighth_lightnext_218": {
+   "source": [
+    [
+     "eighth.tsv.lightnext_0_0.218.json",
+     "ba7406d1e0144474c819bb78aa678e4ec9d6dbef6cfbe27d66bf70dde6aa40cf"
+    ],
+    [
+     "eighth.tsv.lightnext_1_0.218.json",
+     "85ffe2803cc75e72c0338d97ba1fa026a0bcf993a67065f23debf34b6b147f4c"
+    ]
+   ],
+   "state": [
+    [
+     "idle",
+     20
+    ],
+    [
+     "guard",
+     14
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 126,
+      "hand_in_front_px": 126,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.206872242453883e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 218,
+     "oath": [
+      "idle",
+      20
+     ],
+     "echo": [
+      "guard",
+      14
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 126,
+      "hand_in_front_px": 126,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.554876712271179e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 218,
+     "oath": [
+      "idle",
+      20
+     ],
+     "echo": [
+      "guard",
+      14
+     ]
+    }
+   ],
+   "gap_mm": 985.33152879049,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    96.14718300217746,
+    96.43339800105853
+   ]
+  },
+  "eighth_lightnext_222": {
+   "source": [
+    [
+     "eighth.tsv.lightnext_0_0.222.json",
+     "7f6e3e2a90a5ea7ed6c830d9f06e93ce8cc5fb7efb7264e2753c939efd016c7c"
+    ],
+    [
+     "eighth.tsv.lightnext_1_0.222.json",
+     "d5c0fec5eec18d7aba5d0aabc2a795283bb4a4094f46dbce85f5f888305d6a8f"
+    ]
+   ],
+   "state": [
+    [
+     "idle",
+     24
+    ],
+    [
+     "guard",
+     18
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 95,
+      "hand_in_front_px": 95,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.84800431744077e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 222,
+     "oath": [
+      "idle",
+      24
+     ],
+     "echo": [
+      "guard",
+      18
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 95,
+      "hand_in_front_px": 95,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.044320533626639e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 222,
+     "oath": [
+      "idle",
+      24
+     ],
+     "echo": [
+      "guard",
+      18
+     ]
+    }
+   ],
+   "gap_mm": 990.5660402475984,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    100.23740951221076,
+    100.23740951221075
+   ]
+  },
+  "eighth_lightnext_226": {
+   "source": [
+    [
+     "eighth.tsv.lightnext_0_0.226.json",
+     "cae679ae156dfa3913345c0b67254226069978d4dae08ab7bf8759551497cd29"
+    ],
+    [
+     "eighth.tsv.lightnext_1_0.226.json",
+     "6b1c21333a80b3e3f4a8f3d1c2b04d5b63e89d814db468f2a5f2b68860bb7d52"
+    ]
+   ],
+   "state": [
+    [
+     "idle",
+     28
+    ],
+    [
+     "guard",
+     22
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 73,
+      "hand_in_front_px": 73,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.755594671721643e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 226,
+     "oath": [
+      "idle",
+      28
+     ],
+     "echo": [
+      "guard",
+      22
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 73,
+      "hand_in_front_px": 73,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.47202574417564e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 226,
+     "oath": [
+      "idle",
+      28
+     ],
+     "echo": [
+      "guard",
+      22
+     ]
+    }
+   ],
+   "gap_mm": 993.0502514976957,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    104.7003634657856,
+    104.7741664760736
+   ]
+  },
+  "eighth_jabnext_195": {
+   "source": [
+    [
+     "eighth.tsv.jabnext_0_0.195.json",
+     "283cc0e33cbcc519bc23ac8e84c88dd9b5d660c1c99e842727e11625cf090f7b"
+    ],
+    [
+     "eighth.tsv.jabnext_1_0.195.json",
+     "991a866334ebed066e9e8118ce078688ea115ec63e2f6e0725fd6556663622c6"
+    ]
+   ],
+   "state": [
+    [
+     "idle",
+     35
+    ],
+    [
+     "light",
+     0
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 162,
+      "hand_in_front_px": 162,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.6687081837502e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 195,
+     "oath": [
+      "idle",
+      35
+     ],
+     "echo": [
+      "light",
+      0
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 162,
+      "hand_in_front_px": 162,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.899404019155779e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 195,
+     "oath": [
+      "idle",
+      35
+     ],
+     "echo": [
+      "light",
+      0
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    212.30780905956863,
+    212.39082995613109
+   ]
+  },
+  "eighth_jabnext_200": {
+   "source": [
+    [
+     "eighth.tsv.jabnext_0_0.200.json",
+     "e0b0b19c5519b15a209363ebcd0d55371278bf10b253c061e31012c560b35b38"
+    ],
+    [
+     "eighth.tsv.jabnext_1_0.200.json",
+     "7b5bd36855369ed83f3073029f395214dda9f6039b09fd2f4dc45839de20625e"
+    ]
+   ],
+   "state": [
+    [
+     "hit",
+     0
+    ],
+    [
+     "light",
+     5
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 517,
+      "hand_in_front_px": 517,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.322378615045038e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 200,
+     "oath": [
+      "hit",
+      0
+     ],
+     "echo": [
+      "light",
+      5
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 504,
+      "hand_in_front_px": 504,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.645077808914128e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 200,
+     "oath": [
+      "hit",
+      0
+     ],
+     "echo": [
+      "light",
+      5
+     ]
+    }
+   ],
+   "gap_mm": 860.6382012368821,
+   "hp": [
+    95,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 4,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    308.26010190845517,
+    308.8045931434291
+   ]
+  },
+  "eighth_jabnext_216": {
+   "source": [
+    [
+     "eighth.tsv.jabnext_0_0.216.json",
+     "087a1e1c8669621fe2b68da697b7ff57735d3bbbf1a19d2510b9ace2abadec3f"
+    ],
+    [
+     "eighth.tsv.jabnext_1_0.216.json",
+     "d5b2b172d8c1bcb392ff42e821b2846791649dd490e20ff1017c39df62988133"
+    ]
+   ],
+   "state": [
+    [
+     "hit",
+     12
+    ],
+    [
+     "light",
+     17
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 527,
+      "hand_in_front_px": 527,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.447148585363768e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 216,
+     "oath": [
+      "hit",
+      12
+     ],
+     "echo": [
+      "light",
+      17
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 527,
+      "hand_in_front_px": 527,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.236431926058593e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 216,
+     "oath": [
+      "hit",
+      12
+     ],
+     "echo": [
+      "light",
+      17
+     ]
+    }
+   ],
+   "gap_mm": 986.3550274566082,
+   "hp": [
+    95,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    192.43389890337252,
+    193.15258162629476
+   ]
+  },
+  "eighth_jabnext_217": {
+   "source": [
+    [
+     "eighth.tsv.jabnext_0_0.217.json",
+     "d37275461a6eb0400123291960c6f7992f7f8bfca9e55dc24408d9b95d356e51"
+    ],
+    [
+     "eighth.tsv.jabnext_1_0.217.json",
+     "79bfe00a3351fdb62c8101c373262a8f073237f92e53e39ce9227422103025e3"
+    ]
+   ],
+   "state": [
+    [
+     "hit",
+     13
+    ],
+    [
+     "guard",
+     19
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 219,
+      "hand_in_front_px": 219,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 5.877764807014132e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 217,
+     "oath": [
+      "hit",
+      13
+     ],
+     "echo": [
+      "guard",
+      19
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 219,
+      "hand_in_front_px": 219,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.980544064007469e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 217,
+     "oath": [
+      "hit",
+      13
+     ],
+     "echo": [
+      "guard",
+      19
+     ]
+    }
+   ],
+   "gap_mm": 988.9128740258668,
+   "hp": [
+    95,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    86.71868469498487,
+    86.99559163619993
+   ]
+  },
+  "eighth_jabnext_220": {
+   "source": [
+    [
+     "eighth.tsv.jabnext_0_0.220.json",
+     "40e6c388b2ed3fe0de9ed9850fe325e5cf8e8ac577d84ca1c04304ec203cfcc8"
+    ],
+    [
+     "eighth.tsv.jabnext_1_0.220.json",
+     "342672dce0a56c90142c9272e5477fef2bd902b2d16db5686ca6652f1d6127c4"
+    ]
+   ],
+   "state": [
+    [
+     "hit",
+     16
+    ],
+    [
+     "guard",
+     22
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 162,
+      "hand_in_front_px": 162,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.68881747553269e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 220,
+     "oath": [
+      "hit",
+      16
+     ],
+     "echo": [
+      "guard",
+      22
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 162,
+      "hand_in_front_px": 162,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.046539587988909e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 220,
+     "oath": [
+      "hit",
+      16
+     ],
+     "echo": [
+      "guard",
+      22
+     ]
+    }
+   ],
+   "gap_mm": 994.2605305962102,
+   "hp": [
+    95,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    88.27633651114665,
+    88.27633838757036
+   ]
+  },
+  "eighth_jabnext_221": {
+   "source": [
+    [
+     "eighth.tsv.jabnext_0_0.221.json",
+     "ff44a73e45c8fa2e2226e7acffb7460cf70ed2252d2c4cd0afe1f701b6e79aea"
+    ],
+    [
+     "eighth.tsv.jabnext_1_0.221.json",
+     "e99fffe29f9b060aad84a1630c305bad16d883fa20253483d2307b76c79234c1"
+    ]
+   ],
+   "state": [
+    [
+     "hit",
+     17
+    ],
+    [
+     "guard",
+     23
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 160,
+      "hand_in_front_px": 160,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.44228341342519e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 221,
+     "oath": [
+      "hit",
+      17
+     ],
+     "echo": [
+      "guard",
+      23
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 160,
+      "hand_in_front_px": 160,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.398100558592549e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 221,
+     "oath": [
+      "hit",
+      17
+     ],
+     "echo": [
+      "guard",
+      23
+     ]
+    }
+   ],
+   "gap_mm": 995.4744416317362,
+   "hp": [
+    95,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    88.55569052261167,
+    88.55569052261166
+   ]
+  },
+  "eighth_jabnext_222": {
+   "source": [
+    [
+     "eighth.tsv.jabnext_0_0.222.json",
+     "f256277e79bcc099ce40ae1fbfb7082e4c931ff63267925044702eb15c1ccd09"
+    ],
+    [
+     "eighth.tsv.jabnext_1_0.222.json",
+     "12aed0c8d7f16d9bda0461ae093202d2f6ac7640300aeba217c6d75602d172a5"
+    ]
+   ],
+   "state": [
+    [
+     "idle",
+     18
+    ],
+    [
+     "guard",
+     24
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 75,
+      "hand_in_front_px": 75,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 0.00010065535632439142,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 222,
+     "oath": [
+      "idle",
+      18
+     ],
+     "echo": [
+      "guard",
+      24
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 75,
+      "hand_in_front_px": 75,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.349608377121935e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 222,
+     "oath": [
+      "idle",
+      18
+     ],
+     "echo": [
+      "guard",
+      24
+     ]
+    }
+   ],
+   "gap_mm": 996.4819877912232,
+   "hp": [
+    95,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    100.49338601166161,
+    100.81151212905729
+   ]
+  },
+  "eighth_jabnext_223": {
+   "source": [
+    [
+     "eighth.tsv.jabnext_0_0.223.json",
+     "a22633b6ea7d4254a2c3544db960933d3fc4da702019b53c5fd9654bd3797de2"
+    ],
+    [
+     "eighth.tsv.jabnext_1_0.223.json",
+     "be0528e81ab18ae3eec8d4db1dc087af71ae685950e31fc47e1ec114406900a8"
+    ]
+   ],
+   "state": [
+    [
+     "idle",
+     19
+    ],
+    [
+     "guard",
+     25
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 70,
+      "hand_in_front_px": 70,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.3447700395401e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 223,
+     "oath": [
+      "idle",
+      19
+     ],
+     "echo": [
+      "guard",
+      25
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 70,
+      "hand_in_front_px": 70,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.619784518023972e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 223,
+     "oath": [
+      "idle",
+      19
+     ],
+     "echo": [
+      "guard",
+      25
+     ]
+    }
+   ],
+   "gap_mm": 997.3182511035965,
+   "hp": [
+    95,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    101.73211729085614,
+    102.05333309935823
+   ]
+  },
+  "eighth_jabnext_226": {
+   "source": [
+    [
+     "eighth.tsv.jabnext_0_0.226.json",
+     "01b62f57c78d902d24e9fa0bd180dacdcedcad96f14697048d58aee8c10d7ddd"
+    ],
+    [
+     "eighth.tsv.jabnext_1_0.226.json",
+     "decf45516d49364cc2dbf31f6782d9fa43ff5885ba89201376e60f2d91fa3251"
+    ]
+   ],
+   "state": [
+    [
+     "idle",
+     22
+    ],
+    [
+     "guard",
+     28
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 58,
+      "hand_in_front_px": 58,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.456547867451542e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 226,
+     "oath": [
+      "idle",
+      22
+     ],
+     "echo": [
+      "guard",
+      28
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 58,
+      "hand_in_front_px": 58,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.367548040844587e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 226,
+     "oath": [
+      "idle",
+      22
+     ],
+     "echo": [
+      "guard",
+      28
+     ]
+    }
+   ],
+   "gap_mm": 999.0666159393546,
+   "hp": [
+    95,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    104.9959549826855,
+    105.27565245872225
+   ]
+  },
+  "eighth_sweepnext_195": {
+   "source": [
+    [
+     "eighth.tsv.sweepnext_0_0.195.json",
+     "775e7dcbab8f951fe56e32674db0dd86f3ed5bdf6a112e2855d6be4f42e57b67"
+    ],
+    [
+     "eighth.tsv.sweepnext_1_0.195.json",
+     "0e1083503b61c6cdaa869abe74acb8a584236836f8af846dde81a1819bf95b15"
+    ]
+   ],
+   "state": [
+    [
+     "sweep",
+     0
+    ],
+    [
+     "guard",
+     29
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 475,
+      "hand_in_front_px": 345,
+      "glove_in_front_px": 130
+     },
+     "camera_error_px": 8.197116786167274e-05,
+     "unique_glove_positions": 2072,
+     "inside": 461,
+     "source_tick": 195,
+     "oath": [
+      "sweep",
+      0
+     ],
+     "echo": [
+      "guard",
+      29
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 475,
+      "hand_in_front_px": 345,
+      "glove_in_front_px": 130
+     },
+     "camera_error_px": 8.294237937674575e-05,
+     "unique_glove_positions": 2072,
+     "inside": 461,
+     "source_tick": 195,
+     "oath": [
+      "sweep",
+      0
+     ],
+     "echo": [
+      "guard",
+      29
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {
+    "hand.R": 169,
+    "fingers.R": 3,
+    "thumb.R": 289
+   },
+   "deepest_checked": {
+    "vertex": 10944,
+    "region": "thumb.R",
+    "all_inside_tested": false,
+    "samples": 93,
+    "depth": 83.4654356684895,
+    "point0": [
+     5215.837969452659,
+     1328.29518592051,
+     -38.25849001294035
+    ],
+    "nearest0": [
+     5265.37623470674,
+     1372.5352009228407,
+     12.291092572285969
+    ],
+    "pixel0": [
+     671.6895100921155,
+     314.03203932228763
+    ],
+    "pixel1": [
+     608.3104899078845,
+     314.03203932228763
+    ]
+   }
+  },
+  "eighth_sweepnext_204": {
+   "source": [
+    [
+     "eighth.tsv.sweepnext_0_0.204.json",
+     "10608642acc475fe9f7ee2044ab0f194702fe11087c88342fa4e1ccc1e103f2d"
+    ],
+    [
+     "eighth.tsv.sweepnext_1_0.204.json",
+     "8e2218f6766d94c83fdccec4e1370bb472accdc0bfa503841acdad1d84f2861b"
+    ]
+   ],
+   "state": [
+    [
+     "sweep",
+     9
+    ],
+    [
+     "hit",
+     0
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 1012,
+      "hand_in_front_px": 128,
+      "glove_in_front_px": 884
+     },
+     "camera_error_px": 8.317459105388331e-05,
+     "unique_glove_positions": 2072,
+     "inside": 1567,
+     "source_tick": 204,
+     "oath": [
+      "sweep",
+      9
+     ],
+     "echo": [
+      "hit",
+      0
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 1012,
+      "hand_in_front_px": 126,
+      "glove_in_front_px": 886
+     },
+     "camera_error_px": 7.626786215488079e-05,
+     "unique_glove_positions": 2072,
+     "inside": 1567,
+     "source_tick": 204,
+     "oath": [
+      "sweep",
+      9
+     ],
+     "echo": [
+      "hit",
+      0
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    78
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 7,
+   "regions_inside": {
+    "forearm.R": 160,
+    "hand.R": 730,
+    "fingers.R": 388,
+    "thumb.R": 289
+   },
+   "deepest_checked": {
+    "vertex": 10691,
+    "region": "hand.R",
+    "all_inside_tested": false,
+    "samples": 83,
+    "depth": 128.62515219607766,
+    "point0": [
+     5389.070728765641,
+     1166.9901684090962,
+     113.70824892740724
+    ],
+    "nearest0": [
+     5377.002582752915,
+     1067.8643150699065,
+     32.635103996073056
+    ],
+    "pixel0": [
+     722.5951083011307,
+     353.0489588201446
+    ],
+    "pixel1": [
+     561.4825921979527,
+     354.08749694443117
+    ]
+   }
+  },
+  "eighth_sweepnext_217": {
+   "source": [
+    [
+     "eighth.tsv.sweepnext_0_0.217.json",
+     "af8170e057b492c2578162272257fd4f8eafc498ef823e943a6587a8213f49c0"
+    ],
+    [
+     "eighth.tsv.sweepnext_1_0.217.json",
+     "fad7df8c6ec10f5346e0b731398f4ef1b3f9250701afd08349050a8dfcfdeac9"
+    ]
+   ],
+   "state": [
+    [
+     "sweep",
+     15
+    ],
+    [
+     "hit",
+     6
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 433,
+      "hand_in_front_px": 432,
+      "glove_in_front_px": 1
+     },
+     "camera_error_px": 9.484210903418232e-05,
+     "unique_glove_positions": 2072,
+     "inside": 64,
+     "source_tick": 217,
+     "oath": [
+      "sweep",
+      15
+     ],
+     "echo": [
+      "hit",
+      6
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 433,
+      "hand_in_front_px": 432,
+      "glove_in_front_px": 1
+     },
+     "camera_error_px": 9.484210903418232e-05,
+     "unique_glove_positions": 2072,
+     "inside": 64,
+     "source_tick": 217,
+     "oath": [
+      "sweep",
+      15
+     ],
+     "echo": [
+      "hit",
+      6
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    78
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {
+    "fingers.R": 4,
+    "thumb.R": 60
+   },
+   "deepest_checked": {
+    "vertex": 10933,
+    "region": "thumb.R",
+    "all_inside_tested": true,
+    "samples": 64,
+    "depth": 7.525526082965067,
+    "point0": [
+     5387.919177275844,
+     1038.106658851993,
+     235.31808195831695
+    ],
+    "nearest0": [
+     5387.293339885041,
+     1032.1344896224575,
+     239.85405650404033
+    ],
+    "pixel0": [
+     713.302068238844,
+     382.8024309307648
+    ],
+    "pixel1": [
+     566.697931761156,
+     382.8024309307648
+    ]
+   }
+  },
+  "eighth_sweepnext_223": {
+   "source": [
+    [
+     "eighth.tsv.sweepnext_0_0.223.json",
+     "19cf370330d96c905b1474760942107bf9a77281ca0e17baf21e06e09574f0ae"
+    ],
+    [
+     "eighth.tsv.sweepnext_1_0.223.json",
+     "1c62747d78646db98496c514912b0b052d41b19dad2929bd16544a4bd40ed1b9"
+    ]
+   ],
+   "state": [
+    [
+     "sweep",
+     21
+    ],
+    [
+     "hit",
+     12
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 689,
+      "hand_in_front_px": 689,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.068247982169839e-05,
+     "unique_glove_positions": 2072,
+     "inside": 60,
+     "source_tick": 223,
+     "oath": [
+      "sweep",
+      21
+     ],
+     "echo": [
+      "hit",
+      12
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 689,
+      "hand_in_front_px": 689,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.102259850586093e-05,
+     "unique_glove_positions": 2072,
+     "inside": 60,
+     "source_tick": 223,
+     "oath": [
+      "sweep",
+      21
+     ],
+     "echo": [
+      "hit",
+      12
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    78
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {
+    "hand.R": 31,
+    "fingers.R": 29
+   },
+   "deepest_checked": {
+    "vertex": 9172,
+    "region": "hand.R",
+    "all_inside_tested": true,
+    "samples": 60,
+    "depth": 5.982045508222495,
+    "point0": [
+     5211.988802530218,
+     1286.9566716813113,
+     177.22697453820425
+    ],
+    "nearest0": [
+     5210.251961920298,
+     1284.2849293517033,
+     182.2895871129879
+    ],
+    "pixel0": [
+     672.5916133679782,
+     324.34560615442535
+    ],
+    "pixel1": [
+     607.4083866320218,
+     324.34560615442535
+    ]
+   }
+  },
+  "eighth_sweepnext_224": {
+   "source": [
+    [
+     "eighth.tsv.sweepnext_0_0.224.json",
+     "9e1f918281a1bd33c439671bf3e67dc8f6948ba3440de8f5174fa30805163580"
+    ],
+    [
+     "eighth.tsv.sweepnext_1_0.224.json",
+     "c863328d06f46e1df61c01da6afdc6bcf2cd7b8955a894d3b652d406cdc37983"
+    ]
+   ],
+   "state": [
+    [
+     "sweep",
+     22
+    ],
+    [
+     "hit",
+     13
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 573,
+      "hand_in_front_px": 573,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.241602005426555e-05,
+     "unique_glove_positions": 2072,
+     "inside": 32,
+     "source_tick": 224,
+     "oath": [
+      "sweep",
+      22
+     ],
+     "echo": [
+      "hit",
+      13
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 573,
+      "hand_in_front_px": 573,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.301157219117642e-05,
+     "unique_glove_positions": 2072,
+     "inside": 32,
+     "source_tick": 224,
+     "oath": [
+      "sweep",
+      22
+     ],
+     "echo": [
+      "hit",
+      13
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    78
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {
+    "hand.R": 11,
+    "fingers.R": 21
+   },
+   "deepest_checked": {
+    "vertex": 10404,
+    "region": "fingers.R",
+    "all_inside_tested": true,
+    "samples": 32,
+    "depth": 5.38361544666826,
+    "point0": [
+     5150.556990748924,
+     1354.4578201825698,
+     166.09251865311603
+    ],
+    "nearest0": [
+     5146.8338969296665,
+     1352.0554878133387,
+     169.15040793795833
+    ],
+    "pixel0": [
+     658.485854351105,
+     308.6722022369787
+    ],
+    "pixel1": [
+     621.514145648895,
+     308.6722022369787
+    ]
+   }
+  },
+  "eighth_sweepnext_226": {
+   "source": [
+    [
+     "eighth.tsv.sweepnext_0_0.226.json",
+     "10e0bba7f97de75dd600be925e49b0f59ac63fe566c450e031aa57baa3641cea"
+    ],
+    [
+     "eighth.tsv.sweepnext_1_0.226.json",
+     "43aeba2c369ff8dd7161e487439566e3937d05814d41d223acff0ce80e82b7e9"
+    ]
+   ],
+   "state": [
+    [
+     "sweep",
+     24
+    ],
+    [
+     "hit",
+     15
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 473,
+      "hand_in_front_px": 473,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.450729582199344e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 226,
+     "oath": [
+      "sweep",
+      24
+     ],
+     "echo": [
+      "hit",
+      15
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 473,
+      "hand_in_front_px": 473,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.883771503840421e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 226,
+     "oath": [
+      "sweep",
+      24
+     ],
+     "echo": [
+      "hit",
+      15
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    78
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    2.3209504261809704,
+    11.930206679973823
+   ]
+  },
+  "eighth_thrownext_195": {
+   "source": [
+    [
+     "eighth.tsv.thrownext_0_0.195.json",
+     "66bf9a5ce712d114d68f82028d34e96a8a3729cf538fcc55e66c3d33f0e589ef"
+    ],
+    [
+     "eighth.tsv.thrownext_1_0.195.json",
+     "7d067f795a930722afc7efae3b04eef418d243b61415beaa894d45f5fc7c3df7"
+    ]
+   ],
+   "state": [
+    [
+     "throw",
+     0
+    ],
+    [
+     "guard",
+     29
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 409,
+      "hand_in_front_px": 330,
+      "glove_in_front_px": 79
+     },
+     "camera_error_px": 8.197116786167274e-05,
+     "unique_glove_positions": 2072,
+     "inside": 331,
+     "source_tick": 195,
+     "oath": [
+      "throw",
+      0
+     ],
+     "echo": [
+      "guard",
+      29
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 409,
+      "hand_in_front_px": 330,
+      "glove_in_front_px": 79
+     },
+     "camera_error_px": 8.294237937674575e-05,
+     "unique_glove_positions": 2072,
+     "inside": 331,
+     "source_tick": 195,
+     "oath": [
+      "throw",
+      0
+     ],
+     "echo": [
+      "guard",
+      29
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {
+    "hand.R": 42,
+    "thumb.R": 289
+   },
+   "deepest_checked": {
+    "vertex": 10942,
+    "region": "thumb.R",
+    "all_inside_tested": false,
+    "samples": 83,
+    "depth": 58.176918408433416,
+    "point0": [
+     5211.338061756994,
+     1331.292941696205,
+     -32.56224100079663
+    ],
+    "nearest0": [
+     5246.805104797667,
+     1357.926907367562,
+     5.084466239937257
+    ],
+    "pixel0": [
+     670.7632914921685,
+     313.50804106010867
+    ],
+    "pixel1": [
+     609.2367085078315,
+     313.50804106010867
+    ]
+   }
+  },
+  "eighth_thrownext_196": {
+   "source": [
+    [
+     "eighth.tsv.thrownext_0_0.196.json",
+     "f338386c46e72d42ce7fbd246510ddbf7444283734a5a87f86e7eb7f3e6d29e3"
+    ],
+    [
+     "eighth.tsv.thrownext_1_0.196.json",
+     "eb83a5df596730edcae14d62cb5d32bfc857f31b6f2a78b77b886c086ae9a9cb"
+    ]
+   ],
+   "state": [
+    [
+     "throw",
+     1
+    ],
+    [
+     "guard",
+     30
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 356,
+      "hand_in_front_px": 356,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.008109672445827e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 196,
+     "oath": [
+      "throw",
+      1
+     ],
+     "echo": [
+      "guard",
+      30
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 356,
+      "hand_in_front_px": 356,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.665049484615469e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 196,
+     "oath": [
+      "throw",
+      1
+     ],
+     "echo": [
+      "guard",
+      30
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    45.12376859000334,
+    45.43510311358082
+   ]
+  },
+  "eighth_thrownext_200": {
+   "source": [
+    [
+     "eighth.tsv.thrownext_0_0.200.json",
+     "c7805af152d14fd7fda16dfa7b22f6d74e1094426c3386a28da8b4866f4dce69"
+    ],
+    [
+     "eighth.tsv.thrownext_1_0.200.json",
+     "00937c98c05fc6b7f38de4ac56bfca5cc3a885ce5dcc71a4e0b0ae1a7556baf6"
+    ]
+   ],
+   "state": [
+    [
+     "throw",
+     5
+    ],
+    [
+     "hit",
+     0
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.612553955293826e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 200,
+     "oath": [
+      "throw",
+      5
+     ],
+     "echo": [
+      "hit",
+      0
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.482704085086002e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 200,
+     "oath": [
+      "throw",
+      5
+     ],
+     "echo": [
+      "hit",
+      0
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    72
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 10,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    114.15818103816173,
+    115.05974045011136
+   ]
+  },
+  "eighth_thrownext_213": {
+   "source": [
+    [
+     "eighth.tsv.thrownext_0_0.213.json",
+     "4bf06e1e28be0f3db4baa72bba1eda8495e7090cdc1f174c1aec7f2c3658bcdb"
+    ],
+    [
+     "eighth.tsv.thrownext_1_0.213.json",
+     "5b7683a30dece1c331da7e77401b6450aa6d02c1150e0f7e95dbed44ccdfc6b2"
+    ]
+   ],
+   "state": [
+    [
+     "throw",
+     8
+    ],
+    [
+     "hit",
+     3
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.361699793967227e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 213,
+     "oath": [
+      "throw",
+      8
+     ],
+     "echo": [
+      "hit",
+      3
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.965896162363767e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 213,
+     "oath": [
+      "throw",
+      8
+     ],
+     "echo": [
+      "hit",
+      3
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    72
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    32.436197675947774,
+    32.958656957073366
+   ]
+  },
+  "eighth_thrownext_226": {
+   "source": [
+    [
+     "eighth.tsv.thrownext_0_0.226.json",
+     "43a255256aad391ea666c1a586bafca4661f930fd4efbfb3a093a0ded37f48f9"
+    ],
+    [
+     "eighth.tsv.thrownext_1_0.226.json",
+     "a1af6e6a6ba7f4cab16e249fe658b158ba734689f20665b11a5160747b5e74ae"
+    ]
+   ],
+   "state": [
+    [
+     "throw",
+     21
+    ],
+    [
+     "hit",
+     16
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.782893144605456e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 226,
+     "oath": [
+      "throw",
+      21
+     ],
+     "echo": [
+      "hit",
+      16
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.721274037067225e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 226,
+     "oath": [
+      "throw",
+      21
+     ],
+     "echo": [
+      "hit",
+      16
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    72
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    170.4153482730012,
+    170.43275081497876
+   ]
+  }
+ }
+}

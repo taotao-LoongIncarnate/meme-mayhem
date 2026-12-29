@@ -1,0 +1,64 @@
+{
+  "scope": "static-only",
+  "count_change": 0,
+  "preferred": {
+    "04": {
+      "version": "knuckle",
+      "use": "static-only",
+      "blend": {
+        "path": "art/maquette_refinements/04_hands/wrist/closeup/knuckle/Bolt.blend",
+        "sha256": "b4d45c7cfcbc50d4c8d3e051e01423f1ec9c58d751c7bbb290f7178c36a8f329"
+      },
+      "glb": {
+        "path": "art/maquette_refinements/04_hands/wrist/closeup/knuckle/Bolt.glb",
+        "sha256": "b51f875fb5c7700ca8d4992d5d87132c3dc7b43ebbd6d2fa657aa960ea9c11fe"
+      },
+      "review": "art/maquette_refinements/04_hands/wrist/closeup/knuckle/binary_check.json",
+      "previous_glb": "art/maquette_refinements/04_hands/wrist/closeup/Bolt.glb"
+    },
+    "14": {
+      "version": "V5",
+      "use": "static-only",
+      "blend": {
+        "path": "art/maquette_refinements/14/v5/Ronaldo.blend",
+        "sha256": "3e5d8fda17811b4f4ccd742c8d643124371fea5becf0f81f542717f4051d4140"
+      },
+      "glb": {
+        "path": "art/maquette_refinements/14/v5/Ronaldo.glb",
+        "sha256": "fa527020a2650521c9bbbbcaade20215d498f76bac652598176ccef34dba01e3"
+      },
+      "review": "tooling/next_fighters/anatomy_review/14_V5_静态双手.md",
+      "previous_glb": "art/maquette_refinements/14/v4/Ronaldo.glb"
+    },
+    "95": {
+      "version": "95_forearm",
+      "use": "static-only",
+      "scope": "right forearm and wrist",
+      "approval": "主创已审四向试模，内部采用",
+      "review": "art/maquette_refinements/95_forearm/validation.json",
+      "sha256_method": "in-flight output streams",
+      "readback": false,
+      "manifest": "forearm_95/files.json",
+      "glb": {
+        "path": "art/maquette_refinements/95_forearm/GeYou.glb",
+        "sha256": "616692c2c84443b82d61e871c4e26ef3ebd07fc50b81c7b30784fe4e73c23c8e",
+        "bytes": 14116556
+      },
+      "previous_glb": "art/maquettes/geyou/GeYou.glb",
+      "blend": {
+        "path": "art/maquette_refinements/95_forearm/GeYou.blend",
+        "sha256": "6ab5c1e0490e825a0fc2d890eda37e7f2800c4d4bb8ca455a8e910cdd264597e",
+        "bytes": 10761558
+      },
+      "previous_blend": "art/maquettes/geyou/GeYou.blend"
+    }
+  },
+  "fallback": "README.md",
+  "manifest": "hands_04_14/files.json",
+  "total_static": 18,
+  "manifests": {
+    "04": "hands_04_14/files.json",
+    "14": "hands_04_14/files.json",
+    "95": "forearm_95/files.json"
+  }
+}

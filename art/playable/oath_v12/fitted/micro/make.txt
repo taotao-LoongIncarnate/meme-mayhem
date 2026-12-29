@@ -1,0 +1,15 @@
+island 2608 2632 <Vector (0.0001, -85.0000, -28.0001)>
+island 2632 2680 <Vector (-31.0000, -94.0000, -27.0000)>
+island 2680 2728 <Vector (31.0002, -94.0000, -27.0003)>
+Info: Saved as "oath.blend"
+00:51:12 | INFO: Starting glTF 2.0 export
+00:51:12 | INFO: Extracting primitive: Express courier
+00:51:13 | INFO: Primitives created: 7
+00:51:13 | INFO: Finished glTF 2.0 export in 0.5374360084533691 s
+
+EXPORTED 54305 verts 7 materials 45 bones
+GLB 91b0634ce87e86ea3738409ff30dbb46eb1a9161f26e25476adb184fc6e157ad Blend fb0cce1388f5163cd47b08bedc5bd709ebf59f0489ec70828d943b849395adf3
+Blender 4.5.18 LTS (hash 4b433dc91dcc built 2026-12-15 01:34:15)
+
+Blender quit
+[serial] exit=0 direct_peak_ws=251MiB direct_peak_commit=294MiB

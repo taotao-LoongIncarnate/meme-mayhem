@@ -1,0 +1,90 @@
+[
+ {
+  "label": "5414d48c   /   195    idle 35   /   seat 0   /   2x",
+  "hash": "ca3cbcb5988c996f3448d63635729b401f56dce4f77097d407544243ff313f62",
+  "camera_error_px": 8.197116786167274e-05,
+  "rectangle": [
+   1029,
+   525,
+   454,
+   234
+  ]
+ },
+ {
+  "label": "5414d48c   /   195    idle 35   /   seat 1   /   2x",
+  "hash": "45b644d5f260f0c7f7dccba9c54eebeda16f275c1b12835122a738f163a98cc0",
+  "camera_error_px": 8.294237937674575e-05,
+  "rectangle": [
+   1077,
+   525,
+   454,
+   234
+  ]
+ },
+ {
+  "label": "a2b44f01   /   193    throw 32   /   seat 0   /   2x",
+  "hash": "1a4fa086c3790bbf14023f66e56cc514c351f746888497a7ed5b9571781cfd30",
+  "camera_error_px": 7.103407695761527e-05,
+  "rectangle": [
+   972,
+   505,
+   454,
+   234
+  ]
+ },
+ {
+  "label": "a2b44f01   /   193    throw 32   /   seat 1   /   2x",
+  "hash": "15f0ee546e61a6bc17d68a872ba46af73b406152b4e6a88b1b0dd024a9e8ebe4",
+  "camera_error_px": 7.38594501774047e-05,
+  "rectangle": [
+   1134,
+   505,
+   454,
+   234
+  ]
+ },
+ {
+  "label": "a2b44f01   /   195    idle 35   /   seat 0   /   2x",
+  "hash": "130013735d5b5a38e3df8a430c96889d3fc885e8d25f4d9d7578a6bcb9a6689b",
+  "camera_error_px": 8.197116786167274e-05,
+  "rectangle": [
+   972,
+   499,
+   454,
+   234
+  ]
+ },
+ {
+  "label": "a2b44f01   /   195    idle 35   /   seat 1   /   2x",
+  "hash": "9d68479d50622b6837fee2e9fa50776125ebf5c2c62a4dfb8296e19230ba6f07",
+  "camera_error_px": 8.294237937674575e-05,
+  "rectangle": [
+   1134,
+   499,
+   454,
+   234
+  ]
+ },
+ {
+  "label": "a2b44f01   /   226    idle 66   /   seat 0   /   2x",
+  "hash": "8f3db4ac97c00dace60ac4cee51dcb1a0ffcadf399af2e159a9f6ba67f382f89",
+  "camera_error_px": 7.818450246747714e-05,
+  "rectangle": [
+   965,
+   500,
+   454,
+   234
+  ]
+ },
+ {
+  "label": "a2b44f01   /   226    idle 66   /   seat 1   /   2x",
+  "hash": "0787f9d3868f39452661024d479a1492dc497b8f8459efb2353f2de8a0a0615a",
+  "camera_error_px": 9.716498051872376e-05,
+  "rectangle": [
+   1141,
+   500,
+   454,
+   234
+  ]
+ }
+]

@@ -1,0 +1,127 @@
+{
+ "initial": "ff541e6ca8a9cfb206cf4a5a6e34560a2c99edde971c27e1a69ed1017783d52e",
+ "supplements": {
+  "ronaldo": {
+   "glb": "../../../maquette_refinements/14/v5/Ronaldo.glb",
+   "sha256": "fa527020a2650521c9bbbbcaade20215d498f76bac652598176ccef34dba01e3",
+   "blend": "3e5d8fda17811b4f4ccd742c8d643124371fea5becf0f81f542717f4051d4140",
+   "camera": "tiles/ronaldo/delta.json",
+   "prior": "14",
+   "views": {
+    "palm": "tiles/ronaldo/palm.png",
+    "back": "tiles/ronaldo/back.png",
+    "angle": "tiles/ronaldo/angle.png",
+    "web": "tiles/ronaldo/web.png",
+    "mesh": "tiles/ronaldo/mesh.png",
+    "front": "tiles/ronaldo/front.png",
+    "side": "tiles/ronaldo/side.png",
+    "rear": "tiles/ronaldo/rear.png",
+    "chest": "tiles/ronaldo/chest.png",
+    "knee": "tiles/ronaldo/knee.png",
+    "face": "../pro_reference/images/14-face.png",
+    "profile": "../pro_reference/images/14-profile.png",
+    "eye": "../pro_reference/images/14-eye.png",
+    "lip": "../pro_reference/images/14-lip.png"
+   },
+   "same": [
+    "face",
+    "profile",
+    "eye",
+    "lip"
+   ],
+   "author": [],
+   "reuse": {
+    "face": "V4B",
+    "profile": "V4B",
+    "eye": "V4B",
+    "lip": "V4B"
+   }
+  },
+  "knuckle": {
+   "glb": "../../../maquette_refinements/04_hands/wrist/closeup/knuckle/Bolt.glb",
+   "sha256": "b51f875fb5c7700ca8d4992d5d87132c3dc7b43ebbd6d2fa657aa960ea9c11fe",
+   "blend": "b4d45c7cfcbc50d4c8d3e051e01423f1ec9c58d751c7bbb290f7178c36a8f329",
+   "camera": "tiles/knuckle/delta.json",
+   "prior": "bolt",
+   "views": {
+    "palm": "../../../maquette_refinements/04_hands/wrist/closeup/knuckle/palm.png",
+    "back": "../../../maquette_refinements/04_hands/wrist/closeup/knuckle/back.png",
+    "angle": "../../../maquette_refinements/04_hands/wrist/closeup/knuckle/angle.png",
+    "web": "tiles/knuckle/web.png",
+    "mesh": "tiles/knuckle/mesh.png",
+    "front": "tiles/knuckle/front.png",
+    "side": "tiles/knuckle/side.png",
+    "rear": "tiles/knuckle/rear.png",
+    "chest": "tiles/knuckle/chest.png",
+    "knee": "tiles/knuckle/knee.png",
+    "face": "tiles/bolt/face.png",
+    "profile": "tiles/bolt/profile.png",
+    "eye": "tiles/bolt/eye.png",
+    "lip": "tiles/bolt/lip.png"
+   },
+   "same": [
+    "face",
+    "profile",
+    "eye",
+    "lip"
+   ],
+   "author": [
+    "palm",
+    "back",
+    "angle"
+   ],
+   "reuse": {
+    "face": "特写版",
+    "profile": "特写版",
+    "eye": "特写版",
+    "lip": "特写版"
+   }
+  },
+  "lidfit": {
+   "prior": "oath",
+   "glb": "../../oath_v12/lidfit/oath.glb",
+   "sha256": "406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797",
+   "blend": "6c9ec7cdb4feed408d81cb8a03d2b3d1279bbf88833ba1e7788f42f03f5d2a5f",
+   "camera": "../../oath_v12/lidfit/camera.json",
+   "angles": "../../oath_v12/lidfit/angles.json",
+   "scope": "Author closeups only, no substitution in 1.2C plates"
+  },
+  "echo": {
+   "glb": "../../echo_v12/bearing/echo.glb",
+   "sha256": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d"
+  }
+ },
+ "images": {
+  "tiles/ronaldo/palm.png": "d43fb0ceff9e459a34def3350597fd3c3280d9de33e9e0060f173f15d271f24d",
+  "tiles/ronaldo/back.png": "776e3d8ba09ae2f02ff6d12aa12f5eab216328bc4add11382ee7721940a5d85e",
+  "tiles/ronaldo/angle.png": "731b43d1732d33909cfbd90d10949d91236c33cd72424124dbd0caf22c53ac98",
+  "tiles/ronaldo/web.png": "9b30b687206874d603500e7f0f5b61658c8800ecb4162941117a82779fcf1548",
+  "tiles/ronaldo/mesh.png": "ca759dd3e3fdfc6faa7931bd44654be9376a8a32f364851d2af255b49c72077c",
+  "tiles/ronaldo/front.png": "b1312119601b9a5cfe97f14e619fe61fc1b1fb60a9c8839f681c4b82fc557366",
+  "tiles/ronaldo/side.png": "1538258fed326e22d356b7742280f6d01c8f6d0ea6e16fa85a031eef857b5034",
+  "tiles/ronaldo/rear.png": "0003c41db5cefbffdd290bba814aa55dbd8f922a4b40e57ce630079356f59bb3",
+  "tiles/ronaldo/chest.png": "dd2a221b23673aa52ca0c206f8e95e304ca90d5d4d77cbcc2cccd873d0311f3d",
+  "tiles/ronaldo/knee.png": "688f119bceb299d0cbc242a69eee921268a9ddcb3ff671b61e3d917cba00b462",
+  "../../../maquette_refinements/04_hands/wrist/closeup/knuckle/palm.png": "b0d09bb9cc0c0325abd21cdb3bed057c692c58ef22434cc15b2ef6b27a38b23d",
+  "../../../maquette_refinements/04_hands/wrist/closeup/knuckle/back.png": "982136559950349080cf6de4b5a2b54a7800118ad0fc5b1318eae6b1f5fa96ca",
+  "../../../maquette_refinements/04_hands/wrist/closeup/knuckle/angle.png": "1af1605d5fb22e507e4ed60d3eb309de5f2d5c9d286e5d9d4b331545f2418260",
+  "tiles/knuckle/web.png": "28984f9c457b0a38f1c30ed297b0578cb40be29149dc88e73ab50c60798af0b9",
+  "tiles/knuckle/mesh.png": "a93bee1ec501b8f82a2f1ae9a1bf1746e5d60beadfa47dff751941c220602157",
+  "tiles/knuckle/front.png": "9f41b0d43494cabd94812b0d011951df13659945926ab851e11db7866efae13c",
+  "tiles/knuckle/side.png": "3409334505245f0e267608135a2b1596c8238d6f4152a7df13891a23167dc19e",
+  "tiles/knuckle/rear.png": "f5a7eab33f1dd684d265bc2b5d0f0df296054e81cf833e821e23d73e39d34e66",
+  "tiles/knuckle/chest.png": "b7491105157a1beb8c00cde436831b92f9d0c3bbfe4d5c6c8161bd02219a486f",
+  "tiles/knuckle/knee.png": "82f7a0ae65e718f8adc48f1e4cee38f6a391bd279d6f2db9750c929722f2073e",
+  "../../../maquette_refinements/14/v5/Hand_Left.png": "efd79df7dfdbaac6b94d8dced13d5d8ef9b3c89773327c09fd8ab4ac70b6b721",
+  "../../../maquette_refinements/14/v5/Hand_Right.png": "f9208c8a4cad7a35f63a0567671237e7c3c372e018c938c17a9448479f983ed4",
+  "../../../maquette_refinements/14/v5/Body.png": "eb5697453d98253da997b25adcfed0a7ce70af2d8785bad55e54fdc78cce2132",
+  "../../../maquette_refinements/04_hands/wrist/closeup/knuckle/sections.png": "e98e450129c96fc4ba3e9e879a7afca05dcf26ba6a3f98949811fb1b5ad0d3a8",
+  "../../../../tooling/next_fighters/anatomy_review/fourteen_profiles_fa527020.png": "e5e5ed9e77c820a4a39c6efc819cf91d1a544f0371ef3c1425df78bab8b72c05",
+  "../../oath_v12/lidfit/open.png": "dea8cf52554c69051a55e9238bbe6bf745cd67fbebe4b1eaf3c691fb1adb0d3d",
+  "../../oath_v12/lidfit/closed.png": "6f75ecce37e8c00e45830e50ac7af96569eede8a12c5ba09d076ad69fc0f9484",
+  "../../oath_v12/lidfit/impact.png": "899a706e8901ef8df33e9e67f0f108cca9dd82deb11d493abf89287b64a45f8e",
+  "../../oath_v12/lidfit/gaze.png": "02a410b0ec5644968c8fb81027c522c2bccdb21382f840738dac288988599b77",
+  "../../oath_v12/lidfit/delta.json": "d29bf3389c1cadedd59d4efd6d878fb26d6e7bf104b72c326b2bca9cfc7375b5",
+  "../../../../tooling/next_fighters/anatomy_review/lidfit_406a4aac.png": "13ab33f98ddbeb3a3ecdbd6bcc61e6a2fb3c20846ec36f75d20e991dc633d10f"
+ }
+}

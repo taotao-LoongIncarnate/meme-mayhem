@@ -1,0 +1,108 @@
+--- before/visual/fighter_motion.gd
++++ after/visual/fighter_motion.gd
+@@ -34,10 +34,16 @@
+ 	var flare := 0.0
+ 	var lift_arc := 0.0
+ 	var guard_lane := 0.0
++	var cover := 0.0
+ 	var lane_target := 0.0
+ 	var lane_frame := -1
+ 	var lane_state := ""
+ 	var barrel_roll := 0.0
++	var hand_target := Vector3.ZERO
++	var from_hand := Vector3.ZERO
++	var from_angles := Vector3.ZERO
++	var link_id := 0
++	var blend := 0.0
+ 	var link_index := 0
+ 	var link_drive := 0.0
+ 	var recoil := 0.0
+@@ -137,6 +143,20 @@
+ 		_last_pose = null
+ 		_last_hit = false
+ 		_impact_from = null
++	# During a cancel the torso can turn on the first frame. Keep
++	# the right hand moving from its actual last goal. The captured
++	# model-local reference stays fixed on repeat samples and hitstop.
++	if f.chain>0 and f.face==_last_face and is_instance_valid(_last_pose):
++		var link: bool = f.move in ["light","heavy","break","vow","rush"] if _oath else f.move in ["bank","heavy","upper","rise","super"]
++		if link and f.frame<3 and (f.frame==0 or _last_pose.link_id==f.chain):
++			p.link_id = f.chain
++			var first: bool = _last_pose.link_id!=f.chain
++			p.from_hand = _last_pose.hand_target if first else _last_pose.from_hand
++			p.from_angles = _last_pose.palms[1] if first else _last_pose.from_angles
++			p.blend = (.79 if _oath else .61)*(1.0-smoothstep(-.4,2.65,float(f.frame)))
++			p.palms[1] = p.palms[1].lerp(p.from_angles,p.blend)
++			if _oath and f.move in ["vow","rush","break"]:
++				p.inside = maxf(p.inside,.88*p.blend)
+ 	var hit: bool = f.state=="hit" and f.move==""
+ 	# A linked palm can restart stun while the previous hit is still active.
+ 	# Capture the actual recoil once, never again during the same hitstop.
+@@ -260,6 +280,13 @@
+ 						var recover := smoothstep(5.0,10.0,float(f.frame))
+ 						p.guard_lane = crowded*recover
+ 						margin = lerpf(margin,maxf(margin,.321),p.guard_lane)
++				# On a blocked jab the palm stays up as the other hand opens.
++				# Clear it during recovery, after the last active frame.
++				if f.move=="light" and f.touched and not f.connected and other.id=="echo" and other.state in ["guard","lowguard","block"]:
++					var jab: Array = MOVES["light"]
++					var recovery := float(f.frame)-float(jab[0]+jab[1]-1)
++					var pull := smoothstep(0.,3.0,recovery)
++					p.guard_lane = pull*(1.0-smoothstep(1.54,1.84,gap))
+ 				p.lane_frame = f.frame
+ 				p.lane_state = f.state
+ 				p.lane_target = p.guard_lane
+@@ -311,6 +338,24 @@
+ 					limit = .31+.018*brace
+ 		p.stop = minf(p.stop,maxf(limit,gap-margin))
+ 	_reaction(p,f,dt)
++	# Take the mitt off the cheek on a close cancel. Let the elbow
++	# follow the returning glove over two beats. Hold the lane during
++	# the non-striking vow; unwind before a rushing punch goes live.
++	if _oath and f.chain>0 and f.move in ["vow","rush"] and gap<1.62 and is_finite(p.stop):
++		var wind := float(MOVES[f.move][0])
++		var fold := 1.0-smoothstep(1.03,1.62,gap)
++		if f.move=="rush":
++			fold *= 1.0-smoothstep(.25,.95,float(f.frame)/wind)
++		var tuck := lerpf(0.56,1.0,smoothstep(0.0,2.65,float(f.frame)))*fold
++		p.stop = lerpf(p.stop,minf(p.stop,maxf(0.535,gap-.398)),fold)
++		p.inside = maxf(p.inside,0.86*tuck)
++		p.guard_lane = maxf(p.guard_lane,tuck)
++	# The front foot scores a sweep. Tuck only the non-striking
++	# gauntlet into the open lane beyond the guarding hand. Leave
++	# pelvis, kick, and support leg on their authored curves.
++	if _oath and f.move=="sweep" and gap<1.53:
++		p.cover = 1.0-smoothstep(1.04,1.53,gap)
++		p.stop = lerpf(p.stop,minf(p.stop,maxf(0.595,gap-.355)),p.cover)
+ 	_solve(p)
+ 	_face(p)
+ 
+@@ -845,7 +890,8 @@
+ 				y += -.26*alt+.071*minf(beat,2)
+ 				extension = .409-.211*alt+.125*minf(beat,2)+.08*power
+ 				pitch = -.32*alt+.113*minf(beat,2)
+-				p.wrists[1] += Vector3(.27,.43,.56)*alt*impact
++				# The free hand checks the ribs between alternating blows.
++				p.wrists[1] += Vector3(.145,.26,.284)*alt*impact
+ 			else:
+ 				swing = .17*cos(beat*2.3)
+ 				y += .232*sin(beat*2.3)
+@@ -1142,6 +1188,9 @@
+ 		var wrist := axis*Basis(Y,angles.z)
+ 		var fore: int = _id["forearm"+suffix]
+ 		var goal := shoulder+p.wrists[i]
++		if i==1:
++			goal = goal.lerp(p.from_hand,p.blend)
++			p.hand_target = goal
+ 		if _oath and i==0:
+ 			# The barrel, coil and mitt are a telescoping rigid line. Solve the
+ 			# full chain to its impact socket so the coil cannot hinge sideways.
+@@ -1169,6 +1218,8 @@
+ 			# Give the clasped shoulder enough room to rotate the bracer.
+ 			if p.guard_lane>0.0:
+ 				tip += forward*(-.20-tip.dot(forward))*p.guard_lane
++			if p.cover>0.0:
++				tip += forward*(-0.66-tip.dot(forward))*p.cover
+ 			var natural := tip.dot(line)
+ 			var end := minf(p.stop,maxf(natural,p.max_tip))
+ 			tip += line*(end-natural)

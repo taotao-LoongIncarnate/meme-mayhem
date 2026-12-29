@@ -1,0 +1,242 @@
+{
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\oath.glb": {
+    "sha256": "97c598228d99802befd2da2b48bb77d9e789fcff5ce2bfb5bf906096ae3855d3",
+    "bytes": 6313056,
+    "utc": "2026-12-27T15:57:28.853353+00:00"
+  },
+  "art\\maquette_refinements\\04_hands\\study\\Study_L.glb": {
+    "sha256": "e52e7f66bc3dd92b0bd51be5a0080e28cc749f29f8ba7331f1758dd535b5dcee",
+    "bytes": 523776,
+    "utc": "2026-12-27T15:58:43.531447+00:00"
+  },
+  "art\\maquette_refinements\\04_hands\\study\\Study_R.glb": {
+    "sha256": "1675a72d9377a3ac98abf2f0c28553d3f65c84348422f8fe1096364731401407",
+    "bytes": 523772,
+    "utc": "2026-12-27T15:58:45.030291+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\oath.blend": {
+    "sha256": "a20db6e41f81be27361a1a54c346f74568880f68121fc36b428378e799a03e50",
+    "bytes": 3207982,
+    "utc": "2026-12-27T15:57:28.046693+00:00"
+  },
+  "art\\maquette_refinements\\04_hands\\study\\Study_L.png": {
+    "sha256": "9ea889d0ac396b99c8059a864ce8ea090f8d10740b9e152b8a6f26b85529d983",
+    "bytes": 189317,
+    "utc": "2026-12-27T15:58:43.914658+00:00"
+  },
+  "art\\maquette_refinements\\04_hands\\study\\Study_R.png": {
+    "sha256": "28e3fccd640045f3e269142e899ae7f3f9cc80190d528bb54401a1dbdb6bfd4f",
+    "bytes": 209298,
+    "utc": "2026-12-27T15:58:45.402855+00:00"
+  },
+  ".runs\\next_fighters\\pro_fist\\read-20261227-235435-120729\\back.png": {
+    "sha256": "927bb039a3541c06f8f2532a22989ae3febf469ea81557e3d9e0bf942cd808f6",
+    "bytes": 187110,
+    "utc": "2026-12-27T15:54:39.296343+00:00"
+  },
+  ".runs\\next_fighters\\pro_fist\\read-20261227-235435-120729\\knuckles.png": {
+    "sha256": "1fb34b550e276ae70ac162967acbf47ab3ee0ee1403132d3ebc2a56c8e574a1a",
+    "bytes": 235851,
+    "utc": "2026-12-27T15:54:39.737645+00:00"
+  },
+  ".runs\\next_fighters\\pro_fist\\read-20261227-235435-120729\\oblique.png": {
+    "sha256": "50a0e2207fd4c16d006778b6cc5fce3c6f861c16e29fc5d5daf4863ac20c018c",
+    "bytes": 241268,
+    "utc": "2026-12-27T15:54:41.056802+00:00"
+  },
+  ".runs\\next_fighters\\pro_fist\\read-20261227-235435-120729\\palm.png": {
+    "sha256": "6f0db44d1aeb708448754d91aee545d609eafcbc566094d4d158b1deaea84f38",
+    "bytes": 260933,
+    "utc": "2026-12-27T15:54:38.843089+00:00"
+  },
+  ".runs\\next_fighters\\pro_fist\\read-20261227-235435-120729\\thumb.png": {
+    "sha256": "69458cc40c1b20019a8cf371fe4590e0738deacd64f212a973695a0756af3785",
+    "bytes": 189294,
+    "utc": "2026-12-27T15:54:40.172269+00:00"
+  },
+  ".runs\\next_fighters\\pro_fist\\read-20261227-235435-120729\\ulnar.png": {
+    "sha256": "05bb188f7bbe951e27fdeb326f3d698e147f18736d8fe349164ae3377847bf38",
+    "bytes": 227686,
+    "utc": "2026-12-27T15:54:40.625374+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v11\\clay-clasp.png": {
+    "sha256": "ae673b8edef05deb4ac4a277ee8c739026da49ad8edd3ce16c1af83afdfbd5d5",
+    "bytes": 513516,
+    "utc": "2026-12-27T16:08:06.209307+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v11\\clay-crest.png": {
+    "sha256": "9cf7830823be040332ac8955fa04715d903eee213a6f783461f008e0bccd4906",
+    "bytes": 560700,
+    "utc": "2026-12-27T16:08:21.255463+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v11\\clay-dorsum.png": {
+    "sha256": "e70639ef6f6535df22951f467b478fd155dc7473a179920e5f219ba930d9a59a",
+    "bytes": 498792,
+    "utc": "2026-12-27T16:08:32.093288+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v11\\clay-heel.png": {
+    "sha256": "a18ea689d71cb2862581a661a100de64278f139265e9882b118ec644994a989c",
+    "bytes": 514269,
+    "utc": "2026-12-27T16:13:03.221073+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v11\\clay-ordinary.png": {
+    "sha256": "e3f01729c938fa72e95bf7cace19e587642c980ff89fda69b854c3721676193a",
+    "bytes": 514305,
+    "utc": "2026-12-27T16:13:20.521389+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v11\\clay-radial.png": {
+    "sha256": "aae67c5de28b11e51814f98b2750f3af7ca87c470fabfdcbdbbd01bb06e4f2e1",
+    "bytes": 506363,
+    "utc": "2026-12-27T16:12:55.151046+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v11\\clay-relax.png": {
+    "sha256": "5419979684de62905730317d7ba53534c9d94a98ef79eac06042de24482a7ff6",
+    "bytes": 514355,
+    "utc": "2026-12-27T16:13:11.938162+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v11\\clay-ulna.png": {
+    "sha256": "1664d58e798532bdcaeb83a74237aebbd87693ef637574e172e7300fe941245b",
+    "bytes": 531407,
+    "utc": "2026-12-27T16:08:48.527603+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v11\\pbr-clasp.png": {
+    "sha256": "06cdec5211350ac427b318e5a1d943ca2eaedcf96fab1e0d262ec30f8b5ca7f5",
+    "bytes": 568100,
+    "utc": "2026-12-27T16:06:11.050681+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v11\\pbr-crest.png": {
+    "sha256": "8bbb47d86c5fe67d2b413e949759b4a6e26221f017d5338a9240549abaea3c3d",
+    "bytes": 754721,
+    "utc": "2026-12-27T16:06:28.711963+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v11\\pbr-dorsum.png": {
+    "sha256": "2eeb96da051020c7354a8afb7ea6a74aea1aea07bf717dd1faffe47bff2f48d7",
+    "bytes": 550586,
+    "utc": "2026-12-27T16:11:27.821380+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v11\\pbr-mitt.png": {
+    "sha256": "5a6dcaa4a18ae4197d0ccc7552e9e7e0c75cb83b19332e287621d06a1930953e",
+    "bytes": 489686,
+    "utc": "2026-12-27T16:05:57.038140+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v11\\pbr-nail.png": {
+    "sha256": "e83dcf8575f95fe3de6ad607f28f6ccbf11e6a5127555b5570d5cd865891961f",
+    "bytes": 624398,
+    "utc": "2026-12-27T16:11:06.368666+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v11\\pbr-ordinary.png": {
+    "sha256": "09125c5e3a8cd2f1b909e1bf8d003d52ddd7d99908217ab508ffa907295a5732",
+    "bytes": 566530,
+    "utc": "2026-12-27T16:10:46.313469+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v11\\pbr-relax.png": {
+    "sha256": "db0888d8f3be72ae08c1ad9e107d36201587aaf9e923e785366057607ca3f7ba",
+    "bytes": 565565,
+    "utc": "2026-12-27T16:10:39.022945+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v11\\pbr-seam-282.png": {
+    "sha256": "c5dae2ccc5354c386675851f4c5b249f9d85d6885383224959c03cfe44f11cc1",
+    "bytes": 623509,
+    "utc": "2026-12-27T16:06:39.772974+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v12\\clay-clasp.png": {
+    "sha256": "246ae13aabff167c3b72a3115d51293bd51f4cac87ac12ce5a32d5d0ca64e071",
+    "bytes": 521219,
+    "utc": "2026-12-27T16:06:55.033143+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v12\\clay-crest.png": {
+    "sha256": "3f43da69af5e38e3a662692c74b9aa70c24614859c42090cb20b3f7355aaa829",
+    "bytes": 565471,
+    "utc": "2026-12-27T16:07:10.429278+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v12\\clay-dorsum.png": {
+    "sha256": "5d656ec3e17f26a274c5fcc38f2317d542eb58560b9235defdc021be8d680b80",
+    "bytes": 502831,
+    "utc": "2026-12-27T16:07:22.138295+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v12\\clay-heel.png": {
+    "sha256": "fb10ac937efbeeda9bef110118a346284b037bc8204a513f827b502ff72b0500",
+    "bytes": 521395,
+    "utc": "2026-12-27T16:12:10.870660+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v12\\clay-ordinary.png": {
+    "sha256": "d9a451b8c34dd4b9690c450c057e4868d80cf53e4fb868ce3ccf035891ee28d2",
+    "bytes": 521094,
+    "utc": "2026-12-27T16:12:31.994814+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v12\\clay-radial.png": {
+    "sha256": "e721cb3453eebd0aec3de9242eedb9327dc3c84d4595a5cc9b596461fb4dbbf6",
+    "bytes": 512694,
+    "utc": "2026-12-27T16:11:54.278801+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v12\\clay-relax.png": {
+    "sha256": "0b148365ca4c88851e0d6208ed03d187740ef69b095cd05ae9b5fd58abfb0445",
+    "bytes": 520220,
+    "utc": "2026-12-27T16:12:22.598203+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v12\\clay-ulna.png": {
+    "sha256": "8c5c3dfc6bd33642d5e6c2560ecc298b14959496d73402a8f17502cb3d336cfb",
+    "bytes": 536110,
+    "utc": "2026-12-27T16:07:38.379959+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v12\\pbr-braced-282.png": {
+    "sha256": "603849fca1a40cd7332905cb7fc1388417b243fecfe4d9c19a18888a2afb58ad",
+    "bytes": 728161,
+    "utc": "2026-12-27T16:14:24.380997+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v12\\pbr-clasp.png": {
+    "sha256": "b44cae6a7bfd156ea710ed51b2dadaadc6bff8c4a663bf9794c8f9756656b4ef",
+    "bytes": 578546,
+    "utc": "2026-12-27T16:05:20.482396+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v12\\pbr-crest.png": {
+    "sha256": "a2f68171eec3658fce0dfc36955dbe630a22abb6837044c7aa5b8be3f5711045",
+    "bytes": 758090,
+    "utc": "2026-12-27T16:05:32.873369+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v12\\pbr-dorsum.png": {
+    "sha256": "8e5847f2df778afd755678c103fb4647b822c0a6fe18e0b3a585d88439c8d5ba",
+    "bytes": 555845,
+    "utc": "2026-12-27T16:10:24.641824+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v12\\pbr-mitt.png": {
+    "sha256": "cd0988d8652386d1b88bd46043a19d8a342c43b48914948231524dd15c36aea6",
+    "bytes": 485313,
+    "utc": "2026-12-27T16:05:13.386864+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v12\\pbr-nail.png": {
+    "sha256": "cfe929bf9157e7c818614001146cedd2f9cdf3853980a9bca46832004d5aab06",
+    "bytes": 635504,
+    "utc": "2026-12-27T16:10:14.348628+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v12\\pbr-ordinary.png": {
+    "sha256": "6128657e37c00d7b2dbf1f95b7385ac155b3a6397259426d934c3a6f33749d4e",
+    "bytes": 577606,
+    "utc": "2026-12-27T16:10:03.552779+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v12\\pbr-palm.png": {
+    "sha256": "08a291aaf52b7f50fc777c9409d0a1941ecb4c25074da26fb90f16c4eb7d1bc8",
+    "bytes": 843288,
+    "utc": "2026-12-27T16:14:40.047446+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v12\\pbr-radial.png": {
+    "sha256": "60e3eb5cd9aad708a229fa7518ff0932f8033ad584015274639d9a24679e60d7",
+    "bytes": 558253,
+    "utc": "2026-12-27T16:14:14.056680+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v12\\pbr-relax.png": {
+    "sha256": "5ab8142baa1fade9dd27d02c02950fee858dadad82727e4c28247c53ce6b3616",
+    "bytes": 577498,
+    "utc": "2026-12-27T16:09:54.781223+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v12\\pbr-seam-282.png": {
+    "sha256": "912bada9f6583316eee88d7250b7cd5cd618fe3adb820cc0b6aa2a82da39fbc7",
+    "bytes": 624375,
+    "utc": "2026-12-27T16:05:42.866391+00:00"
+  },
+  "8e98\\全明星大乱斗\\art\\playable\\oath_v12\\review\\v12\\pbr-ulna.png": {
+    "sha256": "9e1688a1d3285fe18dafc53b97b66a0ec8831f05ebf5f2cec4eba582ccfa7387",
+    "bytes": 598366,
+    "utc": "2026-12-27T16:14:06.480723+00:00"
+  }
+}

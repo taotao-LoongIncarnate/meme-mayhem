@@ -1,0 +1,24 @@
+{
+  "original_blend": "f916efe54fbcb9114b30425985b9c556fcbd4ec87554f5fb49934efb66dafa2f",
+  "original_png": "04341d3d7cf8f03817a84e562fdbf101a45c15f6d227a63866a330c603d95451",
+  "preview": "9d2dc0cd84f5b6001d943cef89382835947353f5ea27dd997c19319ca82b4877",
+  "render_evidence": [
+    "REOPENED 232578 TRIS / 90 BONES / 7 PACKED PNG",
+    "Fra:1 Mem:487.29M (Peak 637.30M) | Time:07:57.27 | Mem:283.02M, Peak:283.02M | Rooftop | Offline key art, ViewLayer | Sample 32/32",
+    "Time: 08:02.81 (Saving: 00:04.07)",
+    "[serial] exit=0 direct_peak_ws=2714MiB direct_peak_commit=3302MiB"
+  ],
+  "sha256_original_handoff": "19c1940d2840f56e3f048f53f9319c505e037f9d981f18854f2ea7de0ec808df",
+  "sha256_original_inventory": "1ee50503ba230d41641c807cf059ad52dd258eb1f3c46382edbcad86961795a0",
+  "sha256_source_log": "623267750cbe03fde6f91934713e58dbcd8752d366b052f83f3e46071aadff1a",
+  "sha256_zip": "dabb7bbaf8ea42b02ced65e15190c1b8bf030d0deb8a48ce38a6fe678dbaacbd",
+  "upstream_scripts": {
+    "check.py": "87a30056178e84e6530bb53f3cdc17ab3fa2e46f72725174fa54e46f330fca3c",
+    "hero.py": "1c0ad4a2a6a6f06729e1b815bd6d393a92344409c5aa6e34caf898fae58b9260",
+    "pack.py": "b95c090cda1c9eb4eb6d25843477125c7fead642a796d25814c9866bc123f535",
+    "pose.py": "48c1aa851378fadc7db7916a43a492e12fe8c2feaa89b7fa1f6ce702b9f62d88",
+    "run.py": "41fdbb32898bf7430a280137b824131421d884ada31d3f75653cc70468647700",
+    "set.py": "4bfba3b5acb0ca7c1f07ed1f3cd29b535c3d5284687914e935caad984e278628"
+  },
+  "zip_folder": "release/final-20261227-170206-470236"
+}

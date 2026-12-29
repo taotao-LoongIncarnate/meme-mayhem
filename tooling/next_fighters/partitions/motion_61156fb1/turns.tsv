@@ -1,0 +1,88 @@
+name	step	state	frame	response	frame_foe	inside	mixed	separation_mm	pairs
+style10.tsv.oath.combo-rush.oath.184.json	184	heavy	11.0	hit	0.0	0	0	74.19776916503906	"{""glove_head"": 139, ""glove_far"": 381, ""glove_near"": 233, ""glove_coat"": 407, ""metal_far"": 541, ""metal_coat"": 197}"
+style10.tsv.oath.combo-rush.oath.185.json	185	heavy	11.0	hit	0.0	0	0	74.19776916503906	"{""glove_head"": 139, ""glove_far"": 381, ""glove_near"": 233, ""glove_coat"": 407, ""metal_far"": 541, ""metal_coat"": 197}"
+style10.tsv.oath.combo-rush.oath.186.json	186	rush	0.0	hit	1.0	0	0	273.10119196772575	"{""metal_twill"": 217, ""metal_upper"": 86}"
+style10.tsv.oath.combo-rush.oath.187.json	187	rush	1.0	hit	2.0	0	0	318.51011514663696	"{""metal_twill"": 306, ""metal_upper"": 132}"
+style10.tsv.oath.combo-rush.oath.188.json	188	rush	2.0	hit	3.0	0	0	385.48171520233154	{}
+style10.tsv.oath.combo-rush.oath.189.json	189	rush	3.0	hit	4.0	0	0	420.7841157913208	{}
+style10.tsv.oath.combo-rush.oath.190.json	190	rush	4.0	hit	5.0	0	0	414.31427001953125	"{""glove_far"": 42, ""metal_twill"": 56, ""metal_upper"": 58}"
+style10.tsv.oath.combo-rush.oath.191.json	191	rush	5.0	hit	6.0	0	0	341.12024307250977	"{""glove_far"": 480, ""metal_twill"": 383, ""metal_upper"": 236}"
+style10.tsv.oath.combo-rush.oath.192.json	192	rush	6.0	hit	7.0	0	0	230.02243041992188	"{""glove_far"": 389, ""glove_coat"": 310, ""metal_twill"": 542, ""metal_upper"": 280}"
+style10.tsv.oath.combo-rush.oath.193.json	193	rush	7.0	hit	8.0	0	0	148.63944053649902	"{""glove_far"": 365, ""glove_near"": 74, ""glove_coat"": 384, ""metal_twill"": 582, ""metal_upper"": 389, ""metal_far"": 26}"
+style10.tsv.oath.combo-rush.oath.194.json	194	rush	8.0	hit	9.0	0	0	89.53857421875	"{""glove_far"": 480, ""glove_near"": 197, ""glove_coat"": 379, ""metal_twill"": 712, ""metal_upper"": 335, ""metal_far"": 18}"
+style10.tsv.oath.combo-rush.oath.195.json	195	rush	9.0	hit	0.0	0	0	69.28491592407227	"{""glove_far"": 456, ""glove_near"": 250, ""glove_coat"": 518, ""metal_twill"": 755, ""metal_upper"": 408, ""metal_far"": 127, ""metal_coat"": 36}"
+style10.tsv.oath.combo-rush.oath.196.json	196	rush	9.0	hit	0.0	0	0	69.28491592407227	"{""glove_far"": 456, ""glove_near"": 250, ""glove_coat"": 518, ""metal_twill"": 755, ""metal_upper"": 408, ""metal_far"": 127, ""metal_coat"": 36}"
+style10.tsv.oath.combo-rush.oath.197.json	197	rush	9.0	hit	0.0	0	0	69.28491592407227	"{""glove_far"": 456, ""glove_near"": 250, ""glove_coat"": 518, ""metal_twill"": 755, ""metal_upper"": 408, ""metal_far"": 127, ""metal_coat"": 36}"
+style10.tsv.oath.combo-rush.oath.198.json	198	rush	9.0	hit	0.0	0	0	69.28491592407227	"{""glove_far"": 456, ""glove_near"": 250, ""glove_coat"": 518, ""metal_twill"": 755, ""metal_upper"": 408, ""metal_far"": 127, ""metal_coat"": 36}"
+style10.tsv.oath.combo-rush.oath.199.json	199	rush	9.0	hit	0.0	0	0	69.28491592407227	"{""glove_far"": 456, ""glove_near"": 250, ""glove_coat"": 518, ""metal_twill"": 755, ""metal_upper"": 408, ""metal_far"": 127, ""metal_coat"": 36}"
+style10.tsv.oath.combo-rush.oath.200.json	200	rush	9.0	hit	0.0	0	0	69.28491592407227	"{""glove_far"": 456, ""glove_near"": 250, ""glove_coat"": 518, ""metal_twill"": 755, ""metal_upper"": 408, ""metal_far"": 127, ""metal_coat"": 36}"
+style10.tsv.oath.combo-rush.oath.201.json	201	rush	9.0	hit	0.0	0	0	69.28491592407227	"{""glove_far"": 456, ""glove_near"": 250, ""glove_coat"": 518, ""metal_twill"": 755, ""metal_upper"": 408, ""metal_far"": 127, ""metal_coat"": 36}"
+style10.tsv.oath.combo-rush.oath.202.json	202	rush	9.0	hit	0.0	0	0	69.28491592407227	"{""glove_far"": 456, ""glove_near"": 250, ""glove_coat"": 518, ""metal_twill"": 755, ""metal_upper"": 408, ""metal_far"": 127, ""metal_coat"": 36}"
+style10.tsv.oath.combo-rush.oath.203.json	203	rush	10.0	hit	1.0	0	0	69.00334358215332	"{""glove_far"": 480, ""glove_near"": 230, ""glove_coat"": 504, ""metal_twill"": 759, ""metal_upper"": 408, ""metal_far"": 142, ""metal_coat"": 28}"
+style10.tsv.oath.combo-pledge.oath.184.json	184	heavy	11.0	hit	0.0	0	0	74.19776916503906	"{""glove_head"": 139, ""glove_far"": 381, ""glove_near"": 233, ""glove_coat"": 407, ""metal_far"": 541, ""metal_coat"": 197}"
+style10.tsv.oath.combo-pledge.oath.185.json	185	heavy	11.0	hit	0.0	0	0	74.19776916503906	"{""glove_head"": 139, ""glove_far"": 381, ""glove_near"": 233, ""glove_coat"": 407, ""metal_far"": 541, ""metal_coat"": 197}"
+style10.tsv.oath.combo-pledge.oath.186.json	186	vow	0.0	hit	1.0	0	0	275.8874334394932	"{""metal_twill"": 209, ""metal_upper"": 86}"
+style10.tsv.oath.combo-pledge.oath.187.json	187	vow	1.0	hit	2.0	0	0	331.32557570934296	"{""metal_twill"": 319, ""metal_upper"": 135}"
+style10.tsv.oath.combo-pledge.oath.188.json	188	vow	2.0	hit	3.0	0	0	435.9031021595001	{}
+style10.tsv.oath.combo-pledge.oath.189.json	189	vow	3.0	hit	4.0	0	0	547.6242899894714	{}
+style10.tsv.oath.combo-pledge.oath.190.json	190	vow	4.0	hit	5.0	0	0	635.5908513069153	{}
+style10.tsv.oath.combo-pledge.oath.191.json	191	vow	5.0	hit	6.0	0	0	661.6354584693909	{}
+style10.tsv.oath.combo-pledge.oath.192.json	192	vow	6.0	hit	7.0	0	0	583.7255120277405	{}
+style10.tsv.oath.combo-pledge.oath.193.json	193	vow	7.0	hit	8.0	0	0	489.6888732910156	{}
+style10.tsv.oath.combo-pledge.oath.194.json	194	vow	8.0	hit	9.0	0	0	433.5641860961914	{}
+style10.tsv.oath.combo-pledge.oath.195.json	195	vow	9.0	hit	10.0	0	0	360.4534864425659	{}
+style10.tsv.oath.combo-pledge.oath.196.json	196	vow	10.0	hit	11.0	0	0	305.7135343551636	{}
+style10.tsv.oath.combo-pledge.oath.197.json	197	vow	11.0	hit	12.0	0	0	271.39461040496826	{}
+style10.tsv.oath.combo-pledge.oath.198.json	198	vow	12.0	hit	13.0	0	0	244.7403073310852	{}
+style10.tsv.oath.combo-pledge.oath.199.json	199	vow	13.0	hit	14.0	0	0	221.54855728149414	{}
+style10.tsv.oath.combo-pledge.oath.200.json	200	idle	15.0	hit	15.0	0	0	35.42172908782959	"{""glove_twill"": 415, ""metal_twill"": 1530, ""metal_upper"": 341}"
+style10.tsv.oath.combo-pledge.oath.201.json	201	idle	16.0	hit	16.0	0	0	17.835617065429688	"{""glove_twill"": 415, ""metal_twill"": 1603, ""metal_upper"": 341}"
+style10.tsv.oath.combo-pledge.oath.202.json	202	idle	17.0	hit	17.0	0	0	11.760950088500977	"{""glove_twill"": 417, ""metal_twill"": 1667, ""metal_upper"": 340}"
+style10.tsv.oath.combo-pledge.oath.203.json	203	idle	18.0	hit	18.0	0	0	16.1057710647583	"{""glove_twill"": 425, ""glove_self"": 8, ""metal_twill"": 1631, ""metal_upper"": 340}"
+tenth_brace.tsv.lowguardnext_0_0.170.json	170	throw	9.0	hit	4.0	0.0	0.0	92.75555610656738	{}
+tenth_brace.tsv.lowguardnext_0_0.171.json	171	throw	10.0	hit	5.0	0.0	0.0	261.5925073623657	{}
+tenth_brace.tsv.lowguardnext_0_0.172.json	172	throw	11.0	hit	6.0	0.0	0.0	339.0979766845703	{}
+tenth_brace.tsv.lowguardnext_0_0.173.json	173	throw	12.0	hit	7.0	0.0	0.0	295.9620952606201	{}
+tenth_brace.tsv.lowguardnext_0_0.184.json	184	throw	23.0	hit	18.0	0.0	0.0	166.4142608642578	{}
+tenth_brace.tsv.lowguardnext_0_0.185.json	185	throw	24.0	hit	19.0	0.0	0.0	179.89099025726318	{}
+tenth_brace.tsv.lowguardnext_0_0.186.json	186	throw	25.0	hit	20.0	0.0	0.0	207.2087526321411	{}
+tenth_brace.tsv.lowguardnext_0_0.187.json	187	throw	26.0	hit	21.0	0.0	0.0	237.85042762756348	{}
+tenth_brace.tsv.lowguardnext_0_0.188.json	188	throw	27.0	hit	22.0	0.0	0.0	202.6126384735107	{}
+tenth_brace.tsv.lowguardnext_0_0.189.json	189	throw	28.0	hit	23.0	0.0	0.0	198.08030128479004	{}
+tenth_brace.tsv.lowguardnext_0_0.190.json	190	throw	29.0	hit	24.0	0.0	0.0	194.27192211151123	{}
+tenth_brace.tsv.lowguardnext_0_0.191.json	191	throw	30.0	guard	25.0	0.0	0.0	86.69209480285645	{}
+tenth_brace.tsv.lowguardnext_0_0.192.json	192	throw	31.0	guard	26.0	0.0	0.0	86.48109436035156	{}
+tenth_brace.tsv.lowguardnext_0_0.193.json	193	throw	32.0	guard	27.0	0.0	0.0	86.68637275695801	{}
+tenth_brace.tsv.lowguardnext_0_0.194.json	194	throw	33.0	guard	28.0	0.0	0.0	86.89713478088379	{}
+tenth_brace.tsv.lowguardnext_0_0.195.json	195	lowguard	35.0	guard	29.0	0	0	55.13119697570801	{}
+tenth_brace.tsv.lowguardnext_0_0.196.json	196	lowguard	36.0	guard	30.0	0	0	55.4196834564209	{}
+tenth_brace.tsv.lowguardnext_0_0.197.json	197	lowguard	37.0	guard	31.0	0	0	55.637240409851074	{}
+tenth_brace.tsv.lowguardnext_0_0.198.json	198	lowguard	38.0	guard	32.0	0	0	55.78017234802246	{}
+tenth_brace.tsv.lowguardnext_0_0.199.json	199	lowguard	39.0	guard	33.0	0	0	55.84597587585449	{}
+tenth_brace.tsv.lowguardnext_0_0.200.json	200	lowguard	40.0	guard	34.0	0	0	55.832862854003906	{}
+tenth_brace.tsv.lowguardnext_0_0.201.json	201	lowguard	41.0	guard	35.0	0	0	55.739760398864746	{}
+tenth_brace.tsv.lowguardnext_0_0.202.json	202	lowguard	42.0	guard	36.0	0	0	55.568695068359375	{}
+tenth_brace.tsv.lowguardnext_0_0.203.json	203	lowguard	43.0	guard	37.0	0	0	55.320024490356445	{}
+tenth_brace.tsv.lowguardnext_0_0.204.json	204	lowguard	44.0	guard	38.0	0	0	54.99708652496338	{}
+tenth_brace.tsv.lowguardnext_0_0.205.json	205	lowguard	45.0	guard	39.0	0	0	54.602980613708496	{}
+tenth_brace.tsv.lowguardnext_0_0.206.json	206	lowguard	46.0	guard	40.0	0	0	54.142117500305176	{}
+tenth_brace.tsv.lowguardnext_0_0.207.json	207	lowguard	47.0	guard	41.0	0	0	53.620219230651855	{}
+tenth_brace.tsv.lowguardnext_0_0.208.json	208	lowguard	48.0	guard	42.0	0	0	53.04288864135742	{}
+tenth_brace.tsv.lowguardnext_0_0.209.json	209	lowguard	49.0	guard	43.0	0	0	52.41656303405762	{}
+tenth_brace.tsv.lowguardnext_0_0.210.json	210	lowguard	50.0	guard	44.0	0	0	51.74839496612549	{}
+tenth_brace.tsv.lowguardnext_0_0.211.json	211	lowguard	51.0	guard	45.0	0	0	51.04517936706543	{}
+tenth_brace.tsv.lowguardnext_0_0.212.json	212	lowguard	52.0	guard	46.0	0	0	50.31430721282959	{}
+tenth_brace.tsv.lowguardnext_0_0.213.json	213	lowguard	53.0	guard	47.0	0	0	49.56507682800293	{}
+tenth_brace.tsv.lowguardnext_0_0.214.json	214	lowguard	54.0	guard	48.0	0	0	48.802733421325684	{}
+tenth_brace.tsv.lowguardnext_0_0.215.json	215	lowguard	55.0	guard	49.0	0	0	48.03621768951416	{}
+tenth_brace.tsv.lowguardnext_0_0.216.json	216	lowguard	56.0	guard	50.0	0	0	47.2714900970459	{}
+tenth_brace.tsv.lowguardnext_0_0.217.json	217	lowguard	57.0	guard	51.0	0	0	46.47707939147949	{}
+tenth_brace.tsv.lowguardnext_0_0.218.json	218	lowguard	58.0	guard	52.0	0	0	45.67098617553711	{}
+tenth_brace.tsv.lowguardnext_0_0.219.json	219	lowguard	59.0	guard	53.0	0	0	44.89338397979736	{}
+tenth_brace.tsv.lowguardnext_0_0.220.json	220	lowguard	60.0	guard	54.0	0	0	44.14248466491699	{}
+tenth_brace.tsv.lowguardnext_0_0.221.json	221	lowguard	61.0	guard	55.0	0	0	43.421268463134766	{}
+tenth_brace.tsv.lowguardnext_0_0.222.json	222	lowguard	62.0	guard	56.0	0	0	42.74702072143555	{}
+tenth_brace.tsv.lowguardnext_0_0.223.json	223	lowguard	63.0	guard	57.0	0	0	42.124390602111816	{}
+tenth_brace.tsv.lowguardnext_0_0.224.json	224	lowguard	64.0	guard	58.0	0	0	41.558027267456055	{}
+tenth_brace.tsv.lowguardnext_0_0.225.json	225	lowguard	65.0	guard	59.0	0	0	41.0534143447876	{}
+tenth_brace.tsv.lowguardnext_0_0.226.json	226	lowguard	66.0	guard	60.0	0	0	40.612220764160156	{}

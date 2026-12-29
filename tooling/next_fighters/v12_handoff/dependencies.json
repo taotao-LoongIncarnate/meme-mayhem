@@ -1,0 +1,12 @@
+{
+  "tooling/next_fighters/anatomy_review/micro_91b0634c.json": "44ebed4cc74158769082c9f4341dfd5ab419ded485969fa22808b2f7aa390b1b",
+  "tooling/next_fighters/anatomy_review/bearing_30107a1d.json": "f18616b7980f11e19d441a55a0f84a0f38a5f79a33c0c944b3d6a9c02fa7445b",
+  "tooling/next_fighters/rig/fighter_rig.py": "f6ebaa6648a1809c5e7b072ed22ea9c82c1f072742fd9c53af004f31f0e3e351",
+  ".runs/next_fighters/rig/fighter_rig.py": "f6ebaa6648a1809c5e7b072ed22ea9c82c1f072742fd9c53af004f31f0e3e351",
+  ".runs/next_fighters/motion/contact_fix/fighter_motion.gd": "38e88d29bcf0f296c27eefbc0344bcbe94683d701c8fc9205388f3a94e9ec22b",
+  ".runs/next_fighters/motion/contact_fix/live_motion.json": "93cfdc0bbd23b05ba36041c545a29f24371bf686034c8e3d6895161303dc469a",
+  "tooling/skills/fighter-sculpt-review/scripts/review.py": "e6232657b9deae03417f0a91ee576f90cf1ffe9b88d4b7be633a36053778d3ad",
+  ".runs/next_fighters/rig/checks/project.godot": "a317735a29edb763f6baad884d9b51b62f1fd0ff68956868d4f5daed4bc2800d",
+  "candidates/eab22801/game/combat/duel.gd": "aeb06175aa32b83a5041107cbf4693fa6f8d321ff415aae1e746dd70aa041e15",
+  "art/playable/concepts/reference.png": "f3d5cfdaad2f0b9d223ccd4c06f02998e75eaa9fb783897c3c43f743bf97673f"
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>回响 · 右掌形体对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0f1a26;color:#f1efe9;font:16px/1.7 "Microsoft YaHei UI","Microsoft YaHei",sans-serif}main{width:min(1024px,94vw);margin:30px auto}header,nav,.pair{display:flex;gap:10px;flex-wrap:wrap;align-items:center}header{justify-content:space-between}h1{font-size:clamp(23px,4vw,36px);line-height:1.3;margin:4px 0}.meta,small,footer{color:#b2c2cf}.meta{letter-spacing:.14em;font-size:13px;color:#8ae5c9}button,a{font:inherit;background:#1b2a3c;border:1px solid #475769;color:inherit;border-radius:6px;padding:5px 16px}button{cursor:pointer}button[aria-pressed=true]{background:#94eed0;color:#122430;border-color:transparent}a{text-decoration:none}nav{margin:20px 0 12px}figure{margin:0;background:#1e2835;border-radius:9px;overflow:hidden}.pair{gap:0;text-align:center;background:#273747}.pair b{flex:1;padding:10px 0;font-size:14px}.pair b:last-child{color:#94eed0}.frame{position:relative;margin:auto}.frame img{display:block;width:100%}.frame:after{content:"";position:absolute;inset:0 50% 0 auto;width:1px;background:#445464}.single .frame{overflow:hidden;max-width:640px}.single .frame img{width:200%}.single .pair b:last-child,.single .frame:after{display:none}.single.new .pair b:last-child{display:block}.single.new .pair b:first-child{display:none}.single.new .frame img{transform:translateX(-50%)}figcaption{padding:12px 20px;font-size:15px;background:#273747}p{margin:10px 0 14px}footer{font-size:14px;margin:24px 0 60px}h2{font-size:19px;color:#94eed0;margin-top:26px}code{color:#ffcc94}table{width:100%;text-align:left;font-variant-numeric:tabular-nums;border-collapse:collapse}td,th{padding:8px;border-bottom:1px solid #3a495a}th{font-weight:400;color:#b2c2cf}@media(max-width:620px){button,a{padding:5px 9px;font-size:14px}td,th{font-size:13px;padding:5px}}
+</style>
+<main>
+<header><div><div class="meta">ECHO  /  01  ·  HAND STUDY</div><h1>右掌与拇指根的连接</h1></div><small>试玩 2b866e6d　动作 5414d48c</small></header>
+<p>观察拇指球能否从掌根斜向接入拇指，以及掌心凹面在指根下方如何转折。两侧均为同一网格的灰模，使用相同的面法线加权方法、相机和光线。</p>
+<p><strong>评审结论　沿用 30107a1d。</strong> 后袋与右掌合并试算在倒地、扫腿出现新增交叉，未导出替换资产。下方为局部研究。</p><nav><a href="README.md">交接与拦截记录</a><a href="seat/hip.png">后袋对照</a><a href="armpit/atlas.png">上挑袖下</a></nav><nav id="views" aria-label="切换机位"></nav>
+<figure id="stage"><div class="pair"><b>A　冻结模型 30107a1d</b><b>B　右掌局部试形</b></div>
+<div class="frame"><img id="tile" src="trial/angle.png" alt="斜面形体对照"></div><figcaption id="note"></figcaption></figure>
+<nav id="modes" aria-label="切换对照方式"><button>并排</button><button>原版</button><button>试形</button><small>单幅下按空格可原位切换。← → 切换视角。</small></nav>
+<section id="results">
+<h2>掌心凹面更连贯，虎口还留有一条短折线</h2>
+<p>沿腕心向指端 60 毫米取横截面。在拇指一侧，距掌中轴 48 毫米处的沟底从 21.58 抬到 26.31 毫米。相邻两点离中轴 20 和 64 毫米，平均高度从 28.84 变为 29.23 毫米。沟底落差从 7.27 降到 2.92 毫米。拇指尖、四根长指、腕根、握板手和所有权重均保持原样。</p>
+<p>格挡斜面上，拇指球与掌根连成斜向的面，纵向直棱减轻。挡击与释放时掌心下凹仍可辨认。代价是侧面掌垫略鼓，斜看虎口有一道短而尖的折线，持平或略重。近景有局部改善，尚无证据表明试玩画幅会有同等收益。</p>
+<table><thead><tr><th>右手封闭体积</th><th>A 原版</th><th>B 试形</th><th>差值</th></tr></thead>
+<tbody>
+<tr><td>静态</td><td>833.66</td><td>844.30</td><td>+10.63</td></tr>
+<tr><td>格挡</td><td>814.04</td><td>824.63</td><td>+10.59</td></tr>
+<tr><td>挡击</td><td>828.09</td><td>838.68</td><td>+10.59</td></tr>
+<tr><td>释放</td><td>823.66</td><td>834.28</td><td>+10.62</td></tr>
+</tbody></table>
+<small>单位为立方厘米，含袖内延伸至腕后的同一截闭合网格。差值按未舍入数据计算。</small>
+<p>在 2,343 个点组成的手部网格上移动了 159 点，最大位移 6.07 毫米，影响 398 个三角面。静态加 26 组姿势中，改动面与自身和其余分面的非邻接穿越均为 0。改动面面积与原版之比为 0.755 至 1.388，面法线与原版点积最低 0.923。两侧都用网格重算出同样算法的法线，不包含最终引擎压缩与着色。</p></section>
+<h2>观察范围</h2>
+<p>静态掌面和斜面沿用专业对照图中的回响机位，正交画幅宽 253.44 毫米。侧视从拇指方向看向小指。动作图跟随手骨，只显示右手皮肤，隔离衣袖、指甲和道具。动作姿势来自冻结版 Godot 无图形取样。这里没有使用游戏灯光、材质或屏障。</p>
+<p>参考 Snow 手掌的体积转折。回响手指更修长、拇指外展角更大，保留本角色的张掌轮廓与指端。没有使用外部人物的网格、绑定或动作。</p>
+<footer>仅供局部造型审阅。穿插检查限于本角色与受影响三角相交的非共面穿越，排除共享点的面，未涵盖两帧之间、对手、技能效果或整场对局。<br><br><a href="trial/result.json">几何记录</a>　<a href="INPUTS.txt">输入指纹</a>　<a href="POSE_SOURCE.txt">动作来源</a></footer>
+</main>
+<script>
+const shots=[["palm","掌面","沿掌根向指根看掌心凹面，上端转折应顺着指根高低变化。"],["angle","斜面","从拇指一侧看向掌心，留意拇指根内侧的明暗分界，以及掌根向上的隆起方向。"],["side","侧面","拇指在近侧，掌面朝左。看轮廓有没有突然收尖或局部鼓包。"],["guard","格挡","格挡第 8 帧。与静态斜面相同的手部局部机位。"],["block","挡击","迎击时沿虎口斜看掌根。固定掌骨坐标，观察拇指根与四指下方的衔接。"],["release","释放","与挡击使用相同局部机位，观察张掌释放时的体积保留。"]];
+const byId=id=>document.getElementById(id),stage=byId("stage"),tile=byId("tile");
+let current=1,mode=0;
+function set(group,index){[...byId(group).querySelectorAll("button")].forEach((b,i)=>b.setAttribute("aria-pressed",i===index))}
+function show(i){current=(i+shots.length)%shots.length;const [src,name,note]=shots[current];tile.src="trial/"+src+".png";tile.alt=name+"形体对照";byId("note").textContent=note;set("views",current)}
+function choose(i){mode=i;stage.className=i===0?"":i===1?"single":"single new";set("modes",i)}
+shots.forEach(([src,name],i)=>{let el=document.createElement("button");el.textContent=name;el.onclick=()=>show(i);byId("views").appendChild(el)});
+byId("modes").querySelectorAll("button").forEach((b,i)=>b.onclick=()=>choose(i));
+document.addEventListener("keydown",e=>{if(e.key==="ArrowLeft"||e.key==="ArrowRight"){e.preventDefault();show(current+(e.key==="ArrowLeft"?-1:1))}if(e.code==="Space"&&mode){e.preventDefault();if(!e.repeat)choose(3-mode)}});
+show(1);choose(0)
+</script></html>
+
+

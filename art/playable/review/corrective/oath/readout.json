@@ -1,0 +1,55 @@
+{
+  "blender": "4.5.18 LTS",
+  "source": "6c9ec7cdb4feed408d81cb8a03d2b3d1279bbf88833ba1e7788f42f03f5d2a5f",
+  "keys": "bfa4d0781ebf3c9f3681661772ad34d7dc603bd4c4da54f4708e1786ce9a46b4",
+  "script": "77bc89fc8c9b387c72b56add6e2285e9834d9035554aefc94801daee305fe175",
+  "output": null,
+  "output_name": "OathD-anglekeys.blend",
+  "native_saved": true,
+  "rig_bones": 45,
+  "matching_positions": 1501,
+  "max_map_error_mm": 6.828570064953965e-05,
+  "basis_signature_unchanged": "b257b04c99fd1adfef886ef7bdd91567abeda2c4070c590b7614bc5d4759f951",
+  "checks": [
+    {
+      "step": 894,
+      "weights": [
+        0.9912669062614441,
+        0.00873306579887867
+      ],
+      "max_weight_error": 5.626168497752104e-08,
+      "max_point_error_mm": 0.026546363978325577,
+      "points": 37
+    },
+    {
+      "step": 591,
+      "weights": [
+        0.0003599239862523973,
+        0.9996400475502014
+      ],
+      "max_weight_error": 6.223361903590074e-08,
+      "max_point_error_mm": 0.02327595109609682,
+      "points": 37
+    },
+    {
+      "step": 593,
+      "weights": [
+        0.7050398588180542,
+        0.2949601709842682
+      ],
+      "max_weight_error": 1.4247977024872682e-06,
+      "max_point_error_mm": 0.02219945629099512,
+      "points": 37
+    },
+    {
+      "step": 590,
+      "weights": [
+        0.03979852423071861,
+        0.9602015018463135
+      ],
+      "max_weight_error": 1.215417638089633e-06,
+      "max_point_error_mm": 0.023564550634341288,
+      "points": 37
+    }
+  ]
+}

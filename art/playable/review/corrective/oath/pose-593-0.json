@@ -1,0 +1,72 @@
+{
+ "basis_sha": "406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797",
+ "pack_sha": "bfa4d0781ebf3c9f3681661772ad34d7dc603bd4c4da54f4708e1786ce9a46b4",
+ "pose": "trajectory.tsv.593.0.json",
+ "pose_sha": "2550522f847a0d5f4fefb4465e9637016eb0b6600d4a7b060d6c71eeb0d6b6ff",
+ "role": "held out",
+ "state": "heavy",
+ "angle": 102.91162020251376,
+ "weights": [
+  0.7050384340203517,
+  0.29496156597964834
+ ],
+ "max_delta": 33.20594868183832,
+ "D": {
+  "self_all": 59,
+  "self_lower": 42,
+  "opposed": [
+   [
+    4,
+    11796
+   ]
+  ],
+  "seam_3d": 17.485,
+  "seam_screen": 21.63,
+  "volume_cm3": [
+   6401.38,
+   3932.39,
+   6413.37
+  ],
+  "gap_knee_mm": [
+   0.0,
+   0.0,
+   0.5
+  ],
+  "gap_side_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cord_pairs": 0,
+  "floor_mm": 17.7121
+ },
+ "keys": {
+  "self_all": 17,
+  "self_lower": 0,
+  "opposed": [
+   [
+    4,
+    11796
+   ]
+  ],
+  "seam_3d": 18.467,
+  "seam_screen": 21.21,
+  "volume_cm3": [
+   6743.44,
+   4436.7,
+   6481.1
+  ],
+  "gap_knee_mm": [
+   1.7,
+   8.3,
+   20.7
+  ],
+  "gap_side_mm": [
+   3.9,
+   0.0,
+   4.0
+  ],
+  "cord_pairs": 0,
+  "floor_mm": 17.7121
+ }
+}

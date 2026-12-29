@@ -1,0 +1,159 @@
+{
+  "scene_sha256": "225a683d9a33a24393981f13df2084d170e47401dc699a40c095d40a69269aa3",
+  "camera_script_sha256": "b4f501ca643353ec8d08ed3ad473aa24e5d481b2eb3e4acd0edcddf1277522b8",
+  "proof_sha256": "f8efa6091889cab5b4e4041c1697b773bb2349f6b8cd682a1dfef369d23fffe9",
+  "editable_saved": true,
+  "editable": "Impact-v12D.blend",
+  "assets": {
+    "oath": "406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797",
+    "echo": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d"
+  },
+  "packed": [
+    "682ade5821cae58e3b14f546a234e79a18ed541495a4dc6952474cc43c200aa4",
+    "9f936c23f9f8c1ed654881dc596154216d5f6e896ee46c0724b5dba2d3b414b3",
+    "aba562eb9e3a1e795c3c8f06e0008fc62a3527c24cbb2f746ec92b9ad24708b8",
+    "c67ebbef3c0d5d8706701b84a651e5ccb941e2284978276c0152440d74036a6e",
+    "c7e981a730a01e1c5606c717b9c426ac0210263a5f4fb5e2e1ece6482d4a33fa",
+    "e288bfdd05dc85e09abd313d79f9c01bb538a3d410294558a3209406090ab227",
+    "f23c0dce05f31f81a96dfdb401a6a55c593cc009d74427c15727fc8eaa4a50ca"
+  ],
+  "pose_check": {
+    "oath": {
+      "pose_err": 9.5367431640625e-07,
+      "motion_count": 17,
+      "contact_error_mm": 0.0
+    },
+    "echo": {
+      "pose_err": 3.8743019104003906e-07,
+      "motion_count": 19,
+      "contact_error_mm": 0.0
+    }
+  },
+  "gap_mm": 2.9999613761901855,
+  "render_engine": "CYCLES",
+  "threads": 2,
+  "device": "CPU",
+  "denoiser": "OPENIMAGEDENOISE",
+  "resolution": [
+    2560,
+    1280
+  ],
+  "samples": 64,
+  "seed": 20261227,
+  "threshold": 0.03099999949336052,
+  "crop_pixels": 48,
+  "borders": [
+    {
+      "file": "b00.png",
+      "xyxy": [
+        0,
+        0,
+        688,
+        688
+      ],
+      "core": [
+        0,
+        0
+      ],
+      "render_finished": true
+    },
+    {
+      "file": "b01.png",
+      "xyxy": [
+        592,
+        0,
+        1328,
+        688
+      ],
+      "core": [
+        640,
+        0
+      ],
+      "render_finished": true
+    },
+    {
+      "file": "b02.png",
+      "xyxy": [
+        1232,
+        0,
+        1968,
+        688
+      ],
+      "core": [
+        1280,
+        0
+      ],
+      "render_finished": true
+    },
+    {
+      "file": "b03.png",
+      "xyxy": [
+        1872,
+        0,
+        2560,
+        688
+      ],
+      "core": [
+        1920,
+        0
+      ],
+      "render_finished": true
+    },
+    {
+      "file": "b10.png",
+      "xyxy": [
+        0,
+        592,
+        688,
+        1280
+      ],
+      "core": [
+        0,
+        640
+      ],
+      "render_finished": true
+    },
+    {
+      "file": "b11.png",
+      "xyxy": [
+        592,
+        592,
+        1328,
+        1280
+      ],
+      "core": [
+        640,
+        640
+      ],
+      "render_finished": true
+    },
+    {
+      "file": "b12.png",
+      "xyxy": [
+        1232,
+        592,
+        1968,
+        1280
+      ],
+      "core": [
+        1280,
+        640
+      ],
+      "render_finished": true
+    },
+    {
+      "file": "b13.png",
+      "xyxy": [
+        1872,
+        592,
+        2560,
+        1280
+      ],
+      "core": [
+        1920,
+        640
+      ],
+      "render_finished": true
+    }
+  ]
+}

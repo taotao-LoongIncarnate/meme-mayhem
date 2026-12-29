@@ -1,0 +1,56 @@
+[
+ {
+  "step": 590,
+  "pose": "31e482647c87ba134146f4816a02d2ede7d750b8250eee7b319485037e989893",
+  "angle": 114.35814955958081,
+  "weights": [
+   0.03979730881308052,
+   0.9602026911869195
+  ],
+  "max_screen_offset_px": 9.5369922051907
+ },
+ {
+  "step": 591,
+  "pose": "663f4637172bc9a4f3d2117fff4b6cfa119bbc8b5ac6e19830a8fa1e9b0ea64a",
+  "angle": 116.758150967975,
+  "weights": [
+   0.0003598902161795481,
+   0.9996401097838205
+  ],
+  "max_screen_offset_px": 9.734414012314371,
+  "max_screen_offset_difference_px": 1.012996959816915
+ },
+ {
+  "step": 592,
+  "pose": "e95a2a486b44a82737fc4cea04299a0ba6d2f1870482ee357df139e1eee68791",
+  "angle": 112.63466854093832,
+  "weights": [
+   0.10249166867217618,
+   0.8975083313278238
+  ],
+  "max_screen_offset_px": 9.388085383211042,
+  "max_screen_offset_difference_px": 1.2134517348965845
+ },
+ {
+  "step": 593,
+  "pose": "2550522f847a0d5f4fefb4465e9637016eb0b6600d4a7b060d6c71eeb0d6b6ff",
+  "angle": 102.91162020251376,
+  "weights": [
+   0.7050384340203517,
+   0.29496156597964834
+  ],
+  "max_screen_offset_px": 6.974757283378234,
+  "max_screen_offset_difference_px": 5.023708282177401
+ },
+ {
+  "step": 594,
+  "pose": "00ba0a775bcc1f38f0a09145431e951eba699f6f84aa676ce2e34ce8967b75c5",
+  "angle": 95.81312025830238,
+  "weights": [
+   0.9960028504876159,
+   0.00399714951238403
+  ],
+  "max_screen_offset_px": 5.850807403149085,
+  "max_screen_offset_difference_px": 2.2836594852356513
+ }
+]

@@ -1,0 +1,177 @@
+{
+  "asset": "97c598228d99802befd2da2b48bb77d9e789fcff5ce2bfb5bf906096ae3855d3",
+  "model": "before",
+  "forearm_triangles": 592,
+  "poses": {
+    "0": {
+      "self_pairs": 0,
+      "end_z": 21.514607963586506,
+      "past_strap": 48,
+      "all_hits": 300
+    },
+    "65": {
+      "self_pairs": 0,
+      "end_z": 21.196500139483813,
+      "past_strap": 42,
+      "all_hits": 196
+    },
+    "81": {
+      "self_pairs": 0,
+      "end_z": 1.7290181663119553,
+      "past_strap": 0,
+      "all_hits": 182
+    },
+    "126": {
+      "self_pairs": 0,
+      "end_z": -13.04849473145231,
+      "past_strap": 0,
+      "all_hits": 172
+    },
+    "165": {
+      "self_pairs": 0,
+      "end_z": -13.04849473145231,
+      "past_strap": 0,
+      "all_hits": 172
+    },
+    "270": {
+      "self_pairs": 0,
+      "end_z": 21.49189011445378,
+      "past_strap": 46,
+      "all_hits": 196
+    },
+    "281": {
+      "self_pairs": 0,
+      "end_z": -14.723020880867473,
+      "past_strap": 0,
+      "all_hits": 174
+    },
+    "282": {
+      "self_pairs": 0,
+      "end_z": -14.128299238053533,
+      "past_strap": 0,
+      "all_hits": 178
+    },
+    "283": {
+      "self_pairs": 0,
+      "end_z": -14.128299238053533,
+      "past_strap": 0,
+      "all_hits": 178
+    },
+    "298": {
+      "self_pairs": 0,
+      "end_z": -14.700658152401102,
+      "past_strap": 0,
+      "all_hits": 178
+    },
+    "411": {
+      "self_pairs": 26,
+      "end_z": 44.63353249837849,
+      "past_strap": 98,
+      "all_hits": 204
+    },
+    "487": {
+      "self_pairs": 30,
+      "end_z": 48.084459385742704,
+      "past_strap": 106,
+      "all_hits": 204
+    },
+    "594": {
+      "self_pairs": 29,
+      "end_z": 58.958846395451104,
+      "past_strap": 118,
+      "all_hits": 230
+    },
+    "617": {
+      "self_pairs": 30,
+      "end_z": 48.084459385742704,
+      "past_strap": 106,
+      "all_hits": 204
+    },
+    "685": {
+      "self_pairs": 30,
+      "end_z": 48.084459385742704,
+      "past_strap": 106,
+      "all_hits": 204
+    },
+    "750": {
+      "self_pairs": 0,
+      "end_z": 21.196500139483813,
+      "past_strap": 42,
+      "all_hits": 196
+    },
+    "771": {
+      "self_pairs": 30,
+      "end_z": 48.08445823763856,
+      "past_strap": 106,
+      "all_hits": 204
+    },
+    "803": {
+      "self_pairs": 30,
+      "end_z": 48.08445823763856,
+      "past_strap": 106,
+      "all_hits": 204
+    },
+    "874": {
+      "self_pairs": 0,
+      "end_z": 21.196500139483813,
+      "past_strap": 42,
+      "all_hits": 196
+    },
+    "893": {
+      "self_pairs": 0,
+      "end_z": -12.133805471897363,
+      "past_strap": 0,
+      "all_hits": 178
+    },
+    "894": {
+      "self_pairs": 0,
+      "end_z": -13.04849473145231,
+      "past_strap": 0,
+      "all_hits": 172
+    },
+    "895": {
+      "self_pairs": 0,
+      "end_z": -13.04849473145231,
+      "past_strap": 0,
+      "all_hits": 172
+    },
+    "1086": {
+      "self_pairs": 0,
+      "end_z": -12.237724102214514,
+      "past_strap": 0,
+      "all_hits": 174
+    },
+    "1090": {
+      "self_pairs": 0,
+      "end_z": 0.9986000925563658,
+      "past_strap": 0,
+      "all_hits": 202
+    },
+    "1098": {
+      "self_pairs": 0,
+      "end_z": 30.9502192803239,
+      "past_strap": 70,
+      "all_hits": 200
+    },
+    "1099": {
+      "self_pairs": 0,
+      "end_z": 41.691563819324315,
+      "past_strap": 86,
+      "all_hits": 200
+    },
+    "1100": {
+      "self_pairs": 0,
+      "end_z": 41.691563819324315,
+      "past_strap": 86,
+      "all_hits": 200
+    },
+    "1200": {
+      "self_pairs": 0,
+      "end_z": 21.196500139483813,
+      "past_strap": 42,
+      "all_hits": 196
+    }
+  },
+  "exposed_poses": 16,
+  "self_poses": 7
+}

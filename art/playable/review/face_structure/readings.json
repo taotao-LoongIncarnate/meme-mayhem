@@ -1,0 +1,737 @@
+{
+  "sources": {
+    "Rain": {
+      "asset": "rain_v34.blend",
+      "sha256": "b146bdfe74ead7d80468325a4fb410eb785b6a7c880ad39a69eafb52bf32784d",
+      "cache": "6a59cae831511d330d6ad8784358ebb2b41addfd8a37e3127e30d0deebfca7f0"
+    },
+    "Einar": {
+      "asset": "einar_release_v1.blend",
+      "sha256": "1c6663da0a2e9d6822978467c244e9186edc76083bae2414e02f9e695e711f7b",
+      "mesh_index": "0ce181059480167d7c5f52f8804377723f5dedbf10b764e664a48ca5b4c801d0"
+    },
+    "Oath": {
+      "asset": "art/playable/oath_v12/fitted/micro/oath.glb",
+      "sha256": "91b0634ce87e86ea3738409ff30dbb46eb1a9161f26e25476adb184fc6e157ad"
+    },
+    "Echo": {
+      "asset": "art/playable/echo_v12/bearing/echo.glb",
+      "sha256": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d"
+    }
+  },
+  "frame": "millimetres, +X image right, +Y up, +Z toward camera. GLB POSITION in authored axes; Blender (X,Z,-Y).",
+  "Oath_upper_rim": [
+    {
+      "edge": [
+        -55.2,
+        1910.2537817331968,
+        223.26614779673042
+      ],
+      "behind": 209.68570079235099,
+      "projected_step": 13.580447004379437,
+      "nearest": "3.19",
+      "distance": 4.809434882607632,
+      "destination": [
+        -52.99650141473429,
+        1914.5218019056017,
+        223.02271057131148
+      ],
+      "all_primitive_check": true
+    },
+    {
+      "edge": [
+        -71.1,
+        1916.718740522933,
+        223.2899141598988
+      ],
+      "behind": 206.51058058045876,
+      "projected_step": 16.77933357944005,
+      "nearest": "3.19",
+      "distance": 7.334506001081172,
+      "destination": [
+        -67.20242238329504,
+        1922.9221230961982,
+        222.94075566957252
+      ],
+      "all_primitive_check": true
+    },
+    {
+      "edge": [
+        -85.7,
+        1920.4397711770512,
+        217.765560599052
+      ],
+      "behind": 201.28204021598313,
+      "projected_step": 16.48352038306888,
+      "nearest": "3.19",
+      "distance": 11.818035871923058,
+      "destination": [
+        -79.1385483681074,
+        1930.2468398667647,
+        217.10622148476108
+      ],
+      "all_primitive_check": true
+    },
+    {
+      "edge": [
+        -97.1,
+        1921.8741205977676,
+        209.75566925339925
+      ],
+      "behind": 195.65030853115772,
+      "projected_step": 14.105360722241528,
+      "nearest": "0.5",
+      "distance": 10.712450096784833,
+      "destination": [
+        -93.34611258735512,
+        1916.2453108160637,
+        201.45016404235483
+      ],
+      "all_primitive_check": true
+    }
+  ],
+  "coordinates": {
+    "Rain": {
+      "eye_X": -49.8,
+      "corner_Y": 1394,
+      "lip_X": -9.8,
+      "rays": [
+        {
+          "row": 1,
+          "probe_axis": "Y",
+          "probe_mm": 1454,
+          "Z_mm": {
+            "10 skin": [
+              122.28,
+              126.2433
+            ],
+            "3 eye": [
+              122.5721
+            ]
+          }
+        },
+        {
+          "row": 1,
+          "probe_axis": "Y",
+          "probe_mm": 1447,
+          "Z_mm": {
+            "10 skin": [
+              117.0339,
+              126.1296
+            ],
+            "3 eye": [
+              63.2886,
+              117.275
+            ]
+          }
+        },
+        {
+          "row": 1,
+          "probe_axis": "Y",
+          "probe_mm": 1436,
+          "Z_mm": {
+            "10 skin": [
+              132.0252
+            ],
+            "3 eye": [
+              86.8076,
+              93.7889
+            ]
+          }
+        },
+        {
+          "row": 2,
+          "probe_axis": "X",
+          "probe_mm": -5,
+          "Z_mm": {
+            "10 skin": [
+              149.496,
+              159.0886
+            ],
+            "5 tooth": [
+              142.1824,
+              145.9437
+            ]
+          }
+        },
+        {
+          "row": 2,
+          "probe_axis": "X",
+          "probe_mm": -27,
+          "Z_mm": {
+            "10 skin": [
+              62.9635,
+              132.0047,
+              142.2943
+            ],
+            "4 tooth": [
+              108.7685,
+              114.8705,
+              115.2013,
+              123.4734
+            ],
+            "5 tooth": [
+              122.7689,
+              124.7005,
+              125.9783,
+              128.0745
+            ]
+          }
+        },
+        {
+          "row": 2,
+          "probe_axis": "X",
+          "probe_mm": -44,
+          "Z_mm": {
+            "10 skin": [
+              128.7375
+            ]
+          }
+        },
+        {
+          "row": 3,
+          "probe_axis": "Y",
+          "probe_mm": 1383,
+          "Z_mm": {
+            "10 skin": [
+              139.3885,
+              153.8172
+            ],
+            "4 tooth": [
+              130.6418,
+              134.9991,
+              138.8769,
+              139.503
+            ]
+          }
+        },
+        {
+          "row": 3,
+          "probe_axis": "Y",
+          "probe_mm": 1377,
+          "Z_mm": {
+            "10 skin": [
+              80.9819,
+              132.8311,
+              151.3646
+            ],
+            "4 tooth": [
+              124.9506,
+              138.3853
+            ]
+          }
+        },
+        {
+          "row": 3,
+          "probe_axis": "Y",
+          "probe_mm": 1369,
+          "Z_mm": {
+            "10 skin": [
+              139.1318
+            ],
+            "4 tooth": [
+              123.0891,
+              132.394
+            ]
+          }
+        }
+      ]
+    },
+    "Einar": {
+      "eye_X": -30.3,
+      "corner_Y": 1611,
+      "lip_X": -6.5,
+      "rays": [
+        {
+          "row": 1,
+          "probe_axis": "Y",
+          "probe_mm": 1665,
+          "Z_mm": {
+            "GEO-einar_head skin": [
+              125.8576
+            ],
+            "GEO-eye.R eye": [
+              108.4981,
+              116.5709
+            ]
+          }
+        },
+        {
+          "row": 1,
+          "probe_axis": "Y",
+          "probe_mm": 1655,
+          "Z_mm": {
+            "GEO-einar_head skin": [
+              125.9672
+            ]
+          }
+        },
+        {
+          "row": 1,
+          "probe_axis": "Y",
+          "probe_mm": 1648,
+          "Z_mm": {
+            "GEO-einar_head skin": [
+              129.1633
+            ]
+          }
+        },
+        {
+          "row": 2,
+          "probe_axis": "X",
+          "probe_mm": -5,
+          "Z_mm": {
+            "GEO-einar_head skin": [
+              136.2881,
+              143.1498
+            ],
+            "GEO-einar_teeth_upper tooth": [
+              134.1477,
+              136.5728
+            ],
+            "GEO-einar_teeth_lower tooth": [
+              133.5611,
+              133.845
+            ]
+          }
+        },
+        {
+          "row": 2,
+          "probe_axis": "X",
+          "probe_mm": -24,
+          "Z_mm": {
+            "GEO-einar_head skin": [
+              66.6837,
+              128.033,
+              133.438
+            ],
+            "GEO-einar_teeth_upper tooth": [
+              120.0197,
+              122.4463
+            ],
+            "GEO-einar_teeth_lower tooth": [
+              93.1032,
+              98.5285,
+              100.3072,
+              109.7404,
+              109.7458,
+              118.8512
+            ]
+          }
+        },
+        {
+          "row": 2,
+          "probe_axis": "X",
+          "probe_mm": -32,
+          "Z_mm": {
+            "GEO-einar_head skin": [
+              78.5814,
+              117.0224,
+              127.1451
+            ],
+            "GEO-einar_teeth_lower tooth": [
+              91.6674,
+              92.9126
+            ]
+          }
+        },
+        {
+          "row": 3,
+          "probe_axis": "Y",
+          "probe_mm": 1605,
+          "Z_mm": {
+            "GEO-einar_head skin": [
+              135.1487,
+              143.6274
+            ],
+            "GEO-einar_teeth_lower tooth": [
+              125.9235,
+              128.7716,
+              131.8978,
+              131.9387
+            ]
+          }
+        },
+        {
+          "row": 3,
+          "probe_axis": "Y",
+          "probe_mm": 1594,
+          "Z_mm": {
+            "GEO-einar_head skin": [
+              132.0279,
+              138.695
+            ],
+            "GEO-einar_teeth_lower tooth": [
+              119.7788,
+              130.5074
+            ]
+          }
+        },
+        {
+          "row": 3,
+          "probe_axis": "Y",
+          "probe_mm": 1579,
+          "Z_mm": {
+            "GEO-einar_head skin": [
+              140.9706
+            ]
+          }
+        }
+      ]
+    },
+    "Oath": {
+      "eye_X": -71.1,
+      "corner_Y": 1814,
+      "lip_X": -12.5,
+      "rays": [
+        {
+          "row": 1,
+          "probe_axis": "Y",
+          "probe_mm": 1916.72,
+          "Z_mm": {
+            "0.3 skin": [
+              188.825
+            ],
+            "0.5 eye": [
+              206.5097
+            ],
+            "0.6 lid": [
+              223.2905
+            ]
+          }
+        },
+        {
+          "row": 1,
+          "probe_axis": "Y",
+          "probe_mm": 1883,
+          "Z_mm": {
+            "0.3 skin": [
+              197.9381
+            ],
+            "0.4 lid": [
+              209.2261
+            ]
+          }
+        },
+        {
+          "row": 1,
+          "probe_axis": "Y",
+          "probe_mm": 1876,
+          "Z_mm": {
+            "0.3 skin": [
+              198.4123
+            ],
+            "0.4 lid": [
+              200.7108
+            ]
+          }
+        },
+        {
+          "row": 1,
+          "probe_axis": "Y",
+          "probe_mm": 1872,
+          "Z_mm": {
+            "0.3 skin": [
+              198.5378
+            ]
+          }
+        },
+        {
+          "row": 2,
+          "probe_axis": "X",
+          "probe_mm": -5,
+          "Z_mm": {
+            "0.3 skin": [
+              199.5437
+            ],
+            "0.7 mouth": [
+              226.8569
+            ],
+            "1.11 tooth": [
+              223.48,
+              236.5122
+            ]
+          }
+        },
+        {
+          "row": 2,
+          "probe_axis": "X",
+          "probe_mm": -50,
+          "Z_mm": {
+            "0.3 skin": [
+              198.8775
+            ],
+            "0.7 mouth": [
+              218.364
+            ],
+            "1.9 tooth": [
+              215.4333,
+              227.9117
+            ]
+          }
+        },
+        {
+          "row": 2,
+          "probe_axis": "X",
+          "probe_mm": -85,
+          "Z_mm": {
+            "0.3 skin": [
+              189.8544
+            ],
+            "0.7 mouth": [
+              200.6802
+            ],
+            "1.2 tooth": [
+              198.9169,
+              212.8574
+            ]
+          }
+        },
+        {
+          "row": 2,
+          "probe_axis": "X",
+          "probe_mm": -106,
+          "Z_mm": {
+            "0.3 skin": [
+              179.0561
+            ],
+            "0.7 mouth": [
+              183.5507
+            ]
+          }
+        },
+        {
+          "row": 3,
+          "probe_axis": "Y",
+          "probe_mm": 1782,
+          "Z_mm": {
+            "0.3 skin": [
+              213.4184
+            ],
+            "0.7 mouth": [
+              224.3747
+            ],
+            "1.12 tooth": [
+              215.9732,
+              225.1214
+            ]
+          }
+        },
+        {
+          "row": 3,
+          "probe_axis": "Y",
+          "probe_mm": 1771,
+          "Z_mm": {
+            "0.3 skin": [
+              224.7825
+            ],
+            "0.7 mouth": [
+              224.1413,
+              229.803
+            ]
+          }
+        },
+        {
+          "row": 3,
+          "probe_axis": "Y",
+          "probe_mm": 1764,
+          "Z_mm": {
+            "0.3 skin": [
+              231.2251
+            ],
+            "0.7 mouth": [
+              225.1457
+            ]
+          }
+        },
+        {
+          "row": 3,
+          "probe_axis": "Y",
+          "probe_mm": 1757.31,
+          "Z_mm": {
+            "2.0 jaw": [
+              243.0484
+            ]
+          }
+        },
+        {
+          "row": 3,
+          "probe_axis": "Y",
+          "probe_mm": 1744,
+          "Z_mm": {
+            "2.0 jaw": [
+              266.4643
+            ]
+          }
+        }
+      ]
+    },
+    "Echo": {
+      "eye_X": -69.1,
+      "corner_Y": 1598,
+      "lip_X": -9.9,
+      "rays": [
+        {
+          "row": 1,
+          "probe_axis": "Y",
+          "probe_mm": 1690,
+          "Z_mm": {
+            "1.1 eye": [
+              152.2625
+            ],
+            "1.2 eye": [
+              153.7863
+            ],
+            "1.3 eye": [
+              154.1867
+            ],
+            "1.5 eye": [
+              154.6784
+            ],
+            "3.0 access": [
+              184.8866
+            ]
+          }
+        },
+        {
+          "row": 1,
+          "probe_axis": "Y",
+          "probe_mm": 1677,
+          "Z_mm": {
+            "0.3 skin": [
+              158.8616
+            ],
+            "0.5 lid": [
+              156.7035,
+              157.6564
+            ],
+            "1.2 eye": [
+              154.2992
+            ],
+            "3.0 access": [
+              185.501
+            ]
+          }
+        },
+        {
+          "row": 1,
+          "probe_axis": "Y",
+          "probe_mm": 1671,
+          "Z_mm": {
+            "0.3 skin": [
+              158.1767
+            ],
+            "3.0 access": [
+              185.7846
+            ]
+          }
+        },
+        {
+          "row": 1,
+          "probe_axis": "Y",
+          "probe_mm": 1664,
+          "Z_mm": {
+            "0.3 skin": [
+              156.8465
+            ],
+            "3.0 access": [
+              185.8311
+            ]
+          }
+        },
+        {
+          "row": 2,
+          "probe_axis": "X",
+          "probe_mm": -15,
+          "Z_mm": {
+            "0.12 mouth": [
+              160.2093
+            ],
+            "1.16 tooth": [
+              163.7568
+            ]
+          }
+        },
+        {
+          "row": 2,
+          "probe_axis": "X",
+          "probe_mm": -27,
+          "Z_mm": {
+            "0.3 skin": [
+              165.7044
+            ],
+            "1.14 tooth": [
+              160.379
+            ]
+          }
+        },
+        {
+          "row": 2,
+          "probe_axis": "X",
+          "probe_mm": -38,
+          "Z_mm": {
+            "0.12 mouth": [
+              151.9587
+            ],
+            "1.12 tooth": [
+              156.2343
+            ]
+          }
+        },
+        {
+          "row": 2,
+          "probe_axis": "X",
+          "probe_mm": -65,
+          "Z_mm": {
+            "0.12 mouth": [
+              137.8286
+            ],
+            "1.4 tooth": [
+              141.9806
+            ]
+          }
+        },
+        {
+          "row": 2,
+          "probe_axis": "X",
+          "probe_mm": -75,
+          "Z_mm": {
+            "0.12 mouth": [
+              131.033
+            ]
+          }
+        },
+        {
+          "row": 3,
+          "probe_axis": "Y",
+          "probe_mm": 1560,
+          "Z_mm": {
+            "0.3 skin": [
+              165.0207
+            ]
+          }
+        },
+        {
+          "row": 3,
+          "probe_axis": "Y",
+          "probe_mm": 1555,
+          "Z_mm": {
+            "0.3 skin": [
+              162.0794
+            ]
+          }
+        },
+        {
+          "row": 3,
+          "probe_axis": "Y",
+          "probe_mm": 1548,
+          "Z_mm": {
+            "0.3 skin": [
+              156.848
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

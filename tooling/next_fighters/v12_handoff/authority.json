@@ -1,0 +1,35 @@
+{
+  "scope": "v12-model-only",
+  "models": {
+    "oath": {
+      "version": "誓约 1.2 C",
+      "owner": "8e98",
+      "evidence": "tooling/next_fighters/anatomy_review/micro_91b0634c.json",
+      "glb": {
+        "path": "art/playable/oath_v12/fitted/micro/oath.glb",
+        "sha256": "91b0634ce87e86ea3738409ff30dbb46eb1a9161f26e25476adb184fc6e157ad",
+        "bytes": 6313056
+      },
+      "blend": {
+        "path": "art/playable/oath_v12/fitted/micro/oath.blend",
+        "sha256": "fb0cce1388f5163cd47b08bedc5bd709ebf59f0489ec70828d943b849395adf3",
+        "bytes": 3206301
+      }
+    },
+    "echo": {
+      "version": "回响 1.2 掌垫版",
+      "owner": "6a40",
+      "evidence": "tooling/next_fighters/anatomy_review/bearing_30107a1d.json",
+      "glb": {
+        "path": "art/playable/echo_v12/bearing/echo.glb",
+        "sha256": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d",
+        "bytes": 5492160
+      },
+      "blend": {
+        "path": "art/playable/echo_v12/bearing/echo.blend",
+        "sha256": "05d7ba724dd41881712a97309bbd2c02ed3ee314c8e38a9ef175e1493e4034ed",
+        "bytes": 2696007
+      }
+    }
+  }
+}

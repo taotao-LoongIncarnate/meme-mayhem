@@ -1,0 +1,48 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>回响 · 右膝屈伸对照</title><style>
+:root{color-scheme:dark;--accent:#80ead5;--ink:#eef2f6;--dim:#b8c0ce}*{box-sizing:border-box}
+body{background:#10141b;color:var(--ink);font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif;margin:auto;max-width:1180px;padding:34px 4vw}
+h1{font-size:clamp(27px,4.2vw,48px);margin:4px 0 8px;line-height:1.26}p{margin:6px 0 12px}b,a,small{color:var(--accent)}
+small{letter-spacing:.12em;font-weight:700}a{text-underline-offset:4px}
+header p,footer,.sub{color:var(--dim)}.controls{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0 12px}button{padding:8px 15px;cursor:pointer;background:#202734;border:1px solid #394250;border-radius:6px;color:var(--ink);font:inherit}
+button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#112825}
+button:disabled{opacity:.35;cursor:default}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}figure{margin:0;border-radius:8px;background:#1d242e;overflow:hidden}figcaption{padding:9px 15px}img{width:100%;display:block;aspect-ratio:1;object-fit:contain}section{border-top:1px solid #313847;padding:16px 0;margin:20px 0}
+.note{background:#202936;border-left:3px solid var(--accent);padding:11px 16px;margin-top:14px}table{width:100%;border-collapse:collapse}th,td{text-align:right;padding:8px 4px;border-bottom:1px solid #313847}th:first-child,td:first-child{text-align:left}strong{color:#ffc486}
+footer{font-size:14px}h2{font-size:21px;margin:0 0 12px}@media(max-width:640px){body{font-size:14px;padding:21px 13px}figcaption{padding:6px 8px}.pair{gap:6px}button{padding:6px 10px}}
+</style></head><body>
+<header><small>FORM LAB　/　ECHO　/　D887DACD</small>
+<h1>深屈膝时，裤腿怎样保住体积？</h1>
+<p>同一份封版 GLB，同一姿势、镜头和光照。Blender 5.3.1 后台 CPU 灰模，未写回角色。</p></header>
+<div class="controls" id="views"></div>
+<div class="controls" id="sets"><button data-pair="AB">A → B　只看修形</button><button data-pair="BC">B → C　只看法线</button><button data-pair="AC">A → C　综合对照</button></div>
+<div class="pair"><figure><figcaption id="l"></figcaption><a id="leftLink"><img id="left" alt="左侧对比图"></a></figure><figure><figcaption id="r"></figcaption><a id="rightLink"><img id="right" alt="右侧对比图"></a></figure></div>
+<div id="detail" class="note" aria-live="polite"></div>
+<section><h2>把三种现象分开看</h2>
+<p><b>膝前轮廓</b>　侧面看 A 和 B。膝顶沿弯曲外侧补出 23.47 毫米，腿长、鞋底和手掌位置不动。缩回全身时，变化集中在轮廓与膝窝间隙。</p>
+<p><b>阶梯状明暗边</b>　斜侧和正面看 B 与 C。两版顶点坐标完全相同。仅对膝前同位置的分裂顶点重算法线，斜侧下半部的折线减弱，同位置角法线最大偏差从 6.46° 降至 0.03°。</p>
+<p><strong>两处凸点是右手指尖。</strong>　斜侧 A 图的 (253,145) 和 (249,175) 像素射线先碰到手指，再碰到裤面。B 里裤面盖住了手指，手指未移开。手腿仍有 58 对三角形相交，动作师需单独处理。</p>
+</section>
+<section><h2>15 个实战姿势中的关键样本</h2>
+<table><thead><tr><th>样本</th><th>屈曲角</th><th>膝前 P95 · mm</th><th>裤面自交对数</th></tr></thead><tbody>
+<tr><td>recall</td><td>121.2°</td><td>73.9 → 97.4</td><td>140 → 0</td></tr>
+<tr><td>slide</td><td>120.7°</td><td>74.3 → 97.9</td><td>140 → 0</td></tr>
+<tr><td>air</td><td>105.9°</td><td>86.8 → 110.1</td><td>0 → 0</td></tr>
+<tr><td>idle</td><td>55.2°</td><td>117.7 → 118.0</td><td>0 → 0</td></tr>
+<tr><td>sweep</td><td>10.8°</td><td>116.6 → 116.6</td><td>0 → 0</td></tr>
+</tbody></table>
+<p class="sub">膝前 P95 衡量指定膝前带沿弯曲外法向的投影，不等于体积。自交仅查 2,854 个右腿裤面三角形的主连通区域。15 个样本无法证明整套连续动作无穿插。</p>
+</section><footer>自由查看各原图，点击图片可打开原尺寸。<br>
+<a href="README.md">方法与交接</a>　<a href="evidence/readback.json">Blender 实测</a>　<a href="evidence/metrics.json">形变指标</a>　<a href="evidence/rays.json">指尖追踪</a>　<a href="src/SOURCES.json">技能版本</a></footer>
+<script>
+const views={profile:['侧面','看膝盖最前端和膝窝的负空间。弯曲后裤腿前侧受拉，膝窝处上下分离。'],three_quarter:['斜侧','看右下部斜向台阶和上半部两处凸点。法线版只改变光照过渡。'],front:['正面','看膝峰左下方的折线。B 仍可见小台阶，C 中同一轮廓的过渡更连续。'],rear:['后侧','看膝窝。原来内折的上下布面发生自交，B 恢复狭窄可见的折叠间隙。'],body:['全身','看整体动作和重心。原样保留其他部位，灰模将透明镜片也替换成了灰色材质。'],air:['腾空','独立样本。屈曲角约 106°，后侧修形只少量生效。此视图没有重算法线的 C 版。']};
+const names={A:'封版蒙皮',B:'双形态键',C:'双形态键 ＋ 局部法线'};
+let view='profile',pair='AC';const el=s=>document.getElementById(s);
+function update(){
+const third=['profile','three_quarter','front'].includes(view);if(!third)pair='AB';
+for(const b of el('views').children)b.setAttribute('aria-pressed',b.dataset.view===view);
+for(const b of el('sets').children){b.disabled=!third&&b.dataset.pair.includes('C');b.setAttribute('aria-pressed',b.dataset.pair===pair)}
+for(const [side,letter] of [['left',pair[0]],['right',pair[1]]]){let url='evidence/'+view+'-'+letter+'.png';el(side).src=url;el(side+'Link').href=url;el(side[0]).textContent=letter+'　'+names[letter]}
+el('detail').textContent=(view==='air'?'air':'recall')+'　/　'+views[view][1]}
+for(const [key,item] of Object.entries(views)){const b=document.createElement('button');b.dataset.view=key;b.textContent=item[0];b.onclick=()=>{view=key;update()};el('views').append(b)}
+for(const b of el('sets').children)b.onclick=()=>{pair=b.dataset.pair;update()};update()
+</script></body></html>

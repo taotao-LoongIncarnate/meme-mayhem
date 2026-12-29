@@ -1,0 +1,16 @@
+[serial] start pid=28032 oathlids waited=0.0s free=2797MiB commit_headroom=1652MiB need=1670/1414
+[serial] oathlids: launcher and descendants capped at 390 MiB commit
+RIM .R positions 231:294 weights 273:294
+RIM .L positions 231:294 weights 273:294
+Info: Saved as "oath.blend"
+01:53:00 | INFO: Starting glTF 2.0 export
+01:53:00 | INFO: Extracting primitive: Express courier
+01:53:02 | INFO: Primitives created: 7
+01:53:02 | INFO: Finished glTF 2.0 export in 2.263079881668091 s
+
+EXPORTED 54305 verts 7 materials 45 bones
+GLB 406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797 Blend 6c9ec7cdb4feed408d81cb8a03d2b3d1279bbf88833ba1e7788f42f03f5d2a5f
+Blender 4.5.18 LTS (hash 4b433dc91dcc built 2026-12-15 01:34:15)
+
+Blender quit
+[serial] exit=0 direct_peak_ws=250MiB direct_peak_commit=296MiB

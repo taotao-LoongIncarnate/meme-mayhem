@@ -1,0 +1,5 @@
+# 上游成片证据按原始字节校验。
+rebuild/*.py -text !eol diff merge=text whitespace=cr-at-eol,-blank-at-eof
+*.json -text !eol diff merge=text whitespace=cr-at-eol
+evidence/*.json -text !eol diff merge=text whitespace=cr-at-eol
+*.sha256 text eol=lf

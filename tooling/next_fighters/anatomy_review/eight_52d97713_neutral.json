@@ -1,0 +1,10942 @@
+{
+ "versions": {
+  "sixth": "25aae6aa1f96b0344e2c7299fad3892abd1c6088fcaee72ed8aa7e4462bffb0a",
+  "eighth": "52d977132a92420d2c80650df52d9c1462657d3e852626d089438217dbc1eac4"
+ },
+ "samples": {
+  "eighth_guardnext_195": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.195.json",
+     "648bdd257190add202ef60d6b61eb735f83a5769d9abec1d3f68b320994b46b3"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.195.json",
+     "362f83a451aeabd4091f34bafdb007428af0a1443418e2604e68e9f63d1fe8b0"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     35
+    ],
+    [
+     "guard",
+     29
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.197116786167274e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 195,
+     "oath": [
+      "guard",
+      35
+     ],
+     "echo": [
+      "guard",
+      29
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.294237937674575e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 195,
+     "oath": [
+      "guard",
+      35
+     ],
+     "echo": [
+      "guard",
+      29
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    127.12538038994153,
+    133.80159808534185
+   ]
+  },
+  "eighth_guardnext_196": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.196.json",
+     "9b15d1843b98ee6b5dea1b510d38904954683287a2d02e17a1b57bf00d3893d3"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.196.json",
+     "63a1763e54b83c4aa33b872e61d649fffe1a0be5d43cb37c5dcf6b5767fe7d26"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     36
+    ],
+    [
+     "guard",
+     30
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.647507106664905e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 196,
+     "oath": [
+      "guard",
+      36
+     ],
+     "echo": [
+      "guard",
+      30
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.927655279007289e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 196,
+     "oath": [
+      "guard",
+      36
+     ],
+     "echo": [
+      "guard",
+      30
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    127.53211465065874,
+    134.40740491215166
+   ]
+  },
+  "eighth_guardnext_197": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.197.json",
+     "5925159a0352891ce8a6a8145092f453dc19d1ae590ccc3ab2a23c5018a2d33e"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.197.json",
+     "a41d8114d1919e63376a3649daa836908b3991f88b4dfd8beffd0f4d7f771220"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     37
+    ],
+    [
+     "guard",
+     31
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.862074941103521e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 197,
+     "oath": [
+      "guard",
+      37
+     ],
+     "echo": [
+      "guard",
+      31
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.709945901580678e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 197,
+     "oath": [
+      "guard",
+      37
+     ],
+     "echo": [
+      "guard",
+      31
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    127.86593666489125,
+    134.93237308499988
+   ]
+  },
+  "eighth_guardnext_198": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.198.json",
+     "7e98a4e731b6b51c52fe5792e720f6d9b255e76b245f4304dea795f96b9f049f"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.198.json",
+     "d276bd99143b228db0e608e56d2d47d7cf28d859406ed06f4b346f18a01bc8d0"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     38
+    ],
+    [
+     "guard",
+     32
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.148350796294545e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 198,
+     "oath": [
+      "guard",
+      38
+     ],
+     "echo": [
+      "guard",
+      32
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.529415118540658e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 198,
+     "oath": [
+      "guard",
+      38
+     ],
+     "echo": [
+      "guard",
+      32
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    128.13020288127723,
+    135.36914213914307
+   ]
+  },
+  "eighth_guardnext_199": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.199.json",
+     "e37e699a98f76c3f80e7b44b7be065f552bbd153be4f6d3f1dfa3725fe340eaf"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.199.json",
+     "b14906fc1eea024f9538ed647631d47f8821f1b22330a23aaa3d5b10916d5349"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     39
+    ],
+    [
+     "guard",
+     33
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.21804827823417e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 199,
+     "oath": [
+      "guard",
+      39
+     ],
+     "echo": [
+      "guard",
+      33
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.489608287488754e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 199,
+     "oath": [
+      "guard",
+      39
+     ],
+     "echo": [
+      "guard",
+      33
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    128.3094608453634,
+    135.70989035520415
+   ]
+  },
+  "eighth_guardnext_200": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.200.json",
+     "7e801d54d5b673f8d3e789346d453cb504832728f1693e65b4b7ccf3fa57779b"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.200.json",
+     "e71d5582fcb13170edf084e92f7bbbcad0bfca5891f581bf3de7b902f55dd7c8"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     40
+    ],
+    [
+     "guard",
+     34
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.37762459536883e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 200,
+     "oath": [
+      "guard",
+      40
+     ],
+     "echo": [
+      "guard",
+      34
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.758062458773053e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 200,
+     "oath": [
+      "guard",
+      40
+     ],
+     "echo": [
+      "guard",
+      34
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    128.399926241943,
+    135.94846305422178
+   ]
+  },
+  "eighth_guardnext_201": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.201.json",
+     "39ea5ec0c329ff92ee865d7e5e8c8fe55a8ea410e4c7538fcccb3ee533e5fed7"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.201.json",
+     "d3bb16fc8ff12c9a1caae4f4b23bd4713bdf07fb2cf879f7658cd29a63cf160c"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     41
+    ],
+    [
+     "guard",
+     35
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.607178846474979e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 201,
+     "oath": [
+      "guard",
+      41
+     ],
+     "echo": [
+      "guard",
+      35
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.607178846474979e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 201,
+     "oath": [
+      "guard",
+      41
+     ],
+     "echo": [
+      "guard",
+      35
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    128.41301777347724,
+    136.08065867955887
+   ]
+  },
+  "eighth_guardnext_202": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.202.json",
+     "50f0e7294694674237aeea24111edaca42a71982c02e473dfd5d21bd379ca09a"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.202.json",
+     "2a5e0ddc5ce4da49da923dfb8d24d2032a4a0f23784fcffb205b3b4e0c33ee25"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     42
+    ],
+    [
+     "guard",
+     36
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.688097434544057e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 202,
+     "oath": [
+      "guard",
+      42
+     ],
+     "echo": [
+      "guard",
+      36
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.798453608486815e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 202,
+     "oath": [
+      "guard",
+      42
+     ],
+     "echo": [
+      "guard",
+      36
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    128.34380656908385,
+    136.1045444210002
+   ]
+  },
+  "eighth_guardnext_203": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.203.json",
+     "077b54e2588db9f3d2d4cb8953852d587f1f6198d51807b87029b74cc627c927"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.203.json",
+     "a76f568745ce8d0a2af40e7b2ca8e18800602dc9074d20b7a556b1a1092f45df"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     43
+    ],
+    [
+     "guard",
+     37
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.736015694102644e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 203,
+     "oath": [
+      "guard",
+      43
+     ],
+     "echo": [
+      "guard",
+      37
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.135580198570367e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 203,
+     "oath": [
+      "guard",
+      43
+     ],
+     "echo": [
+      "guard",
+      37
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    128.19068748396174,
+    136.018285311771
+   ]
+  },
+  "eighth_guardnext_204": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.204.json",
+     "644bfe4384662960e2e6aff22018ca1d6656810d44375a30b5863e10ed971a2d"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.204.json",
+     "451c5a352b96e74b634a0b577b344417ef1c23123db1fd8bbd9180ac71a79794"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     44
+    ],
+    [
+     "guard",
+     38
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 5.587743683318963e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 204,
+     "oath": [
+      "guard",
+      44
+     ],
+     "echo": [
+      "guard",
+      38
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.448810648790058e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 204,
+     "oath": [
+      "guard",
+      44
+     ],
+     "echo": [
+      "guard",
+      38
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    127.95572624420896,
+    135.8206538108339
+   ]
+  },
+  "eighth_guardnext_205": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.205.json",
+     "48100dd8493c1dd0629a5e20096e836416a60a86a113073c313dd70741430b09"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.205.json",
+     "14aa7a9ccb304d5f366cc9608e061fe94591bf94bd534fd47e7449ee7893ff0e"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     45
+    ],
+    [
+     "guard",
+     39
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.656797538454734e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 205,
+     "oath": [
+      "guard",
+      45
+     ],
+     "echo": [
+      "guard",
+      39
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.914712134492665e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 205,
+     "oath": [
+      "guard",
+      45
+     ],
+     "echo": [
+      "guard",
+      39
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    127.6463468265587,
+    135.5133980484745
+   ]
+  },
+  "eighth_guardnext_206": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.206.json",
+     "402b234e0077abd0c53ec77d695b7de166fd4a9a418558efa6d32d03295a0012"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.206.json",
+     "c24dcf43df8d3436d9245dd6dc94aaa93164f7ebbc5e252f0e7c916936fec52d"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     46
+    ],
+    [
+     "guard",
+     40
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.367590567894596e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 206,
+     "oath": [
+      "guard",
+      46
+     ],
+     "echo": [
+      "guard",
+      40
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.318150471810871e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 206,
+     "oath": [
+      "guard",
+      46
+     ],
+     "echo": [
+      "guard",
+      40
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    127.25647858847623,
+    135.0982299377601
+   ]
+  },
+  "eighth_guardnext_207": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.207.json",
+     "3a17ff908bfb32b721de6be261428af1e660f504feff9b0e8f60bad4c781a069"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.207.json",
+     "2e55710d7db8d4e1662e2215cb37a359a81332332b594bcdd6eb30833b7fc132"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     47
+    ],
+    [
+     "guard",
+     41
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.737676260531574e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 207,
+     "oath": [
+      "guard",
+      47
+     ],
+     "echo": [
+      "guard",
+      41
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.22038102477569e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 207,
+     "oath": [
+      "guard",
+      47
+     ],
+     "echo": [
+      "guard",
+      41
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    126.84421092346679,
+    134.57829582276216
+   ]
+  },
+  "eighth_guardnext_208": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.208.json",
+     "7a55dfe0bee1f6961c1891a82a730fc6ba419bb8945eba33c06a9d9b5a7ad9d3"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.208.json",
+     "470fc6455bde6914f0c0e6bd2d6b58ada31380105aa1a9acf6f1fc688e88bba7"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     48
+    ],
+    [
+     "guard",
+     42
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.827423136550728e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 208,
+     "oath": [
+      "guard",
+      48
+     ],
+     "echo": [
+      "guard",
+      42
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.965104854283232e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 208,
+     "oath": [
+      "guard",
+      48
+     ],
+     "echo": [
+      "guard",
+      42
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    126.28104757048003,
+    133.92872480624783
+   ]
+  },
+  "eighth_guardnext_209": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.209.json",
+     "e924ff30dd963b4a2a414f13ecfcf39b9a2146c969c152054194b8a7ace85120"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.209.json",
+     "b77524f9e62ae2e8c8515fc2394d7645228a3f958d9db389cb777cdb240030ba"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     49
+    ],
+    [
+     "guard",
+     43
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.023181705945777e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 209,
+     "oath": [
+      "guard",
+      49
+     ],
+     "echo": [
+      "guard",
+      43
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.192998388619725e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 209,
+     "oath": [
+      "guard",
+      49
+     ],
+     "echo": [
+      "guard",
+      43
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    125.60227138041444,
+    133.1612743906342
+   ]
+  },
+  "eighth_guardnext_210": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.210.json",
+     "190b8ba89b2ed2972466bb7e9c7230c84858751ab3580ffff53f456b1a1e5219"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.210.json",
+     "4a2e3639a65f716613ac981bf0f2634ae2be8541c05f514eb1a1f4758bf99621"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     50
+    ],
+    [
+     "guard",
+     44
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.538338077606361e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 210,
+     "oath": [
+      "guard",
+      50
+     ],
+     "echo": [
+      "guard",
+      44
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.193474146899035e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 210,
+     "oath": [
+      "guard",
+      50
+     ],
+     "echo": [
+      "guard",
+      44
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    124.86108265262959,
+    132.30340520286347
+   ]
+  },
+  "eighth_guardnext_211": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.211.json",
+     "c6bf9935dddb509b6d517017fb436094eb2069d8ba339cbe496b2dc30f2bbfd2"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.211.json",
+     "b00d7ed9ea88464447b8f74d752b33233464567a05435db78308cb3907e33a43"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     51
+    ],
+    [
+     "guard",
+     45
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.741145813582138e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 211,
+     "oath": [
+      "guard",
+      51
+     ],
+     "echo": [
+      "guard",
+      45
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.368489509963683e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 211,
+     "oath": [
+      "guard",
+      51
+     ],
+     "echo": [
+      "guard",
+      45
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    124.08467639778728,
+    132.85285860835486
+   ]
+  },
+  "eighth_guardnext_212": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.212.json",
+     "e73c400c52b3b723aca8a905193c2d5f47554a89fd3604d15cafa6756963b241"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.212.json",
+     "c427b847e26e91ac305ea2ee4f9384932fb6b92e7d1a5a5007e5b36065061c7c"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     52
+    ],
+    [
+     "guard",
+     46
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.93802762636558e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 212,
+     "oath": [
+      "guard",
+      52
+     ],
+     "echo": [
+      "guard",
+      46
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.03612863751214e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 212,
+     "oath": [
+      "guard",
+      52
+     ],
+     "echo": [
+      "guard",
+      46
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    123.23631534376003,
+    132.32998916581946
+   ]
+  },
+  "eighth_guardnext_213": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.213.json",
+     "12b0f57eb434886feefd540ab8cabce7362a1b1f057e0424c20f79700d4286f5"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.213.json",
+     "1243832d0c2442dfa0148b9c6516f97a10f840813f5146a50905c32233bb04a4"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     53
+    ],
+    [
+     "guard",
+     47
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 1,
+      "hand_in_front_px": 1,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.677138903282057e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 213,
+     "oath": [
+      "guard",
+      53
+     ],
+     "echo": [
+      "guard",
+      47
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 1,
+      "hand_in_front_px": 1,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.924719518517988e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 213,
+     "oath": [
+      "guard",
+      53
+     ],
+     "echo": [
+      "guard",
+      47
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    122.33001117769315,
+    131.81481353907787
+   ]
+  },
+  "eighth_guardnext_214": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.214.json",
+     "1ab725834df1b17f5296e90159364cfb02973d0bc4ad0ce9efc6ebb180eb612d"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.214.json",
+     "26c02d0ac5634e812b186b4c534b73e3d924137c5a916155decef2b1b01a35cf"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     54
+    ],
+    [
+     "guard",
+     48
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 3,
+      "hand_in_front_px": 3,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.316189643932585e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 214,
+     "oath": [
+      "guard",
+      54
+     ],
+     "echo": [
+      "guard",
+      48
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 3,
+      "hand_in_front_px": 3,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.0462172946791164e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 214,
+     "oath": [
+      "guard",
+      54
+     ],
+     "echo": [
+      "guard",
+      48
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    121.4132016253937,
+    131.3139689835243
+   ]
+  },
+  "eighth_guardnext_215": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.215.json",
+     "1508d525dddcd495b7ffe06d2b1e934fe10815966b2be275e99a60aaa25b99bb"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.215.json",
+     "7f5f6839ac6629a88aa0f607caab307002a7eae66de31c077cfcad62a17a1101"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     55
+    ],
+    [
+     "guard",
+     49
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 5,
+      "hand_in_front_px": 5,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.33865357026234e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 215,
+     "oath": [
+      "guard",
+      55
+     ],
+     "echo": [
+      "guard",
+      49
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 5,
+      "hand_in_front_px": 5,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.626473529916921e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 215,
+     "oath": [
+      "guard",
+      55
+     ],
+     "echo": [
+      "guard",
+      49
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    120.36461035134683,
+    126.92867391393388
+   ]
+  },
+  "eighth_guardnext_216": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.216.json",
+     "45a7089979e963f10a978c2bc1b8fe60b9a2c0903075405295f2010ef803e6c1"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.216.json",
+     "35d6fd61962d5f93dcde276bf864a6436ddc629c70b88cbc3e199c04e4a6ab79"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     56
+    ],
+    [
+     "guard",
+     50
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 8,
+      "hand_in_front_px": 8,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.360446324972369e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 216,
+     "oath": [
+      "guard",
+      56
+     ],
+     "echo": [
+      "guard",
+      50
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 8,
+      "hand_in_front_px": 8,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.40617562796605e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 216,
+     "oath": [
+      "guard",
+      56
+     ],
+     "echo": [
+      "guard",
+      50
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    119.35140515697438,
+    125.6960861171311
+   ]
+  },
+  "eighth_guardnext_217": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.217.json",
+     "4d75e46395ae8c2738e535d765781cac41e7b51bc707511c029d241d245d5259"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.217.json",
+     "2f42b0a69bdfd931e44fae0e42cd6402c91924c792d4b3b0a1bac547850d95d2"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     57
+    ],
+    [
+     "guard",
+     51
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 10,
+      "hand_in_front_px": 10,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.360023238402652e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 217,
+     "oath": [
+      "guard",
+      57
+     ],
+     "echo": [
+      "guard",
+      51
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 10,
+      "hand_in_front_px": 10,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.360023238402652e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 217,
+     "oath": [
+      "guard",
+      57
+     ],
+     "echo": [
+      "guard",
+      51
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    118.31294989228113,
+    124.43274638571036
+   ]
+  },
+  "eighth_guardnext_218": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.218.json",
+     "09c02fc583d3cd7fb868ec1038dfaed31575272d4da481e6ef33051a992913e2"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.218.json",
+     "4b798a34075b5ba83a077bbbecd2dd0460e40eaf08a1a73a3be7f9a1bf81a945"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     58
+    ],
+    [
+     "guard",
+     52
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 15,
+      "hand_in_front_px": 15,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.604325624648599e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 218,
+     "oath": [
+      "guard",
+      58
+     ],
+     "echo": [
+      "guard",
+      52
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 15,
+      "hand_in_front_px": 15,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.504760062064098e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 218,
+     "oath": [
+      "guard",
+      58
+     ],
+     "echo": [
+      "guard",
+      52
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    117.2754386130286,
+    123.14790515848304
+   ]
+  },
+  "eighth_guardnext_219": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.219.json",
+     "1b872c2b0a02d94fc428fc6c0082a9866c404c1398a05f4d2b9b4eab280866ef"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.219.json",
+     "db8ac197e03db35839e1092a08faee62fd3caa9ef32fad0eb1ddd613725483c1"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     59
+    ],
+    [
+     "guard",
+     53
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 16,
+      "hand_in_front_px": 16,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 5.759831076188658e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 219,
+     "oath": [
+      "guard",
+      59
+     ],
+     "echo": [
+      "guard",
+      53
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 16,
+      "hand_in_front_px": 16,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.857614569689471e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 219,
+     "oath": [
+      "guard",
+      59
+     ],
+     "echo": [
+      "guard",
+      53
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    116.23026538002854,
+    121.85197074350617
+   ]
+  },
+  "eighth_guardnext_220": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.220.json",
+     "140b45732fd1ccf63239abafe17f991f51db8b723f6ee6b6aa5e998495218bf9"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.220.json",
+     "d29cf7d6b856731376666088d814eed422bd0b8e8e1b34804322babcbcf19a8c"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     60
+    ],
+    [
+     "guard",
+     54
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 19,
+      "hand_in_front_px": 19,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.107514256105871e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 220,
+     "oath": [
+      "guard",
+      60
+     ],
+     "echo": [
+      "guard",
+      54
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 19,
+      "hand_in_front_px": 19,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.950324718592033e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 220,
+     "oath": [
+      "guard",
+      60
+     ],
+     "echo": [
+      "guard",
+      54
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    115.19826083763044,
+    120.54237755721002
+   ]
+  },
+  "eighth_guardnext_221": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.221.json",
+     "d0f7ea37ba5fb803e89804589257a9fe8218d408044b44697cd228cf72dcfe25"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.221.json",
+     "12a64d71a354ae3ac329f5adb954da6e19dc9b7029203fe729c99483771067ce"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     61
+    ],
+    [
+     "guard",
+     55
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 25,
+      "hand_in_front_px": 25,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.610339386399738e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 221,
+     "oath": [
+      "guard",
+      61
+     ],
+     "echo": [
+      "guard",
+      55
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 25,
+      "hand_in_front_px": 25,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.101607641922332e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 221,
+     "oath": [
+      "guard",
+      61
+     ],
+     "echo": [
+      "guard",
+      55
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    114.1756471377382,
+    119.2374173300319
+   ]
+  },
+  "eighth_guardnext_222": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.222.json",
+     "c94423c8dd2a2dc75eb82154ca8d39101ce4f4e5071e44a3e7040a401860efbf"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.222.json",
+     "6cb029edeb0ebefedd111b661ebbab455bbb15df1869ebcef33d0e33d35c9dbc"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     62
+    ],
+    [
+     "guard",
+     56
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 26,
+      "hand_in_front_px": 26,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.278965677522276e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 222,
+     "oath": [
+      "guard",
+      62
+     ],
+     "echo": [
+      "guard",
+      56
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 26,
+      "hand_in_front_px": 26,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.615371029432737e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 222,
+     "oath": [
+      "guard",
+      62
+     ],
+     "echo": [
+      "guard",
+      56
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    113.16671124877328,
+    117.92531979173262
+   ]
+  },
+  "eighth_guardnext_223": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.223.json",
+     "7d8e155c234857a7505d9e350ff53359715ccd96d005cd0e2a70cb48c66c1c2e"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.223.json",
+     "743ad73cabeed106cbb96be0660bdfb7ff072cf1008c6599386230fe07f6e2a4"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     63
+    ],
+    [
+     "guard",
+     57
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 28,
+      "hand_in_front_px": 28,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.282741567731964e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 223,
+     "oath": [
+      "guard",
+      63
+     ],
+     "echo": [
+      "guard",
+      57
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 28,
+      "hand_in_front_px": 28,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.575364072462065e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 223,
+     "oath": [
+      "guard",
+      63
+     ],
+     "echo": [
+      "guard",
+      57
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    112.19587276424384,
+    116.54710657632637
+   ]
+  },
+  "eighth_guardnext_224": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.224.json",
+     "82a7f227ad54c110d7a68891a74b49c5069395c584ea84aa294463ba43b46ee3"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.224.json",
+     "42c4838c01c47dcf4079b8c639544730bb6c6ee1d1a1edf866d5919bd7a6170f"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     64
+    ],
+    [
+     "guard",
+     58
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 29,
+      "hand_in_front_px": 29,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.620837825618119e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 224,
+     "oath": [
+      "guard",
+      64
+     ],
+     "echo": [
+      "guard",
+      58
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 29,
+      "hand_in_front_px": 29,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.245030004809788e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 224,
+     "oath": [
+      "guard",
+      64
+     ],
+     "echo": [
+      "guard",
+      58
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    111.25539845911833,
+    115.22930884935822
+   ]
+  },
+  "eighth_guardnext_225": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.225.json",
+     "b30f1f1a90c77bdbc1277b5d519f26946aa9abd3c6629526b9c722e827da249c"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.225.json",
+     "19e49a63a875fe82094396c682933740166adcfffeab234343a270455682eca6"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     65
+    ],
+    [
+     "guard",
+     59
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 31,
+      "hand_in_front_px": 31,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.977249928822682e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 225,
+     "oath": [
+      "guard",
+      65
+     ],
+     "echo": [
+      "guard",
+      59
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 31,
+      "hand_in_front_px": 31,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.517256570531731e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 225,
+     "oath": [
+      "guard",
+      65
+     ],
+     "echo": [
+      "guard",
+      59
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    110.36086301941319,
+    113.98119035031613
+   ]
+  },
+  "eighth_guardnext_226": {
+   "source": [
+    [
+     "eighth.tsv.guardnext_0_0.226.json",
+     "f1e014b8f5d92d20d72132a4e0c8784aeed4cad0de50099c0b3daadc8a7128b7"
+    ],
+    [
+     "eighth.tsv.guardnext_1_0.226.json",
+     "0b3b4d7a98ae47b2e0c122620a14bfe5df1ba1539964332826a8f1d640455cd2"
+    ]
+   ],
+   "state": [
+    [
+     "guard",
+     66
+    ],
+    [
+     "guard",
+     60
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 33,
+      "hand_in_front_px": 33,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.545282958831156e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 226,
+     "oath": [
+      "guard",
+      66
+     ],
+     "echo": [
+      "guard",
+      60
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 33,
+      "hand_in_front_px": 33,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.065865237708475e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 226,
+     "oath": [
+      "guard",
+      66
+     ],
+     "echo": [
+      "guard",
+      60
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    109.51708798142596,
+    112.80739472201486
+   ]
+  },
+  "eighth_ducknext_195": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.195.json",
+     "9440223ecc12650371efa1bc68eef529be1d71e06be864f53065919c902a8761"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.195.json",
+     "7a2125f07b92265b0ac12a57e4465519d11d459edf41d65f721839aacd27ff0a"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     35
+    ],
+    [
+     "guard",
+     29
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.197116786167274e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 195,
+     "oath": [
+      "crouch",
+      35
+     ],
+     "echo": [
+      "guard",
+      29
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.294237937674575e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 195,
+     "oath": [
+      "crouch",
+      35
+     ],
+     "echo": [
+      "guard",
+      29
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    202.05763136861876,
+    202.17352139255712
+   ]
+  },
+  "eighth_ducknext_196": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.196.json",
+     "4c6728fc55a006a54fa5f7b80a98521e97b70c085b034a359d152745829173dc"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.196.json",
+     "c388d02d2632398f72fd4d5e689533211c6490c48b9cb8924979d829dc36debe"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     36
+    ],
+    [
+     "guard",
+     30
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.490698294832055e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 196,
+     "oath": [
+      "crouch",
+      36
+     ],
+     "echo": [
+      "guard",
+      30
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.665049484615469e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 196,
+     "oath": [
+      "crouch",
+      36
+     ],
+     "echo": [
+      "guard",
+      30
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    202.5441811858828,
+    202.67608969056232
+   ]
+  },
+  "eighth_ducknext_197": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.197.json",
+     "f13c1a80e2fecc00f8b029dff5ced685a958dec4319a1714ec09e8ad934c960a"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.197.json",
+     "6ac83e7a6dc5681eafd0384a224e8f0b720d2001723c3e483db0e3377a074cdb"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     37
+    ],
+    [
+     "guard",
+     31
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.865719890787836e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 197,
+     "oath": [
+      "crouch",
+      37
+     ],
+     "echo": [
+      "guard",
+      31
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.709945901580678e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 197,
+     "oath": [
+      "crouch",
+      37
+     ],
+     "echo": [
+      "guard",
+      31
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    202.94238897429415,
+    203.0852303687647
+   ]
+  },
+  "eighth_ducknext_198": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.198.json",
+     "01def6f097e60c989f8a68a9fc86d80a755f05e9137c04d7a9142561fab50662"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.198.json",
+     "19d5120abd7d2451fc9ce5820c015528c0189367a669668081f87fff545ace4d"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     38
+    ],
+    [
+     "guard",
+     32
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.148350796294545e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 198,
+     "oath": [
+      "crouch",
+      38
+     ],
+     "echo": [
+      "guard",
+      32
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.529415118540658e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 198,
+     "oath": [
+      "crouch",
+      38
+     ],
+     "echo": [
+      "guard",
+      32
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    203.25814233537602,
+    203.4073822170052
+   ]
+  },
+  "eighth_ducknext_199": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.199.json",
+     "7ea63c1479cb30c3ecabc27b97eb6f7f76380bcfdfb7c004a2675aa08fb44074"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.199.json",
+     "0f2278e11ce17171541b720a2b3bd4c11bf9e360e9512d44a945f6f29e435d8c"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     39
+    ],
+    [
+     "guard",
+     33
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.027373614788365e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 199,
+     "oath": [
+      "crouch",
+      39
+     ],
+     "echo": [
+      "guard",
+      33
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.489608287488754e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 199,
+     "oath": [
+      "crouch",
+      39
+     ],
+     "echo": [
+      "guard",
+      33
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    203.49846824969518,
+    203.6494002890431
+   ]
+  },
+  "eighth_ducknext_200": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.200.json",
+     "41d5d7e0b9aa97e0ec1ce9bb9257143e86879c0d324d062d249c67cb9b20e3af"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.200.json",
+     "350b43d949f8e49adc5733c89eb1001958bdc43e824e60e30f78134c9bec786c"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     40
+    ],
+    [
+     "guard",
+     34
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.115956624928238e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 200,
+     "oath": [
+      "crouch",
+      40
+     ],
+     "echo": [
+      "guard",
+      34
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.758062458773053e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 200,
+     "oath": [
+      "crouch",
+      40
+     ],
+     "echo": [
+      "guard",
+      34
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    203.66971362904783,
+    203.817756617519
+   ]
+  },
+  "eighth_ducknext_201": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.201.json",
+     "c257fb66e637ea0efcec64529205adf72bbf8413661b7e80bbe62f203d9cd10a"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.201.json",
+     "a1f857d3c236d47142b2844aaa2a119e500c31e5cd8316103ecb38342f92524c"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     41
+    ],
+    [
+     "guard",
+     35
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.671174970543848e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 201,
+     "oath": [
+      "crouch",
+      41
+     ],
+     "echo": [
+      "guard",
+      35
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.199102633474711e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 201,
+     "oath": [
+      "crouch",
+      41
+     ],
+     "echo": [
+      "guard",
+      35
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    203.7829775951934,
+    203.92368820285924
+   ]
+  },
+  "eighth_ducknext_202": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.202.json",
+     "ebe1c8e3dff505970913b5814ddab68ea564233647650f9b192113f73a61b161"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.202.json",
+     "f80067b7a2f023b16ba7073502525d0d32cf9cc9ac9075ec05771dea5f3dd476"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     42
+    ],
+    [
+     "guard",
+     36
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.747065076354142e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 202,
+     "oath": [
+      "crouch",
+      42
+     ],
+     "echo": [
+      "guard",
+      36
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.798453608486815e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 202,
+     "oath": [
+      "crouch",
+      42
+     ],
+     "echo": [
+      "guard",
+      36
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    203.8468350077389,
+    203.97633112592885
+   ]
+  },
+  "eighth_ducknext_203": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.203.json",
+     "cbbc9a848991c19f698cd2bccf9a7bbe4579e7e5dcce014d1727aaff7ea3c03d"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.203.json",
+     "db901112de8edfd08ea70071bd6072e13be381b97e9c12004875976f31832cae"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     43
+    ],
+    [
+     "guard",
+     37
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.320248777634123e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 203,
+     "oath": [
+      "crouch",
+      43
+     ],
+     "echo": [
+      "guard",
+      37
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.135580198570367e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 203,
+     "oath": [
+      "crouch",
+      43
+     ],
+     "echo": [
+      "guard",
+      37
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    203.86528326880585,
+    203.97994499563447
+   ]
+  },
+  "eighth_ducknext_204": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.204.json",
+     "fffc631f1501a32fc52c06a03ced649d129a982b46923db936809b805369b6bb"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.204.json",
+     "e2b738781804ab7ab207e0d4fc9423fdc3af4e3a9c92ce9e93e122b2baaac3c2"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     44
+    ],
+    [
+     "guard",
+     38
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.579523397258666e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 204,
+     "oath": [
+      "crouch",
+      44
+     ],
+     "echo": [
+      "guard",
+      38
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.785375484352586e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 204,
+     "oath": [
+      "crouch",
+      44
+     ],
+     "echo": [
+      "guard",
+      38
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    203.85204418799705,
+    203.93380809175605
+   ]
+  },
+  "eighth_ducknext_205": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.205.json",
+     "9bdc29d2bd38f417250ebc68c1aa7c19aca15cd74502f10781ecad01e44ca201"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.205.json",
+     "99955ff8c27943695b41242dfdcb430949782cd65491be0735f17f354ce516fe"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     45
+    ],
+    [
+     "guard",
+     39
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.38503939304496e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 205,
+     "oath": [
+      "crouch",
+      45
+     ],
+     "echo": [
+      "guard",
+      39
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.914712134492665e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 205,
+     "oath": [
+      "crouch",
+      45
+     ],
+     "echo": [
+      "guard",
+      39
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    203.82028608580165,
+    203.86615279243208
+   ]
+  },
+  "eighth_ducknext_206": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.206.json",
+     "e77aa6e25875a3196d113b4ba8b9f5d2697566043ba699e9a0b442a0478deb22"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.206.json",
+     "55f5b8cb5b8a8b6b9c2769e5a62bc4677feb84e6df7f344eb12f05dd6b3796df"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     46
+    ],
+    [
+     "guard",
+     40
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.521632668351972e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 206,
+     "oath": [
+      "crouch",
+      46
+     ],
+     "echo": [
+      "guard",
+      40
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.318150471810871e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 206,
+     "oath": [
+      "crouch",
+      46
+     ],
+     "echo": [
+      "guard",
+      40
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    203.7715513512845,
+    203.78875433148863
+   ]
+  },
+  "eighth_ducknext_207": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.207.json",
+     "b639cda93477a1b2186905624a8a6b7032915c0463d9f250ac4d29639111aa46"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.207.json",
+     "1387775d872906f12e4f3da0691101750509d579fa36409fd7aab0a498e8e9b6"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     47
+    ],
+    [
+     "guard",
+     41
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.755219711564192e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 207,
+     "oath": [
+      "crouch",
+      47
+     ],
+     "echo": [
+      "guard",
+      41
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.049058045617803e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 207,
+     "oath": [
+      "crouch",
+      47
+     ],
+     "echo": [
+      "guard",
+      41
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    203.7057057571804,
+    203.71123091954385
+   ]
+  },
+  "eighth_ducknext_208": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.208.json",
+     "6449fa424ba11acb7590eee42ab00ba59538ce2cc5294f6659d2f101d409da30"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.208.json",
+     "72107996f5684a444b0cbe2527e064b0d77ff1f8354868be577320dffb0f9055"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     48
+    ],
+    [
+     "guard",
+     42
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.378438845957185e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 208,
+     "oath": [
+      "crouch",
+      48
+     ],
+     "echo": [
+      "guard",
+      42
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.965104854283232e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 208,
+     "oath": [
+      "crouch",
+      48
+     ],
+     "echo": [
+      "guard",
+      42
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    203.64152266887533,
+    203.64412421414514
+   ]
+  },
+  "eighth_ducknext_209": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.209.json",
+     "8725f664b0b7a78f3fc13e1b4cfcd42ea40fdad5b1d8104d2c791025f7a22fe5"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.209.json",
+     "65af4db1cefcf176c81ee1905bd3574d284c62afe3dc171a3884326eb82b8031"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     49
+    ],
+    [
+     "guard",
+     43
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.384070490896009e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 209,
+     "oath": [
+      "crouch",
+      49
+     ],
+     "echo": [
+      "guard",
+      43
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.192998388619725e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 209,
+     "oath": [
+      "crouch",
+      49
+     ],
+     "echo": [
+      "guard",
+      43
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    203.59580572845027,
+    203.59647366386477
+   ]
+  },
+  "eighth_ducknext_210": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.210.json",
+     "68955333d900865854bf4cb0835eec7df5f3d274e01effd9f2b26bca284d9522"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.210.json",
+     "847686610347421e187a792afc2d43273bd584d9a465e93207050a640a131413"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     50
+    ],
+    [
+     "guard",
+     44
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.345429584428548e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 210,
+     "oath": [
+      "crouch",
+      50
+     ],
+     "echo": [
+      "guard",
+      44
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.193474146899035e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 210,
+     "oath": [
+      "crouch",
+      50
+     ],
+     "echo": [
+      "guard",
+      44
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    203.57620544057667,
+    203.57623779718023
+   ]
+  },
+  "eighth_ducknext_211": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.211.json",
+     "caf6dfa78b7edca67663e64a71edfa786f1bc44e6f12f4d0e7080c636c2671b8"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.211.json",
+     "56674ce316596935f15040e3f1c1bcaa771659dfa05ceae01d8f212154f46c9f"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     51
+    ],
+    [
+     "guard",
+     45
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.466500250151625e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 211,
+     "oath": [
+      "crouch",
+      51
+     ],
+     "echo": [
+      "guard",
+      45
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.2277564488438e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 211,
+     "oath": [
+      "crouch",
+      51
+     ],
+     "echo": [
+      "guard",
+      45
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    203.58267482957308,
+    203.5894180504475
+   ]
+  },
+  "eighth_ducknext_212": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.212.json",
+     "a095dff859694575cc601fd387d1424fcc2ca5465e248ae402fcebad82305426"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.212.json",
+     "f3ad2bdf5931d8c598e48924ed2f880da1c527dcdc24578a2a03c21589cfb899"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     52
+    ],
+    [
+     "guard",
+     46
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.771625794198668e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 212,
+     "oath": [
+      "crouch",
+      52
+     ],
+     "echo": [
+      "guard",
+      46
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.067869084811811e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 212,
+     "oath": [
+      "crouch",
+      52
+     ],
+     "echo": [
+      "guard",
+      46
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    203.61684672385624,
+    203.64208387971902
+   ]
+  },
+  "eighth_ducknext_213": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.213.json",
+     "c4fef96c4d10ed3cd686c07721a4a3381bc00cafe6ea47ee8059c6fcc010f2f6"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.213.json",
+     "5330651ab2b57880f24fa13d98b16be46d8af66ad8132d0ef20f25a8b69d2b1a"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     53
+    ],
+    [
+     "guard",
+     47
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.6578180142792e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 213,
+     "oath": [
+      "crouch",
+      53
+     ],
+     "echo": [
+      "guard",
+      47
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.924719518517988e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 213,
+     "oath": [
+      "crouch",
+      53
+     ],
+     "echo": [
+      "guard",
+      47
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    203.68088936434867,
+    203.73624578574655
+   ]
+  },
+  "eighth_ducknext_214": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.214.json",
+     "bc249b63c58425e89c09f2d19a418143f6c1feb3db9fc44ae91d3b8eee13afba"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.214.json",
+     "437609f857dc3161f1b5c441df9ba2d81d5ed96c48b260eb6065dca2bb4094fb"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     54
+    ],
+    [
+     "guard",
+     48
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.246195072696522e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 214,
+     "oath": [
+      "crouch",
+      54
+     ],
+     "echo": [
+      "guard",
+      48
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.896443287176544e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 214,
+     "oath": [
+      "crouch",
+      54
+     ],
+     "echo": [
+      "guard",
+      48
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    203.77721415116693,
+    203.87404677240482
+   ]
+  },
+  "eighth_ducknext_215": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.215.json",
+     "0833e37d636fbbf0adbe4b3f988a6bc44bc315b953599f116bb9408ba2e7d1b6"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.215.json",
+     "aac6823b106a665171af7452f02c9e4d4437996f61d94174e0ac133267e1874d"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     55
+    ],
+    [
+     "guard",
+     49
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.453527341004209e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 215,
+     "oath": [
+      "crouch",
+      55
+     ],
+     "echo": [
+      "guard",
+      49
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.626473529916921e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 215,
+     "oath": [
+      "crouch",
+      55
+     ],
+     "echo": [
+      "guard",
+      49
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    203.90781288562482,
+    204.0556966807075
+   ]
+  },
+  "eighth_ducknext_216": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.216.json",
+     "4af92d81f7ed4d2ca11b70b7b71df80893a18c139ce90fdfa08b59759a9cbca7"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.216.json",
+     "3081c6303114dce1ba83ff363a7154584cd00c697a6383712ec7b97c29ef3a6f"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     56
+    ],
+    [
+     "guard",
+     50
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.759627884004431e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 216,
+     "oath": [
+      "crouch",
+      56
+     ],
+     "echo": [
+      "guard",
+      50
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.40617562796605e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 216,
+     "oath": [
+      "crouch",
+      56
+     ],
+     "echo": [
+      "guard",
+      50
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    204.07059499534614,
+    204.27851326568077
+   ]
+  },
+  "eighth_ducknext_217": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.217.json",
+     "2936d617ae98af48b183664e35113cc43fc9de0cf1f76d3ad47098906460e3a4"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.217.json",
+     "18c61fcf5ead0264a2123cef0c1058e95886ce25d060eb4d1378655a40ba4cde"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     57
+    ],
+    [
+     "guard",
+     51
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.159983817607487e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 217,
+     "oath": [
+      "crouch",
+      57
+     ],
+     "echo": [
+      "guard",
+      51
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.159983817607487e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 217,
+     "oath": [
+      "crouch",
+      57
+     ],
+     "echo": [
+      "guard",
+      51
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    204.26307346192908,
+    204.53914847889698
+   ]
+  },
+  "eighth_ducknext_218": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.218.json",
+     "64156624c1cb16b618c8e74659e5268aa7d07a961c0d80cfa9f5684f219fe45a"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.218.json",
+     "eb0e7f84000bee47fbc0c913d66a1f69808bd66918e1f65540cd28850d3caac2"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     58
+    ],
+    [
+     "guard",
+     52
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.604325624648599e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 218,
+     "oath": [
+      "crouch",
+      58
+     ],
+     "echo": [
+      "guard",
+      52
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.274092164033055e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 218,
+     "oath": [
+      "crouch",
+      58
+     ],
+     "echo": [
+      "guard",
+      52
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    204.47352322100494,
+    204.83186729528606
+   ]
+  },
+  "eighth_ducknext_219": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.219.json",
+     "f8ac068bb87782d786281f9681c451a33357674144f2e8b14b05a325521ec9d6"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.219.json",
+     "24260952de3d8c0f5382e51ea814532c01a43da125f52ca64004063530e687e9"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     59
+    ],
+    [
+     "guard",
+     53
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.499022033268154e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 219,
+     "oath": [
+      "crouch",
+      59
+     ],
+     "echo": [
+      "guard",
+      53
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.857614569689471e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 219,
+     "oath": [
+      "crouch",
+      59
+     ],
+     "echo": [
+      "guard",
+      53
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    204.70126382998382,
+    205.15151960046072
+   ]
+  },
+  "eighth_ducknext_220": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.220.json",
+     "4f633c149187c9c3455ce696a785b53d60d71e6da836eae1deaf5e5c05c3cc44"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.220.json",
+     "ca1b62cbdb7156bd97b20baae09106d0f51a91b248d0dda0f98eacbf5959d843"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     60
+    ],
+    [
+     "guard",
+     54
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.107514256105871e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 220,
+     "oath": [
+      "crouch",
+      60
+     ],
+     "echo": [
+      "guard",
+      54
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.093872514913904e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 220,
+     "oath": [
+      "crouch",
+      60
+     ],
+     "echo": [
+      "guard",
+      54
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    204.9421445665394,
+    205.48988018499998
+   ]
+  },
+  "eighth_ducknext_221": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.221.json",
+     "5b601a27c61a0c1f80d8a01e5098f28a9ae142ffbdc0580edfc7c96fcffbfb3f"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.221.json",
+     "1456570dba45d1c2151b1566ea26628491308a41e644e54688b7718695875424"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     61
+    ],
+    [
+     "guard",
+     55
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.539096084298454e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 221,
+     "oath": [
+      "crouch",
+      61
+     ],
+     "echo": [
+      "guard",
+      55
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.539096080289713e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 221,
+     "oath": [
+      "crouch",
+      61
+     ],
+     "echo": [
+      "guard",
+      55
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    205.1814166073998,
+    205.8377103300543
+   ]
+  },
+  "eighth_ducknext_222": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.222.json",
+     "3b2535462c9733459a8484413986aff820bf7e514630e1dcded24453d3c23025"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.222.json",
+     "195d315011c09576bab7fbcd1267ad821adf728c283696e31ccaa8bbc9210f43"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     62
+    ],
+    [
+     "guard",
+     56
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.276459598738745e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 222,
+     "oath": [
+      "crouch",
+      62
+     ],
+     "echo": [
+      "guard",
+      56
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.615371029432737e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 222,
+     "oath": [
+      "crouch",
+      62
+     ],
+     "echo": [
+      "guard",
+      56
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    205.43351148395064,
+    206.16074394711825
+   ]
+  },
+  "eighth_ducknext_223": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.223.json",
+     "4628593d00895fed0ac8c6203b2eee22ca911ad2407f198b207d5fb61287f58f"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.223.json",
+     "1ca0895cc2fe560fc7832a3675eb3853b4fc82ddce5b0c9843ae246ba7bf4163"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     63
+    ],
+    [
+     "guard",
+     57
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.135646893110997e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 223,
+     "oath": [
+      "crouch",
+      63
+     ],
+     "echo": [
+      "guard",
+      57
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.575364072462065e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 223,
+     "oath": [
+      "crouch",
+      63
+     ],
+     "echo": [
+      "guard",
+      57
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    205.68836148335583,
+    206.45956364528078
+   ]
+  },
+  "eighth_ducknext_224": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.224.json",
+     "0b5c4d2f8a2de6301199a016db35ef16b80de6d6fd32b243c19fc3a6c2dcbf40"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.224.json",
+     "09496a3c2f978f9ed7b30666059a3d67c7dd92ab129e1286ad7965c436ba70ae"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     64
+    ],
+    [
+     "guard",
+     58
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.620837825618119e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 224,
+     "oath": [
+      "crouch",
+      64
+     ],
+     "echo": [
+      "guard",
+      58
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.243450610673793e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 224,
+     "oath": [
+      "crouch",
+      64
+     ],
+     "echo": [
+      "guard",
+      58
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    205.9392409308153,
+    206.75376956396974
+   ]
+  },
+  "eighth_ducknext_225": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.225.json",
+     "2c0d79a91813b0c650278816c7de0274fbdd2ac7b6cce47e12b1c5bebab1b3ca"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.225.json",
+     "7c247d76f3f5aac121794ae407f2be72cbe01e9a28431735eeec139f89292d55"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     65
+    ],
+    [
+     "guard",
+     59
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.017878184000154e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 225,
+     "oath": [
+      "crouch",
+      65
+     ],
+     "echo": [
+      "guard",
+      59
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.523444543926192e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 225,
+     "oath": [
+      "crouch",
+      65
+     ],
+     "echo": [
+      "guard",
+      59
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    206.1736695658782,
+    207.0328792472699
+   ]
+  },
+  "eighth_ducknext_226": {
+   "source": [
+    [
+     "eighth.tsv.ducknext_0_0.226.json",
+     "5d4e6664f6ad4500dc4aa7994488bf8446756ac33ad0239ed74dc902debbdf8c"
+    ],
+    [
+     "eighth.tsv.ducknext_1_0.226.json",
+     "288fd75fcfd453a28b2fc4653a84d632d6f0349b9dd883dd880d715539aeabdb"
+    ]
+   ],
+   "state": [
+    [
+     "crouch",
+     66
+    ],
+    [
+     "guard",
+     60
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.818450246747714e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 226,
+     "oath": [
+      "crouch",
+      66
+     ],
+     "echo": [
+      "guard",
+      60
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.429953689488563e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 226,
+     "oath": [
+      "crouch",
+      66
+     ],
+     "echo": [
+      "guard",
+      60
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    206.39507988737586,
+    207.2883628410541
+   ]
+  },
+  "eighth_walknext_195": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.195.json",
+     "b434a48d24e31d21f25f93bcfb096d26a3c4353dd0ed791d4693b546bf8034bf"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.195.json",
+     "6628f8d15a30953e4faafec6cba8c262563a8bd2130d48aea5dde24853c23934"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     35
+    ],
+    [
+     "guard",
+     29
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 146,
+      "hand_in_front_px": 146,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.197116786167274e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 195,
+     "oath": [
+      "walk",
+      35
+     ],
+     "echo": [
+      "guard",
+      29
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 146,
+      "hand_in_front_px": 146,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.294237937674575e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 195,
+     "oath": [
+      "walk",
+      35
+     ],
+     "echo": [
+      "guard",
+      29
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    102.98576935833418,
+    103.00959771957103
+   ]
+  },
+  "eighth_walknext_196": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.196.json",
+     "3d162353e6e0a15526e49222b6bc45a7d51d0d00fbb94e5869fc1e1a02de0ab5"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.196.json",
+     "f6b6d2968c185a6dea1fc34b00a531f4b894e8796faf3454b0aaab04f9f8282b"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     36
+    ],
+    [
+     "guard",
+     30
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 126,
+      "hand_in_front_px": 126,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.704074154004011e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 196,
+     "oath": [
+      "walk",
+      36
+     ],
+     "echo": [
+      "guard",
+      30
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 126,
+      "hand_in_front_px": 126,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.665049484615469e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 196,
+     "oath": [
+      "walk",
+      36
+     ],
+     "echo": [
+      "guard",
+      30
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    100.03670448850616,
+    100.66832091184833
+   ]
+  },
+  "eighth_walknext_197": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.197.json",
+     "50774ede73f55ed92116297c5772efb91c59612aa6740823a24ae74fe472f648"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.197.json",
+     "ced00b5209b0e969791426d9be557fdb9b46d3c64f7656d340a88713a91dd19b"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     37
+    ],
+    [
+     "guard",
+     31
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 94,
+      "hand_in_front_px": 94,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.027525932165218e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 197,
+     "oath": [
+      "walk",
+      37
+     ],
+     "echo": [
+      "guard",
+      31
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 94,
+      "hand_in_front_px": 94,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.709945901580678e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 197,
+     "oath": [
+      "walk",
+      37
+     ],
+     "echo": [
+      "guard",
+      31
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    97.39547620575925,
+    97.39547620575925
+   ]
+  },
+  "eighth_walknext_198": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.198.json",
+     "a66282e963b895663771f4cc946372d8ba99f3db4c39b214d768ebc15e6a0a2a"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.198.json",
+     "75561482b3724f6d3fd7ab12194f162a32eba9c6a918287949a2af6dd4e96e3e"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     38
+    ],
+    [
+     "guard",
+     32
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 89,
+      "hand_in_front_px": 89,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.148350796294545e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 198,
+     "oath": [
+      "walk",
+      38
+     ],
+     "echo": [
+      "guard",
+      32
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 89,
+      "hand_in_front_px": 89,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.529415118540658e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 198,
+     "oath": [
+      "walk",
+      38
+     ],
+     "echo": [
+      "guard",
+      32
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    96.98840523182858,
+    96.99247681216795
+   ]
+  },
+  "eighth_walknext_199": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.199.json",
+     "c1a463a4ab1ac3b773a5e631a7356628a289d03f83aab5a6bd47db1c90824b52"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.199.json",
+     "9aa3945d2d8d77753e3e97d540a60da70f79e584b8d5e755749f8d8547ddb99f"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     39
+    ],
+    [
+     "guard",
+     33
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 140,
+      "hand_in_front_px": 140,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.350348432752075e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 199,
+     "oath": [
+      "walk",
+      39
+     ],
+     "echo": [
+      "guard",
+      33
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 140,
+      "hand_in_front_px": 140,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.489608287488754e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 199,
+     "oath": [
+      "walk",
+      39
+     ],
+     "echo": [
+      "guard",
+      33
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    92.08917188291457,
+    92.10488429509853
+   ]
+  },
+  "eighth_walknext_200": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.200.json",
+     "cc31cefe67c3f3a01fd17a51e8531ff5094b54508689fbae4090c7d0399a5a57"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.200.json",
+     "f4ff9ee447d4c4bbf824206173ef351be49fa78b73c88fdf4a25b665054fe5aa"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     40
+    ],
+    [
+     "guard",
+     34
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 185,
+      "hand_in_front_px": 185,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.184055569632476e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 200,
+     "oath": [
+      "walk",
+      40
+     ],
+     "echo": [
+      "guard",
+      34
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 185,
+      "hand_in_front_px": 185,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.768974140431803e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 200,
+     "oath": [
+      "walk",
+      40
+     ],
+     "echo": [
+      "guard",
+      34
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    102.86365841055446,
+    102.95913396588585
+   ]
+  },
+  "eighth_walknext_201": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.201.json",
+     "9406628591ce8991f5b496ef47359c65d228954eeab55041ba152be3e11e6b6c"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.201.json",
+     "6bc5c681f4da4908dab0750de96a6faf1fa537cd961f9f3674289c8cc9b92af4"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     41
+    ],
+    [
+     "guard",
+     35
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 108,
+      "hand_in_front_px": 108,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.327048280731794e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 201,
+     "oath": [
+      "walk",
+      41
+     ],
+     "echo": [
+      "guard",
+      35
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 108,
+      "hand_in_front_px": 108,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.061920806863216e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 201,
+     "oath": [
+      "walk",
+      41
+     ],
+     "echo": [
+      "guard",
+      35
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    124.1543539249169,
+    124.31564252476291
+   ]
+  },
+  "eighth_walknext_202": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.202.json",
+     "3238c3a7242792955ed1c56442e7c56508595df836c0b3fccc5f5523483e3d44"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.202.json",
+     "05cd5cb60c5657567aa3c46aea1cf5cfebc43f6fef420793c0543202eb148075"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     42
+    ],
+    [
+     "guard",
+     36
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 190,
+      "hand_in_front_px": 190,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.907863544649516e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 202,
+     "oath": [
+      "walk",
+      42
+     ],
+     "echo": [
+      "guard",
+      36
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 190,
+      "hand_in_front_px": 190,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.844251819347825e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 202,
+     "oath": [
+      "walk",
+      42
+     ],
+     "echo": [
+      "guard",
+      36
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    103.43898867408876,
+    103.71244344951032
+   ]
+  },
+  "eighth_walknext_203": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.203.json",
+     "e7d09b00443246d35b7c09f11c9b83f408176b3111f9e1580e761e2d8a1d6125"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.203.json",
+     "cac0d50310893310f15982f52c295a1e2876e28dd39cfd2762cd9ebb84372ba8"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     43
+    ],
+    [
+     "guard",
+     37
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 258,
+      "hand_in_front_px": 258,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.04259841270112e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 203,
+     "oath": [
+      "walk",
+      43
+     ],
+     "echo": [
+      "guard",
+      37
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 258,
+      "hand_in_front_px": 258,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.135580198570367e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 203,
+     "oath": [
+      "walk",
+      43
+     ],
+     "echo": [
+      "guard",
+      37
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    93.46324520670758,
+    93.60846971072404
+   ]
+  },
+  "eighth_walknext_204": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.204.json",
+     "0ec22e21500c359c7864eb09db1d73d864229e70b758cb78c053ece8e354a0c5"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.204.json",
+     "c4358a00b1fb2023b3ed81372b632fa483dd4b40f45964487bacba70fbaa34e1"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     44
+    ],
+    [
+     "guard",
+     38
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 267,
+      "hand_in_front_px": 267,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 0.00010200533702886861,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 204,
+     "oath": [
+      "walk",
+      44
+     ],
+     "echo": [
+      "guard",
+      38
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 267,
+      "hand_in_front_px": 267,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.132171992333414e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 204,
+     "oath": [
+      "walk",
+      44
+     ],
+     "echo": [
+      "guard",
+      38
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    93.62424790974055,
+    93.73621535514712
+   ]
+  },
+  "eighth_walknext_205": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.205.json",
+     "8c7e253dba4618467f20659cb5d3c19ad9841ca38230fb0d26f910a08b3f12dd"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.205.json",
+     "2bafcb8e632239549c338831b01dff99340268e93ea20e790d153d5381c0f3ac"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     45
+    ],
+    [
+     "guard",
+     39
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 274,
+      "hand_in_front_px": 274,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.656797538454734e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 205,
+     "oath": [
+      "walk",
+      45
+     ],
+     "echo": [
+      "guard",
+      39
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 274,
+      "hand_in_front_px": 274,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.914712134492665e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 205,
+     "oath": [
+      "walk",
+      45
+     ],
+     "echo": [
+      "guard",
+      39
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    92.97349812211027,
+    93.03449633729436
+   ]
+  },
+  "eighth_walknext_206": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.206.json",
+     "2b7b9cac6e164cb17c00e2a71efb55b2a51581a5640d8a398a632a90bac0c410"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.206.json",
+     "9a0d28876d33d7b8db543329f1fc3eff0515f7a2ae5c3ee0e6dd4c1f3074d2f2"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     46
+    ],
+    [
+     "guard",
+     40
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 284,
+      "hand_in_front_px": 284,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.80969037996049e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 206,
+     "oath": [
+      "walk",
+      46
+     ],
+     "echo": [
+      "guard",
+      40
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 284,
+      "hand_in_front_px": 284,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.318150471810871e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 206,
+     "oath": [
+      "walk",
+      46
+     ],
+     "echo": [
+      "guard",
+      40
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    93.07669353500735,
+    93.2985222798008
+   ]
+  },
+  "eighth_walknext_207": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.207.json",
+     "14c4b27611eebb3c65636f561aa7c55c24a74206551428af4b0882727522f948"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.207.json",
+     "5132d8847905b119a9dfbac970ba8d8e8af7722b6b5370ee18baba5d81914f8d"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     47
+    ],
+    [
+     "guard",
+     41
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 308,
+      "hand_in_front_px": 308,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.449278805820207e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 207,
+     "oath": [
+      "walk",
+      47
+     ],
+     "echo": [
+      "guard",
+      41
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 308,
+      "hand_in_front_px": 308,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.22038102477569e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 207,
+     "oath": [
+      "walk",
+      47
+     ],
+     "echo": [
+      "guard",
+      41
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    94.92383334848986,
+    95.37521781452047
+   ]
+  },
+  "eighth_walknext_208": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.208.json",
+     "0bee3c1883bddefb581632db4d84ca34daa7741c372c290656701c6c6ae60f4c"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.208.json",
+     "ddfc912afce2e52830a4f79a992a3f7033b65808a781758fb884d77cd7176edc"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     48
+    ],
+    [
+     "guard",
+     42
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 244,
+      "hand_in_front_px": 244,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.027642948546503e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 208,
+     "oath": [
+      "walk",
+      48
+     ],
+     "echo": [
+      "guard",
+      42
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 244,
+      "hand_in_front_px": 244,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.965104854283232e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 208,
+     "oath": [
+      "walk",
+      48
+     ],
+     "echo": [
+      "guard",
+      42
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    98.75719157017753,
+    98.762422170725
+   ]
+  },
+  "eighth_walknext_209": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.209.json",
+     "5c9dc1507c3a5759352f6fd358c74c3b4f2a256c9be6a8efcf995b9843e93ac0"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.209.json",
+     "2ee7083c9c075254c877464540e2b19382974239d465a20a297f94195504524e"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     49
+    ],
+    [
+     "guard",
+     43
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 211,
+      "hand_in_front_px": 211,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.883685064041487e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 209,
+     "oath": [
+      "walk",
+      49
+     ],
+     "echo": [
+      "guard",
+      43
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 211,
+      "hand_in_front_px": 211,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.192998388619725e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 209,
+     "oath": [
+      "walk",
+      49
+     ],
+     "echo": [
+      "guard",
+      43
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    95.56255172618783,
+    96.37064632191677
+   ]
+  },
+  "eighth_walknext_210": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.210.json",
+     "8516c58c3c37a3b5461503d069b63bb85f9b8bcda31a6ea58e6e18b85604d215"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.210.json",
+     "0a7524ef5ae89a6d94b99748aa17f4c3f0387a166badaae2c2eb210941eb2d36"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     50
+    ],
+    [
+     "guard",
+     44
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 183,
+      "hand_in_front_px": 183,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.053077857703684e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 210,
+     "oath": [
+      "walk",
+      50
+     ],
+     "echo": [
+      "guard",
+      44
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 183,
+      "hand_in_front_px": 183,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.193474146899035e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 210,
+     "oath": [
+      "walk",
+      50
+     ],
+     "echo": [
+      "guard",
+      44
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    91.63315629238522,
+    91.63315629238524
+   ]
+  },
+  "eighth_walknext_211": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.211.json",
+     "abe5b3d89e0f1787e7ed82ee0bcb33b28143d227ab682776968c02df97829a19"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.211.json",
+     "632efba6982723362404c9c234b06553cbee9c4fa8c8f68ebd4a1d5fc60d5551"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     51
+    ],
+    [
+     "guard",
+     45
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 172,
+      "hand_in_front_px": 172,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.741145813582138e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 211,
+     "oath": [
+      "walk",
+      51
+     ],
+     "echo": [
+      "guard",
+      45
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 172,
+      "hand_in_front_px": 172,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.2277564488438e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 211,
+     "oath": [
+      "walk",
+      51
+     ],
+     "echo": [
+      "guard",
+      45
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    90.05744496109212,
+    90.08191908896883
+   ]
+  },
+  "eighth_walknext_212": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.212.json",
+     "83ece3b5310a18e2ec9cf506d2e79f127cb7b393ca2c5c963962c7162fc5ef5c"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.212.json",
+     "7dbed664e27a5a4c5cb2fa48194c0447d60648c0b7262f3dc638917c13330daf"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     52
+    ],
+    [
+     "guard",
+     46
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 247,
+      "hand_in_front_px": 247,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.001054294783314e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 212,
+     "oath": [
+      "walk",
+      52
+     ],
+     "echo": [
+      "guard",
+      46
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 247,
+      "hand_in_front_px": 247,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.03612863751214e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 212,
+     "oath": [
+      "walk",
+      52
+     ],
+     "echo": [
+      "guard",
+      46
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    85.85601132544603,
+    85.88315238720018
+   ]
+  },
+  "eighth_walknext_213": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.213.json",
+     "330482d178bab0b03d9bba86090fbb0b66f59c4ad11ee230a83186ddf5e7405f"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.213.json",
+     "e4cbceccb64c35f9560667c35195d9b3aa71c701f735df1eddbf807382197c6e"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     53
+    ],
+    [
+     "guard",
+     47
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 375,
+      "hand_in_front_px": 375,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.6578180142792e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 213,
+     "oath": [
+      "walk",
+      53
+     ],
+     "echo": [
+      "guard",
+      47
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 375,
+      "hand_in_front_px": 375,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.924719518517988e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 213,
+     "oath": [
+      "walk",
+      53
+     ],
+     "echo": [
+      "guard",
+      47
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    82.56249530451694,
+    82.82296381686757
+   ]
+  },
+  "eighth_walknext_214": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.214.json",
+     "57cd1cdc9ff75271160c0c5cb756ac8e21ffd584d2ef85d0f2279614158aff36"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.214.json",
+     "17d22d0ab87d301a69bf7bf6bd740dc6f03b2d18cd6d0a956614eba0e515854c"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     54
+    ],
+    [
+     "guard",
+     48
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 432,
+      "hand_in_front_px": 432,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.180429021090559e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 214,
+     "oath": [
+      "walk",
+      54
+     ],
+     "echo": [
+      "guard",
+      48
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 432,
+      "hand_in_front_px": 432,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 5.926236824394935e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 214,
+     "oath": [
+      "walk",
+      54
+     ],
+     "echo": [
+      "guard",
+      48
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    103.85302100581315,
+    103.95331529017673
+   ]
+  },
+  "eighth_walknext_215": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.215.json",
+     "08cfe614cab4b9f511d0ba72195bdf4875fea82e317cf272e71a82a617d5a6a0"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.215.json",
+     "4bdd4b6f5e653c3510fafcc78277930b037bd4b26916f77dcb3e923e46608b50"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     55
+    ],
+    [
+     "guard",
+     49
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 375,
+      "hand_in_front_px": 375,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.023420155487256e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 215,
+     "oath": [
+      "walk",
+      55
+     ],
+     "echo": [
+      "guard",
+      49
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 375,
+      "hand_in_front_px": 375,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.626473529916921e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 215,
+     "oath": [
+      "walk",
+      55
+     ],
+     "echo": [
+      "guard",
+      49
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    90.4328203877785,
+    90.89520129338062
+   ]
+  },
+  "eighth_walknext_216": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.216.json",
+     "0ae528876beed3476a76a75bd1d0fa9c89a2373a3a420afe5c577ac78562ad49"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.216.json",
+     "bea81ec5d8a0178e8efb375a1cf3ac4bb3604f07438b35178d6828463735baa1"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     56
+    ],
+    [
+     "guard",
+     50
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 368,
+      "hand_in_front_px": 368,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.759627884004431e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 216,
+     "oath": [
+      "walk",
+      56
+     ],
+     "echo": [
+      "guard",
+      50
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 368,
+      "hand_in_front_px": 368,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.40617562796605e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 216,
+     "oath": [
+      "walk",
+      56
+     ],
+     "echo": [
+      "guard",
+      50
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    88.09019901327437,
+    88.13949419052891
+   ]
+  },
+  "eighth_walknext_217": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.217.json",
+     "15244d856414bd582e9fe9a80cb1474f6332d38421c78410aff52fe54584ccd8"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.217.json",
+     "9da24b94065c2ff83f86a850bc8f0009f1601f0f0b76f976572f6f62e074a166"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     57
+    ],
+    [
+     "guard",
+     51
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 363,
+      "hand_in_front_px": 363,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.676096004868608e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 217,
+     "oath": [
+      "walk",
+      57
+     ],
+     "echo": [
+      "guard",
+      51
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 363,
+      "hand_in_front_px": 363,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.354473785004424e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 217,
+     "oath": [
+      "walk",
+      57
+     ],
+     "echo": [
+      "guard",
+      51
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    86.3235762090773,
+    86.60298665083207
+   ]
+  },
+  "eighth_walknext_218": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.218.json",
+     "88e5cc85ffc364d6b15717e688868d3c77a68329ed4846e30c97c41aee77b81c"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.218.json",
+     "506de49b825c6347c2194c95b84ed9a6ab859b13d5f5531bc4978699251cb71d"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     58
+    ],
+    [
+     "guard",
+     52
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 365,
+      "hand_in_front_px": 365,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.604325624648599e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 218,
+     "oath": [
+      "walk",
+      58
+     ],
+     "echo": [
+      "guard",
+      52
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 365,
+      "hand_in_front_px": 365,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.504760062064098e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 218,
+     "oath": [
+      "walk",
+      58
+     ],
+     "echo": [
+      "guard",
+      52
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    85.68553494200427,
+    85.87846411603034
+   ]
+  },
+  "eighth_walknext_219": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.219.json",
+     "800708e023c1693eafb6aebb753a592a5fcf4602b02ced7a6096ad9ca6ff49be"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.219.json",
+     "361f96c742f25c1592b910203eb2bda64b8982dfad47bb1083bcdbf339e0cc06"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     59
+    ],
+    [
+     "guard",
+     53
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 390,
+      "hand_in_front_px": 390,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.107438400477386e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 219,
+     "oath": [
+      "walk",
+      59
+     ],
+     "echo": [
+      "guard",
+      53
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 390,
+      "hand_in_front_px": 390,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.857614569689471e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 219,
+     "oath": [
+      "walk",
+      59
+     ],
+     "echo": [
+      "guard",
+      53
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    87.27949138665666,
+    87.37641050829392
+   ]
+  },
+  "eighth_walknext_220": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.220.json",
+     "a8110ab33bf0f9f6d18048b6c6356efc7e9e3ed57477eb6c792ef48fbf6fbea1"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.220.json",
+     "c2a22209b42205dbc8d19919d02e3c30cff6fc04493ef6f725702b61e85377cc"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     60
+    ],
+    [
+     "guard",
+     54
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 413,
+      "hand_in_front_px": 413,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.107514256105871e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 220,
+     "oath": [
+      "walk",
+      60
+     ],
+     "echo": [
+      "guard",
+      54
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 413,
+      "hand_in_front_px": 413,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.710058766801748e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 220,
+     "oath": [
+      "walk",
+      60
+     ],
+     "echo": [
+      "guard",
+      54
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    89.02977565546661,
+    90.14611396056587
+   ]
+  },
+  "eighth_walknext_221": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.221.json",
+     "adf149ccba0cdb7ac8ec97a24a2868316429953460c142ae45de95625f918281"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.221.json",
+     "fd756854bf78eff20adcd7bb8cafb8a53d70a20c4b121b2e601d9d1653e138d7"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     61
+    ],
+    [
+     "guard",
+     55
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 362,
+      "hand_in_front_px": 362,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.624688670057646e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 221,
+     "oath": [
+      "walk",
+      61
+     ],
+     "echo": [
+      "guard",
+      55
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 362,
+      "hand_in_front_px": 362,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.563940394397596e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 221,
+     "oath": [
+      "walk",
+      61
+     ],
+     "echo": [
+      "guard",
+      55
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    91.10734178177933,
+    91.3199518445611
+   ]
+  },
+  "eighth_walknext_222": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.222.json",
+     "27ee21d9d0356f7d5f1dd5b973f6ba34c1e73f2eab517ef94f9bafb0d0b3ccf9"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.222.json",
+     "ec8e978de371200bcec2711cf15d7d0e153c0b5e20c3c55365eeef0d32e7b910"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     62
+    ],
+    [
+     "guard",
+     56
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 327,
+      "hand_in_front_px": 327,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.436266374023254e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 222,
+     "oath": [
+      "walk",
+      62
+     ],
+     "echo": [
+      "guard",
+      56
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 327,
+      "hand_in_front_px": 327,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.615371029432737e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 222,
+     "oath": [
+      "walk",
+      62
+     ],
+     "echo": [
+      "guard",
+      56
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    87.12412232001245,
+    88.45567865447475
+   ]
+  },
+  "eighth_walknext_223": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.223.json",
+     "4fd3f4f687d081dc72afcbb478cc07494f6467e1e96359f73081a19b4cdeffc8"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.223.json",
+     "f42adefe893e49b1be0f08ba0cc1e77353b4beed4e48032c667c0d2f3b0c54f9"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     63
+    ],
+    [
+     "guard",
+     57
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 291,
+      "hand_in_front_px": 291,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.955347357438807e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 223,
+     "oath": [
+      "walk",
+      63
+     ],
+     "echo": [
+      "guard",
+      57
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 291,
+      "hand_in_front_px": 291,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.575364072462065e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 223,
+     "oath": [
+      "walk",
+      63
+     ],
+     "echo": [
+      "guard",
+      57
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    82.94747942602251,
+    82.94747942602251
+   ]
+  },
+  "eighth_walknext_224": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.224.json",
+     "e6ec3a36859087db8c0d4b4413c0f62714f5ebc42d1c72932894a31ef0aff6ce"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.224.json",
+     "d5b8b67aa9e77fe4b8cef9f32faae2f13b95cea74252ca3b2238ddb8fad07216"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     64
+    ],
+    [
+     "guard",
+     58
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 271,
+      "hand_in_front_px": 271,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.140409698650851e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 224,
+     "oath": [
+      "walk",
+      64
+     ],
+     "echo": [
+      "guard",
+      58
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 271,
+      "hand_in_front_px": 271,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.195961099557277e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 224,
+     "oath": [
+      "walk",
+      64
+     ],
+     "echo": [
+      "guard",
+      58
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    81.75157045125535,
+    81.98199140036573
+   ]
+  },
+  "eighth_walknext_225": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.225.json",
+     "d3410ee9886ce4cf43e1fdab7801112d684788218c406a4bcb4e2efe2fb648e3"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.225.json",
+     "d7553184b3ff517494c1f73a1de543d0970fd2149d0324e680772e44b8475ba5"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     65
+    ],
+    [
+     "guard",
+     59
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 314,
+      "hand_in_front_px": 314,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.037477765991936e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 225,
+     "oath": [
+      "walk",
+      65
+     ],
+     "echo": [
+      "guard",
+      59
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 314,
+      "hand_in_front_px": 314,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.567479057799617e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 225,
+     "oath": [
+      "walk",
+      65
+     ],
+     "echo": [
+      "guard",
+      59
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    80.77197754644999,
+    80.77197754644999
+   ]
+  },
+  "eighth_walknext_226": {
+   "source": [
+    [
+     "eighth.tsv.walknext_0_0.226.json",
+     "7703d432bd5a7412bd0c5b28504ab52fb299aae415b81766e599b14088e0ebe2"
+    ],
+    [
+     "eighth.tsv.walknext_1_0.226.json",
+     "b7552b153e61daaecab368dfa92b6b5aa07b7d85847ccdb1ebdae97dff2c57e3"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     66
+    ],
+    [
+     "guard",
+     60
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 435,
+      "hand_in_front_px": 435,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.818450246747714e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 226,
+     "oath": [
+      "walk",
+      66
+     ],
+     "echo": [
+      "guard",
+      60
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 435,
+      "hand_in_front_px": 435,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.308922126939891e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 226,
+     "oath": [
+      "walk",
+      66
+     ],
+     "echo": [
+      "guard",
+      60
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    79.30659241891753,
+    80.32801268244755
+   ]
+  },
+  "eighth_backnext_195": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.195.json",
+     "f90cd5f4cd07fde887567e701a82528a8294fe6636a3fd7ee52fff8febae6e60"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.195.json",
+     "b278503d4db62649606920f629c1fbf0b180cf25439b9634bc980561ee3beddf"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     35
+    ],
+    [
+     "guard",
+     29
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 181,
+      "hand_in_front_px": 181,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.088093663895048e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 195,
+     "oath": [
+      "walk",
+      35
+     ],
+     "echo": [
+      "guard",
+      29
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 181,
+      "hand_in_front_px": 181,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.422922506401468e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 195,
+     "oath": [
+      "walk",
+      35
+     ],
+     "echo": [
+      "guard",
+      29
+     ]
+    }
+   ],
+   "gap_mm": 919.0000000000005,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    102.90027302972743,
+    103.31005276975363
+   ]
+  },
+  "eighth_backnext_196": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.196.json",
+     "a55bb572985b55210c9f2a612c667fc8028beec2ad887de4c4ad9b3b5e1cb388"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.196.json",
+     "a6d7b2d06bba0c25248d7e7521b3cc426a1a8aab6cddb510b1bc0fd2bb86b3b3"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     36
+    ],
+    [
+     "guard",
+     30
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 145,
+      "hand_in_front_px": 145,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.092034513968882e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 196,
+     "oath": [
+      "walk",
+      36
+     ],
+     "echo": [
+      "guard",
+      30
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 145,
+      "hand_in_front_px": 145,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.891276372778649e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 196,
+     "oath": [
+      "walk",
+      36
+     ],
+     "echo": [
+      "guard",
+      30
+     ]
+    }
+   ],
+   "gap_mm": 978.0000000000007,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    102.41787542163615,
+    102.41922510364856
+   ]
+  },
+  "eighth_backnext_197": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.197.json",
+     "5b7385fb4ca8a0cb93e5e9a483794fde178a7aa4056ff804df94c186a2e2d162"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.197.json",
+     "6b293fa54024284c4a140188fdb2460663dc41a5a65669b0099eee6df35277b9"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     37
+    ],
+    [
+     "guard",
+     31
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 47,
+      "hand_in_front_px": 47,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.801297468936683e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 197,
+     "oath": [
+      "walk",
+      37
+     ],
+     "echo": [
+      "guard",
+      31
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 47,
+      "hand_in_front_px": 47,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.514963509402848e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 197,
+     "oath": [
+      "walk",
+      37
+     ],
+     "echo": [
+      "guard",
+      31
+     ]
+    }
+   ],
+   "gap_mm": 1037.000000000001,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    121.87683887410566,
+    121.94997130496
+   ]
+  },
+  "eighth_backnext_198": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.198.json",
+     "b017c6ec33f519c2e51ab1f7105a058ee50e6e1a1fc20426bae09f5dba4b1d04"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.198.json",
+     "b804c29f4988f727f8ce68d1b5c6c45ed898d59e6c0781bb5499a117f5f0f96b"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     38
+    ],
+    [
+     "guard",
+     32
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 17,
+      "hand_in_front_px": 17,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.599141782595918e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 198,
+     "oath": [
+      "walk",
+      38
+     ],
+     "echo": [
+      "guard",
+      32
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 17,
+      "hand_in_front_px": 17,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.992708097643065e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 198,
+     "oath": [
+      "walk",
+      38
+     ],
+     "echo": [
+      "guard",
+      32
+     ]
+    }
+   ],
+   "gap_mm": 1096.000000000001,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    134.32118703054255,
+    134.3393404929556
+   ]
+  },
+  "eighth_backnext_199": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.199.json",
+     "05df7b8a3fd46a75e1c3bb28b1cdd824ad6e40750fe554cbc98c57dce871722d"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.199.json",
+     "2ecccff9779a9f7f15810c8830a35ced828d3367d3cdaaad165a7d2a57ca6ac1"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     39
+    ],
+    [
+     "guard",
+     33
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.399555821824281e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 199,
+     "oath": [
+      "walk",
+      39
+     ],
+     "echo": [
+      "guard",
+      33
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.278330071334185e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 199,
+     "oath": [
+      "walk",
+      39
+     ],
+     "echo": [
+      "guard",
+      33
+     ]
+    }
+   ],
+   "gap_mm": 1155.0000000000011,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    141.7091648018876,
+    141.78977348545723
+   ]
+  },
+  "eighth_backnext_200": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.200.json",
+     "8110df12fd039c2992d15cc025f92673a86e7f821370b48fd7509b2ae90f4a25"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.200.json",
+     "04c32ecc10f9a97c2cea2dd3437379866d2ff1b1455dfe1318e4b0372cba8ab0"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     40
+    ],
+    [
+     "guard",
+     34
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 2,
+      "hand_in_front_px": 2,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.941618649449419e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 200,
+     "oath": [
+      "walk",
+      40
+     ],
+     "echo": [
+      "guard",
+      34
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 2,
+      "hand_in_front_px": 2,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.445994886355709e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 200,
+     "oath": [
+      "walk",
+      40
+     ],
+     "echo": [
+      "guard",
+      34
+     ]
+    }
+   ],
+   "gap_mm": 1214.0000000000014,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    139.44892732238657,
+    139.571648511319
+   ]
+  },
+  "eighth_backnext_201": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.201.json",
+     "ee9a6d16d7980bbdfa79a2b169fab9080e5f55d44158ffa69715eb4a5ae20cdc"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.201.json",
+     "fd41a856ae48a566aab824ad71a965ceaca1de8062eb32b42122f4e5ed6b5e42"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     41
+    ],
+    [
+     "guard",
+     35
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.502204587289572e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 201,
+     "oath": [
+      "walk",
+      41
+     ],
+     "echo": [
+      "guard",
+      35
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 0.00011071769334800862,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 201,
+     "oath": [
+      "walk",
+      41
+     ],
+     "echo": [
+      "guard",
+      35
+     ]
+    }
+   ],
+   "gap_mm": 1273.0000000000014,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    137.12325604882773,
+    137.18184264137824
+   ]
+  },
+  "eighth_backnext_202": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.202.json",
+     "34fff583f68f7927d9fc2e391f4167a5efdb69498268f0c3f310944d7db20761"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.202.json",
+     "f690d7ec4386ffb1f5fac90315c67e0ac8ad6eb3b07598e782a1e067473415ab"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     42
+    ],
+    [
+     "guard",
+     36
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 0.00010363072584564339,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 202,
+     "oath": [
+      "walk",
+      42
+     ],
+     "echo": [
+      "guard",
+      36
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.2429009695874e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 202,
+     "oath": [
+      "walk",
+      42
+     ],
+     "echo": [
+      "guard",
+      36
+     ]
+    }
+   ],
+   "gap_mm": 1332.0000000000016,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    142.47351178350755,
+    142.76121156582823
+   ]
+  },
+  "eighth_backnext_205": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.205.json",
+     "4f6ea0fac279bfed60d7b8a12d121dd2fa08e5a53f96609060b9c647e0565aa0"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.205.json",
+     "950a9c3b2c9d2abae1b044143f4286d0758f0ee53ded66fe3a4c08a8c2e6ab78"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     45
+    ],
+    [
+     "guard",
+     39
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.223498520005359e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 205,
+     "oath": [
+      "walk",
+      45
+     ],
+     "echo": [
+      "guard",
+      39
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 0.00010706986175031642,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 205,
+     "oath": [
+      "walk",
+      45
+     ],
+     "echo": [
+      "guard",
+      39
+     ]
+    }
+   ],
+   "gap_mm": 1509.000000000002,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    171.14491244082,
+    171.1775367947205
+   ]
+  },
+  "eighth_backnext_206": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.206.json",
+     "eeb1afa4ea7426a9acff4ca9bc3320282477eaebc3908b508ec3e9c122c03e67"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.206.json",
+     "150047f99284ba06f48ca5d2b827da1251d914db5f757bde4a4fc81aedaafb7a"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     46
+    ],
+    [
+     "guard",
+     40
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.47688787235355e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 206,
+     "oath": [
+      "walk",
+      46
+     ],
+     "echo": [
+      "guard",
+      40
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.97878564163817e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 206,
+     "oath": [
+      "walk",
+      46
+     ],
+     "echo": [
+      "guard",
+      40
+     ]
+    }
+   ],
+   "gap_mm": 1568.0000000000023,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    197.7211947929364,
+    197.94707286668583
+   ]
+  },
+  "eighth_backnext_207": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.207.json",
+     "a39d3c092e514ede5d245ec0065ebcc7638a833cb2b19ed78e387c69b1322f45"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.207.json",
+     "1c68cb3e7c8e9696e4dd5a0b704f1a52b5bb35641be028d5127907fe3ad5e4ad"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     47
+    ],
+    [
+     "guard",
+     41
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.929220340438766e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 207,
+     "oath": [
+      "walk",
+      47
+     ],
+     "echo": [
+      "guard",
+      41
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.131804008585976e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 207,
+     "oath": [
+      "walk",
+      47
+     ],
+     "echo": [
+      "guard",
+      41
+     ]
+    }
+   ],
+   "gap_mm": 1627.0000000000025,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    222.42373044818387,
+    222.66922223620418
+   ]
+  },
+  "eighth_backnext_208": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.208.json",
+     "0b10bb63b67c781d709b30f216533940ba17f8b7363463e69243f8c024c3648e"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.208.json",
+     "bf7613d014386e916cc0ea4f68f7023c1ebe59c0fd2b592f00a7d3f0770b83c8"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     48
+    ],
+    [
+     "guard",
+     42
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.650502257719567e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 208,
+     "oath": [
+      "walk",
+      48
+     ],
+     "echo": [
+      "guard",
+      42
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.650502257719567e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 208,
+     "oath": [
+      "walk",
+      48
+     ],
+     "echo": [
+      "guard",
+      42
+     ]
+    }
+   ],
+   "gap_mm": 1686.0000000000025,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    246.5275630378299,
+    246.61090451821275
+   ]
+  },
+  "eighth_backnext_209": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.209.json",
+     "b0bc822ec3abd1cfa4fcdc30318390f2da42b837828b67b2e35040e5b844a517"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.209.json",
+     "187367c8e286e3f0987c71a497ff58ac138077c5ab13be7255d5cca2c558388d"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     49
+    ],
+    [
+     "guard",
+     43
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.459769056320938e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 209,
+     "oath": [
+      "walk",
+      49
+     ],
+     "echo": [
+      "guard",
+      43
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.399081615008125e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 209,
+     "oath": [
+      "walk",
+      49
+     ],
+     "echo": [
+      "guard",
+      43
+     ]
+    }
+   ],
+   "gap_mm": 1745.0000000000027,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    291.3988169496796,
+    291.4421680026891
+   ]
+  },
+  "eighth_backnext_210": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.210.json",
+     "3e153e812da2d43c3e5e6a101d929fca0f3487a26f46b821f2ef7af89467b59a"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.210.json",
+     "c4e7d34a643623e787cadd0c48795edbf22cb797b42f256e57bb383607c5089a"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     50
+    ],
+    [
+     "guard",
+     44
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.966392244053452e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 210,
+     "oath": [
+      "walk",
+      50
+     ],
+     "echo": [
+      "guard",
+      44
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 0.00010362204934616521,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 210,
+     "oath": [
+      "walk",
+      50
+     ],
+     "echo": [
+      "guard",
+      44
+     ]
+    }
+   ],
+   "gap_mm": 1804.000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    368.0932167683058,
+    368.17254514180405
+   ]
+  },
+  "eighth_backnext_211": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.211.json",
+     "c523b954d9b66ccf98b38626e475bfdef689aab5c8abb57cc60f9bd7a524d5ae"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.211.json",
+     "564c7ff3748d06e95cb26598647c88acd6ca5db4631a4b984e8405d03aa03b4a"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     51
+    ],
+    [
+     "guard",
+     45
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.503190962955939e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 211,
+     "oath": [
+      "walk",
+      51
+     ],
+     "echo": [
+      "guard",
+      45
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.720422269076844e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 211,
+     "oath": [
+      "walk",
+      51
+     ],
+     "echo": [
+      "guard",
+      45
+     ]
+    }
+   ],
+   "gap_mm": 1863.0000000000032,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    461.64026510715127,
+    461.64026510715115
+   ]
+  },
+  "eighth_backnext_212": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.212.json",
+     "bcfa373af15bf327a697c52484e6f6dd696922cc8439bdc56f84c4102d49f9ca"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.212.json",
+     "62ca0189f876ae5e866250eedfcd88da1c4849decb40de8bd76dd30493d667a5"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     52
+    ],
+    [
+     "guard",
+     46
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.708049255131585e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 212,
+     "oath": [
+      "walk",
+      52
+     ],
+     "echo": [
+      "guard",
+      46
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 0.0001101514599620139,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 212,
+     "oath": [
+      "walk",
+      52
+     ],
+     "echo": [
+      "guard",
+      46
+     ]
+    }
+   ],
+   "gap_mm": 1922.0000000000032,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    547.4882542850452,
+    547.4978284389963
+   ]
+  },
+  "eighth_backnext_213": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.213.json",
+     "509ce1393fc799c6b155ba6c10a9b47a423877ce6ff484bf7f2e03387e078d62"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.213.json",
+     "51efa58cfba7dfcc79c2817f45349742d6ff83d74152646c87c153179d7f17df"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     53
+    ],
+    [
+     "guard",
+     47
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.75675403916794e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 213,
+     "oath": [
+      "walk",
+      53
+     ],
+     "echo": [
+      "guard",
+      47
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.220899234455032e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 213,
+     "oath": [
+      "walk",
+      53
+     ],
+     "echo": [
+      "guard",
+      47
+     ]
+    }
+   ],
+   "gap_mm": 1981.0000000000034,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    613.6808353043435,
+    613.6808353043435
+   ]
+  },
+  "eighth_backnext_214": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.214.json",
+     "adc3d977bc9b6127a36fbef51c6c0d59bb384fec3b3cf5fc93b0d300477c7f11"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.214.json",
+     "37fc6c0eb4967e0f346ad26c31d9279af6a540e552e02fd184226f3189c8878d"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     54
+    ],
+    [
+     "guard",
+     48
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.738317815849834e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 214,
+     "oath": [
+      "walk",
+      54
+     ],
+     "echo": [
+      "guard",
+      48
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.290591327421997e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 214,
+     "oath": [
+      "walk",
+      54
+     ],
+     "echo": [
+      "guard",
+      48
+     ]
+    }
+   ],
+   "gap_mm": 2040.0000000000036,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    657.9754128774372,
+    657.9773589748617
+   ]
+  },
+  "eighth_backnext_215": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.215.json",
+     "9c0e41f86826b9b5cdd18f20385724838b1c19b4650353bf145b95c1704b2fc7"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.215.json",
+     "5380ba427f88d8a1050592d313bae00f9b51284c1ade79d0e4a5de566da15a85"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     55
+    ],
+    [
+     "guard",
+     49
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.612407384628121e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 215,
+     "oath": [
+      "walk",
+      55
+     ],
+     "echo": [
+      "guard",
+      49
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.879951131431976e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 215,
+     "oath": [
+      "walk",
+      55
+     ],
+     "echo": [
+      "guard",
+      49
+     ]
+    }
+   ],
+   "gap_mm": 2099.0000000000036,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    683.3685810789319,
+    683.3685810789319
+   ]
+  },
+  "eighth_backnext_216": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.216.json",
+     "90cda7257456f0203603fd54460f4af1bd6a585d9c6663d10438613084f73e2a"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.216.json",
+     "ef663d99507fd6fffd45b688381bdeefbe4bee32e1c06fb0bf9eb6ea8baf4146"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     56
+    ],
+    [
+     "guard",
+     50
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.814757380463945e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 216,
+     "oath": [
+      "walk",
+      56
+     ],
+     "echo": [
+      "guard",
+      50
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 0.00011062599266327122,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 216,
+     "oath": [
+      "walk",
+      56
+     ],
+     "echo": [
+      "guard",
+      50
+     ]
+    }
+   ],
+   "gap_mm": 2158.000000000004,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    697.6205927229223,
+    697.6205927229223
+   ]
+  },
+  "eighth_backnext_217": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.217.json",
+     "2ff8b5ca8d64fe3dc99ce316b5688aaa939f9141b38d4ad0dc872c9060275912"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.217.json",
+     "70398afe0e2811a93af2273f431dfb42fd654824992ecbb4c6babf57da0be72c"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     57
+    ],
+    [
+     "guard",
+     51
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 0.00010800664065419144,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 217,
+     "oath": [
+      "walk",
+      57
+     ],
+     "echo": [
+      "guard",
+      51
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 0.00010498839630102554,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 217,
+     "oath": [
+      "walk",
+      57
+     ],
+     "echo": [
+      "guard",
+      51
+     ]
+    }
+   ],
+   "gap_mm": 2217.000000000004,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    709.4387691300119,
+    709.4387691300119
+   ]
+  },
+  "eighth_backnext_218": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.218.json",
+     "cba01ad913a172616ff21de1a0d8477a364354218dbb822b5358e774fd90163a"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.218.json",
+     "4c19d05a074a0fda0ad4d0606f98836206a20ab9d20f8af9d6a996cf2b86c8d3"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     58
+    ],
+    [
+     "guard",
+     52
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 0.00011163055118430718,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 218,
+     "oath": [
+      "walk",
+      58
+     ],
+     "echo": [
+      "guard",
+      52
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 0.00011584268151308622,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 218,
+     "oath": [
+      "walk",
+      58
+     ],
+     "echo": [
+      "guard",
+      52
+     ]
+    }
+   ],
+   "gap_mm": 2276.000000000004,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    728.1457572134201,
+    728.176569687678
+   ]
+  },
+  "eighth_backnext_219": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.219.json",
+     "b9eca32a01b063f183a9140e66ddcca06bf8892adb3f857d9160d48e4e5f7821"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.219.json",
+     "e90c7a76e4577c80f1fea032e36046271ef9e0ce2784c74b65e2dc26be1d5dde"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     59
+    ],
+    [
+     "guard",
+     53
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 0.00010944031327200404,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 219,
+     "oath": [
+      "walk",
+      59
+     ],
+     "echo": [
+      "guard",
+      53
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 0.0001011534439556767,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 219,
+     "oath": [
+      "walk",
+      59
+     ],
+     "echo": [
+      "guard",
+      53
+     ]
+    }
+   ],
+   "gap_mm": 2335.0000000000045,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    761.2137536496955,
+    761.2167703570663
+   ]
+  },
+  "eighth_backnext_220": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.220.json",
+     "acdb0307340df0dd2c354f1cb056f43ce9a71bede2e7adc11c93698f45cbfb9b"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.220.json",
+     "74606c60f7095196d4c00358439b9c010fe4916e3e5ae9a310db467231b00c28"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     60
+    ],
+    [
+     "guard",
+     54
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.621554134201524e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 220,
+     "oath": [
+      "walk",
+      60
+     ],
+     "echo": [
+      "guard",
+      54
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.318991025035475e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 220,
+     "oath": [
+      "walk",
+      60
+     ],
+     "echo": [
+      "guard",
+      54
+     ]
+    }
+   ],
+   "gap_mm": 2394.0000000000045,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    812.595743770927,
+    812.595743770927
+   ]
+  },
+  "eighth_backnext_221": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.221.json",
+     "c228fff0e1b045550c06d946ef06dd7d33162eb2726ae7ba3b3acec9f6357369"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.221.json",
+     "25a32ef9a64a26b7c08943affa0657f7115d8270d39360480230e9b348c75cf1"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     61
+    ],
+    [
+     "guard",
+     55
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.70690227423729e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 221,
+     "oath": [
+      "walk",
+      61
+     ],
+     "echo": [
+      "guard",
+      55
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.922703573701912e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 221,
+     "oath": [
+      "walk",
+      61
+     ],
+     "echo": [
+      "guard",
+      55
+     ]
+    }
+   ],
+   "gap_mm": 2453.0000000000045,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    883.2601564860419,
+    883.267997819713
+   ]
+  },
+  "eighth_backnext_222": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.222.json",
+     "c197cbdfa820b6e2a58dd1b2db3d431143dc13518aadda8b5291637a83a72085"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.222.json",
+     "a2d3c17ebc119e1229fca6b3e77851b036a1ef1b84165c1365837abaf4cabdd0"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     62
+    ],
+    [
+     "guard",
+     56
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 0.00011474727400374904,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 222,
+     "oath": [
+      "walk",
+      62
+     ],
+     "echo": [
+      "guard",
+      56
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 0.00012991920670950472,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 222,
+     "oath": [
+      "walk",
+      62
+     ],
+     "echo": [
+      "guard",
+      56
+     ]
+    }
+   ],
+   "gap_mm": 2512.000000000005,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    971.3030812163222,
+    971.3030812163221
+   ]
+  },
+  "eighth_backnext_223": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.223.json",
+     "d0a7c66688f88a39293aae024950e2112d278b8092d4430a760d0cb90cff5d06"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.223.json",
+     "4600cbf847bf4108b7cebe214697265a8e47e95016322ffd11c2e4a53df72ec5"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     63
+    ],
+    [
+     "guard",
+     57
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.775848341629289e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 223,
+     "oath": [
+      "walk",
+      63
+     ],
+     "echo": [
+      "guard",
+      57
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 0.00010040127797331822,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 223,
+     "oath": [
+      "walk",
+      63
+     ],
+     "echo": [
+      "guard",
+      57
+     ]
+    }
+   ],
+   "gap_mm": 2571.000000000005,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    1070.1434043976228,
+    1070.1434043976228
+   ]
+  },
+  "eighth_backnext_224": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.224.json",
+     "6556b969375e60df0e4ebcecaeea2c1ed3874ff858764db2144424958dca30d0"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.224.json",
+     "7cb78a30322ebe34a29c9f04d9989e089b9b7af4222387ba2f2f76b7907660c4"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     64
+    ],
+    [
+     "guard",
+     58
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 0.00012961367632204038,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 224,
+     "oath": [
+      "walk",
+      64
+     ],
+     "echo": [
+      "guard",
+      58
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 0.00011449617068994506,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 224,
+     "oath": [
+      "walk",
+      64
+     ],
+     "echo": [
+      "guard",
+      58
+     ]
+    }
+   ],
+   "gap_mm": 2630.000000000005,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    1169.775317141202,
+    1169.775317141202
+   ]
+  },
+  "eighth_backnext_225": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.225.json",
+     "0debe6113af3f6050d2f613c71d60b225e00cf95746a89a051a2e67994515891"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.225.json",
+     "19af41643c0c9bc6053025c0a48ab1e35678525ea1f43580c0618edd8ae667ad"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     65
+    ],
+    [
+     "guard",
+     59
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 0.00012458890249893108,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 225,
+     "oath": [
+      "walk",
+      65
+     ],
+     "echo": [
+      "guard",
+      59
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 0.00015794317637474035,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 225,
+     "oath": [
+      "walk",
+      65
+     ],
+     "echo": [
+      "guard",
+      59
+     ]
+    }
+   ],
+   "gap_mm": 2689.0000000000055,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    1260.2402763953207,
+    1260.240276395321
+   ]
+  },
+  "eighth_backnext_226": {
+   "source": [
+    [
+     "eighth.tsv.backnext_0_0.226.json",
+     "0896ce234186d2bfd4bf10ca74128ffb24032b000d9734004d2ba52cf3b5c2b2"
+    ],
+    [
+     "eighth.tsv.backnext_1_0.226.json",
+     "8e8333a5d34a8a125eb74c7541b6fb40d41f0017493f717003f15e556a7008c8"
+    ]
+   ],
+   "state": [
+    [
+     "walk",
+     66
+    ],
+    [
+     "guard",
+     60
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.448372146213726e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 226,
+     "oath": [
+      "walk",
+      66
+     ],
+     "echo": [
+      "guard",
+      60
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 0.00010910673583686496,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 226,
+     "oath": [
+      "walk",
+      66
+     ],
+     "echo": [
+      "guard",
+      60
+     ]
+    }
+   ],
+   "gap_mm": 2748.0000000000055,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    1333.304856471193,
+    1333.3048564711928
+   ]
+  },
+  "eighth_low_191": {
+   "source": [
+    [
+     "eighth.tsv.low_0_0.191.json",
+     "c0e9ed4480f6eced253ff859e1d70557f5f3dbb4be1a79445dc2d2476f332fc0"
+    ],
+    [
+     "eighth.tsv.low_1_0.191.json",
+     "829df7744d29171b7c2b11f3a375832278b8e78c43aac7a372ecf9e68668660b"
+    ]
+   ],
+   "state": [
+    [
+     "throw",
+     30
+    ],
+    [
+     "lowguard",
+     25
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.642344923553688e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 191,
+     "oath": [
+      "throw",
+      30
+     ],
+     "echo": [
+      "lowguard",
+      25
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.305987180070745e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 191,
+     "oath": [
+      "throw",
+      30
+     ],
+     "echo": [
+      "lowguard",
+      25
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    242.5003756699412,
+    242.50214930317824
+   ]
+  },
+  "eighth_low_193": {
+   "source": [
+    [
+     "eighth.tsv.low_0_0.193.json",
+     "fd2af9306ef4c1b13d327ff0a4bf1a137c85b5bdf02a2e12e7dc2bc8541b0ca1"
+    ],
+    [
+     "eighth.tsv.low_1_0.193.json",
+     "0187496b206fce16dd5bafc0c0667aef483afc91ed9deb8262760f16ba60b2b1"
+    ]
+   ],
+   "state": [
+    [
+     "throw",
+     32
+    ],
+    [
+     "lowguard",
+     27
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.103407695761527e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 193,
+     "oath": [
+      "throw",
+      32
+     ],
+     "echo": [
+      "lowguard",
+      27
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.707537325028554e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 193,
+     "oath": [
+      "throw",
+      32
+     ],
+     "echo": [
+      "lowguard",
+      27
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    232.03236525489814,
+    232.0767027751878
+   ]
+  },
+  "eighth_low_195": {
+   "source": [
+    [
+     "eighth.tsv.low_0_0.195.json",
+     "70c07bc4cca93a07cc4029771574133475256d67b703c2c74906f696b091e0e9"
+    ],
+    [
+     "eighth.tsv.low_1_0.195.json",
+     "efb0ad58b8448900b68b37e61cbbc19b64d6f3986245fcdfa39f3e68ae138b5a"
+    ]
+   ],
+   "state": [
+    [
+     "idle",
+     35
+    ],
+    [
+     "lowguard",
+     29
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.470291188059114e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 195,
+     "oath": [
+      "idle",
+      35
+     ],
+     "echo": [
+      "lowguard",
+      29
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.292982137651877e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 195,
+     "oath": [
+      "idle",
+      35
+     ],
+     "echo": [
+      "lowguard",
+      29
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    237.9235913719267,
+    237.9235913719267
+   ]
+  },
+  "eighth_low_197": {
+   "source": [
+    [
+     "eighth.tsv.low_0_0.197.json",
+     "195e9af42a3e8f7893cdd22032d486d48793f3649a59b0daaa7666185cc61310"
+    ],
+    [
+     "eighth.tsv.low_1_0.197.json",
+     "de1d3857f7ba2b700ecc3f068920bf50a8a998bdfaa7afe476e0b4af9bc2835d"
+    ]
+   ],
+   "state": [
+    [
+     "idle",
+     37
+    ],
+    [
+     "lowguard",
+     31
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.784002781047697e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 197,
+     "oath": [
+      "idle",
+      37
+     ],
+     "echo": [
+      "lowguard",
+      31
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.526645111827316e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 197,
+     "oath": [
+      "idle",
+      37
+     ],
+     "echo": [
+      "lowguard",
+      31
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    237.2717412560661,
+    237.27394055440308
+   ]
+  },
+  "eighth_low_200": {
+   "source": [
+    [
+     "eighth.tsv.low_0_0.200.json",
+     "7bacefc6fce3c38e2446f02405725fae6b76339702a063c2906cb9dbe738969e"
+    ],
+    [
+     "eighth.tsv.low_1_0.200.json",
+     "bf7baf0a3cebe1b09f4f7e57a2c8472e7e4312b68cbfeb6fc5244a3a5f2c9ae9"
+    ]
+   ],
+   "state": [
+    [
+     "idle",
+     40
+    ],
+    [
+     "lowguard",
+     34
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.522315547298432e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 200,
+     "oath": [
+      "idle",
+      40
+     ],
+     "echo": [
+      "lowguard",
+      34
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.496535528341134e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 200,
+     "oath": [
+      "idle",
+      40
+     ],
+     "echo": [
+      "lowguard",
+      34
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    235.84398098847322,
+    235.8727607972444
+   ]
+  },
+  "eighth_low_210": {
+   "source": [
+    [
+     "eighth.tsv.low_0_0.210.json",
+     "355ed130b99c414d47c1190e4dd78d89e95eff104f4b7a4790abef0c54779eb1"
+    ],
+    [
+     "eighth.tsv.low_1_0.210.json",
+     "87a2927ec83065ffb4f6a00ece8f573a777d95e2c102bf1c61ce6945b74448d4"
+    ]
+   ],
+   "state": [
+    [
+     "idle",
+     50
+    ],
+    [
+     "lowguard",
+     44
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.290297826013294e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 210,
+     "oath": [
+      "idle",
+      50
+     ],
+     "echo": [
+      "lowguard",
+      44
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.03531967177477e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 210,
+     "oath": [
+      "idle",
+      50
+     ],
+     "echo": [
+      "lowguard",
+      44
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    226.51057793129826,
+    226.5959640201038
+   ]
+  },
+  "eighth_low_217": {
+   "source": [
+    [
+     "eighth.tsv.low_0_0.217.json",
+     "dce2927dc8959fcc315bbaf0c32a7d43e2310e23ee6f07544f181e6ed2032f0b"
+    ],
+    [
+     "eighth.tsv.low_1_0.217.json",
+     "c9108abe4774f6bd2c15a2104a7deab41223cbb20dadf0635c8a8e851fbf7def"
+    ]
+   ],
+   "state": [
+    [
+     "idle",
+     57
+    ],
+    [
+     "lowguard",
+     51
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.70885592143576e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 217,
+     "oath": [
+      "idle",
+      57
+     ],
+     "echo": [
+      "lowguard",
+      51
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.845795900513297e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 217,
+     "oath": [
+      "idle",
+      57
+     ],
+     "echo": [
+      "lowguard",
+      51
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    217.26389755360066,
+    217.29888999071642
+   ]
+  },
+  "eighth_low_226": {
+   "source": [
+    [
+     "eighth.tsv.low_0_0.226.json",
+     "11d0d37e79d7a34305abbffa9f5f6147df7dcfff948b08a712a60171d8660194"
+    ],
+    [
+     "eighth.tsv.low_1_0.226.json",
+     "ab26e807f3eeef88d1e04a00af87ff8de13c98497ec3b8f9331ecb6d819df70a"
+    ]
+   ],
+   "state": [
+    [
+     "idle",
+     66
+    ],
+    [
+     "lowguard",
+     60
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.579354337715368e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 226,
+     "oath": [
+      "idle",
+      66
+     ],
+     "echo": [
+      "lowguard",
+      60
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 0,
+      "hand_in_front_px": 0,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.716498051872376e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 226,
+     "oath": [
+      "idle",
+      66
+     ],
+     "echo": [
+      "lowguard",
+      60
+     ]
+    }
+   ],
+   "gap_mm": 860.0000000000003,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    209.56788289124998,
+    209.56788289124998
+   ]
+  },
+  "eighth_lean_211": {
+   "source": [
+    [
+     "eighth.tsv.lean_0_0.211.json",
+     "1ec99f3c4bba1006a10c0d15e8cb073c6dafac93906fbb15af4251de74801454"
+    ],
+    [
+     "eighth.tsv.lean_1_0.211.json",
+     "9acb2fd4bcdd1fb91bfc1fbdaa71fc9de73321ba81854f73da1408e2e83c374e"
+    ]
+   ],
+   "state": [
+    [
+     "idle",
+     51
+    ],
+    [
+     "walk",
+     45
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 304,
+      "hand_in_front_px": 304,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.8815976357596e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 211,
+     "oath": [
+      "idle",
+      51
+     ],
+     "echo": [
+      "walk",
+      45
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 304,
+      "hand_in_front_px": 304,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.899349916709865e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 211,
+     "oath": [
+      "idle",
+      51
+     ],
+     "echo": [
+      "walk",
+      45
+     ]
+    }
+   ],
+   "gap_mm": 859.9999999999999,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    298.81528384991896,
+    299.52640274053755
+   ]
+  },
+  "eighth_lean_212": {
+   "source": [
+    [
+     "eighth.tsv.lean_0_0.212.json",
+     "7067d342dceff85e4a3638d6c577fcae8d9e148dc88790d890f039a429e51819"
+    ],
+    [
+     "eighth.tsv.lean_1_0.212.json",
+     "923d4d8cc5209d440f9303cc0138e6bc6a389c1e64895037232102ddf3cbf2c3"
+    ]
+   ],
+   "state": [
+    [
+     "idle",
+     52
+    ],
+    [
+     "walk",
+     46
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 432,
+      "hand_in_front_px": 432,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.365711405356911e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 212,
+     "oath": [
+      "idle",
+      52
+     ],
+     "echo": [
+      "walk",
+      46
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 432,
+      "hand_in_front_px": 432,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 9.708046559714806e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 212,
+     "oath": [
+      "idle",
+      52
+     ],
+     "echo": [
+      "walk",
+      46
+     ]
+    }
+   ],
+   "gap_mm": 859.9999999999999,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    280.752558537013,
+    281.3668600160846
+   ]
+  },
+  "eighth_lean_213": {
+   "source": [
+    [
+     "eighth.tsv.lean_0_0.213.json",
+     "37c72788f0be6ba16b042735570abacf74d30e491eb7fd2fba577d7c7255255d"
+    ],
+    [
+     "eighth.tsv.lean_1_0.213.json",
+     "38535ea229691d7ddf5af73133eb2953618e68a01164b95c27fb5a21b1ce0d5e"
+    ]
+   ],
+   "state": [
+    [
+     "idle",
+     53
+    ],
+    [
+     "walk",
+     47
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 468,
+      "hand_in_front_px": 468,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.015995561306951e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 213,
+     "oath": [
+      "idle",
+      53
+     ],
+     "echo": [
+      "walk",
+      47
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 468,
+      "hand_in_front_px": 468,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.766894344323005e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 213,
+     "oath": [
+      "idle",
+      53
+     ],
+     "echo": [
+      "walk",
+      47
+     ]
+    }
+   ],
+   "gap_mm": 859.9999999999999,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    278.2728403765007,
+    279.0317574702153
+   ]
+  },
+  "eighth_lean_214": {
+   "source": [
+    [
+     "eighth.tsv.lean_0_0.214.json",
+     "9ccbab64e7331cec48f4646052e3ef78003e88cb403fd7220eb66e7a9665b788"
+    ],
+    [
+     "eighth.tsv.lean_1_0.214.json",
+     "f2285b2f821564788d77e458cdcb15384913c637d35a7fb050f3a73209cdda8a"
+    ]
+   ],
+   "state": [
+    [
+     "idle",
+     54
+    ],
+    [
+     "walk",
+     48
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 361,
+      "hand_in_front_px": 361,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.616778242281862e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 214,
+     "oath": [
+      "idle",
+      54
+     ],
+     "echo": [
+      "walk",
+      48
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 361,
+      "hand_in_front_px": 361,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.428402099177958e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 214,
+     "oath": [
+      "idle",
+      54
+     ],
+     "echo": [
+      "walk",
+      48
+     ]
+    }
+   ],
+   "gap_mm": 859.9999999999999,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    291.5310486796667,
+    291.5353007903142
+   ]
+  },
+  "eighth_lean_223": {
+   "source": [
+    [
+     "eighth.tsv.lean_0_0.223.json",
+     "f8664b30b2f9a93ce5e149d7396f2067b4baa61f92e87a40329bdc5506950c5f"
+    ],
+    [
+     "eighth.tsv.lean_1_0.223.json",
+     "3bf867a5248a324720e4c96d5781f377ab395d361eed53bbd295f69c704df6cf"
+    ]
+   ],
+   "state": [
+    [
+     "idle",
+     63
+    ],
+    [
+     "walk",
+     57
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 338,
+      "hand_in_front_px": 338,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.577693856398067e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 223,
+     "oath": [
+      "idle",
+      63
+     ],
+     "echo": [
+      "walk",
+      57
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 338,
+      "hand_in_front_px": 338,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.763724405689193e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 223,
+     "oath": [
+      "idle",
+      63
+     ],
+     "echo": [
+      "walk",
+      57
+     ]
+    }
+   ],
+   "gap_mm": 859.9999999999999,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    322.56310897111246,
+    322.56310897111246
+   ]
+  },
+  "eighth_lean_224": {
+   "source": [
+    [
+     "eighth.tsv.lean_0_0.224.json",
+     "a3215368c93d2c3d137c7b4aa6e6c3766f6592490b90f0e07420ccfc5dce2550"
+    ],
+    [
+     "eighth.tsv.lean_1_0.224.json",
+     "7929a6f32fa00a20efe7c1d35b90657f452fdfe14797a25bc7763299ee779fa5"
+    ]
+   ],
+   "state": [
+    [
+     "idle",
+     64
+    ],
+    [
+     "walk",
+     58
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 447,
+      "hand_in_front_px": 447,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.949749121827312e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 224,
+     "oath": [
+      "idle",
+      64
+     ],
+     "echo": [
+      "walk",
+      58
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 447,
+      "hand_in_front_px": 447,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 8.69761540407853e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 224,
+     "oath": [
+      "idle",
+      64
+     ],
+     "echo": [
+      "walk",
+      58
+     ]
+    }
+   ],
+   "gap_mm": 859.9999999999999,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    296.73893417813565,
+    296.73893417813565
+   ]
+  },
+  "eighth_lean_225": {
+   "source": [
+    [
+     "eighth.tsv.lean_0_0.225.json",
+     "ba5aa6f5e5ec5178a456dc555afef6522b0e6adae7f7db744a4ee2687319487d"
+    ],
+    [
+     "eighth.tsv.lean_1_0.225.json",
+     "8d295ce9e6383152912d341b742fe7bd176151d1e3eb69917bd2f49b7b0c21a9"
+    ]
+   ],
+   "state": [
+    [
+     "idle",
+     65
+    ],
+    [
+     "walk",
+     59
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 626,
+      "hand_in_front_px": 626,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.187610071366023e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 225,
+     "oath": [
+      "idle",
+      65
+     ],
+     "echo": [
+      "walk",
+      59
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 626,
+      "hand_in_front_px": 626,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.354404740590125e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 225,
+     "oath": [
+      "idle",
+      65
+     ],
+     "echo": [
+      "walk",
+      59
+     ]
+    }
+   ],
+   "gap_mm": 859.9999999999999,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    278.8602866024334,
+    278.8602866024334
+   ]
+  },
+  "eighth_lean_226": {
+   "source": [
+    [
+     "eighth.tsv.lean_0_0.226.json",
+     "e4af6f50ebbf1a6db759277284df384e10a6c4c95d0347b796482dd15cdbc92c"
+    ],
+    [
+     "eighth.tsv.lean_1_0.226.json",
+     "24e62c50c99c7d6b40bdb78d2663a313bf5ba09bad70ec274633338335f032bc"
+    ]
+   ],
+   "state": [
+    [
+     "idle",
+     66
+    ],
+    [
+     "walk",
+     60
+    ]
+   ],
+   "seats": [
+    {
+     "projection": {
+      "overlap_px": 632,
+      "hand_in_front_px": 632,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 6.733611416246836e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 226,
+     "oath": [
+      "idle",
+      66
+     ],
+     "echo": [
+      "walk",
+      60
+     ]
+    },
+    {
+     "projection": {
+      "overlap_px": 632,
+      "hand_in_front_px": 632,
+      "glove_in_front_px": 0
+     },
+     "camera_error_px": 7.455263816347931e-05,
+     "unique_glove_positions": 2072,
+     "inside": 0,
+     "source_tick": 226,
+     "oath": [
+      "idle",
+      66
+     ],
+     "echo": [
+      "walk",
+      60
+     ]
+    }
+   ],
+   "gap_mm": 859.9999999999999,
+   "hp": [
+    100,
+    86
+   ],
+   "face": [
+    1,
+    -1
+   ],
+   "freeze": 0,
+   "regions_inside": {},
+   "separation_bounds_mm": [
+    275.58202590404824,
+    275.5820259040483
+   ]
+  }
+ }
+}

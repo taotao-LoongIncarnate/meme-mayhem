@@ -1,0 +1,46 @@
+[serial] waiting pid=11056 headless 0s free/commit_left=2519/2429MiB need=1792/1536 v2=7
+[serial] waiting pid=11056 headless 30s free/commit_left=2432/2343MiB need=1792/1536 v2=7
+[serial] waiting pid=11056 headless 60s free/commit_left=2736/2642MiB need=1792/1536 v2=6
+[serial] start pid=11056 headless waited=65.1s free=2728MiB commit_headroom=2653MiB need=1792/1536
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+visual/fighter_surface.gdshader 90d7e0712a5c663e9f4777331b66534bd8babbc2e25305b39b74b43a324882ec
+stage/market.gd a34e3ea58bc37c0f1f706805b17053f1375049bece94706e1976c5fb0f63fe3b
+uniforms ["cloth_map", "finish", "alternate", "impact"]
+echo 30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d
+FAIL index type
+echo.Skin OPAQUE tris=26868 tiny=0 opposed=0 area%=0.0 nonunit=0
+FAIL index type
+echo.Enamel OPAQUE tris=4172 tiny=0 opposed=0 area%=0.0 nonunit=0
+FAIL index type
+echo.Satin OPAQUE tris=38156 tiny=0 opposed=0 area%=0.0 nonunit=0
+FAIL index type
+echo.Citrine BLEND tris=384 tiny=0 opposed=0 area%=0.0 nonunit=0
+FAIL index type
+echo.Alloy OPAQUE tris=13580 tiny=0 opposed=0 area%=0.0 nonunit=0
+FAIL index type
+echo.Canvas OPAQUE tris=38540 tiny=0 opposed=3 area%=0.00171 nonunit=0
+FAIL index type
+echo.Signal OPAQUE tris=300 tiny=0 opposed=0 area%=0.0 nonunit=0
+oath 406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797
+FAIL index type
+00 Warm OPAQUE tris=15628 tiny=0 opposed=4 area%=0.00046 nonunit=0
+FAIL index type
+04 Enamel OPAQUE tris=4444 tiny=0 opposed=0 area%=0.0 nonunit=0
+FAIL index type
+06 Stubble OPAQUE tris=970 tiny=0 opposed=0 area%=0.0 nonunit=0
+FAIL index type
+05 Chestnut OPAQUE tris=19720 tiny=0 opposed=3 area%=0.00845 nonunit=0
+FAIL index type
+01 Twill OPAQUE tris=27474 tiny=0 opposed=13 area%=0.00117 nonunit=0
+FAIL index type
+03 Brushed OPAQUE tris=13750 tiny=0 opposed=0 area%=0.0 nonunit=0
+FAIL index type
+02 Hide OPAQUE tris=22488 tiny=0 opposed=0 area%=0.0 nonunit=0
+res://stage/baseline.gd signs 3.98000001907349 x 0.48500001430511 y=0.87849998474121..0.3934999704361 uv=[(0.0, 0.25), (1.0, 0.25), (1.0, 0.5), (0.0, 0.5), (0.0, 0.5), (1.0, 0.5), (1.0, 0.75), (0.0, 0.75)]
+res://stage/market.gd signs 2.61600017547607 x 0.31900000572205 y=0.48449999094009..0.16549998521805 uv=[(0.0, 0.25), (1.0, 0.25), (1.0, 0.5), (0.0, 0.5), (0.0, 0.5), (1.0, 0.5), (1.0, 0.75), (0.0, 0.75)]
+stage batching { "RiverMarket": [6, 32988], "HillsideStation": [3, 19938], "Monorail": [3, 4110] }
+visual/sparks.gd 04032ca4ce1b7757a1bf5c97c330e0f4740a496d0cd58a920bbe4e1a598b195a
+Rise paths 60
+V4 checks=376 failures=14
+[serial] exit=1 direct_peak_ws=8MiB direct_peak_commit=2MiB

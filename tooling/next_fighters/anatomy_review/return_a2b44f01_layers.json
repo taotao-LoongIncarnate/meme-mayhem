@@ -1,0 +1,166 @@
+{
+ "motion": "a2b44f01337b1115ba54dee6ae87081c00560913b845dd0ce79b7a27ebc2d40d",
+ "samples": {
+  "190": {
+   "camera_residual_px": 7.198251016810278e-05,
+   "counts": {
+    "glove_head": 0,
+    "glove_glass": 0,
+    "glove_coat": 0,
+    "glove_hair": 0,
+    "glove_arm": 0,
+    "glove_other": 0,
+    "glove_hand": 0,
+    "metal_head": 0,
+    "metal_glass": 0,
+    "metal_coat": 0,
+    "metal_hair": 0,
+    "metal_arm": 0,
+    "metal_other": 0,
+    "metal_hand": 0,
+    "metal_upper": 0,
+    "metal_twill": 0
+   },
+   "seams": {},
+   "visibility": {}
+  },
+  "191": {
+   "camera_residual_px": 7.191081131362304e-05,
+   "counts": {
+    "glove_head": 0,
+    "glove_glass": 0,
+    "glove_coat": 0,
+    "glove_hair": 0,
+    "glove_arm": 0,
+    "glove_other": 0,
+    "glove_hand": 0,
+    "metal_head": 0,
+    "metal_glass": 0,
+    "metal_coat": 0,
+    "metal_hair": 0,
+    "metal_arm": 0,
+    "metal_other": 0,
+    "metal_hand": 0,
+    "metal_upper": 0,
+    "metal_twill": 0
+   },
+   "seams": {},
+   "visibility": {}
+  },
+  "193": {
+   "camera_residual_px": 7.103407695761527e-05,
+   "counts": {
+    "glove_head": 0,
+    "glove_glass": 0,
+    "glove_coat": 0,
+    "glove_hair": 0,
+    "glove_arm": 0,
+    "glove_other": 0,
+    "glove_hand": 0,
+    "metal_head": 0,
+    "metal_glass": 0,
+    "metal_coat": 0,
+    "metal_hair": 0,
+    "metal_arm": 0,
+    "metal_other": 0,
+    "metal_hand": 0,
+    "metal_upper": 0,
+    "metal_twill": 0
+   },
+   "seams": {},
+   "visibility": {}
+  },
+  "194": {
+   "camera_residual_px": 6.99204771174758e-05,
+   "counts": {
+    "glove_head": 0,
+    "glove_glass": 0,
+    "glove_coat": 0,
+    "glove_hair": 0,
+    "glove_arm": 0,
+    "glove_other": 0,
+    "glove_hand": 0,
+    "metal_head": 0,
+    "metal_glass": 0,
+    "metal_coat": 0,
+    "metal_hair": 0,
+    "metal_arm": 0,
+    "metal_other": 0,
+    "metal_hand": 0,
+    "metal_upper": 0,
+    "metal_twill": 0
+   },
+   "seams": {},
+   "visibility": {}
+  },
+  "195": {
+   "camera_residual_px": 8.197116786167274e-05,
+   "counts": {
+    "glove_head": 0,
+    "glove_glass": 0,
+    "glove_coat": 0,
+    "glove_hair": 0,
+    "glove_arm": 0,
+    "glove_other": 0,
+    "glove_hand": 0,
+    "metal_head": 0,
+    "metal_glass": 0,
+    "metal_coat": 0,
+    "metal_hair": 0,
+    "metal_arm": 0,
+    "metal_other": 0,
+    "metal_hand": 0,
+    "metal_upper": 0,
+    "metal_twill": 0
+   },
+   "seams": {},
+   "visibility": {}
+  },
+  "210": {
+   "camera_residual_px": 7.07632943830772e-05,
+   "counts": {
+    "glove_head": 0,
+    "glove_glass": 0,
+    "glove_coat": 0,
+    "glove_hair": 0,
+    "glove_arm": 0,
+    "glove_other": 0,
+    "glove_hand": 0,
+    "metal_head": 0,
+    "metal_glass": 0,
+    "metal_coat": 0,
+    "metal_hair": 0,
+    "metal_arm": 0,
+    "metal_other": 0,
+    "metal_hand": 0,
+    "metal_upper": 0,
+    "metal_twill": 0
+   },
+   "seams": {},
+   "visibility": {}
+  },
+  "226": {
+   "camera_residual_px": 7.818450246747714e-05,
+   "counts": {
+    "glove_head": 0,
+    "glove_glass": 0,
+    "glove_coat": 0,
+    "glove_hair": 0,
+    "glove_arm": 0,
+    "glove_other": 0,
+    "glove_hand": 0,
+    "metal_head": 0,
+    "metal_glass": 0,
+    "metal_coat": 0,
+    "metal_hair": 0,
+    "metal_arm": 0,
+    "metal_other": 0,
+    "metal_hand": 0,
+    "metal_upper": 0,
+    "metal_twill": 0
+   },
+   "seams": {},
+   "visibility": {}
+  }
+ }
+}

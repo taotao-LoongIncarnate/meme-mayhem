@@ -1,0 +1,16 @@
+{
+  "png_sha256": "7eea86bf55cee5ab3d864e9514931df893cb14b8ad6d6e2b25ba2ed4cf3c6342",
+  "jpg_sha256": "707c944c6ad18f1c9e7a9f46cbcb81ebe673de0280e1f0de782061084067a835",
+  "scene_sha256": "225a683d9a33a24393981f13df2084d170e47401dc699a40c095d40a69269aa3",
+  "assembly_sha256": "d81bf05f86fe45470cfaadfbd1a7bd7e57176a4b56893b2d0149c389dfed2e23",
+  "png": [
+    2560,
+    1280,
+    16
+  ],
+  "jpg": [
+    1600,
+    800,
+    8
+  ]
+}

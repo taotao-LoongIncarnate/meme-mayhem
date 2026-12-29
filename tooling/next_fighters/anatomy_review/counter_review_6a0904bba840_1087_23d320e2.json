@@ -1,0 +1,53 @@
+{
+ "source": {
+  "visual/fighter_motion.gd": "6a0904bba8407fc0c4c05892b1ea5d1f22a171c640dafdd929640e66738724ac",
+  "fighters/oath.glb": "91b0634ce87e86ea3738409ff30dbb46eb1a9161f26e25476adb184fc6e157ad",
+  "fighters/echo.glb": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d",
+  "combat/duel.gd": "aeb06175aa32b83a5041107cbf4693fa6f8d321ff415aae1e746dd70aa041e15",
+  "visual/body.gd": "0380e1a7a3e659b51ff4c7fffd60603f2946b6c960a74c5865d3ece30194f259",
+  "main.gd": "5d4640c31f44a3299450b9894af6888ddaea79e93ff29404112e8ebb77a9988e"
+ },
+ "crossing_y": "punch-axis V, relative to glove.L; GLB x 1000",
+ "input": {
+  "0": {
+   "sha256": "23d320e2b84d79d02181168cab13cfe34fa7620f96b7196e8d7cee6f881c5f69",
+   "bytes": 74888,
+   "utc": "2026-12-27T18:27:38.838305+00:00"
+  },
+  "1": {
+   "sha256": "74682e5f22c87a57dba717daffa3c4f824815824617714a5a4b68a5b9b649d63",
+   "bytes": 74726,
+   "utc": "2026-12-27T18:27:42.924756+00:00"
+  }
+ },
+ "used_arm_model": {
+  "sha256": "406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797",
+  "bytes": 6313056,
+  "utc": "2026-12-27T17:58:55.459173+00:00"
+ },
+ "mirrored_matrix_errors": [
+  0.0,
+  0.0
+ ],
+ "0": {
+  "crossings": {
+   "glove_head": {},
+   "metal_head": {},
+   "glove_far": {},
+   "metal_far": {},
+   "metal_Oath_Twill": {},
+   "metal_Oath_upper": {},
+   "glove_jacket": {}
+  },
+  "near": {
+   "neck": [
+    740.2092072142364,
+    1
+   ],
+   "chest": [
+    908.6059009705668,
+    0.7135669378645149
+   ]
+  }
+ }
+}

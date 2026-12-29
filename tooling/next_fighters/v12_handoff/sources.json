@@ -1,0 +1,1179 @@
+{
+  "art/playable/oath_v12/fitted/micro/oath.blend": {
+    "bytes": 3206301,
+    "sha256": "fb0cce1388f5163cd47b08bedc5bd709ebf59f0489ec70828d943b849395adf3",
+    "group": "authority",
+    "author_source": "oath_v12/fitted/micro/oath.blend",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/oath.glb": {
+    "bytes": 6313056,
+    "sha256": "91b0634ce87e86ea3738409ff30dbb46eb1a9161f26e25476adb184fc6e157ad",
+    "group": "authority",
+    "author_source": "oath_v12/fitted/micro/oath.glb",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/oath.blend": {
+    "bytes": 3211646,
+    "sha256": "19751e94022a35d8fa7bc0c0e3ab22a7db4e653561170ad763b35be635393b07",
+    "group": "input-B",
+    "author_source": "oath_v12/fitted/oath.blend",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/oath.glb": {
+    "bytes": 6313056,
+    "sha256": "c467f9ad91d2ee97e418fae4c465731463497e5d6d9d68e4f71ccc61044771a0",
+    "group": "input-B",
+    "author_source": "oath_v12/fitted/oath.glb",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/game.py": {
+    "bytes": 4607,
+    "sha256": "0ce24b73efc0f542f5e5ddb9c175bebba116fee2ba9950accb2c0d9abd063c90",
+    "group": "fitted-B",
+    "author_source": "oath_v12/fitted/game.py",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/hand_revision.py": {
+    "bytes": 4327,
+    "sha256": "5a2d4667cb5fa1a64062accc4a635fc53908620560ccc92dbe33289453ec9949",
+    "group": "fitted-B",
+    "author_source": "oath_v12/fitted/hand_revision.py",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/make.py": {
+    "bytes": 6904,
+    "sha256": "b49c137c6bbef474788822c5209e3358367aca612d67250cf5a4a6add1902479",
+    "group": "fitted-B",
+    "author_source": "oath_v12/fitted/make.py",
+    "author_manifest": true,
+    "source_sha256": "655abcf56259e32bd50af492590753143d2ee0cae0e284729a9b6adead72eca5"
+  },
+  "art/playable/oath_v12/fitted/gear.py": {
+    "bytes": 9130,
+    "sha256": "916db8873b8662a18b7ae0d9da3f8c04ac7b4eaec38c5aaee1ebfb3b06c4bdfb",
+    "group": "fitted-B",
+    "author_source": "oath_v12/fitted/gear.py",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/gauntlet.py": {
+    "bytes": 5233,
+    "sha256": "06628fc8f9c09c658a0c0b34c276017ac0e84a2207dea9a7ab05ca26ee284c7b",
+    "group": "fitted-B",
+    "author_source": "oath_v12/fitted/gauntlet.py",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/mitt_form.py": {
+    "bytes": 13789,
+    "sha256": "6d51faeb93338ac48cf3419894ad01d6928ddca8928722860d92c3545fff300f",
+    "group": "fitted-B",
+    "author_source": "oath_v12/fitted/mitt_form.py",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/finish.py": {
+    "bytes": 1203,
+    "sha256": "6b5a874e31ba6ea52ba838ccbc4ebb677a03f45fbb3c7f499887af8248473ba4",
+    "group": "fitted-B",
+    "author_source": "oath_v12/fitted/finish.py",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/wrist_fit.py": {
+    "bytes": 961,
+    "sha256": "ab70d0da99507e1819579744bc09786b55bb6b550d0afcc171c56b59da7f30de",
+    "group": "fitted-B",
+    "author_source": "oath_v12/fitted/wrist_fit.py",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/inputs/fighter_rig.py": {
+    "bytes": 8651,
+    "sha256": "f6ebaa6648a1809c5e7b072ed22ea9c82c1f072742fd9c53af004f31f0e3e351",
+    "group": "fitted-B",
+    "author_source": "oath_v12/fitted/inputs/fighter_rig.py",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/inspection.json": {
+    "bytes": 5034,
+    "sha256": "727400fb8efe0e5547a193f7d3f8b93861ed3cb47514d813ef7e3b818c8246a8",
+    "group": "fitted-B",
+    "author_source": "oath_v12/fitted/inspection.json",
+    "author_manifest": false
+  },
+  "art/playable/oath_v12/fitted/source-check.json": {
+    "bytes": 6504,
+    "sha256": "563b785999f29f2df9bb17057b2b35af0f4b770f4afb29dbb4c1fc7033cf2d6f",
+    "group": "fitted-B",
+    "author_source": "oath_v12/fitted/source-check.json",
+    "author_manifest": false
+  },
+  "art/playable/oath_v12/fitted/review/rivet-angle.png": {
+    "bytes": 304888,
+    "sha256": "a680c83d05c554805b3a1bbc065d61fb101f6c17cadccc17197cbbc5faa7a4c9",
+    "group": "fitted-B",
+    "author_source": "oath_v12/fitted/review/rivet-angle.png",
+    "author_manifest": false
+  },
+  "art/playable/oath_v12/fitted/review/stud-camera.json": {
+    "bytes": 2570,
+    "sha256": "ea6dca8a963adb538956258a8d23870322358471beab7e9086872ac925c9bd45",
+    "group": "fitted-B",
+    "author_source": "oath_v12/fitted/review/stud-camera.json",
+    "author_manifest": false
+  },
+  "art/playable/oath_v12/fitted/review/wrist-before.json": {
+    "bytes": 3840,
+    "sha256": "d59696cf47fd6de5923ebf6a9bf075a1e8b92f6445e428815c8b2e079e521614",
+    "group": "fitted-B",
+    "author_source": "oath_v12/fitted/review/wrist-before.json",
+    "author_manifest": false
+  },
+  "art/playable/oath_v12/fitted/review/wrist-current.json": {
+    "bytes": 3824,
+    "sha256": "048b8f46da96a6075689dea26fb2e703aa131cafaf5f63ab5d9b2f892acf14fc",
+    "group": "fitted-B",
+    "author_source": "oath_v12/fitted/review/wrist-current.json",
+    "author_manifest": false
+  },
+  "art/playable/oath_v12/fitted/review/plates/clasp.png": {
+    "bytes": 125080,
+    "sha256": "5c4bd0da47e9a5921a364aec10b338db59d07becad4557b868f7add103f7a2ba",
+    "group": "fitted-B",
+    "author_source": "oath_v12/fitted/review/plates/clasp.png",
+    "author_manifest": false
+  },
+  "art/playable/oath_v12/fitted/review/plates/joint594.png": {
+    "bytes": 157680,
+    "sha256": "c6c44a95f50f6d4689fe335efba72479baf0768c78b6db527894a14a6dd0aa3b",
+    "group": "fitted-B",
+    "author_source": "oath_v12/fitted/review/plates/joint594.png",
+    "author_manifest": false
+  },
+  "art/playable/oath_v12/fitted/review/plates/radial.png": {
+    "bytes": 107293,
+    "sha256": "7d10057a88360d7e7dad0eabc0db7a18e9807a4def3da00a96a0e1193976d2ef",
+    "group": "fitted-B",
+    "author_source": "oath_v12/fitted/review/plates/radial.png",
+    "author_manifest": false
+  },
+  "art/playable/oath_v12/fitted/review/plates/heel.png": {
+    "bytes": 95576,
+    "sha256": "587a426cd9e487994bb097fa6591f55e9a2c529f218630125b0306bc571216ab",
+    "group": "fitted-B",
+    "author_source": "oath_v12/fitted/review/plates/heel.png",
+    "author_manifest": false
+  },
+  "art/playable/oath_v12/fitted/review/plates/dorsum.png": {
+    "bytes": 103507,
+    "sha256": "922ab4717f636fddf9bcde173d28303144ff56a49af3d853c516232716e1ef47",
+    "group": "fitted-B",
+    "author_source": "oath_v12/fitted/review/plates/dorsum.png",
+    "author_manifest": false
+  },
+  "art/playable/oath_v12/fitted/micro/BUILD-INPUTS.sha256": {
+    "bytes": 315,
+    "sha256": "2ce62985f1eec236503ec9aa54566a1eca8093c4c698affa6d7bea6fb4ccc4d3",
+    "group": "micro",
+    "author_source": "oath_v12/fitted/micro/BUILD-INPUTS.sha256",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/buckle.py": {
+    "bytes": 2733,
+    "sha256": "48ce017afbc1a4f65294665174d040d911a15f766cd921b04f72ca925c772605",
+    "group": "micro",
+    "author_source": "oath_v12/fitted/micro/buckle.py",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/validate_delta.py": {
+    "bytes": 2794,
+    "sha256": "914cdca8d335085dbc8a31ae78fcf94072637c927e54fcb2203293fb5d5313f6",
+    "group": "micro",
+    "author_source": "oath_v12/fitted/micro/validate_delta.py",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/check_mitt.py": {
+    "bytes": 3906,
+    "sha256": "4715edc7fc455efd0a224aebbd28e14e27d51566697d5f8280d70a532ded8860",
+    "group": "micro",
+    "author_source": "oath_v12/fitted/micro/check_mitt.py",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/contact_gap.py": {
+    "bytes": 2833,
+    "sha256": "12ef4413abb25cf437a99cbdbfa4f10c31da55bb2330e0e0ce4d5e1f37ab52a9",
+    "group": "micro",
+    "author_source": "oath_v12/fitted/micro/contact_gap.py",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/verify.py": {
+    "bytes": 5595,
+    "sha256": "978cb274cffb35d339951bc1a546ed19a166a43569f6ba5e60930d09dfc40686",
+    "group": "micro",
+    "author_source": "oath_v12/fitted/micro/verify.py",
+    "author_manifest": true,
+    "source_sha256": "e4d3b17ffe109058254f79de4872798ca4d90e41ffe08a5325e1ce3a65d2dd09"
+  },
+  "art/playable/oath_v12/fitted/micro/read_blend.py": {
+    "bytes": 3052,
+    "sha256": "1879f57165e37c9d57430165fb61d6a8d5c050f6dfcfd5bd230fdeac3901b1e5",
+    "group": "micro",
+    "author_source": "oath_v12/fitted/micro/read_blend.py",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/read_hand.py": {
+    "bytes": 5203,
+    "sha256": "1f1adcc519e560c0b7415ec651e5314c736978665694090c612affaa9b258b2a",
+    "group": "micro",
+    "author_source": "oath_v12/fitted/micro/read_hand.py",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/mitt_form.py": {
+    "bytes": 13789,
+    "sha256": "6d51faeb93338ac48cf3419894ad01d6928ddca8928722860d92c3545fff300f",
+    "group": "micro",
+    "author_source": "oath_v12/fitted/micro/mitt_form.py",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/sections.py": {
+    "bytes": 2786,
+    "sha256": "0c9ef4fb43a40c6f49b13e621cc6efa24d3c18d26edcb7566e8624a0e8d0ec80",
+    "group": "micro",
+    "author_source": "oath_v12/fitted/micro/sections.py",
+    "author_manifest": true,
+    "source_sha256": "8451f4e6dd08e445f03335894d0fa5dadcf4e24b51e11c3e578c3108fb1ccd46"
+  },
+  "art/playable/oath_v12/fitted/micro/wrist.py": {
+    "bytes": 5540,
+    "sha256": "f0cd21f571a1b4c1ec1f161406b2080adabe57655e21227de163a707b377f51d",
+    "group": "micro",
+    "author_source": "oath_v12/fitted/micro/wrist.py",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/evidence.py": {
+    "bytes": 3055,
+    "sha256": "9ee42a190b534256eac73c6197fadae64e20a592df5bd5f4b4179cd431f12714",
+    "group": "micro",
+    "author_source": "oath_v12/fitted/micro/evidence.py",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/find_stud.py": {
+    "bytes": 907,
+    "sha256": "b8fa4c47f5fe0da5a0436a8e7b34e68a1e1470ac7ac5ab2b1f5f66abae7733f4",
+    "group": "micro",
+    "author_source": "oath_v12/fitted/micro/find_stud.py",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/stud_trial.py": {
+    "bytes": 1109,
+    "sha256": "ae9cd38df0ee8ee6c5c4ef6e8f1f519ae11fe4480a783ce67b3d77bd787bd00f",
+    "group": "micro",
+    "author_source": "oath_v12/fitted/micro/stud_trial.py",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/rivet.py": {
+    "bytes": 533,
+    "sha256": "dc4de819770e858e3d87e6045b9aaf1108e0b3cf06a001b7da985c33e85ad9de",
+    "group": "micro",
+    "author_source": "oath_v12/fitted/micro/rivet.py",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/plates.py": {
+    "bytes": 5340,
+    "sha256": "a8e9af75d4162b4be754e10d3bd184dd6e2fa683f705cfc805881b4d9ac508ed",
+    "group": "micro",
+    "author_source": "oath_v12/fitted/micro/plates.py",
+    "author_manifest": true,
+    "source_sha256": "ae60cb5cc1e8d48beaba82cfad54818203cdd2a3bfc001b15721530f846b3eb2"
+  },
+  "art/playable/oath_v12/fitted/micro/inputs/fighter_rig.py": {
+    "bytes": 8651,
+    "sha256": "f6ebaa6648a1809c5e7b072ed22ea9c82c1f072742fd9c53af004f31f0e3e351",
+    "group": "micro",
+    "author_source": "oath_v12/fitted/micro/inputs/fighter_rig.py",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/inputs/v11-trace.json": {
+    "bytes": 1330089,
+    "sha256": "b88815bf92d617d1899b9b1a872963403019f370d045ede4af512c2f08370d4e",
+    "group": "micro",
+    "author_source": "oath_v12/fitted/micro/inputs/v11-trace.json",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/inputs/v11-trace-inputs.json": {
+    "bytes": 798,
+    "sha256": "9dbd566602806aa048fbd9836ff7de4f57da70f944d70c0c963cf1f068a694b8",
+    "group": "micro",
+    "author_source": "oath_v12/fitted/micro/inputs/v11-trace-inputs.json",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/inspection.json": {
+    "bytes": 5034,
+    "sha256": "727400fb8efe0e5547a193f7d3f8b93861ed3cb47514d813ef7e3b818c8246a8",
+    "group": "micro",
+    "author_source": "oath_v12/fitted/micro/inspection.json",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/README.md": {
+    "bytes": 4810,
+    "sha256": "6876de7fe9d9f7fa838f8fdfdf5ff8dab21430254a64072080f7807b6b00fa4d",
+    "group": "micro",
+    "author_source": "oath_v12/fitted/micro/README.md",
+    "author_manifest": true,
+    "source_sha256": "4eda49ab2538a1832e1be479450422e26c52296427ccac08499e53a999ca5bb1"
+  },
+  "art/playable/oath_v12/fitted/micro/review/mount.png": {
+    "bytes": 82066,
+    "sha256": "245bf7f55c12b0159bf75c5e5e3a589cfcc28732ea33b4373ecb3be437703b9f",
+    "group": "micro-review",
+    "author_source": "oath_v12/fitted/micro/review/mount.png",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/review/pose-594.png": {
+    "bytes": 189625,
+    "sha256": "577f96e1ef637049adabe080574dfaebcf3f448417759bc5ba11df2ea8b186ba",
+    "group": "micro-review",
+    "author_source": "oath_v12/fitted/micro/review/pose-594.png",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/review/pose-1099.png": {
+    "bytes": 206203,
+    "sha256": "b39fa9c7b1519dd283263ecd4a2c8cbd431cb35cb1d5a333b4e989627b647869",
+    "group": "micro-review",
+    "author_source": "oath_v12/fitted/micro/review/pose-1099.png",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/review/pose-1100.png": {
+    "bytes": 208697,
+    "sha256": "d67be98b1cce1ccbf112da788bb5dfe35392e785b3f20ad2254cf6c015f50230",
+    "group": "micro-review",
+    "author_source": "oath_v12/fitted/micro/review/pose-1100.png",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/review/changes.json": {
+    "bytes": 6117,
+    "sha256": "fc220ab29826f39f395bad57fb0334e5ba3fb00ad52a3730ad4d50a70aac82e7",
+    "group": "micro-review",
+    "author_source": "oath_v12/fitted/micro/review/changes.json",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/review/cameras.json": {
+    "bytes": 1169,
+    "sha256": "c0ae5256289f0676932f35399936ad54ddc31c672fedf281cce981d62f3a48aa",
+    "group": "micro-review",
+    "author_source": "oath_v12/fitted/micro/review/cameras.json",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/review/section-thumb-grip.png": {
+    "bytes": 47353,
+    "sha256": "5239e7701f0200ca1373dab2829a3fba6b37e6603e4d2ef774e645fefd32cb0b",
+    "group": "micro-review",
+    "author_source": "oath_v12/fitted/micro/review/section-thumb-grip.png",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/review/section-fist-grip.png": {
+    "bytes": 41893,
+    "sha256": "7c8b4ca42074022adbecbc5759dafddde2a07b71a5bc818be57cb1c4a1ecd0d1",
+    "group": "micro-review",
+    "author_source": "oath_v12/fitted/micro/review/section-fist-grip.png",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/review/sidewalls.png": {
+    "bytes": 80116,
+    "sha256": "74c524a38e562d63f41a9a8b1fcaec50fd10d7de2cb2c95badc2e8fc69b37dc2",
+    "group": "micro-review",
+    "author_source": "oath_v12/fitted/micro/review/sidewalls.png",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/review/wrist-grid.png": {
+    "bytes": 21130,
+    "sha256": "e20a361d65b8dee8351605c3ce8cec1b64cb3bd20094b185dfa2df63187ed8a3",
+    "group": "micro-review",
+    "author_source": "oath_v12/fitted/micro/review/wrist-grid.png",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/review/wrist-current.json": {
+    "bytes": 3824,
+    "sha256": "3ccf68c8f748f0b0726591735785bbc994f3cd2531806337f8e538837c2f4db7",
+    "group": "micro-review",
+    "author_source": "oath_v12/fitted/micro/review/wrist-current.json",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/review/wrist-grid.json": {
+    "bytes": 1303,
+    "sha256": "77b26fcb6810619b81d85695bdbfa6358e5f7ab1a4b41418128874178339f634",
+    "group": "micro-review",
+    "author_source": "oath_v12/fitted/micro/review/wrist-grid.json",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/review/v12/gauntlet-rays.json": {
+    "bytes": 10167,
+    "sha256": "03ed6706ad780d3a740211c6cab700c233d1ccdb97266002697ae68fb40e2949",
+    "group": "micro-review",
+    "author_source": "oath_v12/fitted/micro/review/v12/gauntlet-rays.json",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/review/v12/hand.json": {
+    "bytes": 7720,
+    "sha256": "3319a7c61739e9280890a604b9fefab56936e25624abc00c4d3da6fd24457c9f",
+    "group": "micro-review",
+    "author_source": "oath_v12/fitted/micro/review/v12/hand.json",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/review/v11/gauntlet-rays.json": {
+    "bytes": 10405,
+    "sha256": "8c98847bf37688b59d380874b5e011734ef2b84307b7b732d33b51b1864829e9",
+    "group": "micro-review",
+    "author_source": "oath_v12/fitted/micro/review/v11/gauntlet-rays.json",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/fitted/micro/review/v11/hand.json": {
+    "bytes": 1546,
+    "sha256": "dfbc6e2b02942921553702c079373867b5d578689446bf85c9af184c18b10a14",
+    "group": "micro-review",
+    "author_source": "oath_v12/fitted/micro/review/v11/hand.json",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/comparison/clay-front.png": {
+    "bytes": 831788,
+    "sha256": "8032aca9f5e55fcf930d39efdf2fa70f19c76a61710ad337c89167121691f65b",
+    "group": "historical-1.0-vs-1.1",
+    "author_source": "oath_v11/review/pairs/clay-front.png",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/comparison/clay-face.png": {
+    "bytes": 683811,
+    "sha256": "5287489fda87e550dfecb388cded05d34239fec08bfe3f1ae7f282fe53c8b828",
+    "group": "historical-1.0-vs-1.1",
+    "author_source": "oath_v11/review/pairs/clay-face.png",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/comparison/clay-profile.png": {
+    "bytes": 709288,
+    "sha256": "88077c0e8e2f7f6696f235ae7a834ceb495130b7a39d9343f0ab973ea6846a9b",
+    "group": "historical-1.0-vs-1.1",
+    "author_source": "oath_v11/review/pairs/clay-profile.png",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/comparison/clay-boots-894.png": {
+    "bytes": 673718,
+    "sha256": "c29fa9127889558239613f7f5e54114d972b5e0d964df28bbd5ee7ce5285d2df",
+    "group": "historical-1.0-vs-1.1",
+    "author_source": "oath_v11/review/pairs/clay-boots-894.png",
+    "author_manifest": true
+  },
+  "art/playable/oath_v12/comparison/pbr-quarter.png": {
+    "bytes": 951434,
+    "sha256": "68af91f26734714e04914ca80f8b7d509e949e36ae59a03a54f92a040222c5e3",
+    "group": "historical-1.0-vs-1.1",
+    "author_source": "oath_v11/review/pairs/pbr-quarter.png",
+    "author_manifest": true
+  },
+  "art/playable/echo_v12/echo.blend": {
+    "bytes": 2691712,
+    "sha256": "ea1f9d6ff3a17861bb638abaa30f7e1b20357b5afd622b55f5eefe1f671bb4a4",
+    "group": "input-5f8bc2be",
+    "author_source": "echo_v12/echo.blend",
+    "author_manifest": true
+  },
+  "art/playable/echo_v12/echo.glb": {
+    "bytes": 5492160,
+    "sha256": "5f8bc2be27d729ac8feb7638e0261d611650de13c774d0c7b814125632902ab7",
+    "group": "input-5f8bc2be",
+    "author_source": "echo_v12/echo.glb",
+    "author_manifest": true
+  },
+  "art/playable/echo_v12/bearing/echo.blend": {
+    "bytes": 2696007,
+    "sha256": "05d7ba724dd41881712a97309bbd2c02ed3ee314c8e38a9ef175e1493e4034ed",
+    "group": "authority",
+    "author_source": "echo_v12/bearing/echo.blend",
+    "author_manifest": true
+  },
+  "art/playable/echo_v12/bearing/echo.glb": {
+    "bytes": 5492160,
+    "sha256": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d",
+    "group": "authority",
+    "author_source": "echo_v12/bearing/echo.glb",
+    "author_manifest": true
+  },
+  "art/playable/echo_v12/echo.py": {
+    "bytes": 12075,
+    "sha256": "7dd635ebe65481a0c7d6f8df9e8add980e4f1a727d3ebbc87c930fef28873f84",
+    "group": "echo-source",
+    "author_source": "echo_v12/echo.py",
+    "author_manifest": false,
+    "source_sha256": "062c6695e68a2d6e01a17bcdf238865529643dc9a83ec58233e0bd47c77784b5"
+  },
+  "art/playable/echo_v12/portrait.py": {
+    "bytes": 7265,
+    "sha256": "3f1144b71e4246cc7623e3411e47231d28557bb26a0a16aca5ae7f38235e89e7",
+    "group": "echo-source",
+    "author_source": "echo_v12/portrait.py",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/cut.py": {
+    "bytes": 5441,
+    "sha256": "28eb4a4e2b805c8ee854e000f22d15bf6940b57acf226827b0eed19865de1ca5",
+    "group": "echo-source",
+    "author_source": "echo_v12/cut.py",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/hair.py": {
+    "bytes": 6264,
+    "sha256": "11c52e2ae73f37bfe6989b4d7cf3029cc42c63ccc5de7a5673f5e0395c6419bf",
+    "group": "echo-source",
+    "author_source": "echo_v12/hair.py",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/tailor.py": {
+    "bytes": 10473,
+    "sha256": "a958a2dcc92676b171dd6220cf74311a283706c86091b6e7b934329109f89da3",
+    "group": "echo-source",
+    "author_source": "echo_v12/tailor.py",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/kit.py": {
+    "bytes": 8266,
+    "sha256": "82f9f13292a428e24617c2aaae9102b94bb1e20b0492c8468542378515a13e27",
+    "group": "echo-source",
+    "author_source": "echo_v12/kit.py",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/palm.py": {
+    "bytes": 11851,
+    "sha256": "ce0942b9587b7674537aa620ad3ba24845d3e644302e1600ac12df1c9af742f3",
+    "group": "echo-source",
+    "author_source": "echo_v12/palm.py",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/stance.py": {
+    "bytes": 7043,
+    "sha256": "7c72b6ce4a7379e7f427616a22660c1fa3c0ea850613b8f496022088a79eeeec",
+    "group": "echo-source",
+    "author_source": "echo_v12/stance.py",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/studio.py": {
+    "bytes": 2058,
+    "sha256": "38d3c3d63727e325f4421eb51ae953347c94dabcdfc7fdd904e690e5064a893e",
+    "group": "echo-source",
+    "author_source": "echo_v12/studio.py",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/twill.png": {
+    "bytes": 94198,
+    "sha256": "c7e981a730a01e1c5606c717b9c426ac0210263a5f4fb5e2e1ece6482d4a33fa",
+    "group": "echo-source",
+    "author_source": "echo_v12/twill.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing.py": {
+    "bytes": 4607,
+    "sha256": "538c9523b8501af3b831a46f362e148fa4a67d05ec26dd15056398bcd1cc45fa",
+    "group": "echo-source",
+    "author_source": "echo_v12/bearing.py",
+    "author_manifest": true
+  },
+  "art/playable/echo_v12/pad_probe.py": {
+    "bytes": 2579,
+    "sha256": "52fe9eb4b3ac4ed14e4460119c058697d136ef0d076c17992af1c748fc589e3a",
+    "group": "echo-source",
+    "author_source": "echo_v12/pad_probe.py",
+    "author_manifest": true
+  },
+  "art/playable/echo_v12/wrist_probe.py": {
+    "bytes": 4700,
+    "sha256": "f0e84bf2d8ef99e8f66944dd329b023b0000791acb8550e06b41c28d152a955b",
+    "group": "echo-source",
+    "author_source": "echo_v12/wrist_probe.py",
+    "author_manifest": true,
+    "source_sha256": "ef58b6ab07c049f0e16e82d64c56bee03e515351ca615f24fc3dc2b1deecb19e"
+  },
+  "art/playable/echo_v12/branches.py": {
+    "bytes": 4088,
+    "sha256": "0e92f71901b92f63e6b494e88c6f03734f993bb4e2dced92b16b4df1864c3880",
+    "group": "echo-source",
+    "author_source": "echo_v12/branches.py",
+    "author_manifest": true,
+    "source_sha256": "fad33815798d3bf4106ade4618c713929a5bbf6a584a754ada2f3391dd226c2e"
+  },
+  "art/playable/echo_v12/sections.py": {
+    "bytes": 2378,
+    "sha256": "1de9aa3c691dd3345f5e72bd18a8ce76a4c3c1b112d9bebe4bc4d1caf05b9dad",
+    "group": "echo-source",
+    "author_source": "echo_v12/sections.py",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/audit.py": {
+    "bytes": 5546,
+    "sha256": "654d074512db6e02fa6eb4e063c0f596aa1497a276e1d13186d1be2e33a06f58",
+    "group": "echo-source",
+    "author_source": "echo_v12/audit.py",
+    "author_manifest": true
+  },
+  "art/playable/echo_v12/heel_math.json": {
+    "bytes": 69667,
+    "sha256": "3141d904cd041f327ec1a297a2726b47108b328a535d95c21db8231ea22e7f0c",
+    "group": "echo-source",
+    "author_source": "echo_v12/heel_math.json",
+    "author_manifest": true
+  },
+  "art/playable/echo_v12/hand_C.json": {
+    "bytes": 485644,
+    "sha256": "b21808bfb492c3529a83ff6d07018e321de8f1ff225933019ac46a637b369809",
+    "group": "echo-source",
+    "author_source": "echo_v12/hand_C.json",
+    "author_manifest": true
+  },
+  "art/playable/echo_v12/live_motion.json": {
+    "bytes": 282224,
+    "sha256": "9d0c91c7d1d0372a1f0afd90394a3be52175da48f90a789c05c8c0cbd34cb6fe",
+    "group": "echo-source",
+    "author_source": "echo_v12/live_motion.json",
+    "author_manifest": true
+  },
+  "art/playable/echo_v12/contact.json": {
+    "bytes": 24564,
+    "sha256": "67099f301f34cef2aef57d2213ce6582d88f106a7786ea5c1b29f94510e4b27a",
+    "group": "echo-source",
+    "author_source": "echo_v12/contact.json",
+    "author_manifest": true
+  },
+  "art/playable/echo_v12/heel_math.py": {
+    "bytes": 2080,
+    "sha256": "2f1497a6f5ee515ca0fda8a6e294c20d7121ac71596849145c5707c4c2ddd6d6",
+    "group": "echo-source",
+    "author_source": "echo_v12/heel_math.py",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/profile_unit.py": {
+    "bytes": 2750,
+    "sha256": "988d481dbd7354c1ff2de4324ba53692c1e22be0f661e86d8b2f865dc1a61c69",
+    "group": "echo-source",
+    "author_source": "echo_v12/profile_unit.py",
+    "author_manifest": false,
+    "source_sha256": "d0c01c432026a8ce6e964ef0f176f54010faac895aa5c9ec685c584b28cb6562"
+  },
+  "art/playable/echo_v12/hand_audit.py": {
+    "bytes": 5286,
+    "sha256": "322899789af16a45d272ec5cd56d47a5b7fbeefc5362c74b9aeb4e1764962dd3",
+    "group": "echo-source",
+    "author_source": "echo_v12/hand_audit.py",
+    "author_manifest": false,
+    "source_sha256": "3e3f45508b407f044b2f1918c70ffd64c70d32d1fe3f9b4659acf66da5d2f77b"
+  },
+  "art/playable/echo_v12/wrist_math.py": {
+    "bytes": 1868,
+    "sha256": "c082891494407fa46198c9cb05f38e392b756582f94914d74e377a9e0e106967",
+    "group": "echo-source",
+    "author_source": "echo_v12/wrist_math.py",
+    "author_manifest": false,
+    "source_sha256": "2169489fe1a2a2afdc3895e940975e9a6c04a63ad85ba817aa065389553f31c2"
+  },
+  "art/playable/echo_v12/bearing_views.py": {
+    "bytes": 4766,
+    "sha256": "5274cb1ab36e242c182bb5fe4d5a14d2f27171703906a88c4b0dd11e7096d338",
+    "group": "echo-source",
+    "author_source": "echo_v12/bearing_views.py",
+    "author_manifest": true
+  },
+  "art/playable/echo_v12/README.md": {
+    "bytes": 6125,
+    "sha256": "e8af0ad71664d979023a7e9ac70c4f0e03e575ac6f85123390223e3a2e2b9c10",
+    "group": "echo-source",
+    "author_source": "echo_v12/README.md",
+    "author_manifest": false,
+    "source_sha256": "9ccb3968005263ae60f51dabd8e68098fd831b25d171eec8bae2946ae6b01dd9"
+  },
+  "art/playable/echo_v12/WRIST.md": {
+    "bytes": 3880,
+    "sha256": "c7b7a19fc2672bf1360d34b8dfe018a7aad7346247b7a1d506e10bbf18f14f91",
+    "group": "echo-source",
+    "author_source": "echo_v12/WRIST.md",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/HANDOFF.md": {
+    "bytes": 5853,
+    "sha256": "f6399e0aa9e963430f7236e1d2b2454752dc9e1fa6a41708bcc84134f8f39e7f",
+    "group": "echo-source",
+    "author_source": "echo_v12/HANDOFF.md",
+    "author_manifest": false,
+    "source_sha256": "096087913c078937a22dc25e96babf1acfe3b6a471cb35c1cc59192b1b5009cd"
+  },
+  "art/playable/echo_v12/BUILD.md": {
+    "bytes": 4842,
+    "sha256": "5d5701e661178641f3298ac68f5ca133e6981af34fa6dbc512ae9a5a163a70a0",
+    "group": "echo-source",
+    "author_source": "echo_v12/BUILD.md",
+    "author_manifest": false,
+    "source_sha256": "f8ef14cd81e3a2ad7684de125f2a517677e920ac64edc2270d64a7bb54443756"
+  },
+  "art/playable/echo_v12/QUEUE.md": {
+    "bytes": 7394,
+    "sha256": "06c7f198e6ec129c84020716dda9059b0e3932946b4c5b0f84e6e42395fdcb2c",
+    "group": "echo-source",
+    "author_source": "echo_v12/QUEUE.md",
+    "author_manifest": false,
+    "source_sha256": "f17ed079f704c704fff71fe9e52ea90d25eb59f4ffe088572ebbb5b9e2d2d9f3"
+  },
+  "art/playable/echo_v12/wrist_angles.json": {
+    "bytes": 67277,
+    "sha256": "d814dc3444c7284af6f5db2f657b2dfc09d064b2e62d30be9db4960932cda902",
+    "group": "echo-source",
+    "author_source": "echo_v12/wrist_angles.json",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/wrist_report.json": {
+    "bytes": 49887,
+    "sha256": "99149a67fd7d1fd624f8e2d7922382046dd36946bf559423dfeb368b8623cc09",
+    "group": "echo-source",
+    "author_source": "echo_v12/wrist_report.json",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/hand_A.json": {
+    "bytes": 482228,
+    "sha256": "2a72d1a8fc880c86f81e44e2aabf086d90e3c367b5014657d9eadd394a5497a3",
+    "group": "echo-source",
+    "author_source": "echo_v12/hand_A.json",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/branches.json": {
+    "bytes": 17819,
+    "sha256": "d32469f1ccfcdb432ef14d7b8362a11b96760dfd0060b4f41b6ce5dba10a9c5f",
+    "group": "echo-source",
+    "author_source": "echo_v12/branches.json",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/proof/pad_detail.png": {
+    "bytes": 49311,
+    "sha256": "c0925c1cfba4dc07006d7b161f5060ce1567f194d9a2feb7024c0934bf0a20d4",
+    "group": "echo-baseline",
+    "author_source": "echo_v12/proof/pad_detail.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/proof/plate_edges.png": {
+    "bytes": 137168,
+    "sha256": "5920ceb31d07e28e3d25d2b7e65d02522805d55acfe91237688f7d2dfaec1571",
+    "group": "echo-baseline",
+    "author_source": "echo_v12/proof/plate_edges.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/proof/plate_sections.png": {
+    "bytes": 235182,
+    "sha256": "6af3660b5f1dd56973e72238c4d70e8d7d76db180e9823721fc5d6d068bd07db",
+    "group": "echo-baseline",
+    "author_source": "echo_v12/proof/plate_sections.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/proof/wrist.png": {
+    "bytes": 52086,
+    "sha256": "a74b80d863ee58d07e101d8f448ee5341a66c92f3c2ae67f859fe3d96a3e3b65",
+    "group": "echo-baseline",
+    "author_source": "echo_v12/proof/wrist.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/local_hand/front.png": {
+    "bytes": 77234,
+    "sha256": "fc86bb99860d051b363cf6e74dcd8efe0cd49c275e71e75456a036f27596bdd4",
+    "group": "hand-study",
+    "author_source": "echo_v12/local_hand/front.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/local_hand/rear.png": {
+    "bytes": 76595,
+    "sha256": "f7239c7f1cd82527d6ac524fbe8ca528fc506cc67774997986af07a8fb0e9bdc",
+    "group": "hand-study",
+    "author_source": "echo_v12/local_hand/rear.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/local_hand/web.png": {
+    "bytes": 96918,
+    "sha256": "73eac9385c9f14ae3526822dbe0d3a30f15a4e0dca775137af5aced49e3fa0df",
+    "group": "hand-study",
+    "author_source": "echo_v12/local_hand/web.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/local_hand/grasp.png": {
+    "bytes": 66644,
+    "sha256": "ba2bd50a2acfdedbea5343a6c614ce1890eed316abad6661c7c1bc5a4bef2d7f",
+    "group": "hand-study",
+    "author_source": "echo_v12/local_hand/grasp.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/local_hand/thumb.png": {
+    "bytes": 72210,
+    "sha256": "f9c7f3f76290281db0c4abd7eac9ab4cb3fb6ef7b3cb64e56e19297045e1ccea",
+    "group": "hand-study",
+    "author_source": "echo_v12/local_hand/thumb.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/local_hand/curl.png": {
+    "bytes": 83079,
+    "sha256": "3e02dcb3cafb1a1f3f3fba7add1bb2b88c38592de07f958cf1a9838d5ca93085",
+    "group": "hand-study",
+    "author_source": "echo_v12/local_hand/curl.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/weights.json": {
+    "bytes": 42730,
+    "sha256": "a19d9f5c4874c1a008ea33199a890d72eb29fae9dde6159663b0ab1c0ad6e56f",
+    "group": "bearing-review",
+    "author_source": "echo_v12/bearing/weights.json",
+    "author_manifest": true
+  },
+  "art/playable/echo_v12/bearing/inspect.ps1": {
+    "bytes": 1292,
+    "sha256": "caac4284e1b279494d3b0031ac62dcb37a04fd5f20e88ced2cf9929e70f494b9",
+    "group": "bearing-review",
+    "author_source": "echo_v12/bearing/inspect.ps1",
+    "author_manifest": false,
+    "source_sha256": "2bdda5e92cd59acf0cba67a84ae68b81f448d7dcc89a69c3d688ce52c3bc14b1"
+  },
+  "art/playable/echo_v12/bearing/inspect_echo.gd": {
+    "bytes": 2591,
+    "sha256": "06b7b0066251aed4b048d88f28aa582216b7461bc71d849ab568cd76b0a595db",
+    "group": "bearing-review",
+    "author_source": "echo_v12/bearing/inspect_echo.gd",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/sheets.ps1": {
+    "bytes": 1803,
+    "sha256": "168357fc58821762813855edecab8f1ae8471b5da4b186fe87caaf78f6f28dcf",
+    "group": "bearing-review",
+    "author_source": "echo_v12/bearing/sheets.ps1",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/live_motion.json": {
+    "bytes": 282224,
+    "sha256": "9d0c91c7d1d0372a1f0afd90394a3be52175da48f90a789c05c8c0cbd34cb6fe",
+    "group": "bearing-review",
+    "author_source": "echo_v12/bearing/live_motion.json",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/palm.png": {
+    "bytes": 345823,
+    "sha256": "f1cfdb994bd8ec86e564b6f568f29c1763b00efd8c8994bd849c8f5f623e752b",
+    "group": "bearing-review",
+    "author_source": "echo_v12/bearing/palm.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/grip.png": {
+    "bytes": 509891,
+    "sha256": "b03dd0c1b501c49311162d83f986ebeb807a5da598346eab54d3004279de551d",
+    "group": "bearing-review",
+    "author_source": "echo_v12/bearing/grip.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/right.png": {
+    "bytes": 867065,
+    "sha256": "1e4b3984b404b6280472075e77e239c283a877df49e262762a4bfb7a422c7435",
+    "group": "bearing-review",
+    "author_source": "echo_v12/bearing/right.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/left.png": {
+    "bytes": 693304,
+    "sha256": "61cfdd80b221cf5b26d0234103f94f007dffa5ad4245c0bdec21c8e4a4022e44",
+    "group": "bearing-review",
+    "author_source": "echo_v12/bearing/left.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/web.png": {
+    "bytes": 450347,
+    "sha256": "d51c300fd053c34ac912dede01ef27174b10db74354d01e04bb8975921a467cb",
+    "group": "bearing-review",
+    "author_source": "echo_v12/bearing/web.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/A_894.png": {
+    "bytes": 98839,
+    "sha256": "deee5bc75eab48fe1602101e48ac3da5bc00dcab61cde58d12bdd5185cbbebac",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/A_894.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/A_block.png": {
+    "bytes": 102496,
+    "sha256": "dd82cc9627fb7c855f14b21958800ae964f683eeb91bd3babb2fb05f01dce46c",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/A_block.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/A_dorsal.png": {
+    "bytes": 86304,
+    "sha256": "5a7799739873e5832c5ffc35f0df06962f699a88970b5ae6f2873d7ac5083017",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/A_dorsal.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/A_grip.png": {
+    "bytes": 102436,
+    "sha256": "dafefa5cc58bd8d433d6abbb2776bc7d857d6131eb3365d2b6719d2c1d95fc12",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/A_grip.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/A_hit.png": {
+    "bytes": 112507,
+    "sha256": "437e310d386cf33fc910939e6d89361fffb35c084bcc255fcd27d4cadabec84e",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/A_hit.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/A_idle.png": {
+    "bytes": 136424,
+    "sha256": "1f9f89d8b22add38a3c332cbd7194fb393551f3e3df9e1cf98f08756793fdf59",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/A_idle.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/A_light.png": {
+    "bytes": 144845,
+    "sha256": "3d50ba7fb6098b0c8bd9ae5c5932c09470fbc93bf455ca1978a2c7a627a48299",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/A_light.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/A_ninth.png": {
+    "bytes": 118385,
+    "sha256": "90a6f58f8dc0a80f2095e95aa75ec5370e5293405d7905ee2729014477a000d1",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/A_ninth.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/A_palmar.png": {
+    "bytes": 88026,
+    "sha256": "e4b50fab9fd92044352022378ebfcbfc005510fb6b5dcdbb65543d1b149343a0",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/A_palmar.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/A_release.png": {
+    "bytes": 143865,
+    "sha256": "f19b88bdb15a41068e3a40bd8d1b47fb0b9ddeeac616ce3e6a0607d8a7b36409",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/A_release.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/A_reverse.png": {
+    "bytes": 67525,
+    "sha256": "f923be9c986c1ab47517d02c2f2e9df1798d5bea5eae79f5ef49c5917f7be367",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/A_reverse.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/A_seal.png": {
+    "bytes": 102196,
+    "sha256": "592cde45047ed112fc7c6f8a4b7aa9584f61ec59ef1cac6091320e9bba42cdf6",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/A_seal.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/A_sidewall.png": {
+    "bytes": 107122,
+    "sha256": "23064bc46327a271079e138a2dee983263b3a59cdedafa7823ff93a10d6172aa",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/A_sidewall.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/A_thenar.png": {
+    "bytes": 99996,
+    "sha256": "29a5c65624e5b4a6ca9a0a45404a425818ed3963d03c2425491aa25498606cbe",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/A_thenar.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/A_web.png": {
+    "bytes": 124162,
+    "sha256": "55c77750064ce73c0c2ac8eff92234138527c909ceedc92e76512c0205317259",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/A_web.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/C_894.png": {
+    "bytes": 105445,
+    "sha256": "dc90ba1577881d23ad816567bbf73f73c9e2b82bd193a339d7a3e509c9c914cc",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/C_894.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/C_block.png": {
+    "bytes": 109773,
+    "sha256": "d3a55892c50781e1d300ed10680d7574ced555118fb9203cfe2afade38a43781",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/C_block.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/C_dorsal.png": {
+    "bytes": 83673,
+    "sha256": "ee25038a15415b95974e53fb2fa8a2f2179cd3c3ebab429dcc5fad50c613bbd9",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/C_dorsal.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/C_grip.png": {
+    "bytes": 97737,
+    "sha256": "d3b4961ba856a0e03ee83a6d5752675083b21573f4e9e29ad911a429a7e04ca2",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/C_grip.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/C_hit.png": {
+    "bytes": 117373,
+    "sha256": "4427f7a349d6276485a32cd59cc173c6a0c66324b33b49a319918c52c2ae9655",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/C_hit.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/C_idle.png": {
+    "bytes": 146790,
+    "sha256": "b55abc4b447ca6c1331426c18819950c29e918d82ea73d97fa66c5de2fcac538",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/C_idle.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/C_light.png": {
+    "bytes": 154039,
+    "sha256": "0e989adc853d69a02a2d775eefe7f05350865de7a7d5f089e2443f570950aff5",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/C_light.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/C_ninth.png": {
+    "bytes": 113847,
+    "sha256": "ecf0c0e8a3baef1a84f64c985154cce17d206a5d0950e95b7ba19b7a449c03bc",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/C_ninth.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/C_palmar.png": {
+    "bytes": 92294,
+    "sha256": "c66c76d72c7255fa82cea62596cc8c7346953f6b59648aa9791ec4487679fadf",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/C_palmar.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/C_release.png": {
+    "bytes": 151936,
+    "sha256": "3d9bf4f5dd54be7e8167498cf516f89c416cee384a3227ec5067e0b4e6246842",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/C_release.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/C_reverse.png": {
+    "bytes": 73237,
+    "sha256": "dc7b9ec1d467b47f9e45b4695b90b5db5e522bc3398c42d656ba8289ee179e3d",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/C_reverse.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/C_seal.png": {
+    "bytes": 105549,
+    "sha256": "6d8ceb6be8ef3081b3a15bf3bc18a4c0022faa164deec179f301fd641f55d948",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/C_seal.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/C_sidewall.png": {
+    "bytes": 110638,
+    "sha256": "f6766e22dbb1213bc8efb50c77062af78ea8699a202aab316cd6d2186c8bbbe9",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/C_sidewall.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/C_thenar.png": {
+    "bytes": 115087,
+    "sha256": "14b3d8348d7bffc468dd2a7c79c9230df3ea06aa22b20d1985ab89de941b9d1e",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/C_thenar.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/bearing/wrist_views/C_web.png": {
+    "bytes": 132960,
+    "sha256": "883ab7a5c6650a3f0bcbdd50ae82fd4210ff8436d2b07ea430eb3ce4997ba836",
+    "group": "bearing-views",
+    "author_source": "echo_v12/bearing/wrist_views/C_web.png",
+    "author_manifest": false
+  },
+  "art/playable/echo_v12/comparison/clayAll_front.png": {
+    "bytes": 715577,
+    "sha256": "2a55b6c934de906ec8f4e4d44009b3f63fb62ade0f7118df18e7d56a542e3c88",
+    "group": "historical-1.0-vs-1.1",
+    "author_source": "echo_v11/proof/clayAll_front.png",
+    "author_manifest": true
+  },
+  "art/playable/echo_v12/comparison/lit_left_rest.png": {
+    "bytes": 2361750,
+    "sha256": "c0c1699ae3f49804264493c01c540cbd89a5be0ea2def14a5bcf602c521c2a5f",
+    "group": "historical-1.0-vs-1.1",
+    "author_source": "echo_v11/proof/lit_left_rest.png",
+    "author_manifest": true
+  },
+  "art/playable/echo_v12/comparison/clay_front_rest.png": {
+    "bytes": 532086,
+    "sha256": "548b9f6339cad518d8a583e3f9261995406de62dff5de87bc7fcece520b83fa7",
+    "group": "historical-1.0-vs-1.1",
+    "author_source": "echo_v11/proof/clay_front_rest.png",
+    "author_manifest": true
+  },
+  "art/playable/echo_v12/comparison/seam_282.png": {
+    "bytes": 1390597,
+    "sha256": "802f6b0932f8da9904142763a2f307c7cecdf317efffda0721a7964a885bb4bf",
+    "group": "historical-1.0-vs-1.1",
+    "author_source": "echo_v11/proof/seam_282.png",
+    "author_manifest": true
+  },
+  "art/playable/echo_v12/comparison/detail_shoe.png": {
+    "bytes": 1152441,
+    "sha256": "47e4d3aafe97bc3d0e711a9b827989b9799a5a7cf85ac3e092f29e622f6e2664",
+    "group": "historical-1.0-vs-1.1",
+    "author_source": "echo_v11/proof/detail_shoe.png",
+    "author_manifest": true
+  },
+  "art/playable/echo_v12/bearing.txt": {
+    "bytes": 1424,
+    "sha256": "e2a8beac24953ea17d04834e95a3de22f7802314e53fc8a130d1437758a36a10",
+    "group": "author-extract",
+    "author_source": "echo_v12/bearing.log",
+    "author_manifest": false,
+    "source_sha256": "9426fef8c04c2e8adee1408504f05b519e4020b6f78c5adb25ddedf889e16c67"
+  },
+  "art/playable/echo_v12/bearing/headless.txt": {
+    "bytes": 373,
+    "sha256": "aab06a17b27ca07480d29abd57514a089631edbb2998778375e2587fde5a0910",
+    "group": "author-extract",
+    "author_source": "echo_v12/bearing/headless.log",
+    "author_manifest": false,
+    "source_sha256": "59a31781da29f98350af58e97231d609c04a6b475958d84ca98dc1f63411c885"
+  },
+  "art/playable/echo_v12/bearing/views.txt": {
+    "bytes": 304,
+    "sha256": "a40747aaf75291e8749035ef620666100a3d0c163c9fecf361a79ea36d3576de",
+    "group": "author-extract",
+    "author_source": "echo_v12/bearing/views.log",
+    "author_manifest": false,
+    "source_sha256": "9f64b573e6260aeb58345e4eb03d50e895e4566f42e35cafebd909923b63b3b7"
+  },
+  "art/playable/oath_v12/fitted/micro/make.txt": {
+    "bytes": 724,
+    "sha256": "5e548f7f88b3c8512db54cd00b3dbbc082d2c83b3ec5a009ad0b606d5063f762",
+    "group": "author-extract",
+    "author_source": "oath_v12/fitted/micro/make.log",
+    "author_manifest": true,
+    "source_sha256": "d06e93c0dd5ef8512add3aa359fc81bc742167f99e428a8ac22cae3792d47f3b"
+  },
+  "art/playable/oath_v12/fitted/micro/QUEUE.md": {
+    "bytes": 1148,
+    "sha256": "65786a317e967c60eb8858b8963b15125190d11118571333b3f9f732dcb84a63",
+    "group": "micro",
+    "author_source": "oath_v12/fitted/micro/QUEUE.md",
+    "author_manifest": true,
+    "source_sha256": "13a6c42fd6ab6570ef368ff4a20697b06585987b252dd27524f3cd4d3ab3029d"
+  },
+  "art/playable/oath_v12/fitted/engine.txt": {
+    "bytes": 1702,
+    "sha256": "9c80ad1a0ad70709cef7e417ae6a6f0f552f08175409a3fb5dfb4b7c7151f997",
+    "group": "author-extract",
+    "author_source": "oath_v12/fitted/engine.log",
+    "author_manifest": false,
+    "source_sha256": "9289526d14b7451b2f827f238291948fc73073eccef387bcb8fcc2451119c0d7"
+  }
+}

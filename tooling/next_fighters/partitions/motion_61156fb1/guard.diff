@@ -1,0 +1,95 @@
+--- before/visual/fighter_motion.gd
++++ after/visual/fighter_motion.gd
+@@ -33,6 +33,10 @@
+ 	var tablet := 0.0
+ 	var flare := 0.0
+ 	var lift_arc := 0.0
++	var guard_lane := 0.0
++	var lane_target := 0.0
++	var lane_frame := -1
++	var lane_state := ""
+ 	var link_index := 0
+ 	var link_drive := 0.0
+ 	var recoil := 0.0
+@@ -162,6 +166,7 @@
+ 		p.shoulder_drive = lerpf(r.shoulder_drive,p.shoulder_drive,t)
+ 		p.flare = lerpf(r.flare,p.flare,t)
+ 		p.lift_arc = lerpf(r.lift_arc,p.lift_arc,t)
++		p.guard_lane = lerpf(r.guard_lane,p.guard_lane,t)
+ 		p.tablet = lerpf(r.tablet,p.tablet,t)
+ 		p.grip = lerpf(r.grip,p.grip,t)
+ 		for i in 2:
+@@ -218,13 +223,61 @@
+ 					"hit": margin=.101+.086*smoothstep(0.0,9.0,float(other.frame))
+ 					"crouch","sweep": margin=.218
+ 					"jump","air": margin=.121
++				# A short throw can end with the opponent still against the
++				# wall. Join the compact resting guard on the outside of
++				# the open palm. Keep the lift and attack socket untouched.
++				if other.id=="echo" and other.move=="" and other.state in ["idle","guard","lowguard","walk","crouch","hit"]:
++					var near := 1.0-smoothstep(1.11,1.46,gap)
++					# The standing palm reaches past the walking glove as
++					# both stances relax. Clear the hand before opening up.
++					if other.state=="guard" and f.state in ["idle","walk"] and f.move=="":
++						near = 1.0-smoothstep(1.54,1.84,gap)
++					if f.move=="throw" and f.connected:
++						var spec: Array = MOVES["throw"]
++						var release := (float(f.frame)-float(spec[0]+spec[1]-1))/float(spec[2])
++						p.guard_lane = near*smoothstep(.59,.86,release)
++					elif other.state!="hit" and f.state in ["idle","walk","guard","lowguard","crouch"] and f.move=="":
++						p.guard_lane = near
++						# In the absence of a raised palm, keep the resting
++						# mitt clear of the far shoulder and jacket as well.
++						margin = maxf(margin,.321)
++						if f.state in ["crouch","lowguard"]:
++							p.wrists[0].y += .126*near
++						if f.state in ["guard","lowguard"]:
++							p.wrists[1] += Vector3(-.08,-.158,-.04)*near
++				# Ease into and out of a resting guard.
++				# Throw recovery already follows its authored arc. Never
++				# delay an incoming hit, active attack, or the guard contact.
++				if other.id=="echo" and f.move=="" and gap<1.34:
++					var crowded := 1.0-smoothstep(1.05,1.34,gap)
++					if f.state=="idle" and other.move=="light":
++						var raise := float(MOVES["light"][0])
++						var tail := 1.0-smoothstep(.24*raise,.86*raise,float(other.frame))
++						p.guard_lane = crowded*tail
++						margin = lerpf(margin,maxf(margin,.321),p.guard_lane)
++					elif f.state=="hit" and (other.move=="light" or (other.state in ["idle","guard"] and is_instance_valid(_last_pose) and _last_pose.lane_state=="hit" and _last_pose.guard_lane>0.0)):
++						var recover := smoothstep(5.0,10.0,float(f.frame))
++						p.guard_lane = crowded*recover
++						margin = lerpf(margin,maxf(margin,.321),p.guard_lane)
++				p.lane_frame = f.frame
++				p.lane_state = f.state
++				p.lane_target = p.guard_lane
++				if _owner_id==f.get_instance_id() and _last_face==f.face and is_instance_valid(_last_pose):
++					var resting: bool = f.move=="" and f.state in ["idle","walk","guard","lowguard","crouch"]
++					var windup: bool = f.move=="super" and f.frame<2
++					if (resting and p.lane_target>0.0 and other.move=="") or windup:
++						if _last_pose.lane_frame==f.frame and _last_pose.lane_state==f.state and _last_pose.lane_target==p.lane_target:
++							p.guard_lane = _last_pose.guard_lane
++						else:
++							p.guard_lane = move_toward(_last_pose.guard_lane,p.lane_target,.39 if resting and _last_pose.lane_state not in ["light","sweep"] else .61)
++				p.inside = maxf(p.inside,.86*p.guard_lane)
+ 				if f.state=="idle" and other.id=="echo" and other.move=="light":
+ 					# Dip the bracer clear of the incoming glasses.
+ 					var beat := float(other.frame)
+ 					var wind := float(MOVES["light"][0])
+ 					var recoil := smoothstep(.0,wind,beat)*(1.0-smoothstep(wind+2.0,wind+9.0,beat))
+ 					var ready := recoil*(1.0-smoothstep(1.62,1.98,gap))
+-					p.inside = .76*ready
++					p.inside = maxf(p.inside,.76*ready)
+ 					p.wrists[0] += Vector3(.025,-.13,-.177)*ready
+ 					p.palms[0].x -= .095*ready
+ 				if f.move in ["parry","counter"] and other.id=="echo":
+@@ -1107,6 +1160,10 @@
+ 				var guard := (line*lerpf(.60,.49,p.catch_pose)+forward*lerpf(.35,.18,p.catch_pose))*span
+ 				guard.y = tip.y+span*(.085+.32*(1.0-p.catch_pose))
+ 				tip = tip.lerp(guard,p.catch_pose)
++			# Move the mitt in depth, with no translation of either root.
++			# Give the clasped shoulder enough room to rotate the bracer.
++			if p.guard_lane>0.0:
++				tip += forward*(-.20-tip.dot(forward))*p.guard_lane
+ 			var natural := tip.dot(line)
+ 			var end := minf(p.stop,maxf(natural,p.max_tip))
+ 			tip += line*(end-natural)

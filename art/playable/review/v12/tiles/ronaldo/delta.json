@@ -1,0 +1,608 @@
+{
+ "old": "27ca69d089a5b64d9ecf7e4758f093840e708d197a193d3bdd6c420b4311159b",
+ "current": "fa527020a2650521c9bbbbcaade20215d498f76bac652598176ccef34dba01e3",
+ "old_meshes": {
+  "0": [
+   "01.1  Cheek planes and angular mandible",
+   "17c22c68f7321c95919209e4d65676438c3e1a22f3893bf770f5a261a6d1f5ab"
+  ],
+  "1": [
+   "01.2  Right ear and concha",
+   "f776c1c8fdac3adf5011006ad62eaa3774edb15c6e4e3fb91c03a4df2960d8ad"
+  ],
+  "2": [
+   "01.2  Left ear and concha",
+   "7ea43c22c5e8686259a01eb6ba1d5be97ad876070fbc0308d76afb090ad70122"
+  ],
+  "3": [
+   "01.3  Nasal wings and nares",
+   "d6d2629da8fc3224660832f46d900e52ce7a3e71e5b801b8e58662d0bea69e2b"
+  ],
+  "4": [
+   "01.4  Right eye, iris and lids",
+   "2aab225e91b413a8a19bc2986b82fb06fe562fe596efcd7221432cdc01760953"
+  ],
+  "5": [
+   "01.5  Right angled brow",
+   "b5ff65bb7d58dab1a1a737e448f084269c912d2237c39561b081032f2187f119"
+  ],
+  "6": [
+   "01.4  Left eye, iris and lids",
+   "dc74a3325051fb54913fa1f8926ad31572a4b9f115f42baf0c3cd16daa19fddc"
+  ],
+  "7": [
+   "01.5  Left angled brow",
+   "f2d6fb48f8b24459fc45c2fe6d53100a9da13c5940b5682047aae7366707ab14"
+  ],
+  "8": [
+   "01.6  Oral vault",
+   "fce9e95ae1d72dfbc12b6c90035298d4b2901456773d24937d99123373b22ee5"
+  ],
+  "9": [
+   "01.7  Incisors, canines and lower teeth",
+   "154caf7d24124123140a43859ae67ac24d83abbdd9c4675d826bb9aa9668bd83"
+  ],
+  "10": [
+   "01.8  Labial roll and compressed commissures",
+   "688ab80af326fdfe98d463c5ac07df43633e24a9112e2df79fe4a522b7f2de44"
+  ],
+  "11": [
+   "02.1  Taper",
+   "07d13cf072689839f62c1b7604244411ccf5d092d61ede45ee218c18f6859cf7"
+  ],
+  "12": [
+   "02.2  Hairline and crown",
+   "7c2a3fca75df8c26c57c455ffa42e73000faefed33fe298839e41a9bb4593415"
+  ],
+  "13": [
+   "02.3  Swept espresso locks",
+   "5cec3ca6a2b6b1cb1e22b6639d72363c205bfe9c9ce3f3edaa7e15e0989c9f17"
+  ],
+  "14": [
+   "01.9  Throat and sternomastoid",
+   "ae4f055c51d96cd75dba104813457a48ddd685c82bd3af24f45eb50e9daef9bb"
+  ],
+  "15": [
+   "03.1  Knitted body, draped hem and ribs",
+   "b3615dd62bd092d9fc5f6473e831e316e6a649efc899a36fbfb08f2243447256"
+  ],
+  "16": [
+   "03.2  Raglan piping",
+   "81d3754d69e3db60461b5063cde31a474f62f63968e4cb6d593235fa50f4cede"
+  ],
+  "17": [
+   "03.3  Crew rib and inner binding",
+   "cc559d75b258cdf3c02a1c9c563ff24809a3e179bfa908ab5e394ed2223e7b8d"
+  ],
+  "18": [
+   "03.4  White seven | back",
+   "ae69c027937c43399b788b81f4b57e65e2068ed22ef125a3a7916bf8a6079240"
+  ],
+  "19": [
+   "04.1  Right sleeve and cuff",
+   "afb26356ca7175ce250e8ba4d5abe847c1edf39d8527ca52221598601e96f4b3"
+  ],
+  "20": [
+   "04.2  Right arm | triceps, elbow and tendons",
+   "fbbacfd9132351c64ca983ac85898659721c80a34bc7146f3404981e84f76f92"
+  ],
+  "21": [
+   "04.3  Right hand | nail plates and palmar folds",
+   "e2a427ef0a5a88c48afaa2803beca554e6fca2d24cb69e1f5a8064ccfe9a418c"
+  ],
+  "22": [
+   "04.1  Left sleeve and cuff",
+   "7bddfa1d37ef54e95a56dba47b56913e768bc1fe9a4370b706d05325c669a0ab"
+  ],
+  "23": [
+   "04.2  Left arm | triceps, elbow and tendons",
+   "a0ee7ee816d37ca3da641e781baeecab2eb11e49355b02e7d14b57e9a1cc39c2"
+  ],
+  "24": [
+   "04.3  Left hand | nail plates and palmar folds",
+   "e746234d544dd047e3eeedbfc7621093a0e14bc5393ab64a05be009a74afea56"
+  ],
+  "25": [
+   "05.1  Right shorts | pressed fold and turned hem",
+   "ef29a037e714e1628e8f451c105aecc223edfe966097d62f718db3d9e6bffc9e"
+  ],
+  "26": [
+   "05.2  Black seven | right front",
+   "ea92a9167a20c85d813f3d3c1b93e18362c6151ec63d70b461b1c9d45901900b"
+  ],
+  "27": [
+   "05.1  Left shorts | pressed fold and turned hem",
+   "e320324932215fec32abbcf48a6f6b8b1baeca1d8810bb9a394f1f04ead3c5dd"
+  ],
+  "28": [
+   "05.3  Saddle seam",
+   "b9f523d0a61a26658b13c8e9d8c0897722c55704fceaac293b2f778653267900"
+  ],
+  "29": [
+   "06.1  Right knee and quadriceps",
+   "14a215ccb77768b1c98c5703134afa6f164c227b8bdb4802b4b08aab2424e5ce"
+  ],
+  "30": [
+   "06.2  Right rib knit | black, white, red",
+   "454585d246c90a789201dd44e3a4d90ce4e5064bbe2fcd6f662e76755062b4e7"
+  ],
+  "31": [
+   "06.1  Left knee and quadriceps",
+   "4a0cc07c227bbd4ced608c7c6375c141bbac405141cf132ac0fde1cdbc43fdbc"
+  ],
+  "32": [
+   "06.2  Left rib knit | black, white, red",
+   "6308790022e0269bd3b0042f1208afba5d2b3033f3f3751b8cb46b7272803973"
+  ],
+  "33": [
+   "07.1  Right boot | cap, instep and heel",
+   "6015c7176592b0c517854f50a7f2a231b45d481920ab55926757829a337e3acb"
+  ],
+  "34": [
+   "07.2  Right boot | laces",
+   "e6fb28fc328cae57e5bd563283f80aa4a85876ea1e4f9a6a064dc5c4a4098d31"
+  ],
+  "35": [
+   "07.3  Right boot | eleven studs",
+   "2ab4add11bca324d649159cdac0580a393c6945ba5c664764c3d6e4f3fbb1532"
+  ],
+  "36": [
+   "07.1  Left boot | cap, instep and heel",
+   "f2f48a3c094a5e38f6216dcc6cefdf9e29bb31413ebd483703f5124d9d254b0d"
+  ],
+  "37": [
+   "07.2  Left boot | laces",
+   "0d706fdb04c60be43d6361826be2d95d2422611c868a53692430c9d849568ef3"
+  ],
+  "38": [
+   "07.3  Left boot | eleven studs",
+   "7a91583ad320b6b8bbc81a14632f34b12858a4fd2ab553c7555d26bb70f21026"
+  ]
+ },
+ "meshes": {
+  "0": [
+   "01.1  Cheek planes and angular mandible",
+   "17c22c68f7321c95919209e4d65676438c3e1a22f3893bf770f5a261a6d1f5ab"
+  ],
+  "1": [
+   "01.2  Right ear and concha",
+   "f776c1c8fdac3adf5011006ad62eaa3774edb15c6e4e3fb91c03a4df2960d8ad"
+  ],
+  "2": [
+   "01.2  Left ear and concha",
+   "7ea43c22c5e8686259a01eb6ba1d5be97ad876070fbc0308d76afb090ad70122"
+  ],
+  "3": [
+   "01.3  Nasal wings and nares",
+   "d6d2629da8fc3224660832f46d900e52ce7a3e71e5b801b8e58662d0bea69e2b"
+  ],
+  "4": [
+   "01.4  Right eye, iris and lids",
+   "2aab225e91b413a8a19bc2986b82fb06fe562fe596efcd7221432cdc01760953"
+  ],
+  "5": [
+   "01.5  Right angled brow",
+   "b5ff65bb7d58dab1a1a737e448f084269c912d2237c39561b081032f2187f119"
+  ],
+  "6": [
+   "01.4  Left eye, iris and lids",
+   "dc74a3325051fb54913fa1f8926ad31572a4b9f115f42baf0c3cd16daa19fddc"
+  ],
+  "7": [
+   "01.5  Left angled brow",
+   "f2d6fb48f8b24459fc45c2fe6d53100a9da13c5940b5682047aae7366707ab14"
+  ],
+  "8": [
+   "01.6  Oral vault",
+   "fce9e95ae1d72dfbc12b6c90035298d4b2901456773d24937d99123373b22ee5"
+  ],
+  "9": [
+   "01.7  Incisors, canines and lower teeth",
+   "154caf7d24124123140a43859ae67ac24d83abbdd9c4675d826bb9aa9668bd83"
+  ],
+  "10": [
+   "01.8  Labial roll and compressed commissures",
+   "688ab80af326fdfe98d463c5ac07df43633e24a9112e2df79fe4a522b7f2de44"
+  ],
+  "11": [
+   "02.1  Taper",
+   "07d13cf072689839f62c1b7604244411ccf5d092d61ede45ee218c18f6859cf7"
+  ],
+  "12": [
+   "02.2  Hairline and crown",
+   "7c2a3fca75df8c26c57c455ffa42e73000faefed33fe298839e41a9bb4593415"
+  ],
+  "13": [
+   "02.3  Swept espresso locks",
+   "5cec3ca6a2b6b1cb1e22b6639d72363c205bfe9c9ce3f3edaa7e15e0989c9f17"
+  ],
+  "14": [
+   "01.9  Throat and sternomastoid",
+   "ae4f055c51d96cd75dba104813457a48ddd685c82bd3af24f45eb50e9daef9bb"
+  ],
+  "15": [
+   "03.1  Knitted body, draped hem and ribs",
+   "b3615dd62bd092d9fc5f6473e831e316e6a649efc899a36fbfb08f2243447256"
+  ],
+  "16": [
+   "03.2  Raglan piping",
+   "81d3754d69e3db60461b5063cde31a474f62f63968e4cb6d593235fa50f4cede"
+  ],
+  "17": [
+   "03.3  Crew rib and inner binding",
+   "cc559d75b258cdf3c02a1c9c563ff24809a3e179bfa908ab5e394ed2223e7b8d"
+  ],
+  "18": [
+   "03.4  White seven | back",
+   "ae69c027937c43399b788b81f4b57e65e2068ed22ef125a3a7916bf8a6079240"
+  ],
+  "19": [
+   "04.1  Right sleeve and cuff",
+   "afb26356ca7175ce250e8ba4d5abe847c1edf39d8527ca52221598601e96f4b3"
+  ],
+  "20": [
+   "04.2  Right arm | triceps, elbow and tendons",
+   "b84da17433c47d7159206c1300f83b5fb971b6e456096c9de97d7e67a3da4e5a"
+  ],
+  "21": [
+   "04.3  Right hand | nail plates and palmar folds",
+   "8e0aa83cbcbabf9396f095053434137d312b24030cb4c51a8ad30d8aa2cf1d57"
+  ],
+  "22": [
+   "04.1  Left sleeve and cuff",
+   "7bddfa1d37ef54e95a56dba47b56913e768bc1fe9a4370b706d05325c669a0ab"
+  ],
+  "23": [
+   "04.2  Left arm | triceps, elbow and tendons",
+   "29ab5444d56785bceabd9d472f8d860c5b8d4d6b69877db178eb4c08eeda9ac9"
+  ],
+  "24": [
+   "04.3  Left hand | nail plates and palmar folds",
+   "ce0b46a19252b0eb78bc5417fe49473aa963485e0beba50ccc28aede7add8360"
+  ],
+  "25": [
+   "05.1  Right shorts | pressed fold and turned hem",
+   "ef29a037e714e1628e8f451c105aecc223edfe966097d62f718db3d9e6bffc9e"
+  ],
+  "26": [
+   "05.2  Black seven | right front",
+   "ea92a9167a20c85d813f3d3c1b93e18362c6151ec63d70b461b1c9d45901900b"
+  ],
+  "27": [
+   "05.1  Left shorts | pressed fold and turned hem",
+   "e320324932215fec32abbcf48a6f6b8b1baeca1d8810bb9a394f1f04ead3c5dd"
+  ],
+  "28": [
+   "05.3  Saddle seam",
+   "b9f523d0a61a26658b13c8e9d8c0897722c55704fceaac293b2f778653267900"
+  ],
+  "29": [
+   "06.1  Right knee and quadriceps",
+   "14a215ccb77768b1c98c5703134afa6f164c227b8bdb4802b4b08aab2424e5ce"
+  ],
+  "30": [
+   "06.2  Right rib knit | black, white, red",
+   "454585d246c90a789201dd44e3a4d90ce4e5064bbe2fcd6f662e76755062b4e7"
+  ],
+  "31": [
+   "06.1  Left knee and quadriceps",
+   "4a0cc07c227bbd4ced608c7c6375c141bbac405141cf132ac0fde1cdbc43fdbc"
+  ],
+  "32": [
+   "06.2  Left rib knit | black, white, red",
+   "6308790022e0269bd3b0042f1208afba5d2b3033f3f3751b8cb46b7272803973"
+  ],
+  "33": [
+   "07.1  Right boot | cap, instep and heel",
+   "6015c7176592b0c517854f50a7f2a231b45d481920ab55926757829a337e3acb"
+  ],
+  "34": [
+   "07.2  Right boot | laces",
+   "e6fb28fc328cae57e5bd563283f80aa4a85876ea1e4f9a6a064dc5c4a4098d31"
+  ],
+  "35": [
+   "07.3  Right boot | eleven studs",
+   "2ab4add11bca324d649159cdac0580a393c6945ba5c664764c3d6e4f3fbb1532"
+  ],
+  "36": [
+   "07.1  Left boot | cap, instep and heel",
+   "f2f48a3c094a5e38f6216dcc6cefdf9e29bb31413ebd483703f5124d9d254b0d"
+  ],
+  "37": [
+   "07.2  Left boot | laces",
+   "0d706fdb04c60be43d6361826be2d95d2422611c868a53692430c9d849568ef3"
+  ],
+  "38": [
+   "07.3  Left boot | eleven studs",
+   "7a91583ad320b6b8bbc81a14632f34b12858a4fd2ab553c7555d26bb70f21026"
+  ]
+ },
+ "changed": [
+  20,
+  21,
+  23,
+  24
+ ],
+ "views": {
+  "palm": {
+   "center": [
+    -0.4587885086747095,
+    0.8342801902040414,
+    -0.09984627153112732
+   ],
+   "span": 0.25608000000000003,
+   "axes": [
+    [
+     -0.8563420822985353,
+     -0.5149572603210165,
+     -0.03869441984681575
+    ],
+    [
+     0.5164089819005854,
+     -0.8539291268235885,
+     -0.06424025042529605
+    ],
+    [
+     3.869120860975915e-05,
+     -0.0749937757749053,
+     0.9971840011241726
+    ]
+   ],
+   "z_limit": 0.12998,
+   "sha256": "9ea18be3c659536c138bfd2c2a928a51f87db59739791d38f244a7082971a5f1",
+   "actual_sha256": "d43fb0ceff9e459a34def3350597fd3c3280d9de33e9e0060f173f15d271f24d"
+  },
+  "back": {
+   "center": [
+    -0.4587885086747095,
+    0.8342801902040414,
+    -0.09984627153112732
+   ],
+   "span": 0.25608000000000003,
+   "axes": [
+    [
+     0.8563420822985353,
+     -0.5149572603210165,
+     0.038694419846815646
+    ],
+    [
+     -0.5164089819005854,
+     -0.8539291268235885,
+     0.06424025042529612
+    ],
+    [
+     -3.8691208609881274e-05,
+     -0.0749937757749053,
+     -0.9971840011241726
+    ]
+   ],
+   "z_limit": 0.12998,
+   "sha256": "b13e8c587d5b13f3fa782b9167f25369c5cb3efd2c341faad7748757b759f9db",
+   "actual_sha256": "776e3d8ba09ae2f02ff6d12aa12f5eab216328bc4add11382ee7721940a5d85e"
+  },
+  "angle": {
+   "center": [
+    -0.4587885086747095,
+    0.8342801902040414,
+    -0.09984627153112732
+   ],
+   "span": 0.25608000000000003,
+   "axes": [
+    [
+     -0.6104945666838892,
+     -0.5149572603210165,
+     -0.6017602546630372
+    ],
+    [
+     0.4267517804491926,
+     -0.8539291268235885,
+     0.29780524549736864
+    ],
+    [
+     -0.6672175821521003,
+     -0.0749937757749053,
+     0.7410780199561507
+    ]
+   ],
+   "z_limit": 0.12998,
+   "sha256": "2ca8f7c5311cff1fa1db4bab02ec26bc36feb1014c839b29de94716f5c8d7db0",
+   "actual_sha256": "731b43d1732d33909cfbd90d10949d91236c33cd72424124dbd0caf22c53ac98"
+  },
+  "web": {
+   "center": [
+    -0.47623219689113067,
+    0.8447994411653564,
+    -0.09984548339120794
+   ],
+   "span": 0.09991,
+   "axes": [
+    [
+     -0.49884919641508085,
+     -0.5149572603210165,
+     0.6971144090310436
+    ],
+    [
+     0.2273800822662881,
+     -0.8539291268235885,
+     -0.4680847621434391
+    ],
+    [
+     0.836329945311421,
+     -0.0749937757749053,
+     0.5430728829267938
+    ]
+   ],
+   "z_limit": 0.12998,
+   "sha256": "410958a5197953f3f39ca97883cc531bc2765e7213a8cda48b8ac60b7bd84983",
+   "actual_sha256": "9b30b687206874d603500e7f0f5b61658c8800ecb4162941117a82779fcf1548"
+  },
+  "mesh": {
+   "center": [
+    -0.47623219689113067,
+    0.8447994411653564,
+    -0.09984548339120794
+   ],
+   "span": 0.09991,
+   "axes": [
+    [
+     -0.49884919641508085,
+     -0.5149572603210165,
+     0.6971144090310436
+    ],
+    [
+     0.2273800822662881,
+     -0.8539291268235885,
+     -0.4680847621434391
+    ],
+    [
+     0.836329945311421,
+     -0.0749937757749053,
+     0.5430728829267938
+    ]
+   ],
+   "z_limit": 0.12998,
+   "sha256": "1a1f604c9bfee3fd637892299b06576987c6a93111b1206a16384c3de347b9d6",
+   "actual_sha256": "ca759dd3e3fdfc6faa7931bd44654be9376a8a32f364851d2af255b49c72077c"
+  },
+  "front": {
+   "center": [
+    0.016459405422210693,
+    0.9218239784240723,
+    0.022053897380828857
+   ],
+   "span": 2.396742343902588,
+   "axes": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "z_limit": 20.0,
+   "sha256": "e6cbe7e6153820d853346fce2efc373501211cecbfcd863bcdfc3e50c504e9e7",
+   "actual_sha256": "b1312119601b9a5cfe97f14e619fe61fc1b1fb60a9c8839f681c4b82fc557366"
+  },
+  "side": {
+   "center": [
+    0.016459405422210693,
+    0.9218239784240723,
+    0.022053897380828857
+   ],
+   "span": 2.396742343902588,
+   "axes": [
+    [
+     6.123233995736766e-17,
+     0.0,
+     -1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     6.123233995736766e-17
+    ]
+   ],
+   "z_limit": 20.0,
+   "sha256": "d3351be4ecc21a53fa20012181be2ea311608dcf893c49cb1a3f3b3eadf3866f",
+   "actual_sha256": "1538258fed326e22d356b7742280f6d01c8f6d0ea6e16fa85a031eef857b5034"
+  },
+  "rear": {
+   "center": [
+    0.016459405422210693,
+    0.9218239784240723,
+    0.022053897380828857
+   ],
+   "span": 2.396742343902588,
+   "axes": [
+    [
+     -1.0,
+     0.0,
+     1.2246467991473532e-16
+    ],
+    [
+     -0.0,
+     1.0,
+     0.0
+    ],
+    [
+     -1.2246467991473532e-16,
+     0.0,
+     -1.0
+    ]
+   ],
+   "z_limit": 20.0,
+   "sha256": "683bb5aac80dd26e84e6ad62caec3840779f8b1e0df3e0e7ef399823cf2b37ee",
+   "actual_sha256": "0003c41db5cefbffdd290bba814aa55dbd8f922a4b40e57ce630079356f59bb3"
+  },
+  "chest": {
+   "center": [
+    0.0,
+    1.24630606174469,
+    0.022053897380828857
+   ],
+   "span": 0.9402604579925538,
+   "axes": [
+    [
+     0.9271838545667874,
+     0.0,
+     -0.374606593415912
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.374606593415912,
+     0.0,
+     0.9271838545667874
+    ]
+   ],
+   "z_limit": 20.0,
+   "sha256": "0a3e779f86b996918b2547f058308944e87fff7f2251c9a8d508cb8630c6d129",
+   "actual_sha256": "dd2a221b23673aa52ca0c206f8e95e304ca90d5d4d77cbcc2cccd873d0311f3d"
+  },
+  "knee": {
+   "center": [
+    0.0,
+    0.663713276386261,
+    0.022053897380828857
+   ],
+   "span": 0.9771334171295166,
+   "axes": [
+    [
+     0.9510565162951535,
+     0.0,
+     0.3090169943749474
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     -0.3090169943749474,
+     0.0,
+     0.9510565162951535
+    ]
+   ],
+   "z_limit": 20.0,
+   "sha256": "9291351c6a3592921a0ecfd6993ea5359fe67f7974c001a23c4480b90a91ea21",
+   "actual_sha256": "688f119bceb299d0cbc242a69eee921268a9ddcb3ff671b61e3d917cba00b462"
+  }
+ }
+}

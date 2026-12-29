@@ -1,0 +1,297 @@
+{
+  "meshes": 27,
+  "bones": 45,
+  "triangles": 104474,
+  "packed": 6,
+  "objects": {
+    "01 | Mandible - malar - vault": {
+      "points": 5694,
+      "triangles": 11100,
+      "max_weights": 2,
+      "custom_normals": false,
+      "zero_normals": 0
+    },
+    "02 | Focus .R": {
+      "points": 979,
+      "triangles": 1784,
+      "max_weights": 2,
+      "custom_normals": false,
+      "zero_normals": 0
+    },
+    "03 | Handlebar .R": {
+      "points": 752,
+      "triangles": 1484,
+      "max_weights": 1,
+      "custom_normals": false,
+      "zero_normals": 0
+    },
+    "02 | Focus .L": {
+      "points": 979,
+      "triangles": 1784,
+      "max_weights": 2,
+      "custom_normals": false,
+      "zero_normals": 0
+    },
+    "03 | Handlebar .L": {
+      "points": 752,
+      "triangles": 1484,
+      "max_weights": 1,
+      "custom_normals": false,
+      "zero_normals": 0
+    },
+    "04 | Nape and temples": {
+      "points": 4232,
+      "triangles": 8364,
+      "max_weights": 1,
+      "custom_normals": false,
+      "zero_normals": 0
+    },
+    "05 | Breaker": {
+      "points": 3604,
+      "triangles": 7180,
+      "max_weights": 1,
+      "custom_normals": false,
+      "zero_normals": 0
+    },
+    "06 | Sternum and neck": {
+      "points": 612,
+      "triangles": 1220,
+      "max_weights": 3,
+      "custom_normals": false,
+      "zero_normals": 0
+    },
+    "07 | Jersey": {
+      "points": 230,
+      "triangles": 392,
+      "max_weights": 2,
+      "custom_normals": false,
+      "zero_normals": 0
+    },
+    "08 | Coverall - yoke and sleeves": {
+      "points": 6785,
+      "triangles": 12686,
+      "max_weights": 4,
+      "custom_normals": false,
+      "zero_normals": 0
+    },
+    "09 | Deltoid - brachialis .R": {
+      "points": 770,
+      "triangles": 1536,
+      "max_weights": 2,
+      "custom_normals": false,
+      "zero_normals": 0
+    },
+    "09 | Deltoid - brachialis .L": {
+      "points": 770,
+      "triangles": 1536,
+      "max_weights": 2,
+      "custom_normals": false,
+      "zero_normals": 0
+    },
+    "10 | Pull tab": {
+      "points": 60,
+      "triangles": 104,
+      "max_weights": 1,
+      "custom_normals": false,
+      "zero_normals": 0
+    },
+    "11 | Overalls - saddle and legs": {
+      "points": 4755,
+      "triangles": 9396,
+      "max_weights": 3,
+      "custom_normals": false,
+      "zero_normals": 0
+    },
+    "12 | Bellows .R": {
+      "points": 532,
+      "triangles": 928,
+      "max_weights": 1,
+      "custom_normals": false,
+      "zero_normals": 0
+    },
+    "12 | Bellows .L": {
+      "points": 484,
+      "triangles": 840,
+      "max_weights": 1,
+      "custom_normals": false,
+      "zero_normals": 0
+    },
+    "13 | Belt": {
+      "points": 1094,
+      "triangles": 2132,
+      "max_weights": 1,
+      "custom_normals": false,
+      "zero_normals": 0
+    },
+    "14 | Steel toe .R": {
+      "points": 2954,
+      "triangles": 5652,
+      "max_weights": 2,
+      "custom_normals": false,
+      "zero_normals": 0
+    },
+    "14 | Steel toe .L": {
+      "points": 2954,
+      "triangles": 5652,
+      "max_weights": 2,
+      "custom_normals": false,
+      "zero_normals": 0
+    },
+    "15 | Pressure casing": {
+      "points": 2508,
+      "triangles": 4596,
+      "max_weights": 1,
+      "custom_normals": false,
+      "zero_normals": 0
+    },
+    "16 | Hydraulic return": {
+      "points": 1125,
+      "triangles": 2242,
+      "max_weights": 2,
+      "custom_normals": false,
+      "zero_normals": 0
+    },
+    "17 | Eight ounce impact": {
+      "points": 4548,
+      "triangles": 8960,
+      "max_weights": 1,
+      "custom_normals": false,
+      "zero_normals": 0
+    },
+    "18 | Courier mitt": {
+      "points": 2848,
+      "triangles": 5608,
+      "max_weights": 3,
+      "custom_normals": false,
+      "zero_normals": 0
+    },
+    "19 | Express harness": {
+      "points": 872,
+      "triangles": 1564,
+      "max_weights": 3,
+      "custom_normals": false,
+      "zero_normals": 0
+    },
+    "20 | Ticket and sleeve cloth": {
+      "points": 865,
+      "triangles": 1616,
+      "max_weights": 3,
+      "custom_normals": false,
+      "zero_normals": 0
+    },
+    "21 | Dispatch set": {
+      "points": 431,
+      "triangles": 786,
+      "max_weights": 1,
+      "custom_normals": false,
+      "zero_normals": 0
+    },
+    "22 | Cargo rack": {
+      "points": 2116,
+      "triangles": 3848,
+      "max_weights": 1,
+      "custom_normals": false,
+      "zero_normals": 0
+    }
+  },
+  "blink": [
+    {
+      "side": ".R",
+      "blink": 0,
+      "tilt": 0,
+      "pan": 0,
+      "points": 316,
+      "uncovered": 299
+    },
+    {
+      "side": ".L",
+      "blink": 0,
+      "tilt": 0,
+      "pan": 0,
+      "points": 316,
+      "uncovered": 299
+    },
+    {
+      "side": ".R",
+      "blink": 1,
+      "tilt": 0,
+      "pan": 0,
+      "points": 316,
+      "uncovered": 0
+    },
+    {
+      "side": ".L",
+      "blink": 1,
+      "tilt": 0,
+      "pan": 0,
+      "points": 316,
+      "uncovered": 0
+    },
+    {
+      "side": ".R",
+      "blink": 1,
+      "tilt": 0.24,
+      "pan": 0.25,
+      "points": 316,
+      "uncovered": 0
+    },
+    {
+      "side": ".L",
+      "blink": 1,
+      "tilt": 0.24,
+      "pan": 0.25,
+      "points": 316,
+      "uncovered": 0
+    },
+    {
+      "side": ".R",
+      "blink": 1,
+      "tilt": -0.24,
+      "pan": -0.25,
+      "points": 316,
+      "uncovered": 0
+    },
+    {
+      "side": ".L",
+      "blink": 1,
+      "tilt": -0.24,
+      "pan": -0.25,
+      "points": 316,
+      "uncovered": 0
+    },
+    {
+      "side": ".R",
+      "blink": 1,
+      "tilt": 0.24,
+      "pan": -0.25,
+      "points": 316,
+      "uncovered": 0
+    },
+    {
+      "side": ".L",
+      "blink": 1,
+      "tilt": 0.24,
+      "pan": -0.25,
+      "points": 316,
+      "uncovered": 0
+    },
+    {
+      "side": ".R",
+      "blink": 1,
+      "tilt": -0.24,
+      "pan": 0.25,
+      "points": 316,
+      "uncovered": 0
+    },
+    {
+      "side": ".L",
+      "blink": 1,
+      "tilt": -0.24,
+      "pan": 0.25,
+      "points": 316,
+      "uncovered": 0
+    }
+  ],
+  "oath.glb": "c467f9ad91d2ee97e418fae4c465731463497e5d6d9d68e4f71ccc61044771a0",
+  "oath.blend": "19751e94022a35d8fa7bc0c0e3ab22a7db4e653561170ad763b35be635393b07"
+}

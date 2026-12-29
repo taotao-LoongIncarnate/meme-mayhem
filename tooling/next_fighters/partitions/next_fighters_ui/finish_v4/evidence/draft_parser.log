@@ -1,0 +1,28 @@
+[serial] waiting pid=30620 headless 0s free/commit_left=2182/2030MiB need=1792/1536 v2=6
+[serial] waiting pid=30620 headless 30s free/commit_left=1827/1697MiB need=1792/1536 v2=7
+[serial] waiting pid=30620 headless 61s free/commit_left=1926/1751MiB need=1792/1536 v2=7
+[serial] waiting pid=30620 headless 91s free/commit_left=2196/1917MiB need=1792/1536 v2=7
+[serial] waiting pid=30620 headless 121s free/commit_left=2146/1863MiB need=1792/1536 v2=7
+[serial] waiting pid=30620 headless 151s free/commit_left=2122/1869MiB need=1792/1536 v2=7
+[serial] waiting pid=30620 headless 181s free/commit_left=2204/1942MiB need=1792/1536 v2=7
+[serial] waiting pid=30620 headless 211s free/commit_left=2265/2026MiB need=1792/1536 v2=7
+[serial] waiting pid=30620 headless 242s free/commit_left=2023/1786MiB need=1792/1536 v2=7
+[serial] waiting pid=30620 headless 272s free/commit_left=2143/1909MiB need=1792/1536 v2=7
+[serial] waiting pid=30620 headless 302s free/commit_left=2135/1934MiB need=1792/1536 v2=7
+[serial] waiting pid=30620 headless 332s free/commit_left=2779/2600MiB need=1792/1536 v2=6
+[serial] waiting pid=30620 headless 362s free/commit_left=2707/2560MiB need=1792/1536 v2=5
+[serial] waiting pid=30620 headless 392s free/commit_left=2828/2659MiB need=1792/1536 v2=5
+[serial] waiting pid=30620 headless 422s free/commit_left=2604/2424MiB need=1792/1536 v2=5
+[serial] waiting pid=30620 headless 452s free/commit_left=2580/2392MiB need=1792/1536 v2=5
+[serial] waiting pid=30620 headless 482s free/commit_left=2323/2208MiB need=1792/1536 v2=6
+[serial] waiting pid=30620 headless 512s free/commit_left=2649/2478MiB need=1792/1536 v2=7
+[serial] start pid=30620 headless waited=527.1s free=2470MiB commit_headroom=2357MiB need=1792/1536
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+SCRIPT ERROR: Parse Error: Cannot infer the type of "a" variable because the value doesn't have a set type.
+   at: GDScript::reload (res://probe.gd:38)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "b" variable because the value doesn't have a set type.
+   at: GDScript::reload (res://probe.gd:39)
+ERROR: Failed to load script "res://probe.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:50)
+[serial] exit=1 direct_peak_ws=8MiB direct_peak_commit=2MiB

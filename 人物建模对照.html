@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' file:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>人物建模对照 · 全明星大乱斗</title>
+<style>
+:root{--bg:#111920;--navy:#1e2a36;--muted:#bcCAD4;--fg:#f8f7f0;--line:#394856;--gold:#ffb07a;--blue:#83e7d1;--cream:#f2efe7;--ink:#1b2830}
+*{box-sizing:border-box}body{margin:0;font:16px/1.7 "Microsoft YaHei UI","PingFang SC",system-ui,sans-serif;background:var(--bg);color:var(--fg);overflow-wrap:anywhere}
+html{scroll-padding-top:14px}a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
+button,input{color:inherit;font:inherit}button,summary{cursor:pointer}button{background:transparent;border:0}button:hover{filter:brightness(1.12);text-decoration:underline;text-underline-offset:5px}
+:focus-visible{outline:3px solid #4599ff;outline-offset:4px}button:focus-visible{outline-offset:-3px}
+img{display:block;width:100%;height:auto}h1,h2,h3,h4,p,figure{margin:0}h1,h2,h3,h4{line-height:1.25;text-wrap:balance}
+h1{font-size:clamp(38px,4.2vw,64px);letter-spacing:-.043em}h2{font-size:clamp(26px,2.5vw,38px);letter-spacing:-.025em}h3{font-size:21px}h4{font-size:17px}
+p+p{margin-top:9px}.wrap{width:min(1280px,92%);margin:auto}
+[hidden]{display:none!important}.row,.nav,.controls,.bar,.links,.actions,.title,.fileline{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px}.bar,.title,.nav,.fileline{justify-content:space-between}
+.nav{padding:18px 0;border-bottom:1px solid var(--line)}.nav a{text-decoration:none}.nav a:hover{color:var(--gold)}
+.brand{font-size:19px;font-weight:900;letter-spacing:.03em}.brand:before{display:inline-block;content:"";width:25px;height:16px;background:repeating-linear-gradient(90deg,var(--gold) 0 5px,transparent 5px 8px);margin-right:10px;transform:skew(-18deg)}
+.nav .links{font-size:14px;gap:8px clamp(16px,2.4vw,34px)}.nav .links a:first-child{color:var(--blue);font-weight:bold}
+.hero{background:radial-gradient(ellipse at 70% 12%,#293a4a,transparent 64%)}.lead{display:grid;grid-template-columns:minmax(0,36fr) minmax(0,64fr);gap:4%;align-items:center;padding:32px 0 40px}
+.kicker,.serial,.rev{font:700 13px/1.6 Consolas,"Microsoft YaHei",monospace;letter-spacing:.095em}
+.kicker{display:block;color:var(--blue);margin-bottom:14px}.serial{display:block;color:#8d3a12;margin-bottom:7px}
+h1 span{color:var(--gold)}.desc{font-size:clamp(16px,1.26vw,19px);margin:18px 0;max-width:26em;color:#ebeff3}
+.actions{gap:10px}.cta,.secondary,.file{display:inline-flex;align-items:center;justify-content:center;gap:14px;font-weight:800;font-size:15px;text-decoration:none;min-height:46px;padding:10px 16px;border-radius:5px}.cta,.file{background:var(--blue);color:#122329}.cta:hover,.file:hover{background:#b7ffee}.secondary{border:1px solid #788d9b}.secondary:hover{border-color:white}
+.peek{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:24px 0 8px;max-width:370px}.peek a{text-decoration:none;font:bold 14px/1.6 system-ui;letter-spacing:.01em;color:#e5edf4}.peek img{border:1px solid #42515f;border-radius:6px;margin-bottom:4px}.peek a:hover img{border-color:var(--blue)}
+.small,small,figcaption,.note{font-size:14px;line-height:1.65;color:var(--muted)}
+.plate{min-width:0}.plate .bar{margin-bottom:9px}.plate .bar>strong{font-size:15px}
+.controls{gap:4px;background:#0c1219;padding:4px;border-radius:6px}
+.controls button{padding:8px 15px;min-height:40px;border-radius:4px;font-weight:bold;font-size:14px;color:#d2dce5}
+.controls [aria-pressed=true]{background:var(--blue);color:#10282a}
+.print{position:relative;display:block;overflow:hidden;background:#4c5661;border-radius:7px}
+.print:after{position:absolute;content:"";top:50%;height:1px;background:#fff5;left:0;right:0}
+.print img{aspect-ratio:1038/828;object-fit:contain}
+.rev{position:absolute;left:10px;top:10px;background:#13222deb;padding:3px 9px;border-radius:3px;color:var(--gold);letter-spacing:.04em}
+.rev.new{top:calc(50% + 10px);color:var(--blue)}
+.plate figcaption{margin-top:9px}.plate figcaption a{color:#fff}.plate .small{font-size:13px}
+.unit{padding:clamp(36px,4.7vw,68px) 0}.title{margin-bottom:24px;gap:14px}.title p{max-width:35em;color:var(--muted);font-size:15px}
+.paper{background:var(--cream);color:var(--ink)}.paper .title p,.paper figcaption,.paper .note,.paper .small{color:#50585c}
+.paper .controls{background:#dfded7}.paper .controls button{color:#2a3b40}.paper .controls [aria-pressed=true]{background:#173f40;color:white}
+.two,.three,.four,.case,.study,.kit{display:grid;gap:18px}.two{grid-template-columns:repeat(2,minmax(0,1fr))}.three{grid-template-columns:repeat(3,minmax(0,1fr))}.four{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.case{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;margin-bottom:24px}.case h3{margin-bottom:9px}
+.panel{padding:18px 0 0}.panel+.panel{margin-top:20px}.panel h3{font-size:18px;margin-bottom:9px}.panel .note{margin:15px 0}
+.panel img{background:white;border:1px solid #cbd2cf;border-radius:5px}.panel figcaption,.study figcaption,.three figcaption,.two figcaption{padding-top:8px}.panel h4{font-size:15px;margin-bottom:8px}
+.caption{margin-top:16px;border-left:4px solid #328376;padding:4px 0 4px 16px;max-width:75em;font-size:15px}.caption strong{color:#006658}
+.jump{display:flex;gap:10px 24px;flex-wrap:wrap;font-size:14px;font-weight:700;margin-top:19px}.jump a{color:var(--blue)}.paper .jump a{color:#145958}
+.pro{display:flex;flex-direction:column;background:#1c2833;border:1px solid #374857;border-radius:8px;overflow:hidden}
+.pro .text{padding:16px;flex-grow:1;display:flex;flex-direction:column}.pro img{aspect-ratio:1;object-fit:contain;background:#1e2a36}
+.pro h3{font-size:23px;margin-bottom:6px}.pro p{font-size:14px;line-height:1.6}.pro .what{font-weight:bold;color:var(--blue);margin-bottom:6px}
+.pro .author{padding:14px 0 10px;margin-top:auto;font-size:13px;color:var(--muted)}.pro .fileline{font-size:13px;margin:5px 0 12px}
+.pro .file{font-size:14px;min-height:42px;padding:8px 5px}
+.copy{font-size:13px;padding:7px 0;color:#c9dce4;text-align:left}
+.notice{border-left:3px solid var(--gold);margin:22px 0 16px;padding-left:14px;font-size:15px;color:#d7dee3}.notice strong{color:var(--gold)}
+.path input{width:100%;font:14px/1.6 Consolas,monospace;padding:10px;background:#26323f;border:1px solid #82929c}.path output{font-size:14px;color:var(--blue)}
+details{padding:12px 0}summary{font-weight:700}details .note{margin:9px 0}.credits{border-top:1px solid var(--line);margin-top:22px}
+.study{grid-template-columns:minmax(0,30fr) minmax(0,70fr);align-items:center;gap:30px;padding:24px 0;border-top:1px solid #c6c8c2}
+.study h3{margin-bottom:10px}.study p{font-size:15px;line-height:1.8}.study img,.museum img,.pose img{border-radius:5px}.study img{aspect-ratio:1;object-fit:contain;background:#1e2a36}
+.study .three{gap:10px}.study .three figcaption{font-size:13px}.study .jump{margin-top:10px;gap:6px 16px}.studio .title{margin-bottom:28px}
+.pose img{aspect-ratio:1;object-fit:contain;background:#202c37}.pose strong,.museum strong{display:block;color:var(--fg);font-size:17px;margin-bottom:4px}
+.museum{margin-top:30px;border-top:1px solid var(--line);padding-top:26px}.museum .two{margin-top:14px}
+.kit{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}.kit article{border-top:1px solid #c5c8c3;padding-top:20px}.kit p{font-size:15px;margin-top:8px}
+footer{padding:22px 0;font-size:14px;color:var(--muted)}
+dialog{width:min(1140px,96vw);margin:auto;padding:14px;background:#18242f;color:white;border:1px solid #6b7a8e;border-radius:9px}dialog::backdrop{background:#07111be8}
+dialog .bar{margin-bottom:12px}dialog button{background:var(--blue);color:#10282a;padding:7px 17px;font-weight:bold;border-radius:4px}
+dialog img{object-fit:contain;max-height:74vh}dialog .links{font-size:14px}
+@media(min-width:1000px) and (max-height:825px){.plate{width:min(100%,max(570px,calc((100vh - 178px)*1.25)));justify-self:center}.lead{padding-block:20px 28px}.peek{margin-top:16px}h1{font-size:clamp(40px,4vw,54px)}}
+@media(max-width:1000px){.lead{gap:3%;grid-template-columns:minmax(0,38fr) minmax(0,62fr)}.four{grid-template-columns:1fr 1fr}.pro{display:grid;grid-template-columns:37% 1fr;align-items:start}.pro .text{padding:13px}.pro .author{margin-top:3px}.pro img{border-radius:6px}.study{grid-template-columns:1fr;gap:15px}.peek{margin-top:16px}.plate .bar{gap:6px}.plate .controls button{padding:7px 10px}.desc{font-size:16px}}
+@media(max-width:820px){.lead{grid-template-columns:1fr;gap:18px;padding-top:24px}.copyblock{display:contents}.lead h1{font-size:clamp(29px,6vw,44px)}h1 br{display:none}.lead .kicker{margin-bottom:-11px}.lead .desc{margin:-6px 0 0;max-width:100%}.plate{grid-row:4}.lead .actions{grid-row:5}.peek{max-width:none;margin:0;gap:12px}.lead .small{margin-top:-9px}.plate .small{margin:0}.case{grid-template-columns:1fr;gap:16px}.pro{display:flex;align-items:stretch}.pro .text{padding:14px}.pro .author{margin-top:auto}.controls button{padding:7px 10px}.nav{padding-block:13px}.title{align-items:start}.four{gap:12px}.pro .fileline{gap:8px}.kit{grid-template-columns:1fr;gap:24px}}
+@media(max-width:570px){.nav .links{gap:5px 16px;font-size:13px}.lead{gap:16px}.rev{font-size:11px;left:5px;top:5px;padding:1px 6px}.rev.new{top:calc(50% + 5px)}.plate .controls button{padding:6px 9px}.plate .bar>strong{font-size:14px}.actions a{font-size:14px;padding:9px 13px}.plate figcaption{font-size:13px}
+.two{grid-template-columns:1fr}.two,.three{gap:14px}.pose .three{grid-template-columns:1fr 1fr}.pose figure:first-child{grid-column:1/-1}.pose figure:first-child img{max-height:280px}.study .three{gap:6px}.study .three figcaption{font-size:12px}.four{grid-template-columns:1fr}.pro{display:grid;grid-template-columns:32% 1fr;align-items:start}.pro .text{padding:12px}.pro h3{font-size:21px}.pro .author{padding:10px 0 4px}.pro .copy{padding-bottom:2px}.controls{width:100%;gap:2px}.controls button{flex:1;padding:7px 3px;font-size:13px}.plate .controls{width:auto}.peek{gap:7px}.panel{padding-top:12px}.title{margin-bottom:17px}.study{padding:21px 0}.jump{gap:10px 15px}}
+@media(max-width:360px){.pro{grid-template-columns:27% 1fr}.plate .controls{width:100%}.rev{font-size:10px}.peek a{font-size:13px}}
+@media print{figure[hidden],article[hidden]{display:block!important}.controls,.copy,.path,dialog{display:none!important}}
+.ankle .zoom{display:block;overflow:hidden;aspect-ratio:1;border-radius:5px}.ankle .zoom img{width:260%;max-width:none;position:relative;left:-84%;top:-139%}.ankle .zoom:focus-visible{outline-offset:2px}
+.pro,.pro .text,.study>*{min-width:0}.zoom{display:block}.pro .zoom:hover,.study .zoom:hover,.panel .zoom:hover{outline:2px solid #41bfa3;outline-offset:2px}.path{min-width:0}.path input{min-width:0}.rev{pointer-events:none}.pro .copy{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:820px){.lead .plate{grid-row:4;grid-column:1}.lead .actions{grid-column:1}.lead .small{margin-top:0}}
+.finish .title{margin-bottom:18px}.finish .title p{max-width:38em}.finish .files{display:flex;gap:10px 14px;align-items:center;flex-wrap:wrap;margin-top:18px}.finish .files .cta{background:#154c46;color:white}.finish .secondary{border-color:#738480}.finish .secondary:hover{border-color:#123e38}.finish .bar{margin-bottom:10px}.finish figure img{border-radius:6px}.finish figcaption{margin-top:8px}.finish .files a{font-size:14px}.finish .bar p{font-size:15px}.finish figure+figure{margin-top:16px}.finish figure[hidden]+figure{margin-top:0}.stage{margin-top:14px;font-size:14px;color:var(--blue);font-weight:700}.stage a{display:inline-block;padding:5px 0}.finish .caption{margin-top:22px}
+@media(max-width:820px){.lead .stage{grid-row:6;margin-top:-10px}}
+.now{border-top:1px solid var(--line)}.now .kit{margin-top:20px}.now .kit article{border-color:var(--line)}.now .choices{width:fit-content;margin-bottom:16px;gap:6px}.match .zoom img{border-radius:6px;background:#1e2a36;aspect-ratio:1;object-fit:contain}.match .zoom:hover{outline:2px solid var(--blue)}.match figcaption{margin:8px 0;font-size:15px;font-weight:700}.match figure:first-child figcaption{color:var(--gold)}.match figure:nth-child(2) figcaption{color:var(--blue)}.match p{max-width:62em;margin:7px 0}.match+.match{margin-top:26px}.match[hidden]+.match{margin-top:0}.hero .plate #intro-compare img{border:1px solid #3f5366;border-radius:6px}.hero .plate .jump{margin-top:8px}.hero .plate .jump a{color:var(--blue)}.plate .controls{max-width:100%}.versionline{color:#d4dfe6;font-size:14px;margin-top:8px}.lead .stage{margin-top:10px}.lead .peek{margin-top:16px}
+@media(max-width:820px){.lead .versionline{margin:0}.lead .peek{margin-top:0}.lead .stage{margin:0}.hero .plate #intro-compare img{width:100%}}
+@media(max-width:570px){.choices.controls{width:100%}.choices button{flex:1 1 29%}.match .three{gap:6px}.match figcaption{font-size:12px}.match p{font-size:15px}.hero .plate .controls{width:100%}.hero .plate .jump{gap:6px 14px}.nav .links{gap:4px 12px}}
+.update{border-top:1px solid var(--line)}.update .title{gap:12px}.update .two{align-items:start;gap:24px}.update article .two{gap:9px}.update article p,.eyetext{font-size:16px;color:#dbe4eb;margin:12px 0 18px}.update figure img{border-radius:6px}.update figcaption{margin-top:8px}.update .notice{margin-bottom:0}.update .notice a,.eyetext a{color:var(--blue)}.eyeplates{grid-template-columns:1.26fr 1fr}.eyeplates img{background:#15212e;object-fit:contain}.update .zoom:hover{outline:2px solid var(--blue)}
+@media(max-width:820px){.update>.two{grid-template-columns:1fr}.update article .two{grid-template-columns:1fr 1fr}.update .title .cta{font-size:14px}.nav .links{gap:8px 16px}}
+.hero .plate #snow-detail img{border:1px solid #3f5366;border-radius:6px}.hero .plate .controls button{padding-inline:12px}.hero .plate .bar{gap:6px}.hero .plate .jump{gap:6px 18px}
+@media(max-width:1000px){.hero .plate .controls button{padding-inline:9px}.hero .plate .controls{width:100%}.hero .plate .controls button{flex:1}}
+@media(max-width:570px){.hero .plate .controls button{font-size:13px;padding-inline:2px}.hero .plate .bar>strong{display:none}}
+.stance-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.stance-grid figcaption{text-align:center}.stance-grid img,.evidence-pair img{width:100%;height:auto}.stance-grid+.jump,.evidence-pair+.jump,#pose-key .jump{margin-top:14px}#pose-key figure{max-width:960px;margin:auto}#body-study .match a{color:var(--blue)}#body-study .three{gap:12px}#finger-study .evidence-pair{gap:20px}
+@media(max-width:700px){.stance-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#body-study .choices button,#finger-study .choices button{flex:1 1 43%;padding-inline:5px}#body-study .three{gap:5px}#body-study .three figcaption,.stance-grid figcaption{font-size:12px}#finger-study .evidence-pair{grid-template-columns:1fr}}
+</style></head>
+<body id="top">
+<header class="wrap nav"><a class="brand" href="#top">人物建模对照</a><nav class="links" aria-label="本页目录"><a href="双人试玩.html">双人试玩 ↗</a><a href="art/playable/review/studio_detail/index.html">细分近景 ↗</a><a href="#files">四份原件</a><a href="tooling/next_fighters/sculpt_handoff/index.html">04 与 14 ↗</a><a href="tooling/next_fighters/v12_handoff/index.html">双人模型 ↗</a><a href="#latest">局部对照</a><a href="#finger-study">粘指与凹陷</a><a href="#museum">馆藏手部</a><a href="#tools">独立复审</a></nav></header>
+<main>
+
+<section class="hero"><div class="wrap lead">
+<div class="copyblock"><div class="kicker">SNOW　/　回响 1.2　·　同机位近景</div>
+<h1>先看体积，<br><span>再看细分</span></h1>
+<p class="desc">左栏里，Snow 的下眼睑已经托住眼球，颧面有转折，拇指根也有厚度。中栏做了二级细分，原来的折面变得平滑。再看右栏回响，沿着镜框找下睑到脸颊的过渡。</p>
+<div class="actions"><a class="cta" href="art/playable/review/studio_detail/index.html">滑动对照 · 三个机位 ↗</a><a class="secondary" href="#files">四份原件 ↓</a></div>
+<p class="stage"><a href="art/playable/review/v12/index.html">新旧实模与专业参考 · 三栏对读 ↗</a></p>
+<p class="versionline">右栏是回响 1.2。<a href="#game">看 2b866e6d 游戏实帧 ↓</a>　<a href="#body-study">全身与屈膝补形 ↓</a></p>
+<div class="peek"><a href="#snow"><img src="art/playable/review/pro_reference/images/snow-face.png" width="408" height="408" alt="">Snow</a><a href="#rain"><img src="art/playable/review/pro_reference/images/rain-face.png" width="408" height="408" alt="">Rain</a><a href="#ellie"><img src="art/playable/review/pro_reference/images/ellie-face.png" width="408" height="408" alt="">Ellie</a><a href="#einar"><img src="art/playable/review/einar/images/einar-face.png" width="408" height="408" alt="">Einar</a></div>
+<p class="small">Blender Studio　/　静态网格研究图</p>
+</div>
+<div class="plate">
+<div class="bar"><strong>局部对照</strong><div role="group" class="controls" aria-label="细分近景与 04 号手部修复" hidden><button aria-controls="snow-detail" aria-pressed="true">细分前后</button><button aria-controls="intro-compare" aria-pressed="false">04 松拳</button><button aria-controls="left" aria-pressed="false">左手修复</button><button aria-controls="right" aria-pressed="false">右手修复</button></div></div>
+<figure id="snow-detail"><a class="zoom" href="art/playable/review/studio_detail/compare.png"><img fetchpriority="high" decoding="async" width="1440" height="1116" src="art/playable/review/studio_detail/compare.png" alt="同机位下的眼颊和右掌，左为 Snow 控制网格，中为二级细分，右为回响实际导出模型"></a>
+<figcaption>Snow 的头部皮肤、眉和右手均用原模型自带的修改器实际计算到二级。眼球单件用相同参数的多边形副本试算。</figcaption>
+<div class="jump"><a href="art/playable/review/studio_detail/compare.png">高清原图 ↗</a><a href="art/playable/review/studio_detail/index.html">叠图与深度曲线 ↗</a></div></figure>
+<figure id="intro-compare"><a class="zoom" href="art/playable/review/v12/compare.png"><img loading="lazy" width="1512" height="896" src="art/playable/review/v12/compare.png" alt="04 号左前手旧版与特写版、Snow 左拳和 04 指尖截面"></a>
+<figcaption>04 号跑步时握得松，Snow 握得紧，右栏只参考拇指横压。左、中两栏对比可见指尖已分开。本轮只改右手，左手沿用图中结果。</figcaption>
+<div class="jump"><a href="art/playable/review/v12/cuts.png">看左手两层截面 ↗</a><a href="art/playable/review/v12/compare.png">看三栏原图 ↗</a></div></figure>
+<figure id="left">
+<a class="print zoom" href="art/maquette_refinements/04_hands/wrist/material_L.png"><img loading="lazy" src="art/maquette_refinements/04_hands/wrist/material_L.png" width="1038" height="828" alt="左前手松拳，三个角度，上排旧版 3a026064，下排分指版 2d342dd7"><span class="rev">旧版</span><span class="rev new">分指版</span></a>
+<figcaption class="bar"><span>旧版 3a026064 → 分指版 2d342dd7 · 左手</span><a href="art/maquette_refinements/04_hands/wrist/material_L.png">打开原图 ↗</a></figcaption></figure><figure id="right">
+<a class="print zoom" href="art/maquette_refinements/04_hands/wrist/material_R.png"><img loading="lazy" src="art/maquette_refinements/04_hands/wrist/material_R.png" width="1038" height="828" alt="右后手张掌，三个角度，上排旧版 3a026064，下排分指版 2d342dd7"><span class="rev">旧版</span><span class="rev new">分指版</span></a>
+<figcaption class="bar"><span>旧版 3a026064 → 分指版 2d342dd7 · 右手</span><a href="art/maquette_refinements/04_hands/wrist/material_R.png">打开原图 ↗</a></figcaption></figure>
+</div></div></section>
+<section class="wrap unit now update" id="body-study">
+<div class="title"><div><span class="kicker">全身基础　/　2b866e6d · 形体对照</span><h2>屈膝时，裤腿和靴口还分得开吗？</h2></div><a class="cta" href="art/playable/review/full_motion/index.html#compare">切换六个视角 ↗</a></div>
+<p class="eyetext">先看肩、胯和支撑脚，再顺着裤缝看膝窝。以下是几何投影。Rain 和 Ellie 供观察衣物的厚度与分层，动作变化请对照同一角色。</p>
+<div role="group" class="controls choices" aria-label="全身与局部对照" hidden><button aria-controls="pose-full" aria-pressed="true">全身重心</button><button aria-controls="pose-leg" aria-pressed="false">誓约 · 靴口</button><button aria-controls="pose-hip" aria-pressed="false">回响 · 后袋</button><button aria-controls="pose-key" aria-pressed="false">屈膝补形 · 离线试验</button></div>
+<article id="pose-full" class="stance"><div class="stance-grid">
+<figure><a class="zoom" href="art/playable/review/full_motion/tiles/oath-rest-all.png"><img loading="lazy" decoding="async" src="art/playable/review/full_motion/tiles/oath-rest-all.png" alt="誓约 · 静置"></a><figcaption>誓约 · 静置</figcaption></figure>
+<figure><a class="zoom" href="art/playable/review/full_motion/tiles/oath-894-all.png"><img loading="lazy" decoding="async" src="art/playable/review/full_motion/tiles/oath-894-all.png" alt="格挡 · 第 894 步"></a><figcaption>格挡 · 第 894 步</figcaption></figure>
+<figure><a class="zoom" href="art/playable/review/full_motion/tiles/echo-rest-all.png"><img loading="lazy" decoding="async" src="art/playable/review/full_motion/tiles/echo-rest-all.png" alt="回响 · 静置"></a><figcaption>回响 · 静置</figcaption></figure>
+<figure><a class="zoom" href="art/playable/review/full_motion/recall/echo-162-all.png"><img loading="lazy" decoding="async" src="art/playable/review/full_motion/recall/echo-162-all.png" alt="召回 · 第 162 步"></a><figcaption>召回 · 第 162 步</figcaption></figure>
+</div><div class="jump"><a href="art/playable/review/full_motion/oath.png">誓约与专业参考 · 全图</a><a href="art/playable/review/full_motion/echo.png">回响与专业参考 · 全图</a><a href="art/playable/review/full_motion/index.html#recall">手腿交叠逐步看</a></div></article>
+<article id="pose-leg" class="match"><div class="three"><figure><a class="zoom" href="art/playable/review/full_motion/tiles/rain-leg.png"><img loading="lazy" decoding="async" src="art/playable/review/full_motion/tiles/rain-leg.png" alt="Rain · 专业参考"></a><figcaption>Rain · 专业参考</figcaption></figure><figure><a class="zoom" href="art/playable/review/full_motion/tiles/oath-rest-leg.png"><img loading="lazy" decoding="async" src="art/playable/review/full_motion/tiles/oath-rest-leg.png" alt="誓约 · 静置"></a><figcaption>誓约 · 静置</figcaption></figure><figure><a class="zoom" href="art/playable/review/full_motion/tiles/oath-894-leg.png"><img loading="lazy" decoding="async" src="art/playable/review/full_motion/tiles/oath-894-leg.png" alt="格挡 · 第 894 步"></a><figcaption>格挡 · 第 894 步</figcaption></figure></div>
+<p>从右靴上缘沿裤缝往上看。格挡时膝窝突然内收，裤管堆到靴口，鞋带上方的层次变浅。<a href="art/playable/review/full_motion/index.html#strain">看右胫与靴口的定位</a></p></article>
+<article id="pose-hip" class="match"><div class="three"><figure><a class="zoom" href="art/playable/review/full_motion/tiles/ellie-hip.png"><img loading="lazy" decoding="async" src="art/playable/review/full_motion/tiles/ellie-hip.png" alt="Ellie · 专业参考"></a><figcaption>Ellie · 专业参考</figcaption></figure><figure><a class="zoom" href="art/playable/review/full_motion/tiles/echo-rest-hip.png"><img loading="lazy" decoding="async" src="art/playable/review/full_motion/tiles/echo-rest-hip.png" alt="回响 · 静置"></a><figcaption>回响 · 静置</figcaption></figure><figure><a class="zoom" href="art/playable/review/full_motion/recall/echo-162-hip.png"><img loading="lazy" decoding="async" src="art/playable/review/full_motion/recall/echo-162-hip.png" alt="召回 · 第 162 步"></a><figcaption>召回 · 第 162 步</figcaption></figure></div>
+<p>先记住右后袋的底角，再看屈身后它怎样随大腿下卷。裤腿侧缝在膝后折回，袋布也被拉长。<a href="art/playable/review/full_motion/index.html#strain">看后袋与髋部折线</a></p></article>
+<article id="pose-key"><h3>誓约 · 仅限 Blender 离线试形</h3>
+<p>上排是原版，下排是补形试验。看同一记重拳下的裤管和靴口。试验在四个留出的姿势中消除了下段裤面的自交，但后侧仍有短缝，鞋带也被遮住得更多。试玩仍用正式 1.2D。</p>
+<figure><a class="zoom" href="art/playable/review/corrective/oath/D-vs-keys-591.png"><img loading="lazy" decoding="async" src="art/playable/review/corrective/oath/D-vs-keys-591.png" alt="第 591 步重拳 · 上排原版，下排补形，四个角度"></a><figcaption>重拳 · 第 591 步，四个角度的离线几何投影。</figcaption></figure>
+<div class="jump"><a href="art/playable/review/corrective/oath/D-vs-keys-894.png">第 894 步 · 格挡补形</a><a href="art/playable/review/corrective/oath/index.html">试验图集与留出姿势</a><a href="art/playable/review/corrective/oath/OathD-anglekeys.blend">下载试验工程 .blend</a><a href="art/playable/review/corrective/oath/HANDOFF.md">操作与复现</a></div></article>
+</section>
+<section class="wrap unit update" id="selected">
+<div class="title"><div><span class="kicker">静态手办　/　当前首选</span><h2>指节收细，掌心展开</h2></div><a class="cta" href="tooling/next_fighters/sculpt_handoff/index.html">04 与 14 · 取用首选文件 ↗</a></div>
+<div class="two">
+<article><h3>04　博尔特 · 右后手</h3>
+<p>四根长指的中段都收细了。指根仍偏圆，小指末节还能看出折角。左手没改，沿用已有的分指结果，腕侧仍有淡折。</p>
+<div class="two"><figure><a class="zoom" href="art/maquette_refinements/04_hands/wrist/closeup/knuckle/old-palm.png"><img loading="lazy" decoding="async" width="408" height="408" src="art/maquette_refinements/04_hands/wrist/closeup/knuckle/old-palm.png" alt="修前 · 774728c7"></a><figcaption>修前 · 774728c7</figcaption></figure><figure><a class="zoom" href="art/maquette_refinements/04_hands/wrist/closeup/knuckle/palm.png"><img loading="lazy" decoding="async" width="408" height="408" src="art/maquette_refinements/04_hands/wrist/closeup/knuckle/palm.png" alt="当前 · b51f875f"></a><figcaption>当前 · b51f875f</figcaption></figure></div>
+<div class="jump"><a href="tooling/next_fighters/sculpt_handoff/index.html#bolt">04 交接记录</a><a href="art/maquette_refinements/04_hands/wrist/closeup/knuckle/Bolt.glb">04 GLB</a><a href="art/maquette_refinements/04_hands/wrist/closeup/knuckle/Bolt.blend">04 .blend</a><a href="#closeup">左腕与甲缘历史</a></div></article>
+<article><h3>14　罗纳尔多 · V5 双手</h3>
+<p>旧版掌心挤在一起的深折舒展开了，虎口向腕侧过渡得更长。部分指缝底端仍尖，四根长指的中段也偏直。张手幅度有变化，不能只比缝宽。</p>
+<figure><a class="zoom" href="art/maquette_refinements/14/v5/Hand_Right.png"><img loading="lazy" decoding="async" width="2160" height="864" src="art/maquette_refinements/14/v5/Hand_Right.png" alt="右手 · 上排 V4B，下排 V5（fa527020）"></a><figcaption>右手 · 上排 V4B，下排 V5（fa527020）</figcaption></figure>
+<div class="jump"><a href="art/maquette_refinements/14/v5/Hand_Left.png">左手前后图</a><a href="tooling/next_fighters/sculpt_handoff/index.html#ronaldo">14 交接记录</a><a href="art/maquette_refinements/14/v5/Ronaldo.glb">14 GLB</a><a href="art/maquette_refinements/14/v5/Ronaldo.blend">14 .blend</a></div></article>
+</div>
+<p class="notice"><strong>网格封闭，手指也可能粘连。</strong> 旧版把相邻指腹粘成一块，表面依然可以封闭。要判断手指是否独立，需要看指端截面，再往掌心追到自然相接的指根。<a href="#cuts">看历史截面 ↓</a></p>
+
+</section>
+<section class="wrap unit now update" id="finger-study">
+<div class="title"><div><span class="kicker">静态手办　/　从灰模到截面</span><h2>有一道沟，手指就分开了吗？</h2></div><a class="cta" href="#cuts">看 04 号分指前后 ↓</a></div>
+<div role="group" class="controls choices" aria-label="手指与腕背实证" hidden><button aria-controls="fist-probe" aria-pressed="true">41 · 双拳粘连</button><button aria-controls="wrist-probe" aria-pressed="false">95 · 腕背凹陷</button></div>
+<article id="fist-probe"><h3>41　朴载相 · 双拳修订中</h3>
+<p>从灰模中间一列找中指和无名指，再看切面里两处黑点之间有没有空隙。两手弯曲中段各 15 条测线都连通，回卷端各有 14 条连通，部分指端仍有空隙。</p>
+<div class="two evidence-pair"><figure><a class="zoom" href="art/maquette_refinements/41/fists.png"><img loading="lazy" decoding="async" src="art/maquette_refinements/41/fists.png" alt="41 号双拳 · 多角度灰模"></a><figcaption>灰模 · 上排右手，下排左手。去掉指甲和刻线，看指侧有没有转折。</figcaption></figure><figure><a class="zoom" href="art/maquette_refinements/41/cuts.png"><img loading="lazy" decoding="async" src="art/maquette_refinements/41/cuts.png" alt="41 号双拳 · 截面"></a><figcaption>截面 · 蓝线是边界，红段是实体。两处黑点同在一段红线上，说明该处相连。</figcaption></figure></div>
+<div class="jump"><a href="art/maquette_refinements/41/README.md">41 双拳专项说明</a><a href="art/playable/review/fist_reference/index.html">Snow 握拳六视图</a><a href="#museum">两件馆藏手部</a></div></article>
+<article id="wrist-probe"><h3>95　葛优 · 腕背已修订</h3><p>旧版手腕上方先隆起又凹下，像多了一节关节。修订版让前臂沿扶手逐渐收窄，保留手掌下垂时掌侧的自然弯折。</p>
+<div class="two evidence-pair"><figure><a class="zoom" href="art/maquette_refinements/95_forearm/wrist.png"><img loading="lazy" decoding="async" src="art/maquette_refinements/95_forearm/wrist.png" alt="95 号腕背 · 原件及两次调整"></a><figcaption>近景 · 先看前臂上缘，再看腕背的横沟。</figcaption></figure><figure><a class="zoom" href="art/maquette_refinements/95_forearm/fit_audit.png"><img loading="lazy" decoding="async" src="art/maquette_refinements/95_forearm/fit_audit.png" alt="95 号前臂与扶手 · 纵切面"></a><figcaption>纵切面 · 沿肘、手腕和掌根核对扶手的位置。</figcaption></figure></div>
+<div class="jump"><a href="art/maquette_refinements/95_forearm/index.html">切换四个角度，比较修前修后 ↗</a><a href="art/maquette_refinements/95_forearm/GeYou.glb">95 GLB · 616692c2</a><a href="art/maquette_refinements/95_forearm/GeYou.blend">95 .blend</a><a href="art/maquette_refinements/visual_triage/README.md">16 件初查 · 含 95 修前单图</a></div></article>
+</section>
+<section id="lidfit" class="wrap unit update">
+<div class="title"><div><span class="kicker">誓约 1.2D　/　回响 1.2 掌垫版</span><h2>闭眼后，从斜下方再看一次</h2></div><a class="cta" href="tooling/next_fighters/v12_handoff/index.html">双人模型 · 取用首选文件 ↗</a></div>
+<p class="eyetext"><a href="art/playable/review/face_structure/index.html">专业眼口对读</a>用截面比较 Rain、Einar 和项目角色的眼睑与嘴唇。誓约 1.2C 的上睑下缘离眼白较远。转到斜下方，闭眼时还露出一线眼白。1.2D 调整了上睑，图中每对都是左 C、右 D。</p>
+<div class="two eyeplates">
+<figure><a class="zoom" href="art/playable/oath_v12/lidfit/closed.png"><img loading="lazy" decoding="async" width="1100" height="1020" src="art/playable/oath_v12/lidfit/closed.png" alt="全闭 · 看最后一排，左右转 58°、从下方仰看 32°。D 版在这个角度遮住了眼白。"></a><figcaption>全闭 · 看最后一排，左右转 58°、从下方仰看 32°。D 版在这个角度遮住了眼白。</figcaption></figure>
+<figure><a class="zoom" href="art/playable/oath_v12/lidfit/impact.png"><img loading="lazy" decoding="async" width="936" height="1112" src="art/playable/oath_v12/lidfit/impact.png" alt="受击 · 看第 487 步近侧右眼，D 版不再露白。远侧左眼被鼻梁遮挡，不能用这一格判断闭合。"></a><figcaption>受击 · 看第 487 步近侧右眼，D 版不再露白。远侧左眼被鼻梁遮挡，不能用这一格判断闭合。</figcaption></figure>
+</div>
+<p class="notice"><strong>斜下方仰看时，外观和内部要分开检查。</strong> 半闭抬眼时，上睑内缘与虹膜层仍有交叠。全闭时，抽查角度下不再露白，上下眼睑内部仍有重叠。抽查视角未见穿出眼皮。</p>
+<div class="jump"><a href="art/playable/oath_v12/lidfit/closed.png">闭眼原图</a><a href="art/playable/oath_v12/lidfit/impact.png">受击原图</a><a href="art/playable/oath_v12/lidfit/partial.png">半闭与抬眼</a><a href="art/playable/review/v12/index.html#eyes">切换完整角度</a><a href="tooling/next_fighters/v12_handoff/index.html#review">独立复审</a></div>
+<aside id="rooftop" class="notice"><strong>誓约 × 回响 · Impact 屋顶封面</strong>　Blender CPU 离线摆姿
+<figure style="max-width:960px;margin:16px auto"><a class="zoom" href="art/playable/impact_v12/Impact-v12D.png"><img loading="lazy" decoding="async" width="1600" height="800" src="art/playable/impact_v12/Impact-v12D-1600.jpg" alt="Impact 屋顶封面，誓约的红拳撞上回响的护盾，Blender 离线摆姿"></a><figcaption>沿用 2b866e6d 的誓约 1.2D 和回响 1.2，姿势、镜头和场景为封面单独制作。第 157 步的转腕问题仍在游戏中，下方可切到「远距格挡」查看。</figcaption></figure>
+<div class="jump"><a href="art/playable/impact_v12/Impact-v12D.png">Impact 原画 · 2560 × 1280</a><a href="art/playable/impact_v12/Impact-v12D.blend">可编辑工程 .blend</a><a href="art/playable/impact_v12/HANDOFF.md">交接与恢复</a></div>
+<details><summary>回看第一版屋顶摆姿 · Rooftop</summary><div class="jump"><a href="art/playable/rooftop_v12/Rooftop-v12D-1600.jpg">原版 Rooftop · 预览</a><a href="art/playable/rooftop_v12/Rooftop-v12D.png">原版高清图</a><a href="art/playable/rooftop_v12/Rooftop-v12D.blend">原版工程</a><a href="art/playable/rooftop_v12/README.md">原版说明</a></div></details></aside>
+</section>
+<section id="game" class="wrap unit update now"><div class="title"><div><span class="kicker">2b866e6d　/　游戏视口 · Godot CPU 软件渲染</span><h2>换到对战镜头，看手落在哪里</h2></div><a class="cta" href="双人试玩.html">试玩文件与操作 ↗</a></div>
+<p class="eyetext">这里与屋顶封面使用同一对模型。游戏按对战距离取景。先看格挡时红拳的朝向，再看回响反击时的腋下。点击按钮或聚焦后用左右键换图。</p>
+<div role="group" class="controls choices" aria-label="切换游戏实帧" hidden><button aria-controls="game-opening" aria-pressed="true">开场</button><button aria-controls="game-guard" aria-pressed="false">远距格挡</button><button aria-controls="game-counter" aria-pressed="false">对空反击</button></div>
+<figure id="game-opening" style="max-width:960px;margin:16px auto"><a class="zoom" href="candidates/2b866e6d/evidence/opening.png"><img loading="lazy" decoding="async" width="1280" height="720" src="candidates/2b866e6d/evidence/opening.png" alt="开场 · 满血对峙。看两人的站姿和起手距离。"></a><figcaption>第 64 步 · 满血对峙。看两人的站姿和起手距离。</figcaption></figure>
+<figure id="game-guard" style="max-width:960px;margin:16px auto"><a class="zoom" href="candidates/2b866e6d/evidence/guard.png"><img loading="lazy" decoding="async" width="1280" height="720" src="candidates/2b866e6d/evidence/guard.png" alt="远距格挡 · 回响挡下强化攻击，体力剩 98。红拳朝向还需调整。"></a><figcaption>第 157 步 · 回响挡下强化攻击，体力剩 98。红拳朝向还需调整。</figcaption></figure>
+<figure id="game-counter" style="max-width:960px;margin:16px auto"><a class="zoom" href="candidates/2b866e6d/evidence/echo.png"><img loading="lazy" decoding="async" width="1280" height="720" src="candidates/2b866e6d/evidence/echo.png" alt="对空反击 · 回响「下＋技 · 蒸汽对空」命中，誓约剩 89。腋下粉色来自暖边光与衣料表面法线，没有露肤或背景破洞。"></a><figcaption>第 236 步 · 回响「下＋技 · 蒸汽对空」命中，誓约剩 89。腋下粉色来自暖边光与衣料表面法线，没有露肤或背景破洞。</figcaption></figure>
+<div class="jump"><a href="art/playable/review/full_motion/index.html">本版全身六视角 · 膝、腋下与胯部 ↗</a><a href="art/playable/review/full_motion/index.html#recall">手和腿逐步对照</a><a href="tooling/skills/fighter-sculpt-review/references/examples.html#palm">近投归防穿掌实测</a><a href="双人试玩.html#compare">最初示意与离线定妆</a><a href="candidates/2b866e6d/evidence/frames/README.md">实帧来源</a></div>
+<p class="notice"><strong>画面叠在一起，要再看截面。</strong> 召回时，手和腿在两个方向的 46 个样本中未检出所查部位横穿。近投归防时，回响右拇指确实进入了誓约的拳套，仍待修复。第 236 步为下＋技「蒸汽对空」，与重击「上挑」不同。软件实帧无法证明 Windows 硬件帧率。</p>
+</section>
+<section class="wrap unit now" id="latest"><div class="title"><div><span class="kicker">同机位对照　/　保留历史版本</span><h2>同一部位，分三栏看</h2></div>
+<p>左、中两栏是同一角色，镜头与光照一致。右栏用来观察造型手法，握法、比例和取景各有不同。</p></div>
+<div role="group" aria-label="查看新旧模型和专业原件" class="controls choices" hidden><button aria-controls="match-0" aria-pressed="true">誓约右拳</button><button aria-controls="match-1" aria-pressed="false">回响右掌</button><button aria-controls="match-2" aria-pressed="false">回响手背</button><button aria-controls="match-3" aria-pressed="false">誓约眼睑</button><button aria-controls="match-4" aria-pressed="false">回响眼睑</button><button aria-controls="match-5" aria-pressed="false">04 右手</button></div>
+<article class="match" id="match-0"><div class="three"><figure><a class="zoom" href="art/playable/review/pro_reference/images/oath-angle.png"><img loading="lazy" decoding="async" width="408" height="408" src="art/playable/review/pro_reference/images/oath-angle.png" alt="誓约右拳 · 誓约 · 1.0"></a><figcaption>誓约 · 1.0</figcaption></figure><figure><a class="zoom" href="art/playable/review/v12/tiles/oath/angle.png"><img loading="lazy" decoding="async" width="408" height="408" src="art/playable/review/v12/tiles/oath/angle.png" alt="誓约 · 右拳 · 1.2 C"></a><figcaption>誓约 · 右拳 · 1.2 C</figcaption></figure><figure><a class="zoom" href="art/playable/review/fist_reference/palm.png"><img loading="lazy" decoding="async" width="408" height="408" src="art/playable/review/fist_reference/palm.png" alt="Snow · 左拳掌侧"></a><figcaption>Snow · 左拳掌侧</figcaption></figure></div><p>C 版中指拳峰抬高，手指向掌心回卷，拇指斜压在拳面上。小指折弯处仍有硬角。右图是 Snow 的左拳，只对照拇指怎样包住长指。</p></article>
+<article class="match" id="match-1"><div class="three"><figure><a class="zoom" href="art/playable/review/pro_reference/images/echo-angle.png"><img loading="lazy" decoding="async" width="408" height="408" src="art/playable/review/pro_reference/images/echo-angle.png" alt="回响右掌 · 回响 · 1.0"></a><figcaption>回响 · 1.0</figcaption></figure><figure><a class="zoom" href="art/playable/review/v12/tiles/echo/angle.png"><img loading="lazy" decoding="async" width="408" height="408" src="art/playable/review/v12/tiles/echo/angle.png" alt="回响 · 右掌 · 1.2 掌垫版"></a><figcaption>回响 · 右掌 · 1.2 掌垫版</figcaption></figure><figure><a class="zoom" href="art/playable/review/pro_reference/images/ellie-angle.png"><img loading="lazy" decoding="async" width="408" height="408" src="art/playable/review/pro_reference/images/ellie-angle.png" alt="Ellie · 张手"></a><figcaption>Ellie · 张手</figcaption></figure></div><p>旧版四指根部像一排台阶，新版掌心有了高低变化。对照 Ellie，四根手指中段的弯折仍有些相似，小指侧还能看到折面。</p></article>
+<article class="match" id="match-2"><div class="three"><figure><a class="zoom" href="art/playable/review/pro_reference/images/echo-back.png"><img loading="lazy" decoding="async" width="408" height="408" src="art/playable/review/pro_reference/images/echo-back.png" alt="回响手背 · 回响 · 1.0"></a><figcaption>回响 · 1.0</figcaption></figure><figure><a class="zoom" href="art/playable/review/v12/tiles/echo/back.png"><img loading="lazy" decoding="async" width="408" height="408" src="art/playable/review/v12/tiles/echo/back.png" alt="回响 · 手背 · 1.2 掌垫版"></a><figcaption>回响 · 手背 · 1.2 掌垫版</figcaption></figure><figure><a class="zoom" href="art/playable/review/pro_reference/images/rain-back.png"><img loading="lazy" decoding="async" width="408" height="408" src="art/playable/review/pro_reference/images/rain-back.png" alt="Rain · 手背"></a><figcaption>Rain · 手背</figcaption></figure></div><p>从指缝向腕侧看，新版手指侧面逐渐融入掌背。再看 Rain 从小指根到腕口怎样收窄。静态图只能看造型，掌垫在握板时是否贴合要另看动作复核。</p></article>
+<article class="match" id="match-3"><div class="three"><figure><a class="zoom" href="art/playable/review/pro_reference/images/oath-eye.png"><img loading="lazy" decoding="async" width="408" height="408" src="art/playable/review/pro_reference/images/oath-eye.png" alt="誓约眼睑 · 誓约 · 1.0"></a><figcaption>誓约 · 1.0</figcaption></figure><figure><a class="zoom" href="art/playable/review/v12/tiles/oath/eye.png"><img loading="lazy" decoding="async" width="408" height="408" src="art/playable/review/v12/tiles/oath/eye.png" alt="誓约 · 眼睑 · 1.2 C"></a><figcaption>誓约 · 眼睑 · 1.2 C</figcaption></figure><figure><a class="zoom" href="art/playable/review/pro_reference/images/snow-eye.png"><img loading="lazy" decoding="async" width="408" height="408" src="art/playable/review/pro_reference/images/snow-eye.png" alt="Snow · 上眼睑"></a><figcaption>Snow · 上眼睑</figcaption></figure></div><p>旧版眉弓下方的双线收成有厚度的上眼睑。看 Snow 的上眼睑怎样沿眼球弯向两边。誓约的眉头压得更低，眼皮和眉弓的分界仍值得看。</p></article>
+<article class="match" id="match-4"><div class="three"><figure><a class="zoom" href="art/playable/review/pro_reference/images/echo-eye.png"><img loading="lazy" decoding="async" width="408" height="408" src="art/playable/review/pro_reference/images/echo-eye.png" alt="回响眼睑 · 回响 · 1.0"></a><figcaption>回响 · 1.0</figcaption></figure><figure><a class="zoom" href="art/playable/review/v12/tiles/echo/eye.png"><img loading="lazy" decoding="async" width="408" height="408" src="art/playable/review/v12/tiles/echo/eye.png" alt="回响 · 眼睑 · 1.2 掌垫版"></a><figcaption>回响 · 眼睑 · 1.2 掌垫版</figcaption></figure><figure><a class="zoom" href="art/playable/review/pro_reference/images/rain-eye.png"><img loading="lazy" decoding="async" width="408" height="408" src="art/playable/review/pro_reference/images/rain-eye.png" alt="Rain · 眼角"></a><figcaption>Rain · 眼角</figcaption></figure></div><p>新版下眼睑的粗边变细，顺着脸颊往下走。对照 Rain 的眼角，回响镜圈内侧仍有一道深色带。仅凭这个角度，无法判断那里是否凹陷。</p></article>
+<article class="match" id="match-5"><div class="three"><figure><a class="zoom" href="art/playable/review/pro_reference/images/04-back.png"><img loading="lazy" decoding="async" width="408" height="408" src="art/playable/review/pro_reference/images/04-back.png" alt="04 右手 · 04 · 旧版"></a><figcaption>04 · 旧版</figcaption></figure><figure><a class="zoom" href="art/playable/review/v12/tiles/bolt/back.png"><img loading="lazy" decoding="async" width="408" height="408" src="art/playable/review/v12/tiles/bolt/back.png" alt="04 · 修前 774728c7"></a><figcaption>04 · 修前 774728c7</figcaption></figure><figure><a class="zoom" href="art/playable/review/pro_reference/images/snow-back.png"><img loading="lazy" decoding="async" width="408" height="408" src="art/playable/review/pro_reference/images/snow-back.png" alt="Snow · 右手背"></a><figcaption>Snow · 右手背</figcaption></figure></div><p>手背到腕口的转折更连贯了。对照 Snow，中栏指节仍偏圆，凸起相似。<a href="#selected">右手最新精修</a>已进一步收细中段。</p></article>
+<div class="jump"><a href="art/playable/review/v12/index.html#viewer">自选三栏与 14 个机位 ↗</a><a href="art/playable/review/v12/index.html#roles">两位角色的详细分析 ↗</a><a href="art/playable/review/v12/evidence.json">模型版本和机位记录</a></div>
+<div class="notice"><strong>版本区别</strong>　誓约灰模沿用 1.2C，眼睑修改见 <a href="#lidfit">1.2D 特写</a>。回响沿用 1.2 掌垫版。04 号灰模是右手精修前的特写版。当前试玩 2b866e6d 用誓约 1.2D 和回响 1.2。eab22801 的 1.0 与三组肘距超限的 3e938444 均为历史版本。</div>
+<details><summary>取用两份 1.2 模型，查看独立复核</summary><div class="kit">
+<article><h3>誓约 1.2D · 406a4aac</h3><p>本次局部调整上眼睑。上方三栏沿用 C 版，闭眼修正请看 D 版多角度图和独立复审。</p>
+<div class="jump"><a href="art/playable/oath_v12/lidfit/oath.glb">誓约 GLB</a><a href="art/playable/oath_v12/lidfit/oath.blend">可编辑 .blend</a><a href="tooling/next_fighters/anatomy_review/lidfit_local_406a4aac.json">局部复核</a><a href="tooling/next_fighters/anatomy_review/micro_91b0634c.json">C 版扣件复核</a></div></article>
+<article><h3>回响 1.2 掌垫版 · 30107a1d</h3><p>调整掌垫权重后，作者检查的 120 个动作键中未检出手部穿过平板。独立复审另核了四个姿势。腕根过度扭转仍待复验。</p>
+<div class="jump"><a href="art/playable/echo_v12/bearing/echo.glb">回响 GLB</a><a href="art/playable/echo_v12/bearing/echo.blend">可编辑 .blend</a><a href="tooling/next_fighters/anatomy_review/bearing_30107a1d.json">掌垫独立复核</a><a href="art/playable/echo_v12/bearing/weights.json">权重记录</a></div></article>
+</div><div class="jump"><a href="tooling/next_fighters/v12_handoff/README.md">中文交接与复建说明</a><a href="tooling/next_fighters/v12_handoff/current.json">正式文件与完整摘要</a></div></details>
+</section>
+<section class="paper unit finish" id="closeup"><div class="wrap">
+<div class="title"><div><span class="serial">04　/　历史对照 · 左腕与十指甲缘</span><h2>手指分开后，再看甲缘和手腕</h2></div>
+<p>先看第二、三列。十枚指甲都收窄了，边角沿指尖弯下去。再看左手最右一列，腕侧的横棱减弱了。放大仍能看到淡折和拇指甲根的一小段直边。</p></div>
+<div class="bar"><p><b>上排</b>　分指版 2d342dd7　　<b>下排</b>　特写版 774728c7</p>
+<div role="group" class="controls" aria-label="选择历史特写" hidden><button aria-controls="final-left" aria-pressed="true">左腕与甲缘</button><button aria-controls="final-right" aria-pressed="false">右掌与甲缘</button></div></div>
+<figure id="final-left"><a class="zoom" href="art/maquette_refinements/04_hands/wrist/closeup/compare_L.png"><img loading="lazy" decoding="async" width="1800" height="960" src="art/maquette_refinements/04_hands/wrist/closeup/compare_L.png" alt="左手松握 · 上排分指版 2d342dd7，下排特写版 774728c7"></a>
+<figcaption class="bar"><span>左手　/　全手、四指、拇指、腕侧。上下两排均由相应 GLB 在相同机位与光照下生成。</span><a href="art/maquette_refinements/04_hands/wrist/closeup/compare_L.png">打开原图 ↗</a></figcaption></figure>
+<figure id="final-right"><a class="zoom" href="art/maquette_refinements/04_hands/wrist/closeup/compare_R.png"><img loading="lazy" decoding="async" width="1800" height="960" src="art/maquette_refinements/04_hands/wrist/closeup/compare_R.png" alt="右手摆臂 · 上排分指版 2d342dd7，下排特写版 774728c7"></a>
+<figcaption class="bar"><span>右手　/　特写版保留原掌垫，没有试样中的斜向亮线。指节仍偏圆，起伏较规律。</span><a href="art/maquette_refinements/04_hands/wrist/closeup/compare_R.png">打开原图 ↗</a></figcaption></figure>
+<div class="files"><a class="cta" href="art/maquette_refinements/04_hands/wrist/closeup/index.html">查看历史特写图版 ↗</a><a class="secondary" href="art/maquette_refinements/04_hands/wrist/closeup/Bolt.glb">旧 GLB · 774728c7</a><a class="secondary" href="art/maquette_refinements/04_hands/wrist/closeup/Bolt.blend">旧 .blend · f91dc5e7</a></div>
+<p class="caption"><strong>特写复审通过　</strong>当时核对了造型与保留区域。十指根部和右掌的顶点位置、法线保持不变，双臂以外的 31 个 GLB 网格数据逐字节相同。左手两层横切都见五个独立指端。下方连续截面属于分指中间版。</p>
+<div class="jump"><a href="art/maquette_refinements/04_hands/wrist/closeup/cut_L.png">左手甲床横切</a><a href="art/playable/review/v12/index.html#tips">左手指端复核</a><a href="art/maquette_refinements/04_hands/wrist/closeup/cut_R.png">右手甲床横切</a><a href="art/maquette_refinements/04_hands/wrist/closeup/wrist_cut.png">左腕轮廓</a><a href="art/maquette_refinements/04_hands/wrist/closeup/binary_check.json">二进制核对</a><a href="art/maquette_refinements/04_hands/wrist/closeup/README.md">历史特写记录</a><a href="#cuts">回看分指证据 ↓</a></div>
+</div></section>
+<section id="files" class="wrap unit" style="border-top:3px solid var(--blue)">
+<div class="title"><div><span class="kicker">BLENDER STUDIO　/　四份本地原件</span><h2>四位角色，四种造型取舍</h2></div>
+<p>先点头像放大看灰模，再打开本机原件。前三份已在 Blender 5.3.1 静态核验，Einar 单独保留压缩包。</p></div>
+<p class="notice"><strong>只读查看，请勿运行内嵌脚本或启用自动执行。</strong> 本项目仅将原件用于静态研究，不将其移入游戏或发行包。浏览器若提示另存，可复制路径到文件资源管理器定位原文件。</p>
+<div class="four">
+<article class="pro" id="snow">
+<a class="zoom" href="art/playable/review/pro_reference/images/snow-face.png"><img loading="lazy" src="art/playable/review/pro_reference/images/snow-face.png" width="408" height="408" alt="Snow 正面灰模"></a>
+<div class="text"><h3>Snow v4.3</h3><p class="what">握拳、指根和掌弓</p><p>请保留同级 <b>textures</b> 文件夹。项目内 33 张贴图分布在该目录，单独移走工程会丢失引用。</p>
+<div class="author">Julien Kaspar 设计与建模<br>Demeter Dzadik 绑定</div>
+<div class="fileline"><a href="https://studio.blender.org/characters/snow/v5/" rel="noreferrer" target="_blank">官方来源 ↗</a><a href="https://creativecommons.org/licenses/by/4.0/" rel="noreferrer" target="_blank">CC BY 4.0 ↗</a></div>
+<a class="file" href=".runs/next_fighters/pro_reference/Snow%20v4.3/snow_v4.3.blend">本地工程 .blend · 9.6 MB</a>
+<button class="copy" hidden>复制 Snow 原件路径</button></div></article><article class="pro" id="rain">
+<a class="zoom" href="art/playable/review/pro_reference/images/rain-face.png"><img loading="lazy" src="art/playable/review/pro_reference/images/rain-face.png" width="408" height="408" alt="Rain 正面灰模"></a>
+<div class="text"><h3>Rain</h3><p class="what">眼睑、嘴角与下颌</p><p>17 张贴图已内嵌。先看上眼睑边缘的厚度，再从侧面观察嘴唇怎样接到下巴。</p>
+<div class="author">Julien Kaspar 建模<br>Demeter Dzadik 绑定</div>
+<div class="fileline"><a href="https://studio.blender.org/characters/rain/v4/" rel="noreferrer" target="_blank">官方来源 ↗</a><a href="https://creativecommons.org/licenses/by/4.0/" rel="noreferrer" target="_blank">CC BY 4.0 ↗</a></div>
+<a class="file" href=".runs/next_fighters/pro_reference/rain_v34.blend">本地工程 .blend · 67.3 MB</a>
+<button class="copy" hidden>复制 Rain 原件路径</button></div></article><article class="pro" id="ellie">
+<a class="zoom" href="art/playable/review/pro_reference/images/ellie-face.png"><img loading="lazy" src="art/playable/review/pro_reference/images/ellie-face.png" width="408" height="408" alt="Ellie 正面灰模"></a>
+<div class="text"><h3>Ellie</h3><p class="what">简化的手指、夹克与靴子</p><p>官方建议 Blender 3.3–3.6。在 5.3.1 只核对了静态数据，旧版粒子发和控制界面兼容性未验证。</p>
+<div class="author">Sprite Fright 团队<br>Ricky Nierva 早期设计<br>Julien Kaspar 造型</div>
+<div class="fileline"><a href="https://studio.blender.org/characters/ellie/v1/" rel="noreferrer" target="_blank">官方来源 ↗</a><a href="https://creativecommons.org/licenses/by/4.0/" rel="noreferrer" target="_blank">CC BY 4.0 ↗</a></div>
+<a class="file" href=".runs/next_fighters/pro_reference/ellie_v01.blend">本地工程 .blend · 21.9 MB</a>
+<button class="copy" hidden>复制 Ellie 原件路径</button></div></article><article class="pro" id="einar">
+<a class="zoom" href="art/playable/review/einar/images/einar-face.png"><img loading="lazy" src="art/playable/review/einar/images/einar-face.png" width="408" height="408" alt="Einar 正面灰模"></a>
+<div class="text"><h3>Einar</h3><p class="what">颊面、手套与机械肩</p><p>请保留完整包和纹理目录。这里只按数据块提取静态网格，未加载电影级位移、毛发与最终材质。</p>
+<div class="author">Blender Studio · Charge<br>Julien Kaspar 分层雕刻</div>
+<div class="fileline"><a href="https://studio.blender.org/characters/einar/v1/" rel="noreferrer" target="_blank">官方来源 ↗</a><a href="https://creativecommons.org/licenses/by/4.0/" rel="noreferrer" target="_blank">CC BY 4.0 ↗</a></div>
+<a class="file" href=".runs/next_fighters/pro_reference/einar/einar.zip">本地原包 .zip · 579.8 MB</a>
+<button class="copy" hidden>复制 Einar 原件路径</button></div></article>
+</div>
+<div class="path" hidden><input readonly aria-label="本地原件路径"><output aria-live="polite"></output></div>
+<div class="jump"><a href="art/playable/review/pro_reference/index.html#compare">7 件 × 14 视角 · 交互对照 ↗</a><a href="art/playable/review/einar/index.html">Einar · 21 张局部图与两道截面 ↗</a><a href="art/playable/review/fist_reference/index.html">Snow · 握拳六视图 ↗</a><a href=".runs/next_fighters/pro_reference/">本地原件目录 ↗</a></div>
+<details class="credits"><summary>署名、许可与原件记录</summary>
+<p class="note">Blender Studio / © Blender Foundation。四件原作权利归原权利人，许可为 <a href="https://creativecommons.org/licenses/by/4.0/" rel="noreferrer" target="_blank">CC BY 4.0 ↗</a>。原件保持原样。本页沿用项目从静态网格生成的中性光照研究图，改变了取景、姿势或呈现方式。Snow 握拳取自原生手势。图版仅供对照，不代表原作者背书。</p>
+<p class="note">Snow Rig (CC) Blender Foundation | studio.blender.org<br>Rain Rig (CC) Blender Foundation | studio.blender.org<br>Ellie — Sprite Fright, Blender Studio, © Blender Foundation, CC BY 4.0, https://studio.blender.org/characters/ellie/v1/ (unmodified)<br>Einar Rig (CC-BY) Blender Foundation | studio.blender.org</p>
+<div class="jump"><a href="art/playable/review/studio_detail/surface/record.json">Snow 二级细分记录</a><a href="art/playable/review/studio_detail/process/README.md">细分复做说明</a><a href=".runs/next_fighters/pro_reference/README.md">Snow、Rain、Ellie 核验记录</a><a href=".runs/next_fighters/pro_reference/einar/README.md">Einar 原件记录</a><a href=".runs/next_fighters/pro_reference/snow-v43.zip">Snow 含纹理原包</a><a href=".runs/next_fighters/pro_reference/Snow%20v4.3/textures/">Snow 纹理目录</a><a href="https://studio.blender.org/remixing/" rel="noreferrer" target="_blank">工作室使用说明 ↗</a></div></details>
+</section>
+<section id="cuts" class="paper unit"><div class="wrap">
+<div class="title"><div><span class="serial">04　/　分指版 2d342dd7 · 历史截面</span><h2>切开看，指尖之间有没有空隙</h2></div>
+<div role="group" class="controls" aria-label="切换独立复审截面" hidden><button aria-controls="across" aria-pressed="true">左手横切</button><button aria-controls="along" aria-pressed="false">左手纵切</button><button aria-controls="rear" aria-pressed="false">右手横切</button></div></div>
+<div class="case"><div><h3>旧版为什么连成片？</h3><p>旧版把整只手一起融合。相邻指腹靠得很近，两侧被粘住。填孔时又把部分正常指缝封上了。表面刻线能画出边界，却留不出让手指各自弯曲的空间。</p></div>
+<div><h3>分指版修到了哪一步？</h3><p>每根长指从自己的指根长出，拇指另起。末节分开，指根保留自然的蹼。这一版通过了双手局部结构复审。随后修整的左腕和甲缘请看<a href="#closeup">历史特写</a>。</p></div></div>
+<article class="panel" id="across"><h3>左前手 · 横切指尖</h3><p class="note">先看每张图上面两格。旧版相邻指腹之间还有实心连接，修正后能逐个数出五个独立轮廓。</p><div class="two"><figure class=""><a class="zoom" href="tooling/next_fighters/anatomy_review/04_web_3a026064.png"><img loading="lazy" decoding="async" src="tooling/next_fighters/anatomy_review/04_web_3a026064.png" alt="左前手 · 横切指尖 · 旧版"></a><figcaption>旧版　/　3a026064</figcaption></figure><figure class=""><a class="zoom" href="tooling/next_fighters/anatomy_review/lead_B_2d342dd7.png"><img loading="lazy" decoding="async" src="tooling/next_fighters/anatomy_review/lead_B_2d342dd7.png" alt="左前手 · 横切指尖 · 修正"></a><figcaption>修正　/　2d342dd7</figcaption></figure></div><p class="caption"><strong>独立复审　</strong>修正后连续 19 张截面在指尖区域都能看到五指，再向掌心的两张已越过拇指，只剩四根长指。</p></article><article class="panel" id="along"><h3>左前手 · 沿指腹纵切</h3><p class="note">顺着每根弯曲的手指看指腹与掌心的距离。</p><div class="two"><figure class=""><a class="zoom" href="tooling/next_fighters/anatomy_review/04_lead_3a026064.png"><img loading="lazy" decoding="async" src="tooling/next_fighters/anatomy_review/04_lead_3a026064.png" alt="左前手 · 沿指腹纵切 · 旧版"></a><figcaption>旧版　/　3a026064</figcaption></figure><figure class=""><a class="zoom" href="tooling/next_fighters/anatomy_review/lead_long_B_2d342dd7.png"><img loading="lazy" decoding="async" src="tooling/next_fighters/anatomy_review/lead_long_B_2d342dd7.png" alt="左前手 · 沿指腹纵切 · 修正"></a><figcaption>修正　/　2d342dd7</figcaption></figure></div><p class="caption"><strong>独立复审　</strong>纵切帮助看清手指向内卷曲的程度。判断相邻手指是否粘连，还要结合横切。</p></article><article class="panel" id="rear"><h3>右后手 · 横切</h3><p class="note">旧版后手的指端本来就分开，原来的问题集中在偏圆的掌体、突起的拇指根和突然变窄的腕口。</p><div class="two"><figure class=""><a class="zoom" href="tooling/next_fighters/anatomy_review/04_trail_3a026064.png"><img loading="lazy" decoding="async" src="tooling/next_fighters/anatomy_review/04_trail_3a026064.png" alt="右后手 · 横切 · 旧版"></a><figcaption>旧版　/　3a026064</figcaption></figure><figure class=""><a class="zoom" href="tooling/next_fighters/anatomy_review/trail_B_2d342dd7.png"><img loading="lazy" decoding="async" src="tooling/next_fighters/anatomy_review/trail_B_2d342dd7.png" alt="右后手 · 横切 · 修正"></a><figcaption>修正　/　2d342dd7</figcaption></figure></div><p class="caption"><strong>独立复审　</strong>修正后连续 37 张横截面各有五个独立轮廓。再往掌心的下一张只剩四个。</p></article>
+<p class="note" style="margin-top:18px">左前手按各自的指甲排布校正切面，角度有差异。比较轮廓是否相连即可，不宜把两图当成同一世界坐标下的毫米测量。04 号为真人题材独立静态手办。</p>
+<div class="jump"><a href="art/maquette_refinements/04_hands/wrist/index.html">04 分指版图版</a><a href="art/maquette_refinements/04_hands/wrist/material_L.png">左前手原图</a><a href="art/maquette_refinements/04_hands/wrist/material_R.png">右后手原图</a><a href="tooling/next_fighters/anatomy_review/bolt_second_2d342dd7.json">逐刀数据</a><a href="art/maquette_refinements/04_hands/wrist/README.md">建模记录</a></div>
+</div></section><section class="studio wrap unit" id="museum">
+<div class="title"><div><span class="kicker">POSE　/　放松、握紧与承重</span><h2>同样是弯指，拳形也有区别</h2></div><p>04 号是跑步时的松拳。对比 Snow 握紧的拳头，拇指压住的位置、剩余的掌心空间都不同。</p></div>
+<div class="pose"><div class="three">
+<figure class=""><a class="zoom" href="art/playable/review/fist_reference/palm.png"><img loading="lazy" decoding="async" src="art/playable/review/fist_reference/palm.png" alt="Snow 原生握拳掌侧"></a><figcaption><strong>Snow · 握拳掌侧</strong>拇指横过食指，四根长指向掌心卷。</figcaption></figure>
+<figure class=""><a class="zoom" href="art/playable/review/fist_reference/knuckles.png"><img loading="lazy" decoding="async" src="art/playable/review/fist_reference/knuckles.png" alt="Snow 拳峰"></a><figcaption><strong>Snow · 拳峰</strong>中指、无名指的根部抬高，小指一侧退后。</figcaption></figure>
+<figure class=""><a class="zoom" href="art/playable/review/pro_reference/images/oath-palm.png"><img loading="lazy" decoding="async" src="art/playable/review/pro_reference/images/oath-palm.png" alt="誓约第一版掌面"></a><figcaption><strong>誓约 1.0 · 旧版手套</strong>四指转角相近。拳头的外形清楚，指节高低变化仍小。</figcaption></figure>
+</div><div class="jump"><a href="art/playable/review/fist_reference/index.html">打开 Snow 六向握拳对照 ↗</a><a href="art/playable/review/fist_reference/README.md">手势来源与测量限制</a></div></div>
+<div class="museum"><h3>两件馆藏手部参照</h3>
+<div class="two">
+<figure class=""><a class="zoom" href=".runs/next_fighters/pro_reference/hands/rodin-small.png"><img loading="lazy" decoding="async" src=".runs/next_fighters/pro_reference/hands/rodin-small.png" alt="罗丹手部三向研究投影"></a><figcaption><strong>罗丹 · Large Clenched Hand</strong>手指张开又向内扣，指节高低不一。留意小指一侧如何弯回掌面。<br>Auguste Rodin · Fitzwilliam Museum（数字模型） · <a href="https://creativecommons.org/licenses/by/4.0/" rel="noreferrer" target="_blank">CC BY 4.0 ↗</a><div class="jump"><a href=".runs/next_fighters/pro_reference/hands/rodin-plate.png">三视原图</a><a href=".runs/next_fighters/pro_reference/hands/0d04d12de48d4c808da65463b871ea02.glb">本地 GLB</a><a href="https://doi.org/10.5281/zenodo.21567671" rel="noreferrer" target="_blank">模型记录 ↗</a></div></figcaption></figure>
+<figure class=""><a class="zoom" href=".runs/next_fighters/pro_reference/hands/cast-small.png"><img loading="lazy" decoding="async" src=".runs/next_fighters/pro_reference/hands/cast-small.png" alt="左前臂与手的石膏三向研究投影"></a><figcaption><strong>左前臂与手 · 写生石膏</strong>沿前臂走向看手腕变窄，再看拇指根部如何逐渐隆起。<br>Studio of Hiram Powers · Smithsonian American Art Museum · The Smithsonian Institution（数字模型） · <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noreferrer" target="_blank">CC0 1.0 ↗</a><div class="jump"><a href=".runs/next_fighters/pro_reference/hands/cast-plate.png">三视原图</a><a href=".runs/next_fighters/pro_reference/hands/ec71cf1b0cc347719118cce04a14aea0.glb">本地 GLB</a><a href="https://3d.si.edu/object/3d/7f2659ba-2953-47a5-9358-921da9b0ce16" rel="noreferrer" target="_blank">馆藏记录 ↗</a></div></figcaption></figure>
+</div><p class="note" style="margin-top:16px">两组馆藏图均是静态正交研究投影，使用素模光照，省略原纹理和材质。<a href=".runs/next_fighters/pro_reference/hands/README.md">原始记录与授权说明 ↗</a></p></div></section>
+<section id="craft" class="paper unit studio"><div class="wrap">
+<div class="title"><div><span class="serial">DETAIL　/　局部造型</span><h2>专业模型把细节放在哪里？</h2></div><p>以下项目人物均为誓约、回响 1.0 的旧样本。图像保留各自姿势，适合比较相邻部位的衔接。点图看原尺寸。</p></div>
+<article class="study "><div><h3>手掌 · 指根怎样接进掌心</h3><p>Snow 的拇指根斜着铺进掌心。Ellie 省略了许多关节细节，仍能看出手指侧面。回响旧版的几条刻线很醒目，四指根部却像排在一条凸台上。</p></div><div class="three"><figure class=""><a class="zoom" href="art/playable/review/pro_reference/images/snow-angle.png"><img loading="lazy" decoding="async" src="art/playable/review/pro_reference/images/snow-angle.png" alt="Snow · 拇指根"></a><figcaption>Snow · 拇指根</figcaption></figure><figure class=""><a class="zoom" href="art/playable/review/pro_reference/images/ellie-angle.png"><img loading="lazy" decoding="async" src="art/playable/review/pro_reference/images/ellie-angle.png" alt="Ellie · 简化五指"></a><figcaption>Ellie · 简化五指</figcaption></figure><figure class=""><a class="zoom" href="art/playable/review/pro_reference/images/echo-angle.png"><img loading="lazy" decoding="async" src="art/playable/review/pro_reference/images/echo-angle.png" alt="回响 1.0 · 旧版掌面"></a><figcaption>回响 1.0 · 旧版掌面</figcaption></figure></div></article><article class="study "><div><h3>眼睑 · 先看边缘厚度</h3><p>Rain 的上眼睑沿眼球转向眼角。Einar 的下眼睑接着眼袋和颊面。回响的镜框、眼线与眼皮挤在一起，小画面里容易叠成一条深色边。</p><div class="jump"><a href="art/playable/review/einar/section.svg">下睑到上颊的截线 ↗</a></div></div><div class="three"><figure class=""><a class="zoom" href="art/playable/review/pro_reference/images/rain-eye.png"><img loading="lazy" decoding="async" src="art/playable/review/pro_reference/images/rain-eye.png" alt="Rain · 上眼睑"></a><figcaption>Rain · 上眼睑</figcaption></figure><figure class=""><a class="zoom" href="art/playable/review/einar/images/einar-eye.png"><img loading="lazy" decoding="async" src="art/playable/review/einar/images/einar-eye.png" alt="Einar · 下眼睑"></a><figcaption>Einar · 下眼睑</figcaption></figure><figure class=""><a class="zoom" href="art/playable/review/pro_reference/images/echo-eye.png"><img loading="lazy" decoding="async" src="art/playable/review/pro_reference/images/echo-eye.png" alt="回响 1.0 · 镜片下方"></a><figcaption>回响 1.0 · 镜片下方</figcaption></figure></div></article><article class="study "><div><h3>颊面与下颌 · 嘴角靠什么托住</h3><p>顺着鼻翼下方看向嘴角。誓约的下巴前突，侧面能看到整排牙齿的末端。可以保留大下巴，先让嘴角包住后牙，再调整下唇到下巴的转折。</p><div class="jump"><a href="art/playable/review/einar/chin.svg">下颌截线 ↗</a><a href="art/playable/review/einar/images/einar-jaw.png">Einar 颌面布线 ↗</a></div></div><div class="three"><figure class=""><a class="zoom" href="art/playable/review/pro_reference/images/rain-profile.png"><img loading="lazy" decoding="async" src="art/playable/review/pro_reference/images/rain-profile.png" alt="Rain · 唇峰与下巴"></a><figcaption>Rain · 唇峰与下巴</figcaption></figure><figure class=""><a class="zoom" href="art/playable/review/einar/images/einar-cheek.png"><img loading="lazy" decoding="async" src="art/playable/review/einar/images/einar-cheek.png" alt="Einar · 颧部与脸颊"></a><figcaption>Einar · 颧部与脸颊</figcaption></figure><figure class=""><a class="zoom" href="art/playable/review/pro_reference/images/oath-profile.png"><img loading="lazy" decoding="async" src="art/playable/review/pro_reference/images/oath-profile.png" alt="誓约 1.0 · 牙列末端"></a><figcaption>誓约 1.0 · 牙列末端</figcaption></figure></div></article><article class="study "><div><h3>袖口与衣褶 · 布料在哪里受力</h3><p>Ellie 的袖子在袖口前聚起，领结压住衣襟。誓约的肩带很清楚，腋下短褶较密。回响的宽袖先看肩部有没有体积，再看肘部弯曲时布料会往哪边堆。</p></div><div class="three"><figure class=""><a class="zoom" href="art/playable/review/pro_reference/images/ellie-chest.png"><img loading="lazy" decoding="async" src="art/playable/review/pro_reference/images/ellie-chest.png" alt="Ellie · 袖口和领结"></a><figcaption>Ellie · 袖口和领结</figcaption></figure><figure class=""><a class="zoom" href="art/playable/review/pro_reference/images/oath-chest.png"><img loading="lazy" decoding="async" src="art/playable/review/pro_reference/images/oath-chest.png" alt="誓约 1.0 · 肩带"></a><figcaption>誓约 1.0 · 肩带</figcaption></figure><figure class=""><a class="zoom" href="art/playable/review/pro_reference/images/echo-chest.png"><img loading="lazy" decoding="async" src="art/playable/review/pro_reference/images/echo-chest.png" alt="回响 1.0 · 宽袖"></a><figcaption>回响 1.0 · 宽袖</figcaption></figure></div></article><article class="study ankle"><div><h3>膝盖与脚踝 · 裤脚如何收住</h3><p>从膝盖向下看。点局部图可看完整侧面。Einar 的裤腿堆在靴面上，回响的宽裤口突然收紧，誓约靠高帮鞋托住脚踝。静立侧面只能看轮廓，深蹲时还要单独复查。</p><div class="jump"><a href="art/playable/review/pro_reference/images/oath-knee.png">誓约膝部原图</a><a href="art/playable/review/pro_reference/images/echo-knee.png">回响膝部原图</a><a href="tooling/next_fighters/form_lab/index.html">旧版右膝试验 ↗</a></div></div><div class="three"><figure class=""><a class="zoom" href="art/playable/review/einar/images/einar-side.png"><img loading="lazy" decoding="async" src="art/playable/review/einar/images/einar-side.png" alt="Einar · 靴面堆褶"></a><figcaption>Einar · 靴面堆褶</figcaption></figure><figure class=""><a class="zoom" href="art/playable/review/pro_reference/images/echo-side.png"><img loading="lazy" decoding="async" src="art/playable/review/pro_reference/images/echo-side.png" alt="回响 1.0 · 束脚裤口"></a><figcaption>回响 1.0 · 束脚裤口</figcaption></figure><figure class=""><a class="zoom" href="art/playable/review/pro_reference/images/oath-side.png"><img loading="lazy" decoding="async" src="art/playable/review/pro_reference/images/oath-side.png" alt="誓约 1.0 · 高帮鞋"></a><figcaption>誓约 1.0 · 高帮鞋</figcaption></figure></div></article><article class="study "><div><h3>手套与道具 · 握住还是悬着</h3><p>Einar 的露指手套在每根手指旁留出套口，机械肩靠支架和转轴相接。看回响握板时，沿板边找指腹接触的位置。单张图有遮挡，不能证明手指都贴住了板面。</p><div class="jump"><a href="art/playable/review/media/omitt.png">誓约旧版弹簧拳套 ↗</a></div></div><div class="three"><figure class=""><a class="zoom" href="art/playable/review/einar/images/einar-web.png"><img loading="lazy" decoding="async" src="art/playable/review/einar/images/einar-web.png" alt="Einar · 手套开口"></a><figcaption>Einar · 手套开口</figcaption></figure><figure class=""><a class="zoom" href="art/playable/review/einar/images/einar-socket.png"><img loading="lazy" decoding="async" src="art/playable/review/einar/images/einar-socket.png" alt="Einar · 机械肩连接"></a><figcaption>Einar · 机械肩连接</figcaption></figure><figure class=""><a class="zoom" href="art/playable/review/media/egrip.png"><img loading="lazy" decoding="async" src="art/playable/review/media/egrip.png" alt="回响 1.0 · 平板握持"></a><figcaption>回响 1.0 · 平板握持</figcaption></figure></div></article>
+<div class="jump"><a href="art/playable/review/pro_reference/index.html#compare">自由组合 98 个视角 ↗</a><a href="art/playable/review/einar/index.html">读 Einar 局部与两条截线 ↗</a><a href="art/playable/review/index.html">全身基础评审 ↗</a><a href="tooling/next_fighters/anatomy_review/专业对照.md">独立对照笔记 ↗</a></div></div></section>
+<section id="tools" class="unit wrap">
+<div class="title"><div><span class="kicker">REVIEW　/　项目资料</span><h2>如何复核这次修改</h2></div><p>两套技能均用于本项目。截面检查需要指定手部选区和局部方向，结论只适用于所选部位与姿势。</p></div>
+<div class="kit"><article><h3>手部专项</h3><p>先在同一只手上找指甲与指根，再确定切面方向。沿指尖向掌心连续观察，避免把正常指蹼误判为粘连。</p>
+<div class="jump"><a href="tooling/skills/fighter-hand-review/SKILL.md">手部技能</a><a href=".runs/next_fighters/skill-forward-art/hand/验收.md">验收记录</a><a href=".runs/next_fighters/skill-forward-art/hand/fighter-hand-review.zip">技能包 ZIP</a><a href="tooling/next_fighters/anatomy_review/bolt_second_2d342dd7.json">04 分指版独立数据</a></div></article>
+<article><h3>人物雕塑评审 · v2.1</h3><p>从 Snow 的基础体积、04 指端粘连和 14 串珠状指节，到誓约闭眼与近防遮挡，逐例看哪里出了问题、怎样复核。</p>
+<div class="jump"><a href="tooling/skills/fighter-sculpt-review/references/examples.html">六类失败图例与实战复核 ↗</a><a href="tooling/skills/fighter-sculpt-review/references/examples.html#palm">近投穿掌反例</a><a href="tooling/skills/fighter-sculpt-review/SKILL.md">项目技能</a><a href="tooling/skills/fighter-sculpt-review/releases/fighter-sculpt-review-v2.1.zip">v2.1 便携包 ZIP</a><a href="art/maquette_refinements/face_audit/index.html">18 件静态作品复审</a></div>
+<details><summary>保留的 v2.0 资料</summary><div class="jump"><a href=".runs/next_fighters/skill-forward-art/v2/index.html">v2.0 实测</a><a href=".runs/next_fighters/skill-forward-art/v2/fighter-sculpt-review.zip">v2.0 技能包 ZIP</a></div></details></article></div>
+<details class="credits"><summary>历史诊断与版本边界</summary>
+<p class="note">旧诊断记录了誓约 c467f9ad、回响 5f8bc2be 及此前后局部改版。问题与结论只对应当时文件。04 号 ready 和 14 号 V4B 只作旧版资料。04 号的左手、右手修复图与历史截面记录 3a026064 到 2d342dd7 的变化。特写图上排为 2d342dd7，下排为特写版 774728c7。当前首选是 04 右手精修版和 14 V5。</p>
+<div class="jump"><a href="tooling/next_fighters/anatomy_review/第二轮复审.md">第二轮独立复审</a><a href="tooling/next_fighters/anatomy_review/复现实例.md">历史反例复现</a><a href="tooling/next_fighters/anatomy_review/截面与样本.md">早期截面</a><a href=".runs/next_fighters/skill-trial/REPORT.md">旧版技能试用</a><a href=".runs/next_fighters/skill-forward-art/index.html">旧版局部试验</a></div></details>
+</section></main>
+<footer class="wrap bar"><span>全明星大乱斗 · 静态建模对照　/　仅官方和许可链接需要联网</span><a href="#top">回到顶部 ↑</a></footer>
+<dialog id="viewer" aria-labelledby="caption"><div class="bar"><strong id="caption"></strong><div class="links"><a href="#top" id="raw">打开原图 ↗</a><button id="close">关闭　×</button></div></div><img id="large" alt=""></dialog>
+<script>
+'use strict';
+const byId=id=>document.getElementById(id);
+document.querySelectorAll('[role="group"]').forEach(group=>{
+  const buttons=Array.from(group.querySelectorAll('button'));
+  function show(i){
+    buttons.forEach((b,n)=>{
+      b.setAttribute('aria-pressed',String(i===n));
+      byId(b.getAttribute('aria-controls')).hidden=i!==n;
+    });
+  }
+  buttons.forEach((b,i)=>{
+    b.addEventListener('click',()=>show(i));
+    b.addEventListener('keydown',e=>{
+      if(e.altKey||e.ctrlKey||e.metaKey||!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;
+      e.preventDefault();
+      const j=e.key==='Home'?0:e.key==='End'?buttons.length-1:(i+(e.key==='ArrowRight'?1:-1)+buttons.length)%buttons.length;
+      show(j);buttons[j].focus();
+    });
+  });
+  show(0);group.hidden=false;
+});
+const viewer=byId('viewer'),large=byId('large');
+if(typeof viewer.showModal==='function'){
+  document.querySelectorAll('a.zoom').forEach(a=>a.addEventListener('click',e=>{
+    if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+    e.preventDefault();
+    large.alt=byId('caption').textContent=a.querySelector('img').alt;
+    byId('raw').href=large.src=a.href;
+    viewer.showModal();
+  }));
+  byId('close').addEventListener('click',()=>viewer.close());
+  viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close()});
+  viewer.addEventListener('close',()=>large.removeAttribute('src'));
+}
+if(location.protocol==='file:'){
+  const wrap=document.querySelector('.path'),box=wrap.querySelector('input'),msg=wrap.querySelector('output');
+  document.querySelectorAll('button.copy').forEach(b=>{
+    b.hidden=false;
+    b.addEventListener('click',async()=>{
+      const url=new URL(b.parentElement.querySelector('.file').href);
+      const path=((url.hostname?'//'+url.hostname:'')+decodeURIComponent(url.pathname).replace(/^\/(?=[A-Za-z]:)/,'')).replaceAll('/','\\');
+      wrap.hidden=false;box.value=path;
+      b.after(wrap);
+      try{await navigator.clipboard.writeText(path);msg.textContent='已复制原件路径。'}
+      catch{box.focus();box.select();msg.textContent='已选中，按 Ctrl＋C 复制。'}
+    });
+  });
+}
+</script></body></html>

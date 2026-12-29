@@ -1,0 +1,167 @@
+[
+ {
+  "index": 0,
+  "angle": 96.20936310283449,
+  "weights": [
+   0.9912667757795589,
+   0.00873322422044114
+  ],
+  "gap_knee_mm": 13.0,
+  "self_lower_opposed": [
+   0,
+   1
+  ],
+  "knee_volume_cm3": 4457.5,
+  "max_displacement_mm": 27.46288846146536
+ },
+ {
+  "index": 1,
+  "angle": 98.25177918060204,
+  "weights": [
+   0.9409166594579877,
+   0.05908334054201222
+  ],
+  "gap_knee_mm": 9.9,
+  "self_lower_opposed": [
+   0,
+   1
+  ],
+  "knee_volume_cm3": 4411.59,
+  "max_displacement_mm": 28.441856029439137
+ },
+ {
+  "index": 2,
+  "angle": 100.30148928316075,
+  "weights": [
+   0.853777519293471,
+   0.146222480706529
+  ],
+  "gap_knee_mm": 8.1,
+  "self_lower_opposed": [
+   0,
+   1
+  ],
+  "knee_volume_cm3": 4389.28,
+  "max_displacement_mm": 30.129514225305698
+ },
+ {
+  "index": 3,
+  "angle": 102.35682949553191,
+  "weights": [
+   0.7393155927071992,
+   0.26068440729280085
+  ],
+  "gap_knee_mm": 6.9,
+  "self_lower_opposed": [
+   0,
+   1
+  ],
+  "knee_volume_cm3": 4383.71,
+  "max_displacement_mm": 32.34707609544661
+ },
+ {
+  "index": 4,
+  "angle": 104.41610545698568,
+  "weights": [
+   0.6072464628380543,
+   0.39275353716194567
+  ],
+  "gap_knee_mm": 6.6,
+  "self_lower_opposed": [
+   0,
+   1
+  ],
+  "knee_volume_cm3": 4388.02,
+  "max_displacement_mm": 34.90924842151899
+ },
+ {
+  "index": 5,
+  "angle": 106.47760183341077,
+  "weights": [
+   0.46745670118840776,
+   0.5325432988115922
+  ],
+  "gap_knee_mm": 6.6,
+  "self_lower_opposed": [
+   0,
+   1
+  ],
+  "knee_volume_cm3": 4395.33,
+  "max_displacement_mm": 37.62560338993804
+ },
+ {
+  "index": 6,
+  "angle": 108.53959210073921,
+  "weights": [
+   0.32992247142952946,
+   0.6700775285704705
+  ],
+  "gap_knee_mm": 6.2,
+  "self_lower_opposed": [
+   0,
+   1
+  ],
+  "knee_volume_cm3": 4398.7,
+  "max_displacement_mm": 40.30254363197895
+ },
+ {
+  "index": 7,
+  "angle": 110.60034849031268,
+  "weights": [
+   0.20462652551794425,
+   0.7953734744820558
+  ],
+  "gap_knee_mm": 4.5,
+  "self_lower_opposed": [
+   0,
+   1
+  ],
+  "knee_volume_cm3": 4391.32,
+  "max_displacement_mm": 42.74541109943662
+ },
+ {
+  "index": 8,
+  "angle": 112.65815194232441,
+  "weights": [
+   0.10147507401330935,
+   0.8985249259866906
+  ],
+  "gap_knee_mm": 0.0,
+  "self_lower_opposed": [
+   0,
+   1
+  ],
+  "knee_volume_cm3": 4366.61,
+  "max_displacement_mm": 44.76052549175795
+ },
+ {
+  "index": 9,
+  "angle": 114.71130191323842,
+  "weights": [
+   0.030216015442293465,
+   0.9697839845577065
+  ],
+  "gap_knee_mm": 0.0,
+  "self_lower_opposed": [
+   0,
+   1
+  ],
+  "knee_volume_cm3": 4318.52,
+  "max_displacement_mm": 46.22821580186067
+ },
+ {
+  "index": 10,
+  "angle": 116.75812588739359,
+  "weights": [
+   0.00035996458817166843,
+   0.9996400354118283
+  ],
+  "gap_knee_mm": 0.0,
+  "self_lower_opposed": [
+   0,
+   1
+  ],
+  "knee_volume_cm3": 4241.78,
+  "max_displacement_mm": 47.45411395929719
+ }
+]

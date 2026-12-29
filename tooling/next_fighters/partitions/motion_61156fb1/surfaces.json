@@ -1,0 +1,138 @@
+{
+ "lightnext": {
+  "rows": 47,
+  "inside": [
+   195,
+   197,
+   198,
+   199,
+   200,
+   201,
+   202,
+   203,
+   204,
+   205,
+   206,
+   207
+  ],
+  "mixed": 0.0,
+  "hits": {
+   "glove_twill": 1,
+   "glove_far": 5,
+   "glove_hand": 12,
+   "metal_twill": 14,
+   "metal_upper": 14,
+   "glove_near": 1
+  }
+ },
+ "sweepnext": {
+  "rows": 47,
+  "inside": [],
+  "mixed": 0.0,
+  "hits": {
+   "metal_twill": 32,
+   "metal_upper": 32
+  }
+ },
+ "wall": {
+  "rows": 47,
+  "inside": [],
+  "mixed": 0.0,
+  "hits": {}
+ },
+ "backnext": {
+  "rows": 47,
+  "inside": [],
+  "mixed": 0.0,
+  "hits": {
+   "metal_twill": 18,
+   "metal_upper": 18
+  }
+ },
+ "guardnext": {
+  "rows": 47,
+  "inside": [],
+  "mixed": 0.0,
+  "hits": {}
+ },
+ "lowguardnext": {
+  "rows": 47,
+  "inside": [],
+  "mixed": 0.0,
+  "hits": {}
+ },
+ "ducknext": {
+  "rows": 47,
+  "inside": [],
+  "mixed": 0.0,
+  "hits": {}
+ },
+ "lean": {
+  "rows": 47,
+  "inside": [],
+  "mixed": 0.0,
+  "hits": {
+   "glove_far": 8
+  }
+ },
+ "thrownext": {
+  "rows": 47,
+  "inside": [
+   195
+  ],
+  "mixed": 0.0,
+  "hits": {
+   "glove_far": 2,
+   "glove_hand": 1,
+   "metal_twill": 3,
+   "metal_upper": 3,
+   "glove_near": 14,
+   "glove_coat": 13
+  }
+ },
+ "sparse": {
+  "count": 36,
+  "inside": [
+   "expand10.tsv.lightguard_0_15.176.json",
+   "expand10.tsv.sweepguard_0_15.175.json"
+  ],
+  "contacts": {
+   "glove_near": 1,
+   "glove_hand": 3,
+   "metal_hand": 1,
+   "metal_twill": 23,
+   "metal_upper": 23,
+   "glove_far": 2,
+   "glove_coat": 2,
+   "metal_far": 1
+  }
+ },
+ "oath.combo-rush": {
+  "hits": {
+   "metal_twill": 16,
+   "metal_upper": 16,
+   "glove_far": 14,
+   "glove_coat": 12,
+   "glove_near": 11,
+   "metal_far": 11,
+   "metal_coat": 9
+  },
+  "hand": 0
+ },
+ "oath.combo-pledge": {
+  "hits": {
+   "metal_twill": 6,
+   "metal_upper": 6,
+   "glove_twill": 4,
+   "glove_self": 1
+  },
+  "hand": 0
+ },
+ "changed_by_branch": {
+  "jabnext": 5,
+  "lightnext": 24,
+  "reach": 5,
+  "sweepnext": 64,
+  "thrownext": 10
+ }
+}

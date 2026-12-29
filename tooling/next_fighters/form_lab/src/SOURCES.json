@@ -1,0 +1,53 @@
+{
+  "sha": "09fccd7cce77cf9b3e358ea806e593d8a2ee302f",
+  "files": {
+    "expert": {
+      "blob_sha": "6a1b77dd5253c9ed1295ae1c5e64f58809894788",
+      "url": "https://github.com/scenario-labs/skills/blob/09fccd7cce77cf9b3e358ea806e593d8a2ee302f/skills/dcc/blender/scenario-blender-expert/SKILL.md"
+    },
+    "sculpting": {
+      "blob_sha": "8238ef92da7e30fb3342f6a863cbce98419292ba",
+      "url": "https://github.com/scenario-labs/skills/blob/09fccd7cce77cf9b3e358ea806e593d8a2ee302f/skills/dcc/blender/scenario-blender-sculpting/SKILL.md"
+    },
+    "retopology": {
+      "blob_sha": "8f0ff255b4b559b7f6e0a105f25d65f821e05525",
+      "url": "https://github.com/scenario-labs/skills/blob/09fccd7cce77cf9b3e358ea806e593d8a2ee302f/skills/dcc/blender/scenario-blender-retopology/SKILL.md"
+    },
+    "LICENSE": {
+      "blob_sha": "05676553d9d10a0effff673b507b4fcfed652c17",
+      "url": "https://github.com/scenario-labs/skills/blob/09fccd7cce77cf9b3e358ea806e593d8a2ee302f/LICENSE"
+    },
+    "sculptingscripts/bx_sculpt.py": {
+      "blob_sha": "9f52ea9692c52508c09e11a2c4f812199ee52c20",
+      "url": "https://github.com/scenario-labs/skills/blob/09fccd7cce77cf9b3e358ea806e593d8a2ee302f/skills/dcc/blender/scenario-blender-sculpting/scripts/bx_sculpt.py"
+    },
+    "retopologyscripts/bx_retopo.py": {
+      "blob_sha": "f7e6e92257107f939a9b1fe84c3cefbd8dd5f85a",
+      "url": "https://github.com/scenario-labs/skills/blob/09fccd7cce77cf9b3e358ea806e593d8a2ee302f/skills/dcc/blender/scenario-blender-retopology/scripts/bx_retopo.py"
+    },
+    "sculptingreferences/procedures.md": {
+      "blob_sha": "0b1ab85f433df1030c84ba7bfd88b6e3771d1248",
+      "url": "https://github.com/scenario-labs/skills/blob/09fccd7cce77cf9b3e358ea806e593d8a2ee302f/skills/dcc/blender/scenario-blender-sculpting/references/procedures.md"
+    },
+    "sculptingreferences/critique.md": {
+      "blob_sha": "869dbb2fdfc8da084054b3057c1ef2fbeaaa7117",
+      "url": "https://github.com/scenario-labs/skills/blob/09fccd7cce77cf9b3e358ea806e593d8a2ee302f/skills/dcc/blender/scenario-blender-sculpting/references/critique.md"
+    },
+    "sculptingreferences/expert-notes.md": {
+      "blob_sha": "bcca5d2838c266f379fe47f076a1d474279a2eaf",
+      "url": "https://github.com/scenario-labs/skills/blob/09fccd7cce77cf9b3e358ea806e593d8a2ee302f/skills/dcc/blender/scenario-blender-sculpting/references/expert-notes.md"
+    },
+    "retopologyreferences/procedures.md": {
+      "blob_sha": "24966e289280c6e0995c77adfcb06a5360c6eb38",
+      "url": "https://github.com/scenario-labs/skills/blob/09fccd7cce77cf9b3e358ea806e593d8a2ee302f/skills/dcc/blender/scenario-blender-retopology/references/procedures.md"
+    },
+    "retopologyreferences/critique.md": {
+      "blob_sha": "702d25c096f6ea97576a88281e68905541402db6",
+      "url": "https://github.com/scenario-labs/skills/blob/09fccd7cce77cf9b3e358ea806e593d8a2ee302f/skills/dcc/blender/scenario-blender-retopology/references/critique.md"
+    },
+    "retopologyreferences/expert-notes.md": {
+      "blob_sha": "c2ecfd2340abfc9ae0342081e451933fb3552a15",
+      "url": "https://github.com/scenario-labs/skills/blob/09fccd7cce77cf9b3e358ea806e593d8a2ee302f/skills/dcc/blender/scenario-blender-retopology/references/expert-notes.md"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+[serial] waiting pid=15840 headless 0s free/commit_left=2239/2263MiB need=1792/1536 v2=4
+[serial] start pid=15840 headless waited=2.0s free=2585MiB commit_headroom=2663MiB need=1792/1536
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+warm shadow (149.0, 88.0, 79.0) -> (134.0, 85.0, 80.0)
+warm front (230.0, 151.0, 115.0) -> (228.0, 152.0, 117.0)
+warm key (240.0, 181.0, 131.0) -> (243.0, 191.0, 139.0)
+warm lip (245.0, 194.0, 137.0) -> (253.0, 231.0, 173.0)
+[serial] exit=1 direct_peak_ws=8MiB direct_peak_commit=2MiB

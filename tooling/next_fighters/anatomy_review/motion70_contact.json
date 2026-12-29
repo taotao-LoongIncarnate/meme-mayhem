@@ -1,0 +1,279 @@
+{
+ "motion": {
+  "sha256": "ba68474b3735592945fe776d78af64459290db24ad535c03c5b713746a11f5d8",
+  "bytes": 1384403,
+  "utc": "2026-12-27T17:23:41.374703+00:00"
+ },
+ "model": {
+  "sha256": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d",
+  "bytes": 5492160,
+  "utc": "2026-12-27T17:19:47.194175+00:00"
+ },
+ "dynamic": 1366,
+ "light": {
+  "plate": {
+   "2414": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   },
+   "18970": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   },
+   "19138": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   },
+   "5993": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   }
+  },
+  "palm_negative_N_to_back": {
+   "directional_gap": 5.06677,
+   "sample": [
+    -82.14941,
+    -110.7287,
+    -17.54779,
+    -12.48102
+   ],
+   "triangles": [
+    22118,
+    4141
+   ],
+   "crossing_pairs": 0
+  }
+ },
+ "release": {
+  "plate": {
+   "2414": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   },
+   "18970": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   },
+   "19138": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   },
+   "5993": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   }
+  },
+  "palm_negative_N_to_back": {
+   "directional_gap": 0.89463,
+   "sample": [
+    -98.48015,
+    -104.21904,
+    -13.37565,
+    -12.48102
+   ],
+   "triangles": [
+    22034,
+    4141
+   ],
+   "crossing_pairs": 0
+  }
+ },
+ "seal": {
+  "plate": {
+   "2414": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   },
+   "18970": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   },
+   "19138": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   },
+   "5993": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   }
+  },
+  "palm_negative_N_to_back": {
+   "directional_gap": 0.42421,
+   "sample": [
+    -98.52183,
+    -103.9876,
+    -12.90522,
+    -12.48102
+   ],
+   "triangles": [
+    22034,
+    4141
+   ],
+   "crossing_pairs": 0
+  }
+ },
+ "282": {
+  "plate": {
+   "2414": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   },
+   "18970": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   },
+   "19138": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   },
+   "5993": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   }
+  },
+  "palm_negative_N_to_back": {
+   "directional_gap": 5.06676,
+   "sample": [
+    -82.14943,
+    -110.72873,
+    -17.54778,
+    -12.48102
+   ],
+   "triangles": [
+    22118,
+    4141
+   ],
+   "crossing_pairs": 0
+  }
+ },
+ "894": {
+  "plate": {
+   "2414": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   },
+   "18970": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   },
+   "19138": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   },
+   "5993": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   }
+  },
+  "palm_negative_N_to_back": {
+   "directional_gap": 1.0187,
+   "sample": [
+    -96.54882,
+    -101.37061,
+    -13.49972,
+    -12.48102
+   ],
+   "triangles": [
+    22034,
+    4141
+   ],
+   "crossing_pairs": 0
+  }
+ },
+ "slide_ex_20": {
+  "plate": {
+   "2414": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   },
+   "18970": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   },
+   "19138": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   },
+   "5993": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   }
+  },
+  "palm_negative_N_to_back": {
+   "directional_gap": 5.08439,
+   "sample": [
+    -82.14914,
+    -110.7405,
+    -17.56541,
+    -12.48102
+   ],
+   "triangles": [
+    22118,
+    4141
+   ],
+   "crossing_pairs": 0
+  }
+ },
+ "recall_ex_14": {
+  "plate": {
+   "2414": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   },
+   "18970": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   },
+   "19138": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   },
+   "5993": {
+    "candidates": 0,
+    "crossings": 0,
+    "sample": []
+   }
+  },
+  "palm_negative_N_to_back": {
+   "directional_gap": 5.07514,
+   "sample": [
+    -82.14927,
+    -110.73426,
+    -17.55616,
+    -12.48102
+   ],
+   "triangles": [
+    22118,
+    4141
+   ],
+   "crossing_pairs": 0
+  }
+ }
+}

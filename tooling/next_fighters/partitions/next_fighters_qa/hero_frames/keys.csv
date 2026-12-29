@@ -1,0 +1,15 @@
+lane,step,p1_mask,p2_mask
+versus,65,2,1
+versus,75,1,2
+versus,81,1,0
+versus,82,0,0
+versus,90,64,0
+versus,91,0,0
+versus,138,0,128
+versus,145,192,128
+versus,146,0,128
+versus,170,0,0
+versus,202,0,1
+versus,218,0,0
+versus,229,0,72
+versus,230,0,0

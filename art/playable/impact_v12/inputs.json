@@ -1,0 +1,59 @@
+{
+  "title": "屋顶交锋 Impact v12D",
+  "use": "2b866e6d 配套 Blender CPU 离线摆姿，主创已审高清预览",
+  "origin": "impact_v12D/delivery",
+  "candidate_manifest_sha256": "2b866e6d70978f9de056d43542d11a6387bd41737a9a58924aa28e77096f9ab9",
+  "models": {
+    "oath": {
+      "owner": "8e98",
+      "version": "誓约 1.2 D",
+      "glb": "../oath_v12/lidfit/oath.glb",
+      "sha256": "406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797",
+      "candidate": "../../../candidates/2b866e6d/game/fighters/oath.glb"
+    },
+    "echo": {
+      "owner": "6a40",
+      "version": "回响 1.2 掌垫版",
+      "glb": "../echo_v12/bearing/echo.glb",
+      "sha256": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d",
+      "candidate": "../../../candidates/2b866e6d/game/fighters/echo.glb"
+    }
+  },
+  "base_scene": "../rooftop_v12/Rooftop-v12D.blend",
+  "base_scene_sha256": "225a683d9a33a24393981f13df2084d170e47401dc699a40c095d40a69269aa3",
+  "proof_sha256": "f8efa6091889cab5b4e4041c1697b773bb2349f6b8cd682a1dfef369d23fffe9",
+  "products": {
+    "Impact-v12D.png": {
+      "bytes": 18847890,
+      "sha256": "65d77fe03bd14dd133b3a15241237a2808f86ef5f5e3086d59f1bfa57a818445",
+      "method": "author_write_sha256_and_copy_size_only",
+      "copy_digest_compared": false
+    },
+    "Impact-v12D-1600.jpg": {
+      "bytes": 616684,
+      "sha256": "ccc08c6fdc0139abf228fce982c3f467b24818558d19703c9bb1863c7df3bdb9",
+      "method": "copy_stream_vs_author_sha256"
+    },
+    "Impact-v12D.blend": {
+      "bytes": 10186504,
+      "sha256": "48f8f2906780c2ffd8ebce0897fc6bfa6155e926fbd8a21dbbb971fea39d93de",
+      "method": "first_copy_stream_only"
+    }
+  },
+  "render": {
+    "regions": 8,
+    "exit": 0,
+    "peak_commit_mib": 1051
+  },
+  "assembly": {
+    "exit": 0,
+    "peak_commit_mib": 68
+  },
+  "unrelated_to_render": {
+    "guard_step": 157,
+    "real_viewport": "../../../candidates/2b866e6d/evidence/guard.png",
+    "viewport_sha256": "4b5d58d9f7c6d6d5ecfc051f15ef46793ca4e0187366253ea1e4eb43d533b4c6",
+    "wrist_suggestion_applied": false
+  },
+  "readback": false
+}

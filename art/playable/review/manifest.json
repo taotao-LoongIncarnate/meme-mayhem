@@ -1,0 +1,254 @@
+{
+  "ref": {
+    "path": "media/ref.png",
+    "source": "art/playable/concepts/reference.png",
+    "w": 1254,
+    "h": 1254,
+    "sha256": "f3d5cfdaad2f0b9d223ccd4c06f02998e75eaa9fb783897c3c43f743bf97673f"
+  },
+  "roof": {
+    "path": "media/roof.jpg",
+    "source": ".runs/next_fighters/overview/artwork/Rooftop-1600.jpg",
+    "w": 1600,
+    "h": 800,
+    "sha256": "6d3e24e3575ee2202b024327b0984fece9de226d14f4acd53053a1d8d73d81b0"
+  },
+  "old": {
+    "path": "media/old.png",
+    "source": "worktree bb4a/.runs/cpu-preview/trials/multi-20261227-162946-028011/opening.png",
+    "w": 1280,
+    "h": 720,
+    "sha256": "be0616fe20fd9989fa0c4c01f86080cee2c8382c38e25892ccd8394c0407e0a8"
+  },
+  "ofront": {
+    "path": "media/ofront.png",
+    "source": "art/playable/oath/front.png",
+    "w": 1140,
+    "h": 1037,
+    "sha256": "d85d2d5f702e98e94e95dc67755100c9b94dd7a0f064b4eca6173fa2615ec00b"
+  },
+  "oside": {
+    "path": "media/oside.png",
+    "source": "art/playable/oath/side.png",
+    "w": 787,
+    "h": 1037,
+    "sha256": "b2003d70fe719eb6e38e4451091e62fc8d9a23ee85ead56dde7ffaf439b23b20"
+  },
+  "oback": {
+    "path": "media/oback.png",
+    "source": "art/playable/oath/back.png",
+    "w": 1140,
+    "h": 1037,
+    "sha256": "91da36158abc86f1087e3ca1f7fe8c13f0500d0f2cd5c0f9e69929ffe7ec8a28"
+  },
+  "ohero": {
+    "path": "media/ohero.png",
+    "source": "art/playable/oath/hero.png",
+    "w": 1400,
+    "h": 890,
+    "sha256": "78463448e6b0fa2ac41d77ab10e5947e43ae94800bc6c7b11e24baf846534984"
+  },
+  "o282": {
+    "path": "media/o282.png",
+    "source": "art/playable/oath/replay-282.png",
+    "w": 1050,
+    "h": 680,
+    "sha256": "461d08e5d8ea34318b75651ba977aab5e2ad37ed57688b14414d5125642c1fe2"
+  },
+  "o894": {
+    "path": "media/o894.png",
+    "source": "art/playable/oath/replay-894.png",
+    "w": 1050,
+    "h": 680,
+    "sha256": "b4d3b1ddeeeb49e5cab046e00af2974312c2b95d263bc3bd8b5dca5bedad9411"
+  },
+  "oface": {
+    "path": "media/oface.png",
+    "source": "art/playable/oath/face.png",
+    "w": 960,
+    "h": 960,
+    "sha256": "cf420d750b9ddf50cdc1c7af24a6915fc2a8dcb7040cb0847b7ad85bc72d13b1"
+  },
+  "oprofile": {
+    "path": "media/oprofile.png",
+    "source": "art/playable/oath/profile.png",
+    "w": 960,
+    "h": 960,
+    "sha256": "f145a3c30f26a7dc9e331229e0655a2345038c1783af75fbc4c1ffa79fbf98fc"
+  },
+  "omitt": {
+    "path": "media/omitt.png",
+    "source": "art/playable/oath/mitt.png",
+    "w": 700,
+    "h": 700,
+    "sha256": "5fec5effca1501cae174267ae9438b2e9cc457d1cdef744d91f02dbb7808c1b1"
+  },
+  "ospring": {
+    "path": "media/ospring.png",
+    "source": "art/playable/oath/spring.png",
+    "w": 700,
+    "h": 700,
+    "sha256": "16741fda0a91380d550cb7c8eb61e38717b088c1b0ae719254561d8571599e01"
+  },
+  "efront": {
+    "path": "media/efront.png",
+    "source": "art/playable/echo/front.png",
+    "w": 1000,
+    "h": 1000,
+    "sha256": "54ecaaf9262b0d8221896417f3ae02603fd033440327e4d949bfa4642f448e65"
+  },
+  "eside": {
+    "path": "media/eside.png",
+    "source": "art/playable/echo/side.png",
+    "w": 580,
+    "h": 1000,
+    "sha256": "d4d864100223e1ec45ded79173b068101b2363f9c8052dbe4f8a129dccfce8ec"
+  },
+  "eback": {
+    "path": "media/eback.png",
+    "source": "art/playable/echo/back.png",
+    "w": 1000,
+    "h": 1000,
+    "sha256": "c89e201fd0b89209f1d4ea8ead6a41735b57bd3d927443dd22684278cfe8af32"
+  },
+  "eecho_34": {
+    "path": "media/eecho_34.png",
+    "source": "art/playable/echo/echo_34.png",
+    "w": 1060,
+    "h": 980,
+    "sha256": "59e673b67725a35acd9ce0e801e989c830b5e82a40c295a8d889c2ec9c6aba6b"
+  },
+  "e282": {
+    "path": "media/e282.png",
+    "source": "art/playable/echo/frame282.png",
+    "w": 540,
+    "h": 540,
+    "sha256": "8da954aaab4325cb53659eb68931f9dcbbfaf8d234852c764c5910c1e2bec048"
+  },
+  "e894": {
+    "path": "media/e894.png",
+    "source": "art/playable/echo/frame894.png",
+    "w": 540,
+    "h": 540,
+    "sha256": "dfbce38419e6bd96aed7bbe5b7c73077786bc23ebd9a76da646bf3abacb39bdd"
+  },
+  "eportrait": {
+    "path": "media/eportrait.png",
+    "source": "art/playable/echo/portrait.png",
+    "w": 996,
+    "h": 800,
+    "sha256": "4456519ff90ac5310843e42603826b3feb7f12d7ab62845ee0103b7a866ace5a"
+  },
+  "eopen": {
+    "path": "media/eopen.png",
+    "source": "art/playable/echo/open.png",
+    "w": 600,
+    "h": 600,
+    "sha256": "3fe7c22e4f897a7786dded8462ed19d4260801c1879992128ccb00db70792911"
+  },
+  "egrip": {
+    "path": "media/egrip.png",
+    "source": "art/playable/echo/grip.png",
+    "w": 650,
+    "h": 600,
+    "sha256": "2d8195dd1a403d8e74594dc67b5348ab297f685e77fb1af8fd995445287b32b3"
+  },
+  "yuDetail": {
+    "path": "media/yuDetail.png",
+    "source": "art/maquettes/yu/YuTao_Detail.png",
+    "w": 1160,
+    "h": 1160,
+    "sha256": "7b3224c18eddf3e821bc8b5f3a1f6763aa4ba4e4023d4cabd9e16ead33d96a19"
+  },
+  "yuViews": {
+    "path": "media/yuViews.png",
+    "source": "art/maquettes/yu/YuTao_Views.png",
+    "w": 2232,
+    "h": 1000,
+    "sha256": "d3e0574fce7c64f7f2ff72ea51e305e68530e0286f020b56b7e7b605a9f48ece"
+  },
+  "ronaldoDetail": {
+    "path": "media/ronaldoDetail.png",
+    "source": "art/maquettes/ronaldo/Ronaldo_Detail.png",
+    "w": 864,
+    "h": 752,
+    "sha256": "cfc2eb29d5a65ee93f852af43aafea1759eb48da6fa8ea30692fcfbfebf3922c"
+  },
+  "ronaldoViews": {
+    "path": "media/ronaldoViews.png",
+    "source": "art/maquettes/ronaldo/Ronaldo_Views.png",
+    "w": 1480,
+    "h": 918,
+    "sha256": "686cfec259efc90a5c47834c5192a02e9e7fba4c43a5ac5b46c1edbfc5d8ce09"
+  },
+  "labair-A": {
+    "path": "media/labair-A.png",
+    "source": ".runs/next_fighters/form_lab/test-20261227-180754-061666/air-A.png",
+    "w": 456,
+    "h": 456,
+    "sha256": "3f0b0d9982660eb1b9f0fa5b8752218eadcf294fb68d0ece5ad4445d3b02917d"
+  },
+  "labair-B": {
+    "path": "media/labair-B.png",
+    "source": ".runs/next_fighters/form_lab/test-20261227-180754-061666/air-B.png",
+    "w": 456,
+    "h": 456,
+    "sha256": "10f7d987e84158a3c1cf5a867997d2faa32f867219e5211bb758f17c80ccd190"
+  },
+  "labbody-A": {
+    "path": "media/labbody-A.png",
+    "source": ".runs/next_fighters/form_lab/test-20261227-180754-061666/body-A.png",
+    "w": 640,
+    "h": 640,
+    "sha256": "e41b582052c34dfc1c30e44158b62096d63ef91f448a62d6d91f1cc8c4494423"
+  },
+  "labbody-B": {
+    "path": "media/labbody-B.png",
+    "source": ".runs/next_fighters/form_lab/test-20261227-180754-061666/body-B.png",
+    "w": 640,
+    "h": 640,
+    "sha256": "4bc392268bd135570f42f10a0cfed882bd797ca04d9dae082c9990cd1c2adc7e"
+  },
+  "labfront-A": {
+    "path": "media/labfront-A.png",
+    "source": ".runs/next_fighters/form_lab/test-20261227-180754-061666/front-A.png",
+    "w": 456,
+    "h": 456,
+    "sha256": "78e4d97d611f642daee59667c556b647c4011fa670c48d9bea32c23f31a389d8"
+  },
+  "labfront-B": {
+    "path": "media/labfront-B.png",
+    "source": ".runs/next_fighters/form_lab/test-20261227-180754-061666/front-B.png",
+    "w": 456,
+    "h": 456,
+    "sha256": "959b123d45674b273db990d697c6cd8831079d96a84ab8ace379c5f377a7c2c1"
+  },
+  "labprofile-A": {
+    "path": "media/labprofile-A.png",
+    "source": ".runs/next_fighters/form_lab/test-20261227-180754-061666/profile-A.png",
+    "w": 456,
+    "h": 456,
+    "sha256": "fc11804f0620e085adfd0a835b5f18085f192643fb7284f1b837420a37adbfd7"
+  },
+  "labprofile-B": {
+    "path": "media/labprofile-B.png",
+    "source": ".runs/next_fighters/form_lab/test-20261227-180754-061666/profile-B.png",
+    "w": 456,
+    "h": 456,
+    "sha256": "2d891023a40c4bba3948c295b43528c3cd60ad8e5f8ba3383dd961c9993f9589"
+  },
+  "labthree_quarter-A": {
+    "path": "media/labthree_quarter-A.png",
+    "source": ".runs/next_fighters/form_lab/test-20261227-180754-061666/three_quarter-A.png",
+    "w": 456,
+    "h": 456,
+    "sha256": "60ee6469a5aef4e4623ff5f41d2ace794f9f90cfd8b8a30578375affe968e6df"
+  },
+  "labthree_quarter-B": {
+    "path": "media/labthree_quarter-B.png",
+    "source": ".runs/next_fighters/form_lab/test-20261227-180754-061666/three_quarter-B.png",
+    "w": 456,
+    "h": 456,
+    "sha256": "bc486af7992b87fecf0a182ce23eb69b45db72055b56de999916c0bd6d462208"
+  }
+}

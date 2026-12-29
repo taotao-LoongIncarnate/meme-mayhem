@@ -1,0 +1,338 @@
+{
+  "script": "2db0908643c82a6776de3cc4052a730ff8de0b4cfb330280c8b0cd8c5459f3fb",
+  "inputs": "a286a96f0d8238f2b03fbe8a156094b112d6d3dc9631ff75e1ce9b98a95e4508",
+  "key_sha256": "4af83ee0a675684e723b332aeb6f99845bb52d393a6064406e01f73135b78e05",
+  "anchors": 3885,
+  "moved": 3885,
+  "fixed": 68675,
+  "max_delta_mm": 44.998,
+  "landmarks": [
+    "-X corner",
+    "upper center",
+    "+X corner",
+    "lower center"
+  ],
+  "samples": {
+    "hit": {
+      "blink": 1.0,
+      "jaw_deg": -5.363,
+      "pose_err": 1.9439760579054166e-07,
+      "frame": 0,
+      "state": "hit",
+      "gain": 1.0,
+      "max_move_mm": 49.49812,
+      "geometry": {
+        "affected": 7367,
+        "flips_relative_to_baseline": 0,
+        "new_flips_vs_rest": 0,
+        "min_area_ratio": 0.2919,
+        "first_percentile": 0.5442,
+        "max_area_ratio": 3.1358
+      },
+      "camera_error_px": 734.3024450561911,
+      "before": {
+        "landmarks_mm": [
+          [
+            -82.0,
+            1608.0,
+            136.83
+          ],
+          [
+            -0.0,
+            1600.0,
+            172.38
+          ],
+          [
+            82.0,
+            1632.0,
+            143.407
+          ],
+          [
+            -0.0,
+            1575.601,
+            171.998
+          ]
+        ],
+        "corners_above_upper_mid_mm": [
+          8.0,
+          32.0
+        ],
+        "camera_px2": {
+          "tooth": 129.3333,
+          "tooth_over_external_skin": 0.0,
+          "tooth_over_inward_return": 16.0833
+        },
+        "front_mm2": {
+          "tooth": 2354.25,
+          "tooth_over_external_skin": 91.5,
+          "tooth_over_inward_return": 0.0,
+          "min_surface_z_mm": -999.0,
+          "void_samples": 69
+        }
+      },
+      "after": {
+        "landmarks_mm": [
+          [
+            -76.2,
+            1586.301,
+            134.913
+          ],
+          [
+            -0.0,
+            1601.841,
+            173.522
+          ],
+          [
+            76.2,
+            1590.301,
+            141.49
+          ],
+          [
+            -0.0,
+            1577.375,
+            172.879
+          ]
+        ],
+        "corners_above_upper_mid_mm": [
+          -15.54,
+          -11.54
+        ],
+        "camera_px2": {
+          "tooth": 124.25,
+          "tooth_over_external_skin": 0.0,
+          "tooth_over_inward_return": 15.8611
+        },
+        "front_mm2": {
+          "tooth": 2354.25,
+          "tooth_over_external_skin": 94.75,
+          "tooth_over_inward_return": 2.5,
+          "min_surface_z_mm": 85.505,
+          "void_samples": 0
+        }
+      }
+    },
+    "wall": {
+      "blink": 1.0,
+      "jaw_deg": -5.363,
+      "pose_err": 4.848978676363913e-07,
+      "frame": 0,
+      "state": "hit",
+      "gain": 1.0,
+      "max_move_mm": 49.49811,
+      "geometry": {
+        "affected": 7367,
+        "flips_relative_to_baseline": 0,
+        "new_flips_vs_rest": 0,
+        "min_area_ratio": 0.2912,
+        "first_percentile": 0.5442,
+        "max_area_ratio": 3.1358
+      },
+      "camera_error_px": 734.3024583653045,
+      "before": {
+        "landmarks_mm": [
+          [
+            -82.0,
+            1608.0,
+            136.83
+          ],
+          [
+            0.0,
+            1600.0,
+            172.38
+          ],
+          [
+            82.0,
+            1632.0,
+            143.407
+          ],
+          [
+            -0.0,
+            1575.601,
+            171.998
+          ]
+        ],
+        "corners_above_upper_mid_mm": [
+          8.0,
+          32.0
+        ],
+        "camera_px2": {
+          "tooth": 130.8889,
+          "tooth_over_external_skin": 0.0,
+          "tooth_over_inward_return": 20.0
+        },
+        "front_mm2": {
+          "tooth": 2354.25,
+          "tooth_over_external_skin": 91.75,
+          "tooth_over_inward_return": 0.0,
+          "min_surface_z_mm": -86.891,
+          "void_samples": 69
+        }
+      },
+      "after": {
+        "landmarks_mm": [
+          [
+            -76.2,
+            1586.301,
+            134.913
+          ],
+          [
+            -0.0,
+            1601.841,
+            173.522
+          ],
+          [
+            76.2,
+            1590.301,
+            141.49
+          ],
+          [
+            -0.0,
+            1577.375,
+            172.879
+          ]
+        ],
+        "corners_above_upper_mid_mm": [
+          -15.54,
+          -11.54
+        ],
+        "camera_px2": {
+          "tooth": 126.5833,
+          "tooth_over_external_skin": 0.0,
+          "tooth_over_inward_return": 17.9444
+        },
+        "front_mm2": {
+          "tooth": 2354.5,
+          "tooth_over_external_skin": 94.75,
+          "tooth_over_inward_return": 2.5,
+          "min_surface_z_mm": 85.505,
+          "void_samples": 0
+        }
+      }
+    },
+    "half": {
+      "blink": 0.48626,
+      "jaw_deg": -2.608,
+      "pose_err": 4.3667482163556315e-07,
+      "frame": 11,
+      "state": "hit",
+      "gain": 0.48626,
+      "max_move_mm": 24.06895,
+      "geometry": {
+        "affected": 7367,
+        "flips_relative_to_baseline": 0,
+        "new_flips_vs_rest": 0,
+        "min_area_ratio": 0.6406,
+        "first_percentile": 0.776,
+        "max_area_ratio": 2.0213
+      },
+      "camera_error_px": 734.3024361674101,
+      "before": {
+        "landmarks_mm": [
+          [
+            -82.0,
+            1608.0,
+            136.83
+          ],
+          [
+            0.0,
+            1600.0,
+            172.38
+          ],
+          [
+            82.0,
+            1632.0,
+            143.407
+          ],
+          [
+            0.0,
+            1569.567,
+            168.9
+          ]
+        ],
+        "corners_above_upper_mid_mm": [
+          8.0,
+          32.0
+        ],
+        "camera_px2": {
+          "tooth": 89.25,
+          "tooth_over_external_skin": 3.6389,
+          "tooth_over_inward_return": 6.0278
+        },
+        "front_mm2": {
+          "tooth": 2392.25,
+          "tooth_over_external_skin": 54.5,
+          "tooth_over_inward_return": 0.0,
+          "min_surface_z_mm": -999.0,
+          "void_samples": 64
+        }
+      },
+      "after": {
+        "landmarks_mm": [
+          [
+            -79.18,
+            1597.449,
+            135.898
+          ],
+          [
+            -0.0,
+            1600.895,
+            172.935
+          ],
+          [
+            79.18,
+            1611.724,
+            142.475
+          ],
+          [
+            0.0,
+            1570.408,
+            169.369
+          ]
+        ],
+        "corners_above_upper_mid_mm": [
+          -3.45,
+          10.83
+        ],
+        "camera_px2": {
+          "tooth": 90.8056,
+          "tooth_over_external_skin": 3.9167,
+          "tooth_over_inward_return": 5.1944
+        },
+        "front_mm2": {
+          "tooth": 2442.75,
+          "tooth_over_external_skin": 59.75,
+          "tooth_over_inward_return": 1.25,
+          "min_surface_z_mm": -999.0,
+          "void_samples": 14
+        }
+      }
+    },
+    "rest": {
+      "blink": 0.0,
+      "jaw_deg": -0.0,
+      "pose_err": 4.364423853431276e-07,
+      "frame": 22,
+      "state": "hit",
+      "gain": 0.0,
+      "max_move_mm": 0.0
+    },
+    "block": {
+      "blink": 0.29,
+      "jaw_deg": -5.225,
+      "pose_err": 1.9950022611681106e-07,
+      "frame": 0,
+      "state": "block",
+      "gain": 0.0,
+      "max_move_mm": 0.0
+    },
+    "rise": {
+      "blink": -1e-05,
+      "jaw_deg": 8.388,
+      "pose_err": 1.974999359610763e-07,
+      "frame": 7,
+      "state": "rise",
+      "gain": 0.0,
+      "max_move_mm": 0.0
+    }
+  }
+}

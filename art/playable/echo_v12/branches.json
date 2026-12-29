@@ -1,0 +1,601 @@
+{
+  "A": {
+    "sha": "103a78bbd58aacb0fab29b93772a35de122f763ab731f6b7762c63c8d706c8b5",
+    "preserved": {
+      "echo.Skin": {
+        "POSITION": "edc962773a1359c0103ecfccb6e631edf5dc526796ae1441830b09c8ea38db71",
+        "NORMAL": "63b63478d7c593769944cee17e4d892b6dd2216d179f224ae0dfbc7a5cf699a5",
+        "TEXCOORD_0": "9dda488982e59840e1fec12ce6b7b50edf563e69e2d35a759bc3cc5b766cba6a",
+        "COLOR_0": "1bb16c1396f1ae798629a3f4d66c74774dfadefc486670a87e07b4df5cd0a229",
+        "JOINTS_0": "141d2d275a0b797964983d5d3dbb320916c86daa114c5312cd226319523def11",
+        "WEIGHTS_0": "3aed24fecc3bc414036422eff7b6199f13823a5a40f5c3d4f6d4f98bef101895",
+        "tris": 16992,
+        "indices": "752870ba9547d1e30f7be4b6e5bc4eb49b58e50b253f583bc0d847b4c9ba8e5a"
+      },
+      "echo.Enamel": {
+        "POSITION": "a126d41ef4d4b789ce04c9a4b316604d02337a4abf3cc986bc7b877393deb65a",
+        "NORMAL": "c4bdf17e4fa1657058d9041745097c35b4472b5629490d3976edd21336c62229",
+        "TEXCOORD_0": "ae3978165e1df3be4df7ada994d4ec10fb075ba9181d88aa8e0a9647eb9f5201",
+        "COLOR_0": "049ba8f01df1803cecf58382b8b194669e7cb578b5ca550258e3256c7b28016a",
+        "JOINTS_0": "eac246c710f5bf0b3e38f513da26fe7f013636abf89db5db1885f4c557680ea9",
+        "WEIGHTS_0": "958f76566d4ceb229ef445be04596c8ec45905fcd14a5cea8debada16b933f92",
+        "tris": 4172,
+        "indices": "6ed591af81b03cf0af6f5b903259a6f4aa7eb2bf68e9c8c8a8e7e139e6d61ede"
+      },
+      "echo.Satin": {
+        "POSITION": "f52577494b58e343fc8b788b4300ce5ec58c8cda95a9299c9d67fd24bdb62681",
+        "NORMAL": "9277057da894a03bc36e8a57f2ac781a28fb4479ec025ad807caef557b000c8c",
+        "TEXCOORD_0": "283b73a031521abe3713f528eb60125b98e25c98ccbfedf4215cd1e8e8b929c2",
+        "COLOR_0": "b9c61727146ed5c72537aa63700d859f4dc34559fc82e6360d75f39cacafa448",
+        "JOINTS_0": "3a4b952ef6d8cb01c07303193412bb2e771326fe1c74a797004b51d19d86ff4a",
+        "WEIGHTS_0": "0224fd899327d22df5d946c9efe722cc52af36b16d595f4c6db0b7897b3d8855",
+        "tris": 37436,
+        "indices": "2aa6428ca1fdcedc308d4fc77a27867acbdde43e822cb4265decc364a7b77532"
+      },
+      "echo.Citrine": {
+        "POSITION": "ae8cbfb15f719d1c9b45877a7a8087fd0059043feb7ca6d38e93b73a446d7db6",
+        "NORMAL": "8c3e1ba75c720d88f68f547b0d1d2f6466af0641761d52d401db372bc4bb94e0",
+        "TEXCOORD_0": "0fcd61ffd40f61eb5245608b034662e5eb7b1879d7d5068af0dbaa59dc344ce8",
+        "COLOR_0": "f77a2edce954c70da7f7dbfa1c85ece6ea92506c8f2cb51f6ab0b77f648057a3",
+        "JOINTS_0": "f16aec75c5fcbdfa835e5b9c0caf271fc065d7a9dba4029200d7cae8748fe7f1",
+        "WEIGHTS_0": "c04b1835597c9c978e4b4c3747335cc66cc0528ace53aa1c3843521747b729e3",
+        "tris": 384,
+        "indices": "2d8569767f888b2a3f6ddc6c8c2e18177bfa0f6243bf8947be475ceb32da7f57"
+      },
+      "echo.Alloy": {
+        "POSITION": "84afde9355c70aa69e17b21f167fe36acb1d784a866d11e8aea41a09892d9ba2",
+        "NORMAL": "a72dc4a03aa20ba9904108e375c364cbbd4375dee358edd7ca79d0a2c1952518",
+        "TEXCOORD_0": "6ebae324b3672797131661770bf78f5e43fbc8a865fb2034a46bf97708fad5a9",
+        "COLOR_0": "1edec61c3805cbce4594b50267c28d8a909e8de6065235ef4e2a9b75a625da3d",
+        "JOINTS_0": "bbab9964560ee19d0ee92033b0b4e18789b719a652edc4b7f4d452efb52cd67e",
+        "WEIGHTS_0": "a7ae12bfd7c8694c6ddb6c48870940ce8a1740949882c7fd62524ce7b78d80f7",
+        "tris": 13580,
+        "indices": "828d7e64bd5dc16d075fff3836304ee79527c04450ebc492fd43bba9a17336de"
+      },
+      "echo.Canvas": {
+        "POSITION": "6e024b0d22b72314358cdbcd5b8d3e7f946371269bc7900261a2a92fa47a0289",
+        "NORMAL": "988e6d8c0bc80a42e0e170ff71b3313aee0c88a0c64c41711c1a987bc91d5821",
+        "TEXCOORD_0": "97ec2382d29e9114bd19b591803711c086fca25ae8916463e8d556b52190f44f",
+        "COLOR_0": "b52baf1ef837322b4f2c23ea9809098c5990d93f5180ea47fe0d045e72832271",
+        "JOINTS_0": "83748def5d2f615305d706cfc57de82c38710d62cd02d47d05316923ff7109bf",
+        "WEIGHTS_0": "508ff38a76f0f438001c764205fd7dcc3fb331a778cc4ae01bda38ea1f987ad4",
+        "tris": 38540,
+        "indices": "8f4377b3ce5dfd630fbb93a901464fc4478ce44fe4a0ca7669ae50c216238dab"
+      },
+      "echo.Signal": {
+        "POSITION": "0b48aff66413aaa4a0e8cd122337660c6d3438ca4fbc89096dbeb9870601e29a",
+        "NORMAL": "886e2d34e90792cf91770ac1ed70c68c66a59af9cced169d2d564a6ac52c8ff5",
+        "TEXCOORD_0": "a6589702535a108d8cc14b5c9e4291f280776c1339a8a3df4d834640b9395a1a",
+        "COLOR_0": "0b6d605741d0fc5bcf60db0a683414d00f86f0aeddb50341817980d448922a13",
+        "JOINTS_0": "bbf423f241c5bd68609605d73a4de76fd3feae990daaea518613d937154e8402",
+        "WEIGHTS_0": "d9ca06c626a80e0ecf283843d4b27bdae30f6c545a31e20ef7327b47bda1bde4",
+        "tris": 300,
+        "indices": "b2bc998893c7b9fd29cde9344e0d78b08d8b6c4056b25881fc09250ad5d63890"
+      }
+    },
+    "R": {
+      "A95.17": {
+        "closed_rings": 7,
+        "bad_degree": 0,
+        "width_ranges": [
+          [
+            -48.4651,
+            48.8037
+          ],
+          [
+            -43.6901,
+            -20.2686
+          ],
+          [
+            -23.8097,
+            2.0508
+          ],
+          [
+            -2.4685,
+            23.3866
+          ],
+          [
+            19.8866,
+            45.0246
+          ],
+          [
+            29.192,
+            30.3781
+          ],
+          [
+            58.3324,
+            98.8638
+          ]
+        ],
+        "projected_gaps": [
+          -92.4938,
+          -3.5411,
+          -4.5193,
+          -3.5,
+          -15.8326,
+          27.9543
+        ]
+      },
+      "A122.31": {
+        "closed_rings": 4,
+        "bad_degree": 0,
+        "width_ranges": [
+          [
+            -51.0992,
+            -30.1114
+          ],
+          [
+            -25.8529,
+            -1.8366
+          ],
+          [
+            -0.533,
+            23.6803
+          ],
+          [
+            25.3535,
+            49.675
+          ]
+        ],
+        "projected_gaps": [
+          4.2584,
+          1.3037,
+          1.6732
+        ]
+      },
+      "A147.27": {
+        "closed_rings": 5,
+        "bad_degree": 0,
+        "width_ranges": [
+          [
+            -57.8804,
+            -39.5044
+          ],
+          [
+            -27.4388,
+            -5.7339
+          ],
+          [
+            1.5123,
+            23.6791
+          ],
+          [
+            16.9416,
+            17.8552
+          ],
+          [
+            31.8198,
+            53.5988
+          ]
+        ],
+        "projected_gaps": [
+          12.0657,
+          7.2462,
+          -6.7375,
+          13.9646
+        ]
+      },
+      "A164.71": {
+        "closed_rings": 5,
+        "bad_degree": 0,
+        "width_ranges": [
+          [
+            -61.923,
+            -45.9468
+          ],
+          [
+            -28.5887,
+            -8.4991
+          ],
+          [
+            -23.347,
+            -16.9832
+          ],
+          [
+            3.1013,
+            23.5265
+          ],
+          [
+            36.3107,
+            56.6135
+          ]
+        ],
+        "projected_gaps": [
+          17.3581,
+          -14.8479,
+          20.0845,
+          12.7842
+        ]
+      }
+    },
+    "L": {
+      "U-12.27": {
+        "closed_rings": 4,
+        "bad_degree": 0,
+        "width_ranges": [
+          [
+            49.4101,
+            67.8316
+          ],
+          [
+            74.0305,
+            95.1901
+          ],
+          [
+            98.288,
+            119.9328
+          ],
+          [
+            124.9882,
+            146.3966
+          ]
+        ],
+        "projected_gaps": [
+          6.1989,
+          3.0979,
+          5.0554
+        ]
+      },
+      "U-22.43": {
+        "closed_rings": 6,
+        "bad_degree": 0,
+        "width_ranges": [
+          [
+            50.464,
+            63.8366
+          ],
+          [
+            73.2858,
+            94.1271
+          ],
+          [
+            97.8992,
+            120.0723
+          ],
+          [
+            103.5796,
+            104.7227
+          ],
+          [
+            113.0799,
+            114.4537
+          ],
+          [
+            126.1849,
+            144.7245
+          ]
+        ],
+        "projected_gaps": [
+          9.4491,
+          3.7722,
+          -16.4927,
+          8.3572,
+          11.7312
+        ]
+      },
+      "U-35.17": {
+        "closed_rings": 3,
+        "bad_degree": 0,
+        "width_ranges": [
+          [
+            73.7998,
+            91.8297
+          ],
+          [
+            98.3458,
+            118.4838
+          ],
+          [
+            127.388,
+            140.8676
+          ]
+        ],
+        "projected_gaps": [
+          6.5161,
+          8.9042
+        ]
+      }
+    },
+    "nails": [
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60
+    ]
+  },
+  "C": {
+    "sha": "5f8bc2be27d729ac8feb7638e0261d611650de13c774d0c7b814125632902ab7",
+    "preserved": {
+      "echo.Skin": {
+        "POSITION": "edc962773a1359c0103ecfccb6e631edf5dc526796ae1441830b09c8ea38db71",
+        "NORMAL": "63b63478d7c593769944cee17e4d892b6dd2216d179f224ae0dfbc7a5cf699a5",
+        "TEXCOORD_0": "9dda488982e59840e1fec12ce6b7b50edf563e69e2d35a759bc3cc5b766cba6a",
+        "COLOR_0": "1bb16c1396f1ae798629a3f4d66c74774dfadefc486670a87e07b4df5cd0a229",
+        "JOINTS_0": "141d2d275a0b797964983d5d3dbb320916c86daa114c5312cd226319523def11",
+        "WEIGHTS_0": "3aed24fecc3bc414036422eff7b6199f13823a5a40f5c3d4f6d4f98bef101895",
+        "tris": 16992,
+        "indices": "752870ba9547d1e30f7be4b6e5bc4eb49b58e50b253f583bc0d847b4c9ba8e5a"
+      },
+      "echo.Enamel": {
+        "POSITION": "a126d41ef4d4b789ce04c9a4b316604d02337a4abf3cc986bc7b877393deb65a",
+        "NORMAL": "c4bdf17e4fa1657058d9041745097c35b4472b5629490d3976edd21336c62229",
+        "TEXCOORD_0": "ae3978165e1df3be4df7ada994d4ec10fb075ba9181d88aa8e0a9647eb9f5201",
+        "COLOR_0": "049ba8f01df1803cecf58382b8b194669e7cb578b5ca550258e3256c7b28016a",
+        "JOINTS_0": "eac246c710f5bf0b3e38f513da26fe7f013636abf89db5db1885f4c557680ea9",
+        "WEIGHTS_0": "958f76566d4ceb229ef445be04596c8ec45905fcd14a5cea8debada16b933f92",
+        "tris": 4172,
+        "indices": "6ed591af81b03cf0af6f5b903259a6f4aa7eb2bf68e9c8c8a8e7e139e6d61ede"
+      },
+      "echo.Satin": {
+        "POSITION": "e4594f42c639b88df986c8ce63e6137dc3491a19c06b33499b66ed4d420846a0",
+        "NORMAL": "977a8015f3dab63cfd4700a9db204c4beaee0e3db7a686a7d519b1e4548df0f7",
+        "TEXCOORD_0": "283b73a031521abe3713f528eb60125b98e25c98ccbfedf4215cd1e8e8b929c2",
+        "COLOR_0": "b0eb9697afb03511856346171aa039bd0cf84f8a4f14ae0d299e73e1e7dc0a2a",
+        "JOINTS_0": "af09e20f89d63eac3a0254a1da5131aaace901f293baedb512bb8bd5b7cc6d13",
+        "WEIGHTS_0": "346f2d8c61e7ac3bee4ca7f8401d6e9a9449f3dfe62d48902195eb95ccfd06a7",
+        "tris": 37436,
+        "indices": "f88687e0334e55fef20acc751ce5d34c48fe8bd801438e14617547e2b147295b"
+      },
+      "echo.Citrine": {
+        "POSITION": "ae8cbfb15f719d1c9b45877a7a8087fd0059043feb7ca6d38e93b73a446d7db6",
+        "NORMAL": "8c3e1ba75c720d88f68f547b0d1d2f6466af0641761d52d401db372bc4bb94e0",
+        "TEXCOORD_0": "0fcd61ffd40f61eb5245608b034662e5eb7b1879d7d5068af0dbaa59dc344ce8",
+        "COLOR_0": "f77a2edce954c70da7f7dbfa1c85ece6ea92506c8f2cb51f6ab0b77f648057a3",
+        "JOINTS_0": "f16aec75c5fcbdfa835e5b9c0caf271fc065d7a9dba4029200d7cae8748fe7f1",
+        "WEIGHTS_0": "c04b1835597c9c978e4b4c3747335cc66cc0528ace53aa1c3843521747b729e3",
+        "tris": 384,
+        "indices": "2d8569767f888b2a3f6ddc6c8c2e18177bfa0f6243bf8947be475ceb32da7f57"
+      },
+      "echo.Alloy": {
+        "POSITION": "84afde9355c70aa69e17b21f167fe36acb1d784a866d11e8aea41a09892d9ba2",
+        "NORMAL": "a72dc4a03aa20ba9904108e375c364cbbd4375dee358edd7ca79d0a2c1952518",
+        "TEXCOORD_0": "6ebae324b3672797131661770bf78f5e43fbc8a865fb2034a46bf97708fad5a9",
+        "COLOR_0": "1edec61c3805cbce4594b50267c28d8a909e8de6065235ef4e2a9b75a625da3d",
+        "JOINTS_0": "bbab9964560ee19d0ee92033b0b4e18789b719a652edc4b7f4d452efb52cd67e",
+        "WEIGHTS_0": "a7ae12bfd7c8694c6ddb6c48870940ce8a1740949882c7fd62524ce7b78d80f7",
+        "tris": 13580,
+        "indices": "828d7e64bd5dc16d075fff3836304ee79527c04450ebc492fd43bba9a17336de"
+      },
+      "echo.Canvas": {
+        "POSITION": "a45df5f202d442866b9383c2d5295ae8e893fbad1418a5372f099215981ec43d",
+        "NORMAL": "dc69d5acb999638a0abc10c9fd9fb3ecb9977186596a3cf0609d9d57093e378c",
+        "TEXCOORD_0": "190e2bf537180a827938aa3f320e7df29484902f24b336e759642cd6800bbe21",
+        "COLOR_0": "2b60f658680bfcac1b42e065d33eda2c6eae6455577c2a1ffbdcad0c0233bef2",
+        "JOINTS_0": "34b5e8f631bc07be08d9bcc6b1e72dea2a5c5ab45c8662b586bd6d14ed0000c9",
+        "WEIGHTS_0": "d516b46f445bc07197d7eeaa96e1363f5b0ced4f50d7d623821d50ca7a9e9929",
+        "tris": 38540,
+        "indices": "7c372c15646cb3c2c7cf8cbfc1dfc64e420bc57a4db4727b7a44cb48b19bab83"
+      },
+      "echo.Signal": {
+        "POSITION": "0b48aff66413aaa4a0e8cd122337660c6d3438ca4fbc89096dbeb9870601e29a",
+        "NORMAL": "886e2d34e90792cf91770ac1ed70c68c66a59af9cced169d2d564a6ac52c8ff5",
+        "TEXCOORD_0": "a6589702535a108d8cc14b5c9e4291f280776c1339a8a3df4d834640b9395a1a",
+        "COLOR_0": "0b6d605741d0fc5bcf60db0a683414d00f86f0aeddb50341817980d448922a13",
+        "JOINTS_0": "bbf423f241c5bd68609605d73a4de76fd3feae990daaea518613d937154e8402",
+        "WEIGHTS_0": "d9ca06c626a80e0ecf283843d4b27bdae30f6c545a31e20ef7327b47bda1bde4",
+        "tris": 300,
+        "indices": "b2bc998893c7b9fd29cde9344e0d78b08d8b6c4056b25881fc09250ad5d63890"
+      }
+    },
+    "R": {
+      "A95.17": {
+        "closed_rings": 2,
+        "bad_degree": 0,
+        "width_ranges": [
+          [
+            -46.9569,
+            51.3968
+          ],
+          [
+            71.3612,
+            104.1327
+          ]
+        ],
+        "projected_gaps": [
+          19.9644
+        ]
+      },
+      "A122.31": {
+        "closed_rings": 4,
+        "bad_degree": 0,
+        "width_ranges": [
+          [
+            -52.0759,
+            -35.0383
+          ],
+          [
+            -23.0629,
+            -3.0664
+          ],
+          [
+            1.8381,
+            23.4224
+          ],
+          [
+            28.0626,
+            48.9879
+          ]
+        ],
+        "projected_gaps": [
+          11.9754,
+          4.9045,
+          4.6401
+        ]
+      },
+      "A147.27": {
+        "closed_rings": 4,
+        "bad_degree": 0,
+        "width_ranges": [
+          [
+            -59.7058,
+            -43.5669
+          ],
+          [
+            -25.5391,
+            -6.3666
+          ],
+          [
+            3.8145,
+            23.2306
+          ],
+          [
+            34.6678,
+            55.1745
+          ]
+        ],
+        "projected_gaps": [
+          18.0277,
+          10.1812,
+          11.4372
+        ]
+      },
+      "A164.71": {
+        "closed_rings": 4,
+        "bad_degree": 0,
+        "width_ranges": [
+          [
+            -58.0353,
+            -51.1112
+          ],
+          [
+            -26.3821,
+            -8.6691
+          ],
+          [
+            4.5168,
+            24.2239
+          ],
+          [
+            39.5212,
+            58.2169
+          ]
+        ],
+        "projected_gaps": [
+          24.7291,
+          13.1859,
+          15.2973
+        ]
+      }
+    },
+    "L": {
+      "U-12.27": {
+        "closed_rings": 4,
+        "bad_degree": 0,
+        "width_ranges": [
+          [
+            49.8873,
+            65.5872
+          ],
+          [
+            72.3871,
+            93.3215
+          ],
+          [
+            99.2835,
+            121.1869
+          ],
+          [
+            126.1511,
+            146.9425
+          ]
+        ],
+        "projected_gaps": [
+          6.7998,
+          5.9621,
+          4.9641
+        ]
+      },
+      "U-22.43": {
+        "closed_rings": 4,
+        "bad_degree": 0,
+        "width_ranges": [
+          [
+            49.2667,
+            65.3327
+          ],
+          [
+            73.6261,
+            92.4014
+          ],
+          [
+            100.0655,
+            120.4157
+          ],
+          [
+            129.0409,
+            146.6285
+          ]
+        ],
+        "projected_gaps": [
+          8.2934,
+          7.6641,
+          8.6252
+        ]
+      },
+      "U-35.17": {
+        "closed_rings": 3,
+        "bad_degree": 0,
+        "width_ranges": [
+          [
+            74.2901,
+            92.1271
+          ],
+          [
+            100.9438,
+            119.3473
+          ],
+          [
+            129.6471,
+            146.3729
+          ]
+        ],
+        "projected_gaps": [
+          8.8167,
+          10.2998
+        ]
+      }
+    },
+    "nails": [
+      49,
+      49,
+      49,
+      49,
+      49,
+      49,
+      49,
+      49,
+      49,
+      49
+    ]
+  },
+  "difference": {
+    "echo.Skin": [],
+    "echo.Enamel": [],
+    "echo.Satin": [
+      "POSITION",
+      "NORMAL",
+      "COLOR_0",
+      "JOINTS_0",
+      "WEIGHTS_0",
+      "indices"
+    ],
+    "echo.Citrine": [],
+    "echo.Alloy": [],
+    "echo.Canvas": [
+      "POSITION",
+      "NORMAL",
+      "TEXCOORD_0",
+      "COLOR_0",
+      "JOINTS_0",
+      "WEIGHTS_0",
+      "indices"
+    ],
+    "echo.Signal": []
+  }
+}

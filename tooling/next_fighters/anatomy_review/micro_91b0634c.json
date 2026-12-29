@@ -1,0 +1,189 @@
+{
+  "source": {
+    "sha256": "91b0634ce87e86ea3738409ff30dbb46eb1a9161f26e25476adb184fc6e157ad",
+    "bytes": 6313056,
+    "utc": "2026-12-27T16:51:13.450820+00:00"
+  },
+  "trace_sha256": "b88815bf92d617d1899b9b1a872963403019f370d045ede4af512c2f08370d4e",
+  "parts": {
+    "arm": [
+      0,
+      6400,
+      7581
+    ],
+    "strap": [
+      6,
+      15989,
+      16387
+    ],
+    "plate": [
+      6,
+      16387,
+      16439
+    ],
+    "stud1": [
+      5,
+      12751,
+      12839
+    ],
+    "stud2": [
+      5,
+      12839,
+      12927
+    ]
+  },
+  "review": {
+    "mount.png": {
+      "sha256": "245bf7f55c12b0159bf75c5e5e3a589cfcc28732ea33b4373ecb3be437703b9f",
+      "bytes": 82066,
+      "utc": "2026-12-27T16:53:44.626759+00:00"
+    },
+    "pose-594.png": {
+      "sha256": "577f96e1ef637049adabe080574dfaebcf3f448417759bc5ba11df2ea8b186ba",
+      "bytes": 189625,
+      "utc": "2026-12-27T16:53:44.456505+00:00"
+    },
+    "pose-1099.png": {
+      "sha256": "b39fa9c7b1519dd283263ecd4a2c8cbd431cb35cb1d5a333b4e989627b647869",
+      "bytes": 206203,
+      "utc": "2026-12-27T16:53:44.530067+00:00"
+    },
+    "pose-1100.png": {
+      "sha256": "d67be98b1cce1ccbf112da788bb5dfe35392e785b3f20ad2254cf6c015f50230",
+      "bytes": 208697,
+      "utc": "2026-12-27T16:53:44.594457+00:00"
+    }
+  },
+  "pose": "v11 local matrices applied to 91b0634c",
+  "bones": {
+    "strap": [
+      "hand.R",
+      398
+    ],
+    "plate": [
+      "hand.R",
+      52
+    ],
+    "stud1": [
+      "hand.R",
+      88
+    ],
+    "stud2": [
+      "hand.R",
+      88
+    ]
+  },
+  "mounts": {
+    "strap": {
+      "pairs": 684,
+      "degenerate": 0,
+      "crossings": 96,
+      "example": [
+        [
+          18682,
+          19096
+        ]
+      ],
+      "separation_lower_bound_capped_5": 0.0
+    },
+    "stud1": {
+      "pairs": 259,
+      "degenerate": 0,
+      "crossings": 26,
+      "example": [
+        [
+          12742,
+          19095
+        ]
+      ],
+      "separation_lower_bound_capped_5": 0.0
+    },
+    "stud2": {
+      "pairs": 183,
+      "degenerate": 0,
+      "crossings": 26,
+      "example": [
+        [
+          12834,
+          19094
+        ]
+      ],
+      "separation_lower_bound_capped_5": 0.0
+    }
+  },
+  "594": {
+    "plate": {
+      "pairs": 107,
+      "degenerate": 0,
+      "crossings": 0,
+      "example": [],
+      "separation_lower_bound_capped_5": 3.84
+    },
+    "stud1": {
+      "pairs": 0,
+      "degenerate": 0,
+      "crossings": 0,
+      "example": [],
+      "separation_lower_bound_capped_5": 5.0
+    },
+    "stud2": {
+      "pairs": 0,
+      "degenerate": 0,
+      "crossings": 0,
+      "example": [],
+      "separation_lower_bound_capped_5": 5.0
+    },
+    "rest_error": 1.5214859991980453e-06,
+    "mirror_delta": 0.0
+  },
+  "1099": {
+    "plate": {
+      "pairs": 112,
+      "degenerate": 0,
+      "crossings": 0,
+      "example": [],
+      "separation_lower_bound_capped_5": 0.174
+    },
+    "stud1": {
+      "pairs": 0,
+      "degenerate": 0,
+      "crossings": 0,
+      "example": [],
+      "separation_lower_bound_capped_5": 5.0
+    },
+    "stud2": {
+      "pairs": 0,
+      "degenerate": 0,
+      "crossings": 0,
+      "example": [],
+      "separation_lower_bound_capped_5": 5.0
+    },
+    "rest_error": 1.5214859991980453e-06,
+    "mirror_delta": 0.0
+  },
+  "1100": {
+    "plate": {
+      "pairs": 112,
+      "degenerate": 0,
+      "crossings": 0,
+      "example": [],
+      "separation_lower_bound_capped_5": 0.174
+    },
+    "stud1": {
+      "pairs": 0,
+      "degenerate": 0,
+      "crossings": 0,
+      "example": [],
+      "separation_lower_bound_capped_5": 5.0
+    },
+    "stud2": {
+      "pairs": 0,
+      "degenerate": 0,
+      "crossings": 0,
+      "example": [],
+      "separation_lower_bound_capped_5": 5.0
+    },
+    "rest_error": 1.5214859991980453e-06,
+    "mirror_delta": 0.0
+  }
+}

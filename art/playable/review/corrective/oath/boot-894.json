@@ -1,0 +1,34 @@
+{
+ "step": 894,
+ "pack": "bfa4d0781ebf3c9f3681661772ad34d7dc603bd4c4da54f4708e1786ce9a46b4",
+ "D": {
+  "all_pairs": 215,
+  "wall_pairs": 42,
+  "exposed_samples": {
+   "game": 0,
+   "side": 0,
+   "rear": 0
+  },
+  "cords": [
+   1540,
+   1089,
+   451,
+   70.71
+  ]
+ },
+ "keys": {
+  "all_pairs": 215,
+  "wall_pairs": 42,
+  "exposed_samples": {
+   "game": 0,
+   "side": 0,
+   "rear": 0
+  },
+  "cords": [
+   1540,
+   1119,
+   421,
+   72.66
+  ]
+ }
+}

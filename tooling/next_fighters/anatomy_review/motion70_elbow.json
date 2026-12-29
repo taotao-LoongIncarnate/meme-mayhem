@@ -1,0 +1,256 @@
+{
+ "source": {
+  "sha256": "91b0634ce87e86ea3738409ff30dbb46eb1a9161f26e25476adb184fc6e157ad",
+  "bytes": 6313056,
+  "utc": "2026-12-27T17:19:45.864776+00:00"
+ },
+ "motion": {
+  "sha256": "b6b132b6a7b3e43266da38849efbc61f69ce8f3056064a1a25b80e4c38d987f9",
+  "bytes": 57598,
+  "utc": "2026-12-27T17:23:41.242896+00:00"
+ },
+ "282L": {
+  "elbow_angle": 110.31620689055903,
+  "tested": 3320,
+  "crossings": 60,
+  "sample": [
+   [
+    11553,
+    12079
+   ],
+   [
+    11554,
+    12079
+   ],
+   [
+    11555,
+    12079
+   ]
+  ]
+ },
+ "594L": {
+  "elbow_angle": 12.934027530308628,
+  "tested": 4571,
+  "crossings": 195,
+  "sample": [
+   [
+    12720,
+    12428
+   ],
+   [
+    12720,
+    12429
+   ],
+   [
+    12721,
+    12429
+   ]
+  ]
+ },
+ "1099L": {
+  "elbow_angle": 75.93479916422392,
+  "tested": 3167,
+  "crossings": 93,
+  "sample": [
+   [
+    11465,
+    12210
+   ],
+   [
+    11422,
+    12255
+   ],
+   [
+    11465,
+    12255
+   ]
+  ]
+ },
+ "1100L": {
+  "elbow_angle": 75.93479916422392,
+  "tested": 3167,
+  "crossings": 93,
+  "sample": [
+   [
+    11465,
+    12210
+   ],
+   [
+    11422,
+    12255
+   ],
+   [
+    11465,
+    12255
+   ]
+  ]
+ },
+ "282R": {
+  "elbow_angle": 98.9027452609538,
+  "tested": 3106,
+  "crossings": 69,
+  "sample": [
+   [
+    10419,
+    10062
+   ],
+   [
+    10462,
+    10062
+   ],
+   [
+    10463,
+    10062
+   ]
+  ],
+  "fittings": {
+   "plate": {
+    "pairs": 122,
+    "degenerate": 0,
+    "crossings": 0,
+    "example": [],
+    "separation_lower_bound_capped_5": 0.007
+   },
+   "stud1": {
+    "pairs": 0,
+    "degenerate": 0,
+    "crossings": 0,
+    "example": [],
+    "separation_lower_bound_capped_5": 5.0
+   },
+   "stud2": {
+    "pairs": 0,
+    "degenerate": 0,
+    "crossings": 0,
+    "example": [],
+    "separation_lower_bound_capped_5": 5.0
+   }
+  }
+ },
+ "594R": {
+  "elbow_angle": 85.95743881631964,
+  "tested": 2883,
+  "crossings": 83,
+  "sample": [
+   [
+    10374,
+    10152
+   ],
+   [
+    10331,
+    10153
+   ],
+   [
+    10374,
+    10153
+   ]
+  ],
+  "fittings": {
+   "plate": {
+    "pairs": 66,
+    "degenerate": 0,
+    "crossings": 0,
+    "example": [],
+    "separation_lower_bound_capped_5": 0.316
+   },
+   "stud1": {
+    "pairs": 0,
+    "degenerate": 0,
+    "crossings": 0,
+    "example": [],
+    "separation_lower_bound_capped_5": 5.0
+   },
+   "stud2": {
+    "pairs": 0,
+    "degenerate": 0,
+    "crossings": 0,
+    "example": [],
+    "separation_lower_bound_capped_5": 5.0
+   }
+  }
+ },
+ "1099R": {
+  "elbow_angle": 93.78971375146713,
+  "tested": 3020,
+  "crossings": 74,
+  "sample": [
+   [
+    10109,
+    10419
+   ],
+   [
+    10240,
+    10329
+   ],
+   [
+    10241,
+    10329
+   ]
+  ],
+  "fittings": {
+   "plate": {
+    "pairs": 102,
+    "degenerate": 0,
+    "crossings": 0,
+    "example": [],
+    "separation_lower_bound_capped_5": 0.803
+   },
+   "stud1": {
+    "pairs": 0,
+    "degenerate": 0,
+    "crossings": 0,
+    "example": [],
+    "separation_lower_bound_capped_5": 5.0
+   },
+   "stud2": {
+    "pairs": 0,
+    "degenerate": 0,
+    "crossings": 0,
+    "example": [],
+    "separation_lower_bound_capped_5": 5.0
+   }
+  }
+ },
+ "1100R": {
+  "elbow_angle": 93.78971375146713,
+  "tested": 3020,
+  "crossings": 74,
+  "sample": [
+   [
+    10109,
+    10419
+   ],
+   [
+    10240,
+    10329
+   ],
+   [
+    10241,
+    10329
+   ]
+  ],
+  "fittings": {
+   "plate": {
+    "pairs": 102,
+    "degenerate": 0,
+    "crossings": 0,
+    "example": [],
+    "separation_lower_bound_capped_5": 0.803
+   },
+   "stud1": {
+    "pairs": 0,
+    "degenerate": 0,
+    "crossings": 0,
+    "example": [],
+    "separation_lower_bound_capped_5": 5.0
+   },
+   "stud2": {
+    "pairs": 0,
+    "degenerate": 0,
+    "crossings": 0,
+    "example": [],
+    "separation_lower_bound_capped_5": 5.0
+   }
+  }
+ }
+}

@@ -1,0 +1,571 @@
+{
+ "source": {
+  "sha256": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d",
+  "bytes": 5492160,
+  "utc": "2026-12-27T17:11:57.584860+00:00"
+ },
+ "comparison": {
+  "sha256": "5f8bc2be27d729ac8feb7638e0261d611650de13c774d0c7b814125632902ab7",
+  "bytes": 5492160,
+  "utc": "2026-12-27T16:38:33.640491+00:00"
+ },
+ "changed": [
+  11263,
+  11264,
+  11265,
+  11266,
+  11267,
+  11268,
+  11302,
+  11303,
+  11304,
+  11305,
+  11306,
+  11307,
+  11308,
+  11309,
+  11310,
+  11340,
+  11341,
+  11342,
+  11343,
+  11344,
+  11345,
+  11346,
+  11347,
+  11381,
+  11382,
+  11383,
+  11384
+ ],
+ "dynamic_faces": 1366,
+ "pad_faces": 80,
+ "support": [
+  {
+   "near_1_vertices": 24,
+   "gap_at_vertex": [
+    0.37995820517507006,
+    11937
+   ]
+  },
+  {
+   "near_1_vertices": 25,
+   "gap_at_vertex": [
+    0.0009601327949742,
+    12338
+   ]
+  },
+  {
+   "near_1_vertices": 24,
+   "gap_at_vertex": [
+    0.0009693809637596473,
+    12756
+   ]
+  },
+  {
+   "near_1_vertices": 24,
+   "gap_at_vertex": [
+    0.9299693050556925,
+    13188
+   ]
+  },
+  {
+   "near_1_vertices": 32,
+   "gap_at_vertex": [
+    0.001032889172014606,
+    13525
+   ]
+  }
+ ],
+ "motion": {
+  "sha256": "9d0c91c7d1d0372a1f0afd90394a3be52175da48f90a789c05c8c0cbd34cb6fe",
+  "bytes": 282224,
+  "utc": "2026-12-27T17:12:37.652586+00:00"
+ },
+ "seal": {
+  "old": {
+   "case": {
+    "2414": {
+     "candidates": 60,
+     "crossings": 20,
+     "sample": [
+      [
+       22112,
+       4141
+      ],
+      [
+       22113,
+       4141
+      ]
+     ]
+    },
+    "18970": {
+     "candidates": 30,
+     "crossings": 10,
+     "sample": [
+      [
+       22114,
+       37241
+      ],
+      [
+       22115,
+       37241
+      ]
+     ]
+    },
+    "19138": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    },
+    "5993": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    }
+   },
+   "pad_to_back": {
+    "directional_gap": -1.62602,
+    "sample": [
+     -80.45821,
+     -99.16907,
+     -10.855,
+     -12.48102
+    ],
+    "triangles": [
+     22114,
+     4141
+    ],
+    "crossing_pairs": 20
+   }
+  },
+  "new": {
+   "case": {
+    "2414": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    },
+    "18970": {
+     "candidates": 13,
+     "crossings": 0,
+     "sample": []
+    },
+    "19138": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    },
+    "5993": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    }
+   },
+   "pad_to_back": {
+    "directional_gap": 0.83448,
+    "sample": [
+     -81.29297,
+     -104.48792,
+     -13.3155,
+     -12.48102
+    ],
+    "triangles": [
+     22116,
+     4141
+    ],
+    "crossing_pairs": 0
+   }
+  }
+ },
+ "release": {
+  "old": {
+   "case": {
+    "2414": {
+     "candidates": 54,
+     "crossings": 18,
+     "sample": [
+      [
+       22112,
+       4141
+      ],
+      [
+       22113,
+       4141
+      ]
+     ]
+    },
+    "18970": {
+     "candidates": 18,
+     "crossings": 6,
+     "sample": [
+      [
+       22116,
+       37241
+      ],
+      [
+       22117,
+       37241
+      ]
+     ]
+    },
+    "19138": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    },
+    "5993": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    }
+   },
+   "pad_to_back": {
+    "directional_gap": -1.0198,
+    "sample": [
+     -81.33151,
+     -103.68569,
+     -11.46122,
+     -12.48102
+    ],
+    "triangles": [
+     22116,
+     4141
+    ],
+    "crossing_pairs": 18
+   }
+  },
+  "new": {
+   "case": {
+    "2414": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    },
+    "18970": {
+     "candidates": 13,
+     "crossings": 0,
+     "sample": []
+    },
+    "19138": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    },
+    "5993": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    }
+   },
+   "pad_to_back": {
+    "directional_gap": 1.19556,
+    "sample": [
+     -81.28527,
+     -104.58099,
+     -13.67658,
+     -12.48102
+    ],
+    "triangles": [
+     22116,
+     4141
+    ],
+    "crossing_pairs": 0
+   }
+  }
+ },
+ "ninth": {
+  "old": {
+   "case": {
+    "2414": {
+     "candidates": 54,
+     "crossings": 18,
+     "sample": [
+      [
+       22112,
+       4141
+      ],
+      [
+       22113,
+       4141
+      ]
+     ]
+    },
+    "18970": {
+     "candidates": 18,
+     "crossings": 6,
+     "sample": [
+      [
+       22116,
+       37241
+      ],
+      [
+       22117,
+       37241
+      ]
+     ]
+    },
+    "19138": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    },
+    "5993": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    }
+   },
+   "pad_to_back": {
+    "directional_gap": -1.01979,
+    "sample": [
+     -81.33149,
+     -103.68568,
+     -11.46123,
+     -12.48102
+    ],
+    "triangles": [
+     22116,
+     4141
+    ],
+    "crossing_pairs": 18
+   }
+  },
+  "new": {
+   "case": {
+    "2414": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    },
+    "18970": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    },
+    "19138": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    },
+    "5993": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    }
+   },
+   "pad_to_back": {
+    "directional_gap": 1.19556,
+    "sample": [
+     -81.28525,
+     -104.58098,
+     -13.67658,
+     -12.48102
+    ],
+    "triangles": [
+     22116,
+     4141
+    ],
+    "crossing_pairs": 0
+   }
+  }
+ },
+ "894_trace": {
+  "source": ".runs\\next_fighters\\pose_review\\run-20261227-152609-100837\\poses.json",
+  "sha256": "4cf91928dc38dcf4263e127e11efa2d1db357b8c965da934497c697fe53c6b1b",
+  "894_rest_error": 4.4608751637378874e-07,
+  "894_mirror_rest_error": 4.4608751637378874e-07
+ },
+ "894": {
+  "old": {
+   "case": {
+    "2414": {
+     "candidates": 54,
+     "crossings": 18,
+     "sample": [
+      [
+       22112,
+       4141
+      ],
+      [
+       22113,
+       4141
+      ]
+     ]
+    },
+    "18970": {
+     "candidates": 18,
+     "crossings": 6,
+     "sample": [
+      [
+       22116,
+       37241
+      ],
+      [
+       22117,
+       37241
+      ]
+     ]
+    },
+    "19138": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    },
+    "5993": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    }
+   },
+   "pad_to_back": {
+    "directional_gap": -1.01975,
+    "sample": [
+     -81.33157,
+     -103.68582,
+     -11.46127,
+     -12.48102
+    ],
+    "triangles": [
+     22116,
+     4141
+    ],
+    "crossing_pairs": 18
+   }
+  },
+  "new": {
+   "case": {
+    "2414": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    },
+    "18970": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    },
+    "19138": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    },
+    "5993": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    }
+   },
+   "pad_to_back": {
+    "directional_gap": 1.19559,
+    "sample": [
+     -81.28531,
+     -104.58107,
+     -13.67661,
+     -12.48102
+    ],
+    "triangles": [
+     22116,
+     4141
+    ],
+    "crossing_pairs": 0
+   }
+  }
+ },
+ "894_mirror": {
+  "old": {
+   "case": {
+    "2414": {
+     "candidates": 54,
+     "crossings": 18,
+     "sample": [
+      [
+       22112,
+       4141
+      ],
+      [
+       22113,
+       4141
+      ]
+     ]
+    },
+    "18970": {
+     "candidates": 18,
+     "crossings": 6,
+     "sample": [
+      [
+       22116,
+       37241
+      ],
+      [
+       22117,
+       37241
+      ]
+     ]
+    },
+    "19138": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    },
+    "5993": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    }
+   },
+   "pad_to_back": {
+    "directional_gap": -1.01975,
+    "sample": [
+     -81.33157,
+     -103.68582,
+     -11.46127,
+     -12.48102
+    ],
+    "triangles": [
+     22116,
+     4141
+    ],
+    "crossing_pairs": 18
+   }
+  },
+  "new": {
+   "case": {
+    "2414": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    },
+    "18970": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    },
+    "19138": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    },
+    "5993": {
+     "candidates": 0,
+     "crossings": 0,
+     "sample": []
+    }
+   },
+   "pad_to_back": {
+    "directional_gap": 1.19559,
+    "sample": [
+     -81.28531,
+     -104.58107,
+     -13.67661,
+     -12.48102
+    ],
+    "triangles": [
+     22116,
+     4141
+    ],
+    "crossing_pairs": 0
+   }
+  }
+ }
+}

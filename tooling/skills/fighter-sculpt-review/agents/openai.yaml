@@ -1,0 +1,4 @@
+interface:
+  display_name: "角色全身造型与接触复审"
+  short_description: "复核原创角色全身剪影、脸部体积、关节蒙皮与指定部件的三维穿插"
+  default_prompt: "用 $fighter-sculpt-review 对照角色原画、GLB 和姿态，分开报告投影、实际三维相交及造型建议。"

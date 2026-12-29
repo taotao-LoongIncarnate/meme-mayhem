@@ -1,0 +1,156 @@
+{
+ "5414d48c  /  light_0_30  /  f2": {
+  "camera_residual_px": 0.00010450172887527836,
+  "camera_crop": [
+   594,
+   177,
+   436,
+   226
+  ],
+  "file": "final.tsv.light_0_30.2.json",
+  "sha256": "d8110a9281c7ea947c77c8fa2e5ac0bf240c36c4065c34a4ca516a81431462f6"
+ },
+ "5414d48c  /  light_1_30  /  f2": {
+  "camera_residual_px": 0.00012125918222331982,
+  "camera_crop": [
+   250,
+   177,
+   436,
+   226
+  ],
+  "file": "final.tsv.light_1_30.2.json",
+  "sha256": "799671d0bee6f61e51828418eb58c4fe8f8d2a4d60259df8ef1276dd249da5a5"
+ },
+ "5414d48c  /  light_0_30  /  f3": {
+  "camera_residual_px": 9.398741530800194e-05,
+  "camera_crop": [
+   595,
+   177,
+   436,
+   226
+  ],
+  "file": "final.tsv.light_0_30.3.json",
+  "sha256": "6622b16783713cfdea6e4d99e2a130a2a280f0a05ffef7482e5e3cfb2f8aa8c1"
+ },
+ "5414d48c  /  light_1_30  /  f3": {
+  "camera_residual_px": 9.398741530800194e-05,
+  "camera_crop": [
+   249,
+   177,
+   436,
+   226
+  ],
+  "file": "final.tsv.light_1_30.3.json",
+  "sha256": "4e8646fe4ea00bb132162ee67603f38dc55df43b7126426e41ee3e3398cf4a37"
+ },
+ "5414d48c  /  light_0_30  /  f5": {
+  "camera_residual_px": 0.0001022409785997417,
+  "camera_crop": [
+   594,
+   180,
+   436,
+   226
+  ],
+  "file": "final.tsv.light_0_30.5.json",
+  "sha256": "bd00b43ccc772fe5062d1a3ae0898fc3289e667dfd4d27fb581ece1a03f7495e"
+ },
+ "5414d48c  /  light_1_30  /  f5": {
+  "camera_residual_px": 0.00010142318546544973,
+  "camera_crop": [
+   250,
+   180,
+   436,
+   226
+  ],
+  "file": "final.tsv.light_1_30.5.json",
+  "sha256": "c0072f6b87c72139db9174126a44a19c433e48dca16db06571df997f86b13bd0"
+ },
+ "5414d48c  /  light_0_31  /  f3": {
+  "camera_residual_px": 0.00011911245325914294,
+  "camera_crop": [
+   598,
+   178,
+   436,
+   226
+  ],
+  "file": "final.tsv.light_0_31.3.json",
+  "sha256": "c6c99d04f53e6ff8f373069dac516f332ac751d55a43b89ef40dca2d108eb1e1"
+ },
+ "5414d48c  /  light_1_31  /  f3": {
+  "camera_residual_px": 9.081821253471964e-05,
+  "camera_crop": [
+   246,
+   178,
+   436,
+   226
+  ],
+  "file": "final.tsv.light_1_31.3.json",
+  "sha256": "ad6f90dc35774088adbf8887a2bea82f4d92e93933f8c8aecc9d81eb990d7e14"
+ },
+ "5414d48c  /  light_0_31  /  f4": {
+  "camera_residual_px": 0.00011066121143261965,
+  "camera_crop": [
+   599,
+   179,
+   436,
+   226
+  ],
+  "file": "final.tsv.light_0_31.4.json",
+  "sha256": "ff17bf3bf93fa1b59abd6b3c4ea43ee33abee5a4cdcd828228786c0e52d9446f"
+ },
+ "5414d48c  /  light_1_31  /  f4": {
+  "camera_residual_px": 0.00010821284694247997,
+  "camera_crop": [
+   245,
+   179,
+   436,
+   226
+  ],
+  "file": "final.tsv.light_1_31.4.json",
+  "sha256": "19ca6d9944d15459bd82424f3b545ded9c16a484dad14efe9ab853fe7729c35e"
+ },
+ "5414d48c  /  light_0_31  /  f5": {
+  "camera_residual_px": 0.00011253588467845207,
+  "camera_crop": [
+   575,
+   189,
+   436,
+   226
+  ],
+  "file": "final.tsv.light_0_31.5.json",
+  "sha256": "08395ea10d7fcb37bc108862fac400ecc5d2af925038bd74a8a83a5c1c5471ea"
+ },
+ "5414d48c  /  light_1_31  /  f5": {
+  "camera_residual_px": 0.00011861212509430152,
+  "camera_crop": [
+   268,
+   183,
+   436,
+   226
+  ],
+  "file": "final.tsv.light_1_31.5.json",
+  "sha256": "0a00ee580bfdd102218429406fe12b1226ac3968c9106fd92bff12528b363694"
+ },
+ "5414d48c  /  light_0_31  /  f6": {
+  "camera_residual_px": 9.900708568786834e-05,
+  "camera_crop": [
+   533,
+   187,
+   436,
+   226
+  ],
+  "file": "final.tsv.light_0_31.6.json",
+  "sha256": "b69d1deee8e43aa2e2a95c944e9be2eb6b8cb53cb03d766dd9eec31528e32713"
+ },
+ "5414d48c  /  light_1_31  /  f6": {
+  "camera_residual_px": 8.847392159208057e-05,
+  "camera_crop": [
+   311,
+   187,
+   436,
+   226
+  ],
+  "file": "final.tsv.light_1_31.6.json",
+  "sha256": "18efc64dbd088a8891bf29278b960a4406ba17285b48d3e5d14d04760ccc2081"
+ }
+}

@@ -1,0 +1,55 @@
+{
+  "title": "屋顶交锋 1.2D · 首张",
+  "use": "Blender CPU 离线摆姿封面，仅本机",
+  "source": "hero_review_v12/lid-output",
+  "models": {
+    "oath": {
+      "owner": "8e98",
+      "version": "誓约 1.2 D",
+      "glb": "../oath_v12/lidfit/oath.glb",
+      "sha256": "406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797"
+    },
+    "echo": {
+      "owner": "6a40",
+      "version": "回响 1.2 掌垫版",
+      "glb": "../echo_v12/bearing/echo.glb",
+      "sha256": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d"
+    }
+  },
+  "parent_sha256": "18022a9e074f65d7ac037cb4690bf39e936259efd765a9f7509ab86e49764cb7",
+  "products": {
+    "Rooftop-v12D.png": {
+      "sha256": "7eea86bf55cee5ab3d864e9514931df893cb14b8ad6d6e2b25ba2ed4cf3c6342",
+      "bytes": 18846430
+    },
+    "Rooftop-v12D-1600.jpg": {
+      "sha256": "707c944c6ad18f1c9e7a9f46cbcb81ebe673de0280e1f0de782061084067a835",
+      "bytes": 615199
+    },
+    "Rooftop-v12D.blend": {
+      "sha256": "225a683d9a33a24393981f13df2084d170e47401dc699a40c095d40a69269aa3",
+      "bytes": 10185312
+    }
+  },
+  "original_documents_sha256": {
+    "SHA256SUMS.txt": "c2786ffae89a8f256cb523a958c214c77cd208eda4d99a02e5186cfc6ceb0fae",
+    "交接清单.md": "33276f27ee1985897ad517e87ad0e0babdcc0336f57d0a359fedb234c5293521",
+    "cover.json": "7ce7c7cb5cf343bf9b91ca4880241aeb27d162caa70105818921d09ad2cd241c",
+    "camera.json": "bcfc645fb4727a601caab50768c410568743f4279d2a588af5de561079f2306e",
+    "relay.json": "ecc1f479fd710001cd7ad66d781c31e4000c7b8ebb00c8eedf934b65dd7d74c5"
+  },
+  "checks": "三件成品首次流式复制时核对，未复开、解码或重渲。模型按既有交接记录关联。",
+  "production": {
+    "camera": {
+      "id": 23252,
+      "regions_complete": 8,
+      "peak_commit_MiB": 1063,
+      "exit": 0
+    },
+    "assembly": {
+      "id": 16764,
+      "peak_commit_MiB": 68,
+      "exit": 0
+    }
+  }
+}

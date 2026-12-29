@@ -1,0 +1,32 @@
+--- before/visual/fighter_motion.gd
++++ after/visual/fighter_motion.gd
+@@ -34,6 +34,7 @@
+ 	var flare := 0.0
+ 	var lift_arc := 0.0
+ 	var guard_lane := 0.0
++	var cover := 0.0
+ 	var lane_target := 0.0
+ 	var lane_frame := -1
+ 	var lane_state := ""
+@@ -349,6 +350,12 @@
+ 		p.stop = lerpf(p.stop,minf(p.stop,maxf(0.535,gap-.398)),fold)
+ 		p.inside = maxf(p.inside,0.86*tuck)
+ 		p.guard_lane = maxf(p.guard_lane,tuck)
++	# The front foot scores a sweep. Tuck only the non-striking
++	# gauntlet into the open lane beyond the guarding hand. Leave
++	# pelvis, kick, and support leg on their authored curves.
++	if _oath and f.move=="sweep" and gap<1.53:
++		p.cover = 1.0-smoothstep(1.04,1.53,gap)
++		p.stop = lerpf(p.stop,minf(p.stop,maxf(0.595,gap-.355)),p.cover)
+ 	_solve(p)
+ 	_face(p)
+ 
+@@ -1211,6 +1218,8 @@
+ 			# Give the clasped shoulder enough room to rotate the bracer.
+ 			if p.guard_lane>0.0:
+ 				tip += forward*(-.20-tip.dot(forward))*p.guard_lane
++			if p.cover>0.0:
++				tip += forward*(-0.66-tip.dot(forward))*p.cover
+ 			var natural := tip.dot(line)
+ 			var end := minf(p.stop,maxf(natural,p.max_tip))
+ 			tip += line*(end-natural)

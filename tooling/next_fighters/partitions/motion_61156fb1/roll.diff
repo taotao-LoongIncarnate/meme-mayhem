@@ -1,0 +1,30 @@
+--- before/visual/fighter_motion.gd
++++ after/visual/fighter_motion.gd
+@@ -37,6 +37,7 @@
+ 	var lane_target := 0.0
+ 	var lane_frame := -1
+ 	var lane_state := ""
++	var barrel_roll := 0.0
+ 	var link_index := 0
+ 	var link_drive := 0.0
+ 	var recoil := 0.0
+@@ -902,6 +903,10 @@
+ 			charge_weight += .58*(1.0-smoothstep(1.47,1.90,clearance))*(1.0-smoothstep(.0,wind,t))
+ 		p.inside = charge_weight*(1.0-smoothstep(.58,1.0,recovery))
+ 	p.striking = impact
++	if _oath and move=="break" and f.enhanced and f.power>0:
++		# Roll around the moving piston. Grip, coil and socket rotate
++		# together, after the elbow and fixed housing have been solved.
++		p.barrel_roll = -PI*.5*impact*smoothstep(1.91,2.39,gap)
+ 	p.palms[_lead] = p.palms[_lead].lerp(Vector3(pitch,azimuth,roll),impact)
+ 	if move=="upper":
+ 		# Cover the last step with the drive from the rear boot. Stay
+@@ -1238,6 +1243,8 @@
+ 		_share(upper,fore,hand,wrist,i==0,p.arm_guide)
+ 		if not _oath:
+ 			_sk.set_bone_pose_position(hand,_world[fore].affine_inverse()*anchor)
++		if _oath and i==0 and p.barrel_roll!=0.0:
++			wrist = wrist*Basis(Y,p.barrel_roll)
+ 		_drive(hand,wrist*_bind[hand].basis.transposed(),anchor)
+ 		var curl := clampf(p.grip,0,1)
+ 		_delta("fingers"+suffix,X*(.13*curl if _oath else .6*curl))

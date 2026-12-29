@@ -74,3 +74,21 @@ art/maquettes/yu/sculpt.py -text !eol diff merge=text
 /art/maquette_refinements/face_audit/** -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
 /art/maquette_refinements/visual_triage/** -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
 *.npz binary
+
+# 造型、评审和跨组资料保持原始换行与清单字节。
+/art/playable/echo_v12/** -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
+/art/playable/echo_v13/** -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
+/art/playable/oath_v12/** -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
+/art/playable/impact_v12/** -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
+/art/playable/review/** -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
+/art/playable/rooftop/** -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
+/art/playable/rooftop_v12/** -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
+/tooling/next_fighters/anatomy_review/** -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
+/tooling/next_fighters/form_lab/** -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
+/tooling/next_fighters/sculpt_handoff/** -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
+/tooling/next_fighters/v12_handoff/** -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
+/tooling/next_fighters/partitions/** -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
+/tooling/skills/** -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
+/双人试玩资源/** -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
+/人物建模对照.html -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
+/双人试玩.html -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab

@@ -1,0 +1,130 @@
+{
+  "scene_sha256": "225a683d9a33a24393981f13df2084d170e47401dc699a40c095d40a69269aa3",
+  "camera_script_sha256": "203f6db613ce501110e24144ff13e43ecc31684910bd6a4bfb1d104df0fcfcd3",
+  "render_engine": "CYCLES",
+  "threads": 2,
+  "device": "CPU",
+  "denoiser": "OPENIMAGEDENOISE",
+  "resolution": [
+    2560,
+    1280
+  ],
+  "samples": 64,
+  "seed": 20261227,
+  "threshold": 0.03099999949336052,
+  "crop_pixels": 48,
+  "borders": [
+    {
+      "file": "b00.png",
+      "xyxy": [
+        0,
+        0,
+        688,
+        688
+      ],
+      "core": [
+        0,
+        0
+      ],
+      "render_finished": true
+    },
+    {
+      "file": "b01.png",
+      "xyxy": [
+        592,
+        0,
+        1328,
+        688
+      ],
+      "core": [
+        640,
+        0
+      ],
+      "render_finished": true
+    },
+    {
+      "file": "b02.png",
+      "xyxy": [
+        1232,
+        0,
+        1968,
+        688
+      ],
+      "core": [
+        1280,
+        0
+      ],
+      "render_finished": true
+    },
+    {
+      "file": "b03.png",
+      "xyxy": [
+        1872,
+        0,
+        2560,
+        688
+      ],
+      "core": [
+        1920,
+        0
+      ],
+      "render_finished": true
+    },
+    {
+      "file": "b10.png",
+      "xyxy": [
+        0,
+        592,
+        688,
+        1280
+      ],
+      "core": [
+        0,
+        640
+      ],
+      "render_finished": true
+    },
+    {
+      "file": "b11.png",
+      "xyxy": [
+        592,
+        592,
+        1328,
+        1280
+      ],
+      "core": [
+        640,
+        640
+      ],
+      "render_finished": true
+    },
+    {
+      "file": "b12.png",
+      "xyxy": [
+        1232,
+        592,
+        1968,
+        1280
+      ],
+      "core": [
+        1280,
+        640
+      ],
+      "render_finished": true
+    },
+    {
+      "file": "b13.png",
+      "xyxy": [
+        1872,
+        592,
+        2560,
+        1280
+      ],
+      "core": [
+        1920,
+        640
+      ],
+      "render_finished": true
+    }
+  ]
+}

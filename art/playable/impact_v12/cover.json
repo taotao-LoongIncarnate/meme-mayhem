@@ -1,0 +1,23 @@
+{
+  "png_sha256": "65d77fe03bd14dd133b3a15241237a2808f86ef5f5e3086d59f1bfa57a818445",
+  "jpg_sha256": "ccc08c6fdc0139abf228fce982c3f467b24818558d19703c9bb1863c7df3bdb9",
+  "base_scene_sha256": "225a683d9a33a24393981f13df2084d170e47401dc699a40c095d40a69269aa3",
+  "proof_sha256": "f8efa6091889cab5b4e4041c1697b773bb2349f6b8cd682a1dfef369d23fffe9",
+  "editable": "Impact-v12D.blend",
+  "camera_script_sha256": "b4f501ca643353ec8d08ed3ad473aa24e5d481b2eb3e4acd0edcddf1277522b8",
+  "assets": {
+    "oath": "406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797",
+    "echo": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d"
+  },
+  "assembly_sha256": "a1646572e859336051128745cfbcbec938714198d6fc4c01da28a025b43d4792",
+  "png": [
+    2560,
+    1280,
+    16
+  ],
+  "jpg": [
+    1600,
+    800,
+    8
+  ]
+}

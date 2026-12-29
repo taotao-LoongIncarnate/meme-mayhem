@@ -1,0 +1,75 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>角色交接 · 五个容易误判的样本</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f2ed;color:#182e40;font:16px/1.65 "Microsoft YaHei UI","Microsoft YaHei",sans-serif}header,footer{background:#112535;color:#e4f0ed}main,.in{max-width:1310px;margin:auto;padding:22px 3vw}h1{font-size:clamp(25px,3vw,39px);line-height:1.32;margin:9px 0}h2{font-size:21px;margin:0 0 10px;line-height:1.48}p{margin:6px 0 10px}b{color:#9a4019}strong,a{color:#00685d}a{text-underline-offset:4px;overflow-wrap:anywhere}.in a,.in strong{color:#9ae9d3}.tag{font:600 14px Consolas,monospace;letter-spacing:.09em;color:#9ae9d3}nav,.links,figcaption,footer{font-size:14px}nav{display:flex;gap:14px;flex-wrap:wrap;margin:12px 0 0}.grid,.pics{display:grid;grid-template-columns:1fr 1fr;gap:15px}.pics{gap:8px}article,section{background:white;padding:20px;border-radius:10px;border:1px solid #d6dfdb}section{margin-top:15px}figure{margin:0 0 10px}figcaption{color:#536477;margin-top:4px}img{width:100%;height:auto;display:block}code{font:15px Consolas,monospace;overflow-wrap:anywhere}summary{font-weight:bold;cursor:pointer}li{margin:8px 0}ol{padding-left:1.5em}article:target,section:target{outline:3px solid #ba7332}.links{margin-top:10px}details{margin-top:12px}.warn{border-left:4px solid #be673a;padding:7px 14px;background:#fff4e8}header p{max-width:1070px}@media(max-width:810px){.grid,.pics{grid-template-columns:1fr}article,section{padding:15px}}@media print{figure,article{break-inside:avoid}nav{display:none}}
+</style>
+<header><div class="in"><div class="tag">FIGHTER SCULPT REVIEW　/　2.1　·　项目图例</div><h1>同一处看起来不对，怎样决定退回？</h1>
+<p>先看全身正侧背和支撑，再用下面的反例复核。一个封闭网格也可能把手指连成一片。面数、零差值和单帧零交叉都不能给整个人物签字。</p>
+<p>点图看原尺寸。各组保留当时的模型、姿势和机位，不能把历史样本当成本次交件。</p>
+<nav><a href="#volume">01 体块</a><a href="#bridge">02 半握</a><a href="#joint">03 指节</a><a href="#lid">04 眼睑</a><a href="#guard">05 近防</a><a href="#palm">06 穿掌</a><a href="#repeat">换边与输入</a><a href="measure.md">v2 操作</a><a href="contact.md">接触选区</a></nav></div></header>
+<main><div class="grid">
+<article id="volume"><h2>01　折面消失，体积也变好了吗？</h2>
+<figure><a href="../../../../art/playable/review/studio_detail/compare.png"><img src="../../../../art/playable/review/studio_detail/compare.png" alt="Snow 控制面、二级细分与回响 30107a1d。眼球单件为副本实验。" loading="lazy"></a><figcaption>Snow 控制面、二级细分与回响 30107a1d。眼球单件为副本实验。</figcaption></figure>
+<p><strong>对照。</strong>遮住中栏，左栏仍应能追到下睑托住眼球的窄弧、颧面的宽坡和大鱼际接入腕口的斜面。Snow 原生两级细分柔化折面，三处体积在控制面上已经成立。回响有镜框，拇指外展，按各自面宽、掌宽取景。</p>
+<p><b>退回条件。</b>同一角色换成平面着色、侧视仍有塌沟或腕口断台，回到截面和支撑面环。若只在插值法线或镜框附近显黑，先分件复核。三角网格磨平不能代替原修改器。</p>
+<div class="links"><a href="../../../../art/playable/review/studio_detail/index.html">滑动叠图与深度</a> · <a href="../../../../art/playable/review/studio_detail/surface/record.json">原设置与例外</a> · <a href="../../../../art/playable/review/pro_reference/index.html">职业三栏</a> · <a href="../../../../art/playable/review/pro_reference/hand.png">首组原图</a> · <a href="../../../../.runs/next_fighters/pro_reference/README.md">职业原件与署名</a></div>
+</article>
+<article id="bridge"><h2>02　04 左前手，松握还是指端粘连？</h2>
+<figure><a href="../../../../art/playable/review/v12/compare.png"><img src="../../../../art/playable/review/v12/compare.png" alt="左为 3a026064，中为 774728c7。Snow 左拳是独立手势和灯位。" loading="lazy"></a><figcaption>左为 3a026064，中为 774728c7。Snow 左拳是独立手势和灯位。</figcaption></figure>
+<p><b>旧件退回。</b>甲片能数清，甲下前三根长指在两刀仍有实体桥。按各自甲列校准轴，横切 A＝5.5、16.5，再沿指腹纵切。排除掌体和独立甲片，查指侧是否真的分开。不要把指根正常的蹼面也切断。</p>
+<p><strong>局部关闭。</strong>774728c7 两层各有五个独立指端。两版轴和握度不同，不能直接作毫米差，不能证明握力。b51f875f 只改右后手，左手几何核同后才沿用。新人物不要照搬这两个切面。</p>
+<div class="links"><a href="../../../../art/playable/review/v12/cuts.png">两刀原图</a> · <a href="../../../../art/playable/review/v12/tips.json">原轴和三角编号</a> · <a href="../../../../art/playable/review/v12/index.html#tips">左手证据链</a> · <a href="../../../../art/playable/review/fist_reference/index.html">Snow 左拳 · 视口 0 级</a></div>
+</article>
+<article id="joint"><h2>03　14 指缝分开，四指还像串珠吗？</h2>
+<figure><a href="../../../next_fighters/anatomy_review/fourteen_profiles_fa527020.png"><img src="../../../next_fighters/anatomy_review/fourteen_profiles_fa527020.png" alt="左两列为右手，右两列为左手。各自 V4B → V5。红色甲面投影未消隐。" loading="lazy"></a><figcaption>左两列为右手，右两列为左手。各自 V4B → V5。红色甲面投影未消隐。</figcaption></figure>
+<p><b>旧件退回。</b>V4B 27ca69d0 右食指外侧有台阶，中指两侧同时外鼓，左无名指和小指呈重复圆环。掌背与侧视对齐每一节，查骨点、指腹和屈曲沟是不是挤在同一圈。</p>
+<p><strong>局部关闭。</strong>V5 fa527020 的上述轮廓收顺，仍留窄 V 形蹼谷和偏匀直的中段。每手十组窄带未见无共点面横穿，只能支持选区。图中截面纵向压缩，读走向，别由椭圆推断原始厚度。</p>
+<div class="links"><a href="../../../next_fighters/anatomy_review/14_V5_静态双手.md">独立判断</a> · <a href="../../../../art/maquette_refinements/14/v5/Hand_Right.png">右手灰模</a> · <a href="../../../../art/maquette_refinements/14/v5/Hand_Left.png">左手灰模</a> · <a href="../../../../art/playable/review/v12/index.html#revisions">同光与全身</a></div>
+</article>
+<article id="lid"><h2>04　正面闭眼，斜下方还露白吗？</h2>
+<figure><a href="../../../../art/playable/oath_v12/lidfit/impact.png"><img src="../../../../art/playable/oath_v12/lidfit/impact.png" alt="第 65 步睁眼、487 步受击。每行先右眼再左眼，每对旧 → 新。作者 4×4。" loading="lazy"></a><figcaption>第 65 步睁眼、487 步受击。每行先右眼再左眼，每对旧 → 新。作者 4×4。</figcaption></figure>
+<p><b>旧件退回。</b>1.2C 91b0634c 第 487 步近侧右眼仍露白。正向与镜像各看睑缘，远侧眼被鼻梁挡住时，另做左右单眼近景。旧切面 16.8 mm 只定位旧问题。</p>
+<p><strong>有反例才关闭。</strong>1.2D 406a4aac 独立 6×6 采样中，487 右眼白和虹膜组均为零，65 仍有 134.94 和 48.83 px²。另查半闭、闭合抬眼与方位 ±58°、高度 −32°。半闭抬眼时上睑与虹膜层仍有相交，须查高光断裂和闪动。不能把“未露白”写成“无相交”，也不能混算两种采样。</p>
+<div class="links"><a href="../../../../art/playable/review/face_structure/index.html">旧切面</a> · <a href="../../../../art/playable/review/v12/index.html#eyes">睁闭与抬眼</a> · <a href="../../../../art/playable/oath_v12/lidfit/partial.png">半闭</a> · <a href="../../../next_fighters/anatomy_review/誓约上睑_406a4aac.md">独立近景</a> · <a href="../../../next_fighters/anatomy_review/lidfit_406a4aac.json">采样原数</a></div>
+</article></div>
+<section id="guard"><h2>05　同一防架，分清挡住脸、穿进脸和真正击中</h2>
+<div class="pics"><figure><a href="../../../next_fighters/anatomy_review/counter_e55_entry.png"><img src="../../../next_fighters/anatomy_review/counter_e55_entry.png" alt="e5504d66 · 第 1089、1090 步，上下两排。左右为两个席位。" loading="lazy"></a><figcaption>e5504d66 · 第 1089、1090 步，上下两排。左右为两个席位。</figcaption></figure><figure><a href="../../../next_fighters/anatomy_review/parry3c_entry.png"><img src="../../../next_fighters/anatomy_review/parry3c_entry.png" alt="3c773bfe · 同步号两席 CPU 重投影。无实时光影或特效。" loading="lazy"></a><figcaption>3c773bfe · 同步号两席 CPU 重投影。无实时光影或特效。</figcaption></figure></div>
+<p><b>真实穿插。</b>旧版 1089，红拳对头颈有 771 对三角面横穿，护臂对自身布袖有 658 对。按同一世界坐标验两人，另验自己的肩和袖。面对应数不代表穿入深度。</p>
+<p><strong>投影遮挡。</strong>3c773bfe 在 1086–1090 的七组选区未见严格横穿。1090 拳套边缘靠近眼镜，拳套到镜圈附近配件的分离下界仍约 68.22 mm，抬手皮肤到拳套约 196.87 mm。可读作防架，不能证明掌心拍开来拳。下界只对指定区域成立。</p>
+<p><strong>有意接触。</strong>1099 命中时沿拳轴进入主衣约 10.27 mm，未穿出对侧。该点沿用已核同的旧记录，和防架穿脸分开判。动作作者用誓约 91b0634c 与回响 30107a1d，独立重投影换用誓约 406a4aac，只沿用核同的上肢，眼睑另验。</p>
+<div class="links"><a href="../../../next_fighters/anatomy_review/counter_e55_交接.md">旧版横穿</a> · <a href="../../../next_fighters/anatomy_review/counter_e55_guard.png">水平切面</a> · <a href="../../../next_fighters/anatomy_review/近防终审_3c773bfe.md">终审范围</a> · <a href="../../../next_fighters/anatomy_review/parry3c_depth.json">距离界限</a> · <a href="../../../next_fighters/anatomy_review/counter_review_3c773bfe27d4_1089_7c5dfb3f.json">1089 面对测</a> · <a href="../../../next_fighters/anatomy_review/counter_e55_arms.json">上肢等价</a></div>
+</section>
+<section id="palm"><h2>06　近投收手，重叠少了，拇指却进入拳套</h2>
+<p>项目增补 · 候选 <code>2b866e6d</code>，动作 <code>5414d48c</code>，誓约左拳套主体与回响右掌。对应墙边近投 <code>wall_0_0 / wall_1_0</code>，两席分别测得下表结果。保留此例作旧版阳性对照，后续动作须另验。</p>
+<div style="overflow:auto"><table style="border-spacing:16px 4px;text-align:right;white-space:nowrap"><thead><tr><th>模拟步 / 近投帧</th><th>投影重叠 px</th><th>手在前 px</th><th>壳内点 / 2343</th><th>拇指最深</th></tr></thead><tbody>
+<tr><th>190 / 29</th><td>259</td><td>259</td><td><strong>0</strong></td><td>未检出</td></tr>
+<tr><th>191 / 30</th><td>248</td><td>152</td><td><b>581</b></td><td>59.92 mm</td></tr>
+<tr><th>193 / 32</th><td>382</td><td>217</td><td><b>869</b></td><td>93.98 mm</td></tr>
+</tbody></table></div>
+<p class="warn">190 步是投影重叠的阴性对照。191 步覆盖减少 11 px，已有 581 点进入主壳。不能按重叠面积排序决定放行。上面的覆盖量在 1280 × 720 计算，仅比较两块网格，与指骨到腿轴的投影距离无关。</p>
+<style>
+#palm label{cursor:pointer;margin-right:16px}#palm input{accent-color:#00685d}#palm input:checked+label{font-weight:bold;color:#00685d}#palm figure{margin-top:14px}
+#palm #cut-view:checked~.projection,#palm #pixel-view:checked~.cut{display:none}
+</style>
+<input id="cut-view" name="palm-view" type="radio" checked><label for="cut-view">实体截面 · 191–193 步</label>
+<input id="pixel-view" name="palm-view" type="radio"><label for="pixel-view">投影与交线 · 192–193 步</label>
+<figure class="cut"><a href="../../../next_fighters/anatomy_review/strike5414_section.png"><img loading="lazy" src="../../../next_fighters/anatomy_review/strike5414_section.png" alt="座位零，回响右拇指进入誓约红色左拳套的三个实网截面"></a><figcaption>红为拳套，青为右手，棕线连接拇指样点与最近壳面。每帧按该点、最近点和腕心定切面，不能把轮廓当成固定平面的位移。中幅为第 192 步，三步自检表没有这一行。</figcaption></figure>
+<figure class="projection"><a href="../../../next_fighters/anatomy_review/strike5414_visible.png"><svg viewBox="0 0 1002 517" width="100%" role="img" aria-label="投影原图上两排，第31和32动作帧，材质、全部交线、深度可见部分"><image href="../../../next_fighters/anatomy_review/strike5414_visible.png" width="1002" height="1237"/></svg></a><figcaption>原机位放大图前两排，对应截面中、右两列。左看外观，中看全部交线，右看通过深度测试的局部。黄色是对手右掌，紫、绿属于其他选区。点击看整图，后面三排另属其他输入。</figcaption></figure>
+<details><summary>交接怎样复查这类遮挡</summary>
+<ol><li>用独立留档的动作、两件 GLB 和同一模拟步双侧姿态摘要配对。先看 190 阴性，再看 191、193 阳性，沿动作追到归防。换动作就提交新的 <code>--index</code> 和对应采样，保持真实输入、冻结步及两侧朝向，不用文件尾帧号代替模拟步。</li>
+<li>入口先核对选区、闭壳和面向，再用六向射线奇偶一致性判定内部点，深度取这些点到最近壳三角形的距离。半开袖口、面向冲突、有交线但无内部点、缺席或指纹错误都不能据此签收。换模型须重定掌指连通区和闭合主壳，重新建阴阳性对照，旧顶点号和摘要均不可套用。</li>
+<li>在项目根按下方用法使用现有入口和项目调度。先看回归自检成功与十项异常输入均被拦截，再用 <code>--ticks 190 191 193</code>、未占用的 <code>--name</code> 运行实测。自检成功返回 0。实测含旧阳性预期返回 1，此时读 <code>seats → 步 → 席 → deepest</code>。实测 0 仅说明样本未见进入，2 表示证据不足。不得只看命令是否成功退出。</li></ol>
+<p>通用 <code>review.py --contact</code> 只查选区横穿。下面的双人闭壳入口依赖本项目完整审查目录、骨架与采样，未写入 2.1 便携包。本页引用独立审查存档。</p></details>
+<div class="links"><a href="../../../next_fighters/anatomy_review/穿掌回归_用法.md">穿掌回归用法</a> · <a href="../../../next_fighters/anatomy_review/strike5414_follow.py">检查入口</a> · <a href="../../../next_fighters/anatomy_review/strike5414_pose_index.json">双向索引</a> · <a href="../../../next_fighters/anatomy_review/strike5414_regression.py">自检入口</a> · <a href="../../../next_fighters/anatomy_review/strike5414_regression.json">自检与异常样本</a> · <a href="../../../next_fighters/anatomy_review/strike_touch_r190_preflight.json">阴性</a> · <a href="../../../next_fighters/anatomy_review/strike_touch_r191_positive.json">阳性</a></div>
+</section>
+<section id="repeat"><h2>换成自己的交件，怎样复查</h2>
+<ol>
+<li><strong>固定比较条件。</strong>登记模型、动作、输入和相机指纹，角色自身左右、世界根、单位和姿态。用 <a href="measure.md">输入约定</a> 的 <code>--list</code>、<code>--preflight</code> 复核骨名和矩阵。固定姿态换模型，再固定模型换姿态。同件自查只排除比较误差。拓扑或权重变化后重认选区。</li>
+<li><strong>转交手部专项。</strong>半握、串珠、指腹悬空、虎口或腕带疑点交 <code>fighter-hand-review</code>。先 inventory，带上原件摘要、手侧、局部轴、面集、握持意图和当前姿态。用静态件或已求值的只读副本，做连续横切、纵切及道具反面有符号间隙。没有共同投影区域就记未测。缺工具时留待人审。<div class="links"><a href="../../fighter-hand-review/SKILL.md">手部入口</a> · <a href="../../fighter-hand-review/references/probes.md">inventory 与取样</a> · <a href="../../fighter-hand-review/references/cases.md">已知反例</a></div></li>
+<li><strong>连续回放。</strong>对原创可玩人物，从相同初态和输入逐步经过起势、入停、命中、退出。实际输入需记录按下、释放、持续时长、丢帧与对应逻辑步。换边时交换席位与物理按键映射，保留角色语义，分别保存两人的世界蒙皮和相机。静态手办只做多角度。旧例在 1080 按下 2、1082 释放，1086 按下 I、1089 释放，换席映射为 K、5。历史无头测试向游戏输入接口送键，每席 1,200 步，未测试原生窗口或真人操作。若要签实机输入，在获准设备上从开局按同样节拍操作，逐步对齐输入日志、状态、停顿和相机。缺实录就保留未验。</li>
+<li><strong>分开检查屏幕与实体。</strong>逐步对照 1086–1089 入架、1090–1096 停顿、1097–1099 反击与 1110–1112 收势。即便骨架冻结，相机会移动。未覆盖的 1101–1108 不补签。只有两席世界矩阵及区域等价才可沿用单侧三维结论。对新动作另取早一拍、晚一拍、不同距离和留出输入，不能只套旧步号。</li>
+</ol>
+<p class="warn"><b>工具边界。</b>v2 的 <a href="contact.md">--contact</a> 对同一件内两块不重叠面集做严格横穿，不能把两名对手作为前后版本直接求交。双人须另用同一时刻、同一世界坐标的双网格检查。零交叉不排除相切、完全包含或帧间穿越。</p>
+<div class="links"><a href="../../../../.runs/next_fighters/motion/parry_3c773bfe/README.md">无头回放范围</a> · <a href="../../../../.runs/next_fighters/motion/parry_3c773bfe/.new/game/tests/fighter_replay.gd">按键与换席映射</a> · <a href="../../../../.runs/next_fighters/motion/parry_3c773bfe/replay_1089.json">同一步两席姿态</a> · <a href="../../../next_fighters/anatomy_review/parry3c_steps.json">连续步差</a> · <a href="../../../next_fighters/anatomy_review/counter_recheck.py">双网格算法，仅阅读</a> · <a href="../../../../.runs/next_fighters/skill-forward-art/v2/index.html">v2 历史自查</a></div>
+<p><strong>结论只选有依据的一项。</strong>可重复的断裂、非设计性实穿或体积丢失，退回对应工序。旧反例消失且正常样本保留，注明可用的镜头和姿态。遮挡、缺轴、缺输入或没有相同版本时，写清需补哪一项。历史脚本可能写回原目录，复做须用独立输出和获准环境。</p></section></main>
+<footer><div class="in"><p>职业参考仅限完整着装的本地静态研究。保留署名，源模型、纹理和姿态不得打入游戏。04、14 仅为独立静态手办。</p>
+<p><a href="https://studio.blender.org/characters/snow/v5/">Snow Rig (CC)</a>、<a href="https://studio.blender.org/characters/rain/v4/">Rain Rig (CC)</a>、<a href="https://studio.blender.org/characters/ellie/v1/">Ellie · Sprite Fright</a>、<a href="https://studio.blender.org/characters/einar/v1/">Einar Rig (CC-BY)</a> · Blender Foundation | studio.blender.org · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。本地图版含局部重取景、灰模投影、细分与截面标注。</p></div></footer></html>
