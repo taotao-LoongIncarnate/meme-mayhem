@@ -1,0 +1,14 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+PASS|match.jump_cross|[2.047, 0.879, -1, 1]
+PASS|match.oath_after_cross|[87, -1]
+PASS|match.p2_return_after_cross|[93, 85, 0]
+ROUND 1 score [1, 0] hp 85/0
+ROUND 2 score [2, 0] hp 100/0
+PASS|match.real_result|["result", [2, 0], 2]
+PASS|match.swap_after_result|["echo", "oath", [0, 0]]
+PASS|match.rematch_both_skills|[98, 6]
+PASS|match.restart_clears|
+MENU_DONE|match|cases=7 failures=0

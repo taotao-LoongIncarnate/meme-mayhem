@@ -1,0 +1,32 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PACK|false|false|true|assets=43|excluded_scripts=23
+PASS|extra.assets|[[], []]
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+PASS|extra.modules|
+PASS|extra.f4|
+PASS|extra.oath_input|["L", "松开方向，只按技能立下重击誓言"]
+PASS|extra.oath_wait|180
+PASS|extra.oath_damage|["K", 79]
+PASS|extra.eight_start|["K + L", "满气发动，打完八击先留一手"]
+PASS|extra.eight_finish|["第九击已留，等收招和硬直结束", 9, 82, 8]
+PASS|extra.both_free|[[84, 3, "super", true, 10], 98, 98, []]
+PASS|extra.ninth_prompt|["1P  L", "2P 按 5 防御第九击"]
+PASS|extra.ninth_guard|[234, 80, "2P 按 5 挡住第九击，只掉 2 点血"]
+PASS|extra.one_pad|["1P  Y", "2P 按 5 挡住第九击，只掉 2 点血"]
+PASS|extra.two_pads|["1P  Y", "2P 按 B 挡住第九击，只掉 2 点血"]
+PASS|extra.cycle|
+PASS|extra.idle|T 站立   R 复位   Tab 换人   F1 招表   F5 换课
+PASS|extra.oath_dummy|["T 切到连续重击靶，再站防", "等重击打在防御上，再按轻击"]
+PASS|extra.oath_hide|T 站立   R 复位   Tab 换人   F1 招表   F5 显示
+PASS|extra.oath_restore|T 站立   R 复位   Tab 换人   F1 招表   F5 换课
+PASS|extra.echo_dummy|["RB 切到连续重击靶，再站防", "等重击打在防御上，再按轻击"]
+PASS|extra.echo_hide|RB 站立   LB 复位   RS 换人   Back 招表   LS 显示
+PASS|extra.echo_restore|RB 站立   LB 复位   RS 换人   Back 招表   LS 换课
+PASS|extra.practice_disconnect|
+PASS|extra.plate_missing|无盘可撤 · 先按前＋技
+PASS|extra.plate_out|盘在外 · 后＋技收回
+PASS|extra.plate_returning|餐盘回程中
+PASS|extra.challenge|2
+EXTRA_DONE|cases=26 failures=0

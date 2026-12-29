@@ -1,0 +1,15 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+oath J 命中  →  K  hits=2 damage=16
+oath J  →  J  →  K  hits=3 damage=20
+oath J  →  K  →  D+L+I  hits=3 damage=28
+oath J 命中  →  K  hits=2 damage=16
+oath J  →  J  →  K  hits=3 damage=20
+oath J  →  K  →  A+L+I  hits=3 damage=28
+echo J 命中  →  K  hits=2 damage=15
+echo J  →  J  →  J  →  K  hits=4 damage=21
+echo J  →  K  →  S+L  hits=3 damage=25
+echo J 命中  →  K  hits=2 damage=15
+echo J  →  J  →  J  →  K  hits=4 damage=21
+echo J  →  K  →  S+L  hits=3 damage=25
+TRAINING checks=1440 failures=0 ticks=7252

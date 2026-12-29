@@ -1,0 +1,50 @@
+--- packaging/run_serial.py
++++ rescue512/run_serial.py
+@@ -2000,7 +2000,8 @@
+          'rescue512':('compact','2f266f7d36ed15d005301a2297cfc304903c9e2b1626b37826362332a855f896',
+                       'adfbd1d86748e207f4bd7686c9373a933b5590caf0cb7062e40f1ea3eeea83a3',960,2560,1984,648)}
+ QR_NAMES={'recovery_v4/'+v[0]+'_receive.py':k for k,v in QR_PINS.items()}
+-QR_APPROVAL='ba7600aea02121d6f7c0ab201f444a9805b97f55eeb3a175e686d7a08e98d309'
++QR_APPROVAL='beb93d9318d6f609510c5ab7a3797104db48e9891249e7754d91225ec2077b3d'
++QR_HANDOFF=QBASE/'handoff-ede6484f-20261229'
+ QR_KINDS={'compact512',*QR_PINS}
+ 
+ def qstage(tokens):
+@@ -2008,7 +2009,8 @@
+     if family not in QR_PINS:
+         return qstage_exact(tokens,family,QLOW,QAUTH,QENTRY,QMANIFEST,'compact_receive.py','SHA256SUMS.receive')
+     qcheck(family=='rescue512' and QR_APPROVAL is not None,'only the sealed 512 recovery is approved')
+-    auth=TOOLS/'recovery-v4-approval.json'
++    gds_plain(QR_HANDOFF,True)
++    auth=QR_HANDOFF/'rescue512-handoff.json'
+     qpin(auth,QR_APPROVAL)
+     name,entry,manifest=QR_PINS[family][:3]
+     return qstage_exact(tokens,family,QBASE/'recovery_v4',auth,entry,manifest,name+'_receive.py','SHA256SUMS.'+name)
+@@ -2080,6 +2082,27 @@
+         qcheck(len(sources)==141 and len((snap/'imported.sha256').read_bytes().splitlines())==193,'input counts')
+         qcheck([(item['name'],item['step']) for item in rec['frames']]==
+                [('opening',64),('guard',157),('echo',236)],'expected shots')
++        qcheck(auth['take']=='retake04-ede6484f' and auth['dry']=='hero/headless-20261228-051113-8080'
++               and auth['seal']=='9e68270f7113e6fdc468cb9cbf974c9d4e3a45561af3fa5bbd8e5ffab5276104','wrong rehearsal')
++        qpin(snap/'identity.json',auth['identity'])
++        identity=gds_json(snap/'identity.json')
++        qcheck(identity['files']==141 and identity['imported_files']==193 and
++               identity['imported_listing_sha256']==auth['cache'] and identity['editor_reimport'] is False and
++               all(identity[k]==auth[k] for k in ('source','motion','oath','echo')),'wrong signed candidate')
++        dry=seal.parent
++        qpin(dry/'headless.log',rec['headless_sha256'])
++        qpin(dry/'frames.jsonl','becde29cbc04f90af1bc839544691d4367d31bf186506c68a538b6a7388610de')
++        qcheck(b'BATCH_OK opening,guard,echo' in (dry/'headless.log').read_bytes(),'incomplete dry run')
++        qcheck([([p['hp'] for p in f['players']],f['freeze']) for f in rec['frames']]==
++               [([100,100],0),([100,98],4),([89,98],7)] and
++               ['guard',1,''] in rec['frames'][1]['events'] and ['hit',0,'rise'] in rec['frames'][2]['events'],
++               'unexpected guard or steam hit')
++        qpin(dry/'game/cpu_capture.gd',rec['script'])
++        for k,field in (('fighters/oath.glb','oath'),('fighters/echo.glb','echo'),(motion,'motion'),
++                         ('visual/fighter_surface.gdshader','shader'),('stage/market.gd','market'),('visual/sparks.gd','sparks')):
++            qcheck(sources[k]==identity[field],'different asset: '+k)
++            qpin(dry/'game'/k,sources[k])
++            if field in ('shader','market','sparks'):qpin(snap/'game'/k,sources[k])
+         for k in ('fighters/oath.glb','fighters/echo.glb'):
+             qpin(snap/'game'/k,sources[k])
+     stage=family,signature([manifest_sha,auth['seal'],tokens[-1],auth['source'],auth['cache']])

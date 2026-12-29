@@ -1,0 +1,9 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+PASS|cue.empty_recall|["无盘可撤 · 先按前＋技", "无盘可撤 · 先按前＋技", 0]
+PASS|cue.second_slide|["盘在外 · 后＋技收回", "盘在外 · 后＋技收回", 73]
+PASS|cue.second_recall|["餐盘回程中", "餐盘回程中", -26]
+PASS|cue.recovered|[0, 85]
+MENU_DONE|cue|cases=4 failures=0

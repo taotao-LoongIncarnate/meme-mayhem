@@ -1,0 +1,29 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+PASS|coach.initial|
+PASS|coach.oath_mechanic|["反悔推掌命中，蓄力加成 +9", 1, 21]
+PASS|coach.oath_no_early_credit|["重击按早了。先看到轻击命中，再按重", 2]
+PASS|coach.oath_stop_on_block|停手正确。换站立靶练命中接重
+PASS|coach.oath_confirm|["确认成功，命中后接重", 16]
+PASS|coach.oath_route1|["3 连击成功，合计 20 伤害", 20]
+PASS|coach.oath_no_bank_credit|["这次出了立誓。前＋技＋防要一起按", 2]
+PASS|coach.oath_route2|["3 连击成功，合计 28 伤害", 28]
+PASS|coach.oath_punish|["反打成功，轻击抓到重击收招", 8, 100]
+PASS|coach.oath_hide|
+PASS|coach.oath_restore|
+PASS|coach.echo_mechanic|["留击释放命中", 1, 13]
+PASS|coach.echo_no_early_credit|["重击按早了。先看到轻击命中，再按重", 2]
+PASS|coach.echo_stop_on_block|停手正确。换站立靶练命中接重
+PASS|coach.echo_confirm|["确认成功，命中后接重", 15]
+PASS|coach.echo_route1|["4 连击成功，合计 21 伤害", 21]
+PASS|coach.echo_no_bank_credit|["这次留了上挑。按下＋技才能接蒸汽", 2]
+PASS|coach.echo_route2|["3 连击成功，合计 25 伤害", 25]
+PASS|coach.echo_punish|["反打成功，轻击抓到重击收招", 8, 100]
+PASS|coach.bank_eight|["已留第九击，收招后 5 秒内只按技", 18]
+PASS|coach.ninth|["第九击命中", 20]
+PASS|coach.echo_hide|
+PASS|coach.echo_restore|
+PASS|coach.new_session|
+MENU_DONE|coach|cases=24 failures=0

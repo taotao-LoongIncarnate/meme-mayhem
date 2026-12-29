@@ -1,0 +1,24 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK held J confirmation and OS echo do not attack
+OK second pad plugs into standby in practice
+OK practice to selection
+LOCAL RESTORE existing=[25, 24]
+OK return restores local P2 even with replacement
+OK original player 2 can fight in their seat
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK held J confirmation and OS echo do not attack
+OK solo while away from local mode
+OK reattach does not grab active pad
+OK practice to selection
+OK return honors both original seats
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK held J confirmation and OS echo do not attack
+OK manual swap supersedes temporary assignment
+OK practice to selection
+OK manual seats remain
+RECONNECT failures=0

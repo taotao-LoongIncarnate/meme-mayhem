@@ -1,0 +1,45 @@
+{
+  "geometry_samples": 380,
+  "lanes": {
+    "lightguard": {
+      "overlap": 14,
+      "peak": 2343,
+      "samples": 22
+    },
+    "lightnext": {
+      "overlap": 24,
+      "peak": 891,
+      "samples": 86
+    },
+    "pledge": {
+      "overlap": 0,
+      "peak": 0,
+      "samples": 48
+    },
+    "rush": {
+      "overlap": 0,
+      "peak": 0,
+      "samples": 30
+    },
+    "sweepguard": {
+      "overlap": 16,
+      "peak": 831,
+      "samples": 22
+    },
+    "sweepnext": {
+      "overlap": 0,
+      "peak": 0,
+      "samples": 86
+    },
+    "wall": {
+      "overlap": 0,
+      "peak": 0,
+      "samples": 86
+    }
+  },
+  "limit_mm": 400,
+  "low_above_400": 40,
+  "low_peak_mm": 485.98048090934753,
+  "pose_count": 398,
+  "unresolved": true
+}

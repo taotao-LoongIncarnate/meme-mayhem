@@ -1,0 +1,15 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+PASS|save.defaults|
+QUALITY fast=false 3D=1.0 MSAA=2
+PASS|save.runtime_to_draft|{ "fast": false, "muted": true, "volume": 100, "fullscreen": false, "shake": 100, "reduce_flash": false }
+PASS|save.preview_isolated|
+PASS|save.cancel|
+PASS|save.pad_commit|70
+PASS|save.default_staged|
+PASS|save.cancel_default|
+QUALITY fast=true 3D=1.0 MSAA=1
+PASS|save.unsaved_shortcuts|
+MENU_DONE|save|cases=8 failures=0

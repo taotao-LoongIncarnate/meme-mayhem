@@ -1,0 +1,91 @@
+{
+  "rows": 4576,
+  "cases": 104,
+  "interruptions": 14,
+  "max_mirror_m": 0.0,
+  "max_paused_m": 0.0,
+  "pause_differences": [],
+  "peaks": {
+    "throw_advance": [
+      289.87842798233,
+      "throw",
+      "1",
+      "left_mm",
+      "2",
+      "throw-4--0"
+    ],
+    "throw_link": [
+      0.0,
+      "",
+      "",
+      "",
+      "",
+      "throw-0--0"
+    ],
+    "open_advance": [
+      323.809623718262,
+      "light",
+      "3",
+      "right_mm",
+      "4",
+      "open-26--0"
+    ],
+    "open_link": [
+      0.0,
+      "",
+      "",
+      "",
+      "",
+      "open-25--0"
+    ],
+    "wall_advance": [
+      322.151988744736,
+      "light",
+      "3",
+      "right_mm",
+      "4",
+      "wall-13--0"
+    ],
+    "wall_link": [
+      0.0,
+      "",
+      "",
+      "",
+      "",
+      "wall-0--0"
+    ],
+    "chain_advance": [
+      348.641157150269,
+      "rise",
+      "4",
+      "right_mm",
+      "53",
+      "chain-0--0"
+    ],
+    "chain_link": [
+      233.334541320801,
+      "light",
+      "0",
+      "right_mm",
+      "11",
+      "chain-10--0"
+    ],
+    "palm_advance": [
+      247.57331609726,
+      "light",
+      "3",
+      "left_mm",
+      "4",
+      "palm-10--0"
+    ],
+    "palm_link": [
+      324.358195066452,
+      "light",
+      "0",
+      "left_mm",
+      "11",
+      "palm-10--0"
+    ]
+  },
+  "over400": []
+}

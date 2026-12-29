@@ -1,0 +1,99 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK held J confirmation and OS echo do not attack
+OK real earned stock 1
+ENTER MECHANIC stock=1 hint=已留击，收招后松方向只按技
+OK switch sees held regular stock 1
+OK late regular release 1
+OK past contact cannot pass new attempt
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK held J confirmation and OS echo do not attack
+OK real earned stock 2
+ENTER MECHANIC stock=2 hint=已留击，收招后松方向只按技
+OK switch sees held regular stock 2
+OK late regular release 2
+OK past contact cannot pass new attempt
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK held J confirmation and OS echo do not attack
+OK ready ninth prompt false
+LATE NINTH guard=false hp=62 feedback=第九击命中
+OK requires hit, chip excluded false
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK held J confirmation and OS echo do not attack
+OK ready ninth prompt true
+LATE NINTH guard=true hp=80 feedback=被挡了，换站立靶再试
+OK requires hit, chip excluded true
+OK blocked late ninth
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK held J confirmation and OS echo do not attack
+OK in flight no early credit
+OK genuine ninth already in flight
+OK do not regrade past ninth
+OK late lesson expires
+OK regular release never earns ninth
+OK ninth never earns regular release
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK held J confirmation and OS echo do not attack
+OK charged oath prompt survives switch
+OK late oath hit
+OK EX palm without vow fails
+OK confirmation needs observed first hit
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ROUND 1 score [1, 0] hp 100/0
+KO elapsed=646 mode=end wins=[1, 0]
+OK last end tick pauses, repeated focus out safe
+OK no resume on regain
+OK help returns to end pause
+OK next intro only after explicit resume
+OK fresh round no ghosts
+ROUND 2 score [2, 0] hp 100/0
+OK match winner reaches results while unfocused
+OK unfocused rematch blocked
+OK explicit rematch succeeds
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ROUND 1 score [1, 0] hp 100/0
+KO elapsed=646 mode=end wins=[1, 0]
+OK real local P2 stays P2 at KO
+OK reconnect never starts next fight
+OK P2 controls only P2
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ROUND 1 score [0, 0] hp 100/100
+OK unused CPU pad safe at time out
+OK active solo disconnect at time out
+OK paused transition can return to menu
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK demo unaffected
+ROUND 1 score [0, 0] hp 100/100
+OK automatic match unaffected
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK survivor promoted when solo
+OK no parked stick or guard transfer
+OK survivor stick rearmed
+OK hotplug fills standby slot
+OK standby does not take over
+OK standby disconnect harmless
+OK last controller loss pauses
+OK keyboard fallback
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK held J confirmation and OS echo do not attack
+OK practice controls use pad
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK held J confirmation and OS echo do not attack
+OK practice temporary takeover
+OK practice to selection
+OK restore local preference after practice
+BOUNDARIES cases=50 failures=0

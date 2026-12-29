@@ -1,0 +1,24 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+PASS|pad.demo_to_practice|
+PASS|pad.ls_lesson_lb_reset|A 命中  →  X
+PASS|pad.pad_confirm|["确认成功，命中后接重", "A   X"]
+PASS|pad.xy_ninth|[9, 62]
+PASS|pad.forward_yb|["rush", true, 2.0]
+PASS|pad.rs_swap_rb_dummy|
+PASS|pad.guide|
+PASS|pad.pause_settings|
+PASS|pad.return_menu|
+PASS|pad.swap_seats|[-1, 3]
+PASS|pad.hotplug_other_slot|[7, 3]
+PASS|pad.opposite_slots|["vow", "slide"]
+PASS|pad.disconnect_p2|[7, -1]
+PASS|pad.removed_cannot_attack|
+PASS|pad.keyboard_after_loss|light
+PASS|pad.pad_while_unfocused|
+PASS|pad.center_required|[0, 1]
+PASS|pad.single_pad_auto_first|[3, -1]
+PASS|pad.single_pad_restore_second|[-1, 3]
+MENU_DONE|pad|cases=19 failures=0

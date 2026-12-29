@@ -1,0 +1,295 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+PASS|keyboard_start|fight
+PASS|ninth_expiry|[0, 82, "seal", 82]
+PASS|vow_refund|[2.0, 100]
+PASS|vow_input_0|["vow", 55, 100, "绝不重击  0.9 秒  +4"]
+PASS|vow_input_2|["vow", 55, 100, "绝不前进  0.9 秒  +4"]
+PASS|vow_input_1|["vow", 55, 100, "绝不后退  0.9 秒  +4"]
+PASS|vow_input_8|["vow", 55, 100, "绝不防御  0.9 秒  +4"]
+OBS|echo_0|["seal", 1, 93, "快击已留   /   只按技放出"]
+OBS|echo_2|["slide", 0, 93, "餐盘在外   /   后＋技撤盘"]
+OBS|echo_1|["", 0, 100, "轻或重命中   /   只按技留招"]
+OBS|echo_8|["rise", 0, 89, "轻或重命中   /   只按技留招"]
+OBS|jump_vs_lowguard|100
+PASS|oath_walk|
+PASS|oath_crouch|
+PASS|oath_cross|[3.773, 1.815, -1]
+PASS|oath_light_no_autofire|95
+PASS|oath_heavy|[89, 0.0]
+PASS|oath_guard|
+PASS|oath_sweep_stand|
+PASS|oath_sweep_low|
+PASS|oath_air_vs_128|100
+PASS|oath_air_vs_136|92
+PASS|oath_throw_vs_128|[100, 86, "throw", "hit"]
+PASS|oath_throw_vs_33|[100, 100, "block", "block"]
+PASS|oath_throw_vs_4|[100, 100, "throw", "jump"]
+PASS|oath_whiff_locked|
+PASS|oath_trade|
+PASS|oath_under_3|["", 2.99]
+PASS|oath_under_1|["vow", 0.99]
+PASS|oath_meter_cap|3.0
+PASS|oath_ex_0|[["break", true, 0.0], 83]
+PASS|oath_ex_2|[["rush", true, 0.0], 86]
+PASS|oath_ex_1|[["evade", true, 0.0], 86]
+PASS|oath_ex_8|[["parry", true, 0.0], 100]
+PASS|oath_ex_chord|["break", 0.0]
+PASS|oath_super_chord|["pledge", 0.0]
+PASS|echo_walk|
+PASS|echo_crouch|
+PASS|echo_cross|[3.773, 1.815, -1]
+PASS|echo_light_no_autofire|95
+PASS|echo_heavy|[90, 0.077]
+PASS|echo_guard|
+PASS|echo_sweep_stand|
+PASS|echo_sweep_low|
+PASS|echo_air_vs_128|100
+PASS|echo_air_vs_136|92
+PASS|echo_throw_vs_128|[100, 86, "throw", "hit"]
+PASS|echo_throw_vs_33|[100, 100, "block", "block"]
+PASS|echo_throw_vs_4|[100, 100, "throw", "jump"]
+PASS|echo_whiff_locked|
+PASS|echo_trade|
+PASS|echo_under_3|["", 2.99]
+PASS|echo_under_1|["seal", 0.99]
+PASS|echo_meter_cap|3.0
+PASS|echo_ex_0|[["seal", true, 0.0], 88]
+PASS|echo_ex_2|[["slide", true, 0.0], 88]
+PASS|echo_ex_1|[["recall", true, 0.0], 80]
+PASS|echo_ex_8|[["rise", true, 0.0], 84]
+PASS|echo_ex_chord|["seal", 0.0]
+PASS|echo_super_chord|["super", 0.0]
+PASS|oath_LL_H|[["light", 1, 95, 17], ["light", 2, 90, 17], ["heavy", 3, 80, 20]]
+PASS|oath_L_H_EX_rush|[["light", 1, 95, 17], ["heavy", 2, 84, 20], ["rush", 3, 72, 19]]
+PASS|oath_L_H_EX|[["light", 1, 95, 17], ["heavy", 2, 84, 20], ["break", 3, 69, 25]]
+PASS|echo_LLL_H|[["light", 1, 95, 17], ["light", 2, 90, 17], ["light", 3, 86, 17], ["upper", 4, 79, 22]]
+PASS|echo_L_H_steam|[["light", 1, 95, 17], ["upper", 2, 85, 22], ["rise", 3, 75, 21]]
+PASS|oath_L_H_vow|[["light", 1, 95, 17], ["heavy", 2, 84, 20], ["vow", 2, 84, 5]]
+PASS|echo_L_H_bank|[["light", 1, 95, 17], ["upper", 2, 85, 22], ["bank", 2, 85, 10]]
+PASS|guide_old_text|轻击命中 → 重击 → 技能，逐次按下
+PASS|guide_old_text|最多等四秒
+PASS|guide_old_text|下＋技命中存末击
+PASS|guide_old_text|前＋技突进，后＋技对空
+PASS|break_break_18|["break", [15, 3.58172190400482, 100, 0.645, 13, 3]]
+PASS|break_break_190|["break", [21, 4.54020893662243, 100, 0.645, 180, 9]]
+PASS|gain_break|[[15, 3.58172190400482, 100, 0.645, 13, 3], [21, 4.54020893662243, 100, 0.645, 180, 9]]
+PASS|heavy_push_gain|[[15, 3.58172190400482, 100, 0.645, 13, 3], [21, 4.54020893662243, 100, 0.645, 180, 9]]
+PASS|break_rush_18|["rush", [12, 2.8018753386851, 100, 1.275, 13, 3]]
+PASS|break_rush_190|["rush", [18, 3.13173792633463, 100, 1.605, 180, 9]]
+PASS|gain_rush|[[12, 2.8018753386851, 100, 1.275, 13, 3], [18, 3.13173792633463, 100, 1.605, 180, 9]]
+PASS|rush_distance|[1.91, 2.57]
+PASS|break_evade_18|["evade", [15, 1.75832555370896, 100, -0.61, 13, 3]]
+PASS|break_evade_190|["evade", [21, 1.75832555370896, 100, -0.61, 180, 9]]
+PASS|gain_evade|[[15, 1.75832555370896, 100, -0.61, 13, 3], [21, 1.75832555370896, 100, -0.61, 180, 9]]
+PASS|break_parry_18|["parry", [18, 2.51213285476866, 100, 0.41333333333333, 13, 3]]
+PASS|break_parry_190|["parry", [24, 2.51213285476866, 100, 0.41333333333333, 180, 9]]
+PASS|gain_parry|[[18, 2.51213285476866, 100, 0.41333333333333, 13, 3], [24, 2.51213285476866, 100, 0.41333333333333, 180, 9]]
+PASS|throw_beats_parry|[86, 100]
+PASS|interrupted_oath_charge|[[95, 1, -1, "只按技  或  前、后、下＋技 立誓"], "", 0]
+PASS|new_vow_resets_charge|[1, 15]
+PASS|pledge_start_20|[0.0, 300]
+PASS|pledge_finish_20|[0, 0.0, 73]
+PASS|pledge_start_260|[0.0, 300]
+PASS|pledge_finish_260|[0, 0.0, 61]
+PASS|pledge_wait_bonus|[27, 39]
+PASS|refund_not_early|[1, 0.0]
+PASS|refund_on_300|[0, 2.0]
+PASS|refund_only_once|
+PASS|pledge_last_live_tick|[0.0, 60]
+PASS|store_16_guard_0|[1, 95, 82, 0]
+PASS|store_16_guard_128|[1, 95, 93, 0]
+PASS|store_32_guard_0|[2, 90, 73, 0]
+PASS|store_32_guard_128|[2, 90, 88, 0]
+PASS|block_no_stock|0
+PASS|release_whiff_spent|[93, 93, 0]
+PASS|no_phantom_plate|[100, 0]
+PASS|slide_recall|[5.5, 93, 85, 0]
+PASS|jump_plate|100
+PASS|steam_anti_air|[89, 1.463]
+PASS|eight_and_free_0|[0.0, 9, 82, 280, "", 0]
+PASS|delayed_ninth_0|[9.896, 62, 0, 0]
+PASS|eight_and_free_128|[0.0, 9, 82, 280, "", 0]
+PASS|delayed_ninth_128|[9.896, 80, 0, 0]
+PASS|guard_super_no_ninth|[0.0, 0, 98]
+PASS|interface_controls|
+PASS|pledge_defense_128|98
+PASS|ninth_defense_128|80
+PASS|plate_both_legs_defense_128|100
+PASS|pledge_defense_4|100
+PASS|ninth_defense_4|82
+PASS|plate_both_legs_defense_4|100
+PASS|guard_steam|100
+PASS|parry_incoming_f8|[100, 81]
+PASS|parry_incoming_f9|[92, 100]
+PASS|eight_window|[8, 300]
+PASS|ninth_last_visible|[9, 1]
+PASS|ninth_timeout|[0, 0]
+PASS|vow_parries_ninth|[84, 82, 0, -1]
+PASS|upper_ex_late_guard|[2, 0, 68, 0.35]
+PASS|held_no_accidental_break|
+PASS|blocked_heavy_punish|[92, 100]
+PASS|corner_five_escape|[[5, 31, 21, 72], 1.3868, 72]
+PASS|guard_stun_end_oath|[2, 84, "hit"]
+PASS|guard_stun_end_echo|[2, 85, "hit"]
+PASS|pause_freezes|[42, 4458, 35, 100]
+PASS|guide_pause|
+PASS|resume_no_leak|
+PASS|focus_out|
+PASS|pause_restart|
+ROUND 1 score [1, 0] hp 100/95
+ROUND 2 score [2, 0] hp 100/95
+PASS|best_of_three_false|
+PASS|rematch_swap_false|
+ROUND 1 score [1, 0] hp 100/95
+ROUND 2 score [2, 0] hp 100/95
+PASS|best_of_three_true|
+PASS|rematch_swap_true|
+ROUND 1 score [0, 0] hp 100/100
+PASS|draw|
+PASS|p2_numpad|95
+PASS|menu_return|
+PASS|training_guard|
+PASS|training_switch_reset|
+PASS|corner_echo_false|[288, 43, 2]
+PASS|corner_echo_true|[288, 64, 3]
+PASS|cpu_54_rounds|[[26, 28, 0], 3743, { "vow": 217, "seal": 285, "rush": 54, "release": 76, "upper": 236, "break": 205, "slide": 81, "recall": 53, "parry": 9, "sweep": 435, "heavy": 188, "light": 314, "super": 128, "throw": 14, "ninth": 27, "pledge": 57, "rise": 34, "bank": 8, "evade": 7, "air": 38, "counter": 3 }]
+BASELINE|144|failures=0
+PASS|oath_cross_forward_plate|[1, 1, 93]
+PASS|oath_cross_back_recall|["recall", 85]
+PASS|cross_vow_0_true|[1, 1, "rush"]
+PASS|cross_vow_0_false|[2, 2, "evade"]
+PASS|oath_reverse_tech|["block", "block"]
+PASS|echo_cross_forward_plate|[0, -1, 93]
+PASS|echo_cross_back_recall|["recall", 85]
+PASS|cross_vow_1_true|[2, 1, "rush"]
+PASS|cross_vow_1_false|[1, 2, "evade"]
+PASS|echo_reverse_tech|["block", "block"]
+PASS|hold_oath_32|[1, 0, 3.0, 89, 0]
+PASS|hold_oath_4|[0, 1, 3.0, 100, 0]
+PASS|hold_oath_64|[1, 0, 3.0, 100, 0]
+PASS|hold_oath_192|[1, 0, 2.0, 83, 0]
+PASS|hold_oath_96|[1, 0, 2.0, 100, 0]
+PASS|chord_oath_96_64_1|["pledge", 0.0]
+PASS|chord_oath_96_64_2|["pledge", 0.0]
+PASS|chord_oath_96_32_1|["pledge", 0.0]
+PASS|chord_oath_96_32_2|["pledge", 0.0]
+PASS|chord_oath_192_64_1|["break", 2.0]
+PASS|chord_oath_192_64_2|["break", 2.0]
+PASS|chord_oath_192_128_1|["break", 2.0]
+PASS|chord_oath_192_128_2|["break", 2.0]
+PASS|insufficient_no_fallback_oath|
+PASS|hold_echo_32|[1, 0, 3.0, 90, 0]
+PASS|hold_echo_4|[0, 1, 3.0, 100, 0]
+PASS|hold_echo_64|[1, 0, 3.0, 93, 1]
+PASS|hold_echo_192|[1, 0, 2.0, 88, 1]
+PASS|hold_echo_96|[1, 0, 0.0, 82, 0]
+PASS|chord_echo_96_64_1|["super", 0.0]
+PASS|chord_echo_96_64_2|["super", 0.0]
+PASS|chord_echo_96_32_1|["super", 0.0]
+PASS|chord_echo_96_32_2|["super", 0.0]
+PASS|chord_echo_192_64_1|["seal", 2.0]
+PASS|chord_echo_192_64_2|["seal", 2.0]
+PASS|chord_echo_192_128_1|["seal", 2.0]
+PASS|chord_echo_192_128_2|["seal", 2.0]
+PASS|insufficient_no_fallback_echo|
+PASS|release_held_once|[80, 0]
+PASS|freeze_static_2_0|
+PASS|freeze_edge_2_0|[4, "rush", -1]
+PASS|freeze_static_2_1|
+PASS|freeze_edge_2_1|[4, "rush", -1]
+PASS|freeze_static_2_2|
+PASS|freeze_edge_2_2|[4, "rush", -1]
+PASS|freeze_static_2_3|
+PASS|freeze_edge_2_3|[4, "rush", -1]
+PASS|freeze_edge_2_4|[4, "rush", -1]
+PASS|freeze_static_1_0|
+PASS|freeze_edge_1_0|[4, "evade", -1]
+PASS|freeze_static_1_1|
+PASS|freeze_edge_1_1|[4, "evade", -1]
+PASS|freeze_static_1_2|
+PASS|freeze_edge_1_2|[4, "evade", -1]
+PASS|freeze_static_1_3|
+PASS|freeze_edge_1_3|[4, "evade", -1]
+PASS|freeze_edge_1_4|[4, "evade", -1]
+PASS|freeze_static_128_0|
+PASS|freeze_edge_128_0|[4, "parry", -1]
+PASS|freeze_static_128_1|
+PASS|freeze_edge_128_1|[4, "parry", -1]
+PASS|freeze_static_128_2|
+PASS|freeze_edge_128_2|[4, "parry", -1]
+PASS|freeze_static_128_3|
+PASS|freeze_edge_128_3|[4, "parry", -1]
+PASS|freeze_edge_128_4|[4, "parry", -1]
+PASS|first_guardable_oath|[95, "block"]
+PASS|freeze_attack_buffer_oath|[7, "light"]
+PASS|resume_attack_oath|heavy
+PASS|first_guardable_echo|[95, "block"]
+PASS|freeze_attack_buffer_echo|[7, "light"]
+PASS|resume_attack_echo|upper
+PASS|timer_hud_oath|再按重＋技  0.1 秒
+PASS|last_frame_release_oath|["super", 60, 0.0, 0.0]
+PASS|post_deadline_oath|["", 2.0]
+PASS|freeze_final_tick_oath|[4, 1, 17, 7]
+PASS|locked_expiry_oath|[[0, 0, 0, 2.26], "", 2.26]
+PASS|timer_hud_echo|8/9   0.1 秒   /   只按技追击
+PASS|last_frame_release_echo|["ninth", 62, 0.0, 0.35]
+PASS|post_deadline_echo|["seal", 0.0]
+PASS|freeze_final_tick_echo|[4, 1, 17, 7]
+PASS|locked_expiry_echo|[[0, 0, 0, 0.26], "", 0.26]
+PASS|chip_nonlethal|[1, -1]
+ROUND 1 score [1, 0] hp 100/95
+PASS|last_round_tick_hit|[0, 95]
+PASS|charged_chord_0|[["break", 9, true, 0.0, 74, 100], ["break", 9, true, 0.0, 74, 100], ["break", 9, true, 0.0, 74, 100]]
+PASS|charged_chord_2|[["rush", 9, true, 0.0, 77, 100], ["rush", 9, true, 0.0, 77, 100], ["rush", 9, true, 0.0, 77, 100]]
+PASS|charged_chord_1|[["evade", 9, true, 0.0, 74, 100], ["evade", 9, true, 0.0, 74, 100], ["evade", 9, true, 0.0, 74, 100]]
+PASS|charged_chord_8|[["parry", 9, true, 0.0, 71, 100], ["parry", 9, true, 0.0, 71, 100], ["parry", 9, true, 0.0, 71, 100]]
+PASS|charged_guard_first_0|[["break", 9, true, 0.0, 74, 100], ["break", 9, true, 0.0, 74, 100], ["break", 9, true, 0.0, 74, 100]]
+PASS|charged_guard_first_2|[["rush", 9, true, 0.0, 77, 100], ["rush", 9, true, 0.0, 77, 100], ["rush", 9, true, 0.0, 77, 100]]
+PASS|charged_guard_first_1|[["evade", 9, true, 0.0, 74, 100], ["evade", 9, true, 0.0, 74, 100], ["evade", 9, true, 0.0, 74, 100]]
+PASS|charged_guard_first_8|[["parry", 9, true, 0.0, 71, 100], ["parry", 9, true, 0.0, 71, 100], ["parry", 9, true, 0.0, 71, 100]]
+PASS|integrated_assets|[&"LanternQuay", "oath", "echo"]
+PASS|fast_default|
+PASS|demo_start|
+PASS|demo_ignore_inputs|[180, 100]
+QUALITY fast=false 3D=1.0 MSAA=2
+PASS|demo_quality_high|
+PASS|demo_charged_hit|79
+PASS|demo_auto_next|
+PASS|demo_eight|8/9   4.3 秒   /   只按技追击
+PASS|demo_guard_chip|
+PASS|demo_left|
+PASS|demo_right|
+PASS|demo_restore_original|
+PASS|demo_restore_echo|
+PASS|demo_enter_during_barrage|
+QUALITY fast=true 3D=1.0 MSAA=1
+PASS|practice_fast_again|
+PASS|training_plate_reset|
+PASS|training_switch_ninth|
+PASS|training_pledge_reset|
+PASS|practice_ko_wait|
+PASS|practice_auto_reset|
+PASS|practice_exit|
+PASS|dirty_round_false_0|
+ROUND 1 score [1, 0] hp 100/95
+PASS|between_rounds_false|
+PASS|dirty_round_false_1|
+ROUND 2 score [2, 0] hp 100/95
+PASS|clean_rematch_false|
+PASS|no_input_leak_false|
+PASS|dirty_round_true_0|
+ROUND 1 score [1, 0] hp 100/82
+PASS|between_rounds_true|
+PASS|dirty_round_true_1|
+ROUND 2 score [2, 0] hp 100/82
+PASS|clean_rematch_true|
+PASS|no_input_leak_true|
+PASS|interface_and_guide|[]
+PASS|training_route_0|["oath", 3, 80, 3.0]
+PASS|training_route_1|["oath", 3, 72, 2.0]
+PASS|training_route_2|["echo", 4, 79, 3.0]
+PASS|training_route_3|["echo", 3, 75, 3.0]
+QA_DONE|cases=272 failures=0

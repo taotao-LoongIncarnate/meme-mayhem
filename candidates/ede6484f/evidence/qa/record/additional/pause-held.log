@@ -1,0 +1,40 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK held Esc W J including OS echo
+OK resumed clock without held attack
+OK fresh press connects on next sample
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK held Start A and stick cannot navigate
+OK no pressed axis or button transferred
+OK A after release
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK release and center consumed during transition
+OK released B works immediately next step
+OK centered stick can jump
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+OK intro cannot exit
+OK intro resumes
+OK guide next step works
+OK closing guide does not resume under it
+OK later explicit up and confirm still works
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ROUND 1 score [1, 0] hp 100/0
+KO elapsed=646 mode=end wins=[1, 0]
+OK scored match survives detach reconnect and stale commands
+OK next step resume once without extra attack
+OK reconnected 2P first valid attack
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+QUALITY fast=false 3D=1.0 MSAA=2
+OK demo takeover ignores jab, keeps global hotkeys
+QUALITY fast=true 3D=1.0 MSAA=1
+OK same batch cannot change draft
+OK settings shortcuts cannot leak on cancel
+OK forced pause guards all commands
+HELD cases=21 failures=0

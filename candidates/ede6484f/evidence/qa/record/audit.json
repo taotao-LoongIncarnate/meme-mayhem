@@ -1,0 +1,250 @@
+{
+  "advance_peak": {
+    "2b": [
+      385.36077935903285,
+      "echo.ex-steam",
+      183,
+      "forearm.R"
+    ],
+    "ede": [
+      385.36077935903285,
+      "echo.ex-steam",
+      183,
+      "forearm.R"
+    ]
+  },
+  "contacts": {
+    "guard": 24,
+    "hit": 246
+  },
+  "counts": {
+    "2b_advance": 2,
+    "2b_repeat": 4,
+    "2b_restart": 6,
+    "2b_skip": 6,
+    "2b_state": 76,
+    "2b_turn": 10,
+    "ede_advance": 4,
+    "ede_skip": 6,
+    "ede_state": 38,
+    "ede_turn": 10,
+    "held": 3616,
+    "records": 42940
+  },
+  "fields": [
+    "id",
+    "role",
+    "slot",
+    "actor",
+    "tick",
+    "x",
+    "y",
+    "target_x",
+    "target_y",
+    "state",
+    "move",
+    "frame",
+    "face",
+    "freeze",
+    "held",
+    "combo",
+    "hp",
+    "meter",
+    "stock",
+    "timer",
+    "ex",
+    "lights",
+    "oath",
+    "input",
+    "phase"
+  ],
+  "imported_list": "eb24f4fd2e20862e4f3059e606ec2279ac9a5a9fd0933748863c47de043744c7",
+  "moves": [
+    "air",
+    "bank",
+    "block",
+    "break",
+    "counter",
+    "crouch",
+    "evade",
+    "guard",
+    "heavy",
+    "hit",
+    "idle",
+    "jump",
+    "ko",
+    "light",
+    "lowguard",
+    "ninth",
+    "parry",
+    "pledge",
+    "recall",
+    "release",
+    "rise",
+    "rush",
+    "seal",
+    "slide",
+    "super",
+    "sweep",
+    "throw",
+    "upper",
+    "vow",
+    "walk",
+    "win"
+  ],
+  "previous_raw_sha256": "9aac23bc435740d55f9e1ddc4a62cde1ff25ab1e0261e2e9ef9a6a81acfdc12f",
+  "raw_sha256": "c550b81011e7c65c5dbe75f82aaf6f75a51178820ec41a606ad420b6f3e791a6",
+  "serial": {
+    "boundary.log": {
+      "exit": 0,
+      "log_sha256": "37b0ba91c79ed0accaf6b705e9418f8a649af118525719d02c69f06789e97dac",
+      "queue_sha256": "787c781d5bce468f2332c736bd30e14cc5948c2279285d44ab7427cd999b0505"
+    },
+    "chords.log": {
+      "exit": 0,
+      "log_sha256": "d30ca5dc7360fe5c7902da39b114f2a588ceba4fd684f186b8d26c1d482a6fd3",
+      "queue_sha256": "0c92201cce5a714d7b19fd014eab3e6db173d90d179b838dcc31c38d2ca82587"
+    },
+    "clip.log": {
+      "exit": 0,
+      "log_sha256": "187e6fb68de65e5ca4745301d8db51e5424641146559ccc6f7c9eb3eb3ed0121",
+      "queue_sha256": "c8112ee3913195190d1b6ccfb0f79e62646aef181d9326abb3a4b7448f465636"
+    },
+    "controls.log": {
+      "exit": 0,
+      "log_sha256": "f053ccdda44db8acd823613ebc118d1d601e273b94061ae1f257d94abe98c67d",
+      "queue_sha256": "152bbbbbf6c31a2c1b735a7d7958e47e1862c079cf630ddd3b5cefff5f05d026"
+    },
+    "counter.log": {
+      "exit": 0,
+      "log_sha256": "94e3d64181f5e2bcaec65abe9c0f67f04cff0ca0d1ae0e5dd6f8f8f722385ddc",
+      "queue_sha256": "393264f8ca931d0e7761b582770bd54f4a8dc63f4fc8674beb9cbf40ea68249f"
+    },
+    "cross.log": {
+      "exit": 0,
+      "log_sha256": "1e1c94ff9de4be4872ff9b1bcf028b57b9b5a6430975b3200161dd028df11c79",
+      "queue_sha256": "38c70c2c32a6a4020d5398521c69955ae14c8bf36c31e21aa45c764a36ddded8"
+    },
+    "ext-base.log": {
+      "exit": 0,
+      "log_sha256": "c3e978fd8a731e3d8d5d956fc3bc4c7f3ca3abf82dab92de61ea3673cb2d5c85",
+      "queue_sha256": "ffbe88e3239d701fb4f0caf71d392ffb0da81f254d1ab8de0a937827f90c3312"
+    },
+    "ext-coach.log": {
+      "exit": 0,
+      "log_sha256": "6685eb1ace3995205f003b5c7da4763fc58afcb71e0c663f29e9554ba3f6df80",
+      "queue_sha256": "d4e4c241161fbe243f62e761433f83f9492f91eee945c58210035ecbbd6dd783"
+    },
+    "ext-cue.log": {
+      "exit": 0,
+      "log_sha256": "9b09174763700216ea76570433a9897035f7432af286700a5b5b548ad302f303",
+      "queue_sha256": "e070e4b2a4f3178d919bb31f47136549943e241591fc13f9d2c960efdeb2c78c"
+    },
+    "ext-extra.log": {
+      "exit": 0,
+      "log_sha256": "291589565d38ead69558357e548cfce18930caea7438c620074c8791356ce637",
+      "queue_sha256": "cfb2ab4c66862606dba3ab66e437e9572e6e0bec9961e481cbd8bd02b9192a22"
+    },
+    "ext-match.log": {
+      "exit": 0,
+      "log_sha256": "c08a6c4adba4048e1d7542708c301c56489df97429d983e19b59cf036a8be1be",
+      "queue_sha256": "aa214afa806489b3fec75043fe6764657ad29f1a84459276f783ac220f439a5b"
+    },
+    "ext-night.log": {
+      "exit": 0,
+      "log_sha256": "7515c87e728b5d7869daae60776abdb64c08215e71daa323b4cad19c5fbf33e1",
+      "queue_sha256": "11dc7a90c1c06284a11ecce004177104eba0beee44fb9785e20f341762e098e5"
+    },
+    "ext-pad.log": {
+      "exit": 0,
+      "log_sha256": "44282b1c49461b89e5b9b626b59d7988e3c17b1517ba21f8e55ccf4bee725ead",
+      "queue_sha256": "7febc772fa4a0f603c67b4a7f157a469858d247325488867687ab9d4bc350051"
+    },
+    "ext-restart.log": {
+      "exit": 0,
+      "log_sha256": "93521d96b46d0aac2f4e2bd41e4c451642858c3a87e5c323c0621c98b05a8d30",
+      "queue_sha256": "2665d887ed262e3d68706def48be1551e0179f3a8dec270427df0ab61f80a600"
+    },
+    "ext-save.log": {
+      "exit": 0,
+      "log_sha256": "d434ef07400ad745336283907631aa07ebe3db455bb56b64dc06b3acd0d96f55",
+      "queue_sha256": "86440e103ecc019e41cbba1aaeb2ce43c236b7d58a48afd9b084d52608a16978"
+    },
+    "face.log": {
+      "exit": 0,
+      "log_sha256": "8b2559b45d3a73fb95bfaa342a485c0e31283d4ee990d8cb5a0d2dffbfd90767",
+      "queue_sha256": "a2d0af08125872b6b6e041e288a1dde11427e4fef0e280cc073c735a56a29f02"
+    },
+    "guard.log": {
+      "exit": 0,
+      "log_sha256": "2330839fde3fa884541c018834732c4fc54481b3567eb7a015e7900b25621510",
+      "queue_sha256": "019b80fb225aaa444d50390c15eec7a509f93489ad8992f5d054a7951e948e3e"
+    },
+    "hero.log": {
+      "exit": 0,
+      "log_sha256": "c74a76b7d25b3bc2f23fe21f969320c6ca431feec9c7030240a8b52fdb3d6853",
+      "queue_sha256": "b7fe38154342a7b8e31fb3e068d9e0586b7d5810724c23012f3a8f3adb4e8f58"
+    },
+    "independent.log": {
+      "exit": 0,
+      "log_sha256": "0fb6b5b03bd07e7364c6a0974873a9f88fe770d91bf719f5ace5c1bc03b0cb5f",
+      "queue_sha256": "9fa307616ee164f3fc3ca2d259975eaa76fb99a39d7d17e6003f8b3b1db82eda"
+    },
+    "ninth.log": {
+      "exit": 0,
+      "log_sha256": "c3a0297660374ad3dd9a5cd088bd743f12b6b1e29377505e23088c7a75c9a6a4",
+      "queue_sha256": "9c922feee3fac841ada0de4abf71fde536fea4b09f424f1b2a846fa53718e1d9"
+    },
+    "opponent/opponent.log": {
+      "exit": 0,
+      "log_sha256": "94e3d64181f5e2bcaec65abe9c0f67f04cff0ca0d1ae0e5dd6f8f8f722385ddc",
+      "queue_sha256": "43456a9d2dc50623279741c0b419f375df031dc18929856b151c0a4dacd8f52d"
+    },
+    "plume.log": {
+      "exit": 0,
+      "log_sha256": "94b3a996cb7624fb7d4272210b511977f109490ab155c8ccddc7589f1f865487",
+      "queue_sha256": "9385e6759876dc142615fc0ac74870dbc4068ff936173502620a79b9466eeb6b"
+    },
+    "probe.log": {
+      "exit": 0,
+      "log_sha256": "c64bd5163eebe88ed8f8addd51df6ad183208629a2e2174bed1e7ff300c826bb",
+      "queue_sha256": "1654e8970e0894c6ede4c31ad8539d44cb0da5c4b508771bdebe7ed4644ac8c7"
+    },
+    "steps.log": {
+      "exit": 0,
+      "log_sha256": "40de76dfc50f20ccb113813626f0d4bf8645798b5f157a158b7c0743aa93cdf1",
+      "queue_sha256": "c16a40126fbff9dd7c42f7133d07698b4b5fbc1500710c1e64d34038608603c4"
+    },
+    "throw.log": {
+      "exit": 0,
+      "log_sha256": "ad7926d27a8019682a46f460f85d9cf40d1e210b7a75b170c1be6ce51af213c6",
+      "queue_sha256": "0f04390414af20b39b4778c20c5005a4e533e1fd5cc4f88f7dcc8ab32fa59976"
+    },
+    "training.log": {
+      "exit": 0,
+      "log_sha256": "10002cf4ca6fac59c433d5077dbbdf76db1c9c0a61f88e4376262d6709618215",
+      "queue_sha256": "e46e59a2e40d6451f33ff97f00bf0437b0cd738026c42ec83e14562d1d704ffe"
+    },
+    "trajectory.log": {
+      "exit": 0,
+      "log_sha256": "e6c4c951e114a38471d625d22e11a45c01c7ca8ca98ab08df79f816948348153",
+      "queue_sha256": "af0100be2ca827372cb680ee1453a8e9b93f9fb490d61ea346fbe414029662c4"
+    },
+    "upper.log": {
+      "exit": 0,
+      "log_sha256": "b574c507b264f0c87504cb0f348c41938471119e21dbcb1d382c0a912489c0d8",
+      "queue_sha256": "3988e7c51735936109d151bef3eb11f1797315abee9c2ab541824c60076e16e4"
+    },
+    "verify.log": {
+      "exit": 0,
+      "log_sha256": "725709ddc8a1bf1728c4a879c83a52a933a3ab1bc0c2a498138062ec11981c39",
+      "queue_sha256": "2208b187429975c5894e20cd8413feaf31da51d0e3196373bde43678d95b29d3"
+    },
+    "vows.log": {
+      "exit": 0,
+      "log_sha256": "644c966d2e92b1b69442bcfff0c09696f092e46a8c13b5d4b586765b6c8b69c7",
+      "queue_sha256": "f7ce02601427c37b1ba7b3f2cb06156a5c55ced85af636aa5bc38fe44e6a8387"
+    }
+  },
+  "verified_inputs": "ede6484fc3301610a9daf5b3d89e01bf9a31ba2faded44d8c11f1cdb40443124"
+}

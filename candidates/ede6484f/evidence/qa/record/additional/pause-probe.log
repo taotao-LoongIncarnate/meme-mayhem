@@ -1,0 +1,16 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ROUND 1 score [1, 0] hp 100/0
+KO elapsed=646 mode=end wins=[1, 0]
+BACKGROUND focus=false mode=pause round=1 remaining=3994 clock=0
+OK No second-round combat ticks in background
+REGAIN mode=pause focus=true
+OK Regain must not auto-resume
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+P1 DETACHED mode=pause seats=[62, -1] notices=手柄 62 断开   ·   手柄 63 接管 1P
+SURVIVOR mode=fight seats=[62, -1] p1=light sample=16
+OK Single surviving pad controls the solo fighter
+PROBE failures=0
