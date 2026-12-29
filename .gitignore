@@ -82,3 +82,14 @@ Desktop.ini
 /art/maquette_refinements/face_audit/04/revised/Bolt.glb
 /art/maquette_refinements/face_audit/04/study/Bolt_Structure.glb
 /art/maquette_refinements/14/v4/first/Ronaldo.glb
+
+/pipeline_demo/audio_review/recheck/
+/pipeline_demo/audio_review/**/*.log
+/pipeline_demo/visual_test/**/*.log
+/tooling/combat_qa/night/*.log
+/tooling/next_fighters/form_lab/evidence/*.log
+/art/playable/review/fist_reference/log.txt
+/art/maquette_refinements/41/revision/source/PSY.glb
+/tooling/skills/fighter-sculpt-review/releases/*.zip
+/tooling/next_fighters/sculpt_handoff/fighter-sculpt-review.zip
+/candidates/ede6484f/evidence/package/win64-ede6484f.json

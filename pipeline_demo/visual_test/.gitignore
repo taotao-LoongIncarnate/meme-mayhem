@@ -1,0 +1,7 @@
+.godot/
+.capture/
+*.uid
+*.import
+__pycache__/
+stage/
+

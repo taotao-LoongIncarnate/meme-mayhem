@@ -1,0 +1,11 @@
+# The local game snapshot is only a test harness, not another game source.
+/game/*
+!/game/visual/
+!/game/tests/
+/game/visual/*
+!/game/visual/body.gd
+!/game/visual/body.gd.uid
+/game/tests/*
+!/game/tests/night_trajectory.gd
+!/game/tests/night_cues.gd
+

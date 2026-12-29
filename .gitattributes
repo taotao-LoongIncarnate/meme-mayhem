@@ -92,3 +92,9 @@ art/maquettes/yu/sculpt.py -text !eol diff merge=text
 /双人试玩资源/** -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
 /人物建模对照.html -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
 /双人试玩.html -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
+
+# 历史试验与记录保留生成时的换行。
+/pipeline_demo/audio_review/** -text !eol whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,-space-before-tab
+/pipeline_demo/training_lab/** -text !eol whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,-space-before-tab
+/pipeline_demo/visual_test/** -text !eol whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,-space-before-tab
+/tooling/combat_qa/night/** -text !eol whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol,-space-before-tab

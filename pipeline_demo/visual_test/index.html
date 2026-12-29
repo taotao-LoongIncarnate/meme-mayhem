@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>夜市对练 · 人形动作检查</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f6f5f1;background:#10141f;font:16px/1.55 "Microsoft YaHei",sans-serif}
+main{max-width:1216px;margin:auto;padding:30px 28px 60px}
+header,nav,.top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+header{border-bottom:1px solid #384051;padding-bottom:15px;margin-bottom:16px}b{font:600 12px monospace;letter-spacing:.12em;color:#68e6df}
+a{color:#9ee6ed;text-decoration:none}h1{font-size:clamp(25px,4.5vw,48px);margin:0;letter-spacing:.04em}
+p{color:#b8bfd1;margin:8px 0 15px}button{color:#e3e8ed;background:#242b3a;border:1px solid #394354;padding:8px 14px;font:inherit;font-size:14px;cursor:pointer;border-radius:6px}
+button:hover,button:focus-visible{border-color:#fbc271}button[aria-pressed=true]{color:#10141f;background:#ffac62;border-color:#ffac62;font-weight:bold}
+nav{justify-content:start;gap:7px;margin:14px 0}img{display:block;width:100%;border-radius:10px;background:#1c2132;aspect-ratio:16/9;object-fit:contain}
+small{color:#97a6ba}.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}figure{margin:0}figcaption{margin:9px 0}
+@media(max-width:670px){main{padding:18px 14px}.pair{grid-template-columns:1fr}button{padding:6px 9px}nav{gap:4px}}
+</style>
+<main>
+<header><b>GODOT 4.8　 /　 01　·　 MOTION TEST</b><div><a href="visual/body.gd">显示脚本</a>　<a href="README.md">接入说明</a>　<a href="proof/audit.json">检查数据</a></div></header>
+<div class="top"><h1>夜市对练</h1><small>通用机械人　/　60 Hz 战斗逻辑</small></div>
+<nav id="tabs" aria-label="动作与阶段"></nav>
+<img id="screen" src="proof/sparring.gif" alt="夜市对练的引擎回放">
+<p id="caption" aria-live="polite"></p>
+<h2>同一机位下的守势</h2>
+<div class="pair">
+<figure><a href="proof/before.png"><img src="proof/before.png" alt="原版球形关节"></a><figcaption>原版 · 球形关节</figcaption></figure>
+<figure><a href="proof/ready.png"><img src="proof/ready.png" alt="分段装甲与转轴"></a><figcaption>改版 · 分段装甲与转轴</figcaption></figure>
+</div>
+<p>动图使用原对战逻辑输入按键，以约三分之二速度回放，段落之间留有停顿。其余静帧来自指定动作和帧号的引擎摆拍。场景沿用夜市测试副本，未叠加 HUD 和打击特效。</p>
+</main>
+<script>
+const slides=[
+['实战循环','sparring.gif','轻拳命中、重拳被挡、上挑、扫腿破高防、重拳击倒。五段各自重新开局。'],
+['蓄力','heavy_load.png','重拳第 5 帧　·　重心压低，后手回收。'],
+['接触','heavy_strike.png','重拳第 11 帧　·　脚尖支撑，髋肩前送，拳套碰到护臂。'],
+['回收','heavy_return.png','重拳第 23 帧　·　回收重心，双拳归位。'],
+['轻拳','jab.png','前手直拳，观察护脸手和肘轴。'],
+['上挑','upper.png','上挑第 10 帧　·　先向前接触。'],
+['挑起','upper_follow.png','上挑第 14 帧　·　拳路转向上方。'],
+['扫腿','sweep.png','扫腿与低位防御，观察蹲姿的后膝离地。'],
+['空中','air.png','空中下击与滑盘动作。'],
+['推掌','burst.png','推掌与双手释放的姿势对照。'],
+['格挡','parry.png','精准防御与升击。'],
+['突进','run.png','突进与撤盘。'],
+['换边','swap.png','重拳方向反转，左右装甲保持可读。'],
+['击倒','ko.png','胜利与倒地停姿。']];
+const tabs=document.querySelector('#tabs'),screenEl=document.querySelector('#screen'),caption=document.querySelector('#caption');
+slides.forEach(([name,file,note],i)=>{const btn=document.createElement('button');btn.textContent=name;
+btn.setAttribute('aria-pressed',i===0);btn.onclick=()=>{for(const child of tabs.children)child.setAttribute('aria-pressed',child===btn);screenEl.src='proof/'+file;screenEl.alt=note;caption.textContent=note};tabs.append(btn)});
+caption.textContent=slides[0][2];
+</script></html>

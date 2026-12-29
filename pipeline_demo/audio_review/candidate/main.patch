@@ -1,0 +1,41 @@
+--- a/main.gd
++++ b/main.gd
+@@ -122,4 +122,5 @@
+ 
+ func _reset(play: bool):
++	audio.clear_fight()
+ 	if not play or round_id == 1: recap.reset()
+ 	duel = Duel.new(swap)
+@@ -182,4 +183,5 @@
+ 		fx.paused = false
+ 	else:
++		audio.clear_fight()
+ 		prior = mode
+ 		mode = "pause"
+@@ -302,4 +304,5 @@
+ 		muted = not muted
+ 		AudioServer.set_bus_mute(0,muted)
++		if muted: audio.clear_fight(true)
+ 		return
+ 	if mode=="menu" and key==KEY_F3:
+@@ -392,8 +395,8 @@
+ 		if page_clock>=220: b = Duel.GUARD
+ 	duel.tick(a,b)
++	audio.play_events(duel.events)
+ 	for event in duel.events:
+ 		if swap and event.kind=="guard" and event.i==1 and page_clock>=214: demo_blocked=true
+ 		fx.add_event(event)
+-		audio.play(event.kind,event.power)
+ 	if page_clock>=330: _showcase(not swap)
+ 	_sync()
+@@ -479,9 +482,9 @@
+ 		edges.fill(0)
+ 		duel.tick(a,b)
++		audio.play_events(duel.events)
+ 		if training and feedback: feedback.step()
+ 		for e in duel.events:
+ 			if not training and not auto and not bench and captures == "": recap.observe(e)
+ 			fx.add_event(e)
+-			audio.play(e.kind,e.power)
+ 			if e.kind == "hit" and captures != "" and not "hit" in shot_list: _capture("hit")
+ 		if duel.winner != -1:

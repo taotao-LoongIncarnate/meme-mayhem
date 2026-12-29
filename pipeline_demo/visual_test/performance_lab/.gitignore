@@ -1,0 +1,18 @@
+# Keep the local integration snapshot and caches out of the single-file handoff.
+original_snapshot/
+.runs/
+game/*
+!game/visual/
+!game/tests/
+game/visual/*
+!game/visual/body.gd
+!game/visual/body.gd.uid
+game/tests/*
+!game/tests/performance_compare.gd
+!game/tests/performance_main.gd
+!game/tests/inspect_palm.gd
+!game/tests/contact_stills.gd
+stills/*.png
+reports/*.log
+reports/takes.json
+
