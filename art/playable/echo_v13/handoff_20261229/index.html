@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>回响 · 右掌与后袋离线对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0f1822;color:#f4f2eb;font:16px/1.7 system-ui,"Microsoft YaHei UI",sans-serif}main{max-width:1064px;margin:auto;padding:30px 20px 56px}header,nav,.pair{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}h1,h2{line-height:1.35;margin:.35em 0}h1{font-size:clamp(23px,4vw,34px)}h2{font-size:20px;margin-top:28px}small,.sub{color:#b4c5d6}em{color:#8ae1c4;font-style:normal;font-size:14px;letter-spacing:.11em}.switch{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 12px}button,a{font:inherit;padding:6px 13px;background:#182735;color:inherit;text-decoration:none;border:1px solid #405264;border-radius:7px;cursor:pointer}a:hover,button:hover{border-color:#94e0ca}button[aria-pressed=true]{background:#94e0ca;color:#102537;border-color:transparent}figure{margin:0;border-radius:10px;background:#253644;overflow:hidden}.pair{gap:0}b{width:50%;text-align:center;font-size:15px;padding:9px}b+b{color:#94e0ca}.frame{aspect-ratio:2/1;overflow:hidden;position:relative;max-width:100%;margin:auto}.frame img{display:block;width:100%;transform:translate(0,var(--offset,0%))}.frame:after{content:"";width:1px;position:absolute;inset:0 50% 0 auto;background:#45596b}figcaption{padding:12px 16px}figure.single .frame{aspect-ratio:1;max-width:650px}figure.single .frame img{width:200%}figure.single .frame:after,figure.single b+b,figure.new b:first-child{display:none}figure.single b{width:100%}figure.new b+b{display:block}figure.new .frame img{transform:translate(-50%,var(--offset))}table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums}td,th{padding:9px;border-bottom:1px solid #33485a}th{font-weight:400;color:#bfcede}td:last-child{color:#94e0ca}nav{justify-content:flex-start;margin-top:18px}footer{margin-top:26px;border-top:1px solid #33485a;padding-top:16px;color:#b4c5d6}p{margin:.7em 0}@media(max-width:560px){td,th{padding:7px 3px;font-size:13px}button,a{font-size:14px;padding:5px 8px}main{padding:18px 12px}}
+</style></head>
+<body><main>
+<header><div><em>ECHO　/　2026.12.28</em><h1>回响的后袋与右掌</h1></div><small>离线试验　·　正式试玩保留 30107a1d</small></header>
+<p>格挡和召回时，右后袋下角会随大腿向下卷。返修让袋底回到裤面轮廓内。选择下方的姿势和视角，可以在原位切换两列，观察袋角、侧缝和掌根。</p>
+<div id="shots" class="switch"></div>
+<div class="switch" id="views"><button>斜后</button><button>斜前</button></div>
+<figure id="stage"><div class="pair"><b>原件　30107a1d</b><b id="label">选定返修　relief</b></div>
+<div class="frame"><img id="img" src="relief/back.png" alt="格挡后袋新旧对照"></div><figcaption id="note">第一行显示格挡。</figcaption></figure>
+<div id="mode" class="switch"><button>并排</button><button>只看原件</button><button>只看返修</button></div>
+<small>裤装图只显示局部衣料，袋片统一标蓝。边缘截断处为分面裁切。扫腿与倒地的机位随骨盆旋转。</small>
+<h2>两轮结果如何区分</h2>
+<p>第一轮 proof 消除了新增交叉，扫腿时大腿内侧仍被拉长。第二轮 relief 调整袋底下方的权重过渡，保留袋口和掌面，降低了峰值。</p>
+<table><thead><tr><th>测量项</th><th>原件</th><th>proof</th><th>relief</th></tr></thead>
+<tbody><tr><td>格挡右袋中线，毫米</td><td>253.39</td><td>178.55</td><td>178.55</td></tr>
+<tr><td>召回右袋中线，毫米</td><td>247.24</td><td>174.66</td><td>174.66</td></tr>
+<tr><td>扫腿最大边长比</td><td>3.1872</td><td>3.4166</td><td>3.1774</td></tr>
+<tr><td>袋面交叉，累计对次</td><td>478</td><td>0</td><td>0</td></tr></tbody></table>
+<p>39 组离散样本中，选定返修没有新增受检交叉或围边脱离。扩展裤面仍有 556 对次原有重叠，13 组的第 99 百分位拉伸略升。图版用于局部造型判断，不能证明连续动作或游戏导入已通过。</p>
+<nav><a href="relief/back.png">完整后视图</a><a href="relief/front.png">完整前视图</a><a href="proof/back.png">早期后视图</a><a href="proof/front.png">早期前视图</a></nav>
+<footer>右掌坐标在两轮中相同，图版沿用此前 6 组同机位灰模。交接中只有一份可复用增量 f9422e27，没有新的 Blender 工程或游戏 GLB。</footer>
+<nav><a href="README.md">交接说明</a><a href="REUSE.md">参数与复用</a><a href="evidence/poses.csv">逐姿势指标</a><a href="evidence/lineage.json">现场记录</a><a href="SHA256SUMS.txt">文件校验</a></nav>
+</main>
+<script>
+const shots=[['格挡 594','观察右后袋下角与裤腿下缘的距离。'],['召回 162','右袋仍随身体弯曲，向下卷折的幅度减轻。'],['扫腿','左外髋过渡和大腿内侧的拉伸可从两个方向对照。'],['倒地','袋片与裤面的细小交叉需结合几何记录判断。'],['掌面','观察掌心纵向直棱和拇指根接合处。','palm'],['掌侧','近侧为拇指，观察掌垫的厚度。','side'],['斜面','沿拇指球回看掌根，虎口仍可见短折线。','angle'],['格挡掌','指尖位置保持，拇指根高低转折更连贯。','guard'],['挡击掌','对照指根下方的凹面与掌垫。','block'],['释放掌','张掌轮廓保持，拇指球斜向掌根。','release']];
+const el=id=>document.getElementById(id);
+let shot=0,side=0;
+function mark(id,index){el(id).querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)))}
+function show(i){shot=i;const [n,c,file]=shots[i];el('views').style.display=file?'none':'flex';el('img').src=file?'hand/'+file+'.png':side?'relief/front.png':'relief/back.png';el('img').alt=n+'对照';el('img').style.setProperty('--offset',(file?0:-25*i)+'%');el('note').textContent=c;el('label').textContent=file?'同一掌部增量':'选定返修　relief';mark('shots',i);mark('views',side)}
+shots.forEach(([n],i)=>{let b=document.createElement('button');b.textContent=n;b.onclick=()=>show(i);el('shots').appendChild(b)});
+el('views').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{side=i;show(shot)});
+el('mode').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{el('stage').className=['','single','single new'][i];mark('mode',i)});
+show(0);mark('mode',0);
+</script></body></html>

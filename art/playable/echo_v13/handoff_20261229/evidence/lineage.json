@@ -1,0 +1,93 @@
+{
+  "input_glb": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d",
+  "input_blend": "05d7ba724dd41881712a97309bbd2c02ed3ee314c8e38a9ef175e1493e4034ed",
+  "input_poses": "b908dfdb5027b4d77a6c5403ff672156382c802e24808e8f68657a1f97ac0978",
+  "compact_source_labels_poses": "1ded48a84b98412a40f31167eedacbaeec52c8e4a2e6559462ea71b5df12f8f9",
+  "local_time": "UTC+08:00",
+  "stages": {
+    "proof": {
+      "queue_instance": "echoproof13-2348251083127f7043ff0a4c",
+      "peak_mib": 96,
+      "peak_record_time": "2026-12-28T05:02:05",
+      "script": "proof.py",
+      "script_sha256": "07c144bcea1579634df117c0dfc6c919024b26ef2fa2c7db55d60c41c05e5f8a",
+      "outputs": {
+        "regular.json": {
+          "sha256": "a1f2f92a7a944a26ae87dbe32f9e9dccf120fc751540c2e5cf2861085845b318",
+          "bytes": 169213,
+          "mtime": "2026-12-28T05:01:20",
+          "included": true
+        },
+        "independent.json": {
+          "sha256": "91cf08ac26db75a3fa57f67eb29e06d3223c875e3d21073b18be06cc32977387",
+          "bytes": 59018,
+          "mtime": "2026-12-28T05:01:35",
+          "included": true
+        },
+        "front.png": {
+          "sha256": "df5fbabf905de493f41e73a389cc033ca4b0c6611143bc242a8d408cd05f8506",
+          "bytes": 827654,
+          "mtime": "2026-12-28T05:02:05",
+          "included": true
+        },
+        "back.png": {
+          "sha256": "8374f5112821227ba4804273ccd421f7465b6cc659ae5519bbd045229a92dcb0",
+          "bytes": 911058,
+          "mtime": "2026-12-28T05:02:05",
+          "included": true
+        },
+        "delta.json": {
+          "sha256": "bf9bd7863ca59a1655631ab8f7a53f66d57cc8513e05e815a48f6a16e9cce4b6",
+          "bytes": 283783,
+          "mtime": "2026-12-28T05:01:35",
+          "included": false
+        }
+      }
+    },
+    "relief": {
+      "queue_instance": "echorelax13-b7b996688b5cd4b94a734278",
+      "peak_mib": 97,
+      "peak_record_time": "2026-12-28T05:18:20",
+      "script": "relax.py",
+      "script_sha256": "5904adbab0a5dd68fd1025cb2e68151bd25d8e0ca27adf058f4f89b02d5bde99",
+      "outputs": {
+        "regular.json": {
+          "sha256": "bc56df1a690999ee02309d26ba39ea53386c64ef686094018d9556c69170af14",
+          "bytes": 169215,
+          "mtime": "2026-12-28T05:17:48",
+          "included": true
+        },
+        "independent.json": {
+          "sha256": "0d3cf7cfdce13721a8627f2b60b72c5e2e59c1e317ce4ea92e07f2e2d7ae565e",
+          "bytes": 59024,
+          "mtime": "2026-12-28T05:17:57",
+          "included": true
+        },
+        "front.png": {
+          "sha256": "657b0965857285f2300da4d145ae8f1e3d5d87eba1314609251911645777a6c0",
+          "bytes": 824671,
+          "mtime": "2026-12-28T05:18:20",
+          "included": true
+        },
+        "back.png": {
+          "sha256": "abe520a6533b906b5839ccc5a92f42c073b0d7cf3bdf60f5a22266f86f425c89",
+          "bytes": 902429,
+          "mtime": "2026-12-28T05:18:20",
+          "included": true
+        },
+        "delta.json": {
+          "sha256": "f9422e2707b7f29815d78ae742c8c220d437648c95f378bf9e550a240aac4b86",
+          "bytes": 280035,
+          "mtime": "2026-12-28T05:17:57",
+          "included": true
+        },
+        "stretch.json": {
+          "sha256": "3c49e7e279bc240f8621d0a5c2e69a40b3ba5be615bc52645ea1d40585dd8bbd",
+          "bytes": 7335,
+          "mtime": "2026-12-28T05:17:25",
+          "included": true
+        }
+      }
+    }
+  }
+}

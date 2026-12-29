@@ -1,0 +1,413 @@
+extends RefCounted
+# Low-memory native reader for the unmodified capture.gd dumps. Each row has
+# the Godot world * pose * inverse bind palette in row-major 3x4 form.
+class Region:
+	var name:String
+	var vertices:=PackedInt32Array()
+	var tri:=PackedInt32Array()
+	var ids:=PackedInt32Array()
+	var flags:=PackedInt32Array()
+	var pos:=PackedVector3Array()
+	var low:=PackedVector3Array()
+	var high:=PackedVector3Array()
+	var bounds:AABB
+	var lut:Dictionary={}
+	func _init(n:String):
+		name=n
+	func add(t:int,a:int,b:int,c:int,flag:int):
+		for v in [a,b,c]:
+			if not lut.has(v):
+				lut[v]=vertices.size()
+				vertices.append(v)
+			tri.append(lut[v])
+		ids.append(t)
+		flags.append(flag)
+	func bake(x:PackedVector3Array):
+		pos.resize(vertices.size())
+		for k in vertices.size():pos[k]=x[vertices[k]]
+		low.resize(ids.size())
+		high.resize(ids.size())
+		var lo:Vector3=pos[0]
+		var hi:Vector3=lo
+		for i in ids.size():
+			var a:=pos[tri[i*3]]
+			var b:=pos[tri[i*3+1]]
+			var c:=pos[tri[i*3+2]]
+			low[i]=a.min(b).min(c)
+			high[i]=a.max(b).max(c)
+			lo=lo.min(low[i])
+			hi=hi.max(high[i])
+		bounds=AABB(lo,hi-lo)
+	func crop(b:AABB)->PackedInt32Array:
+		var x:=b.position
+		var y:=b.end
+		var ids2:=PackedInt32Array()
+		for i in low.size():
+			var l:=low[i]
+			var h:=high[i]
+			if l.x<=y.x and h.x>=x.x and l.y<=y.y and h.y>=x.y and l.z<=y.z and h.z>=x.z:ids2.append(i)
+		return ids2
+	func face(i:int)->PackedVector3Array:
+		return PackedVector3Array([pos[tri[3*i]],pos[tri[3*i+1]],pos[tri[3*i+2]]])
+
+class Model:
+	var names=[]
+	var pts:=PackedVector3Array()
+	var joints:=PackedInt32Array()
+	var weights:=PackedFloat32Array()
+	var spans:=PackedInt32Array()
+	var pos:=PackedVector3Array()
+	var regions={}
+	var needed:=PackedInt32Array()
+	var surfaces=[]
+	func find_root(parent:PackedInt32Array,i:int)->int:
+		while i!=parent[i]:i=parent[i]
+		return i
+	var doc
+	var file:FileAccess
+	var start:int
+	func fetch(id):
+		var a=doc.accessors[int(id)]
+		var view=doc.bufferViews[int(a.bufferView)]
+		assert(not view.has("byteStride"))
+		file.seek(start+int(view.get("byteOffset",0))+int(a.get("byteOffset",0)))
+		var count=int(a.count)*int({"SCALAR":1,"VEC3":3,"VEC4":4}[a.type])
+		match int(a.componentType):
+			5126:return file.get_buffer(count*4).to_float32_array()
+			5125:return file.get_buffer(count*4).to_int32_array()
+			5123:
+				var bytes=file.get_buffer(count*2)
+				var ids=PackedInt32Array()
+				ids.resize(count)
+				for k in count:ids[k]=bytes.decode_u16(2*k)
+				return ids
+			5121:return file.get_buffer(count)
+		assert(false)
+	func _init(role:String,labels:Array):
+		for name in labels:regions[name]=Region.new(str(name))
+		file=FileAccess.open("res://fighters/"+role+".glb",FileAccess.READ)
+		file.seek(12)
+		var size=file.get_32()
+		file.get_32()
+		doc=JSON.parse_string(file.get_buffer(size).get_string_from_utf8())
+		start=28+size
+		for id in doc.skins[0].joints:names.append(doc.nodes[int(id)].name)
+		var nt=0
+		var base=0
+		var slots=4
+		for s in 7:
+			if role=="oath" and s!=6:continue
+			if role=="echo" and s!=0:continue
+			var prim=doc.meshes[0].primitives[s]
+			var attr=prim.attributes
+			var t:PackedInt32Array=fetch(prim.indices)
+			var p=fetch(attr.POSITION)
+			var idx=fetch(attr.JOINTS_0)
+			var ws=fetch(attr.WEIGHTS_0)
+			var m=t.size()
+			var n=int(p.size()/3)
+			var offset=pts.size()
+			var mask:=PackedInt32Array()
+			var parent:=PackedInt32Array()
+			for i in n:
+				parent.append(i)
+				pts.append(Vector3(p[3*i],p[3*i+1],p[3*i+2]))
+				var top:=0.
+				var key:=""
+				spans.append(joints.size())
+				for k in range(i*slots,(i+1)*slots):
+					if ws[k]<=0:continue
+					if ws[k]>top:
+						key=names[base+idx[k]]
+						top=ws[k]
+					joints.append(base+idx[k])
+					weights.append(ws[k])
+				var kind:=0
+				if role=="oath":
+					if s==6 and i>=7378 and i<14550:kind=1
+					if s==5 and i>=6364 and i<12751:kind=2
+					if s==4:kind=4
+					if s==0 and i>=7581 and i<7924:kind=8
+					if s==0 and i<7581:kind=16
+					if s==6 and i>=7378 and i<9841:kind|=4096
+					if s==0 and key in ["fingers.R","thumb.R","hand.R"]:kind|=8192
+				else:
+					if s==0 and i<8680:kind=32
+					if s==5 and i>=19312 and i<24881:kind=64
+					if s==5 and i>=8619 and i<14207:kind=128
+					if s==5 and i>=425 and i<1905:kind=256
+					if s==0 and i>=8680 and i<11023:
+						kind=2048
+						if key=="thumb.R":kind|=512
+					if s in [3,4] and key=="head":kind=1024
+				mask.append(kind)
+			for k in range(0,m,3):
+				var a:=t[k]
+				var b:=t[k+1]
+				var c:=t[k+2]
+				var union:=mask[a]|mask[b]|mask[c]
+				var all3:=mask[a]&mask[b]&mask[c]
+				for label in regions:
+					var select:int=union if label in [1024,8192] else all3
+					if select&int(label):regions[label].add(nt,a+offset,b+offset,c+offset,all3)
+				nt+=1
+		file.close()
+		spans.append(joints.size())
+		pos.resize(pts.size())
+		var flag:=PackedByteArray()
+		flag.resize(pts.size())
+		for id in regions:
+			var g:Region=regions[id]
+			for i in g.vertices:flag[i]=1
+			g.lut.clear()
+			print("MASK ",id," vertices ",g.vertices.size()," tris ",g.ids.size()," strict ",Array(g.flags).filter(func(a):return (a&96)!=0).size())
+		for i in flag.size():
+			if flag[i]:needed.append(i)
+		print("SURFACES ",surfaces)
+	func pose(r):
+		var transforms:Array[Transform3D]=[]
+		for p in r.m:
+			transforms.append(Transform3D(Vector3(p[0],p[4],p[8]),Vector3(p[1],p[5],p[9]),Vector3(p[2],p[6],p[10]),Vector3(p[3],p[7],p[11])))
+		for i in needed:
+			var x:=Vector3.ZERO
+			for k in range(spans[i],spans[i+1]):
+				x+=transforms[joints[k]]*pts[i]*weights[k]
+			pos[i]=x
+		for g in regions.values():g.bake(pos)
+
+
+# Both-direction Moller-Trumbore, in metres. A non-coplanar edge with
+# interior endpoints is counted once per triangle pair. Strict excludes edges.
+func crossing(a:PackedVector3Array,b:PackedVector3Array)->int:
+	var e:=a[1]-a[0]
+	var f:=a[2]-a[0]
+	var code:=0
+	for k in 3:
+		var dir:=b[(k+1)%3]-b[k]
+		var h:=dir.cross(f)
+		var d:=e.dot(h)
+		if absf(d)<=1e-14:continue
+		var x:=b[k]-a[0]
+		var q:=x.cross(e)
+		var u:=x.dot(h)/d
+		var v:=dir.dot(q)/d
+		var t:=f.dot(q)/d
+		if t>0 and t<1 and u>=0 and v>=0 and u+v<=1:
+			code=1
+			if minf(minf(t,1-t),minf(1-u-v,minf(u,v)))>1e-5:return 3
+	return code
+
+func nearest(p:Vector3,v:PackedVector3Array)->Vector3:
+	var a:=v[0]
+	var b:=v[1]
+	var c:=v[2]
+	var n:=(b-a).cross(c-a)
+	if n.length_squared()>1e-23:
+		var x:=p-n*((p-a).dot(n)/n.length_squared())
+		if (b-a).cross(x-a).dot(n)>=0 and (c-b).cross(x-b).dot(n)>=0 and (a-c).cross(x-c).dot(n)>=0:return x
+	var best:=a
+	for i in 3:
+		var s:=v[i]
+		var d:=v[(i+1)%3]-s
+		var q:=s+d*clampf((p-s).dot(d)/maxf(d.length_squared(),1e-22),0,1)
+		if p.distance_squared_to(q)<p.distance_squared_to(best):best=q
+	return best
+
+var dsq:float
+var witness:Array
+func lower(p:Vector3,q:Vector3):
+	var d:=p.distance_squared_to(q)
+	if d<dsq:
+		dsq=d
+		witness=[[p.x,p.y,p.z],[q.x,q.y,q.z]]
+
+func distance(a:PackedVector3Array,b:PackedVector3Array):
+	for i in 3:
+		lower(a[i],nearest(a[i],b))
+		lower(nearest(b[i],a),b[i])
+		for j in 3:
+			var u:=a[(i+1)%3]-a[i]
+			var v:=b[(j+1)%3]-b[j]
+			var n:=u.cross(v)
+			var d:=n.length_squared()
+			if d<1e-24:continue
+			var m:=b[j]-a[i]
+			var s:=m.cross(v).dot(n)/d
+			var t:=m.cross(u).dot(n)/d
+			if s>=0 and s<=1 and t>=0 and t<=1:lower(a[i]+u*s,b[j]+v*t)
+
+func scan(g:Region,h:Region,exact=false):
+	var reach:=0.
+	witness=[]
+	dsq=INF
+	if exact:
+		# A real vertex pair bounds the continuous minimum. Alternate three
+		# nearest-vertex searches to prune boxes, never for the final gap.
+		var u:=g.pos[0]
+		var v:=h.pos[0]
+		for pass_no in 3:
+			for p in g.pos:
+				if p.distance_squared_to(v)<u.distance_squared_to(v):u=p
+			for q in h.pos:
+				if q.distance_squared_to(u)<v.distance_squared_to(u):v=q
+		lower(u,v)
+		reach=sqrt(dsq)+.000001
+	var x:=g.crop(h.bounds.grow(reach))
+	var y:=h.crop(g.bounds.grow(reach))
+	var hits:=0
+	var strict:=0
+	var narrow:=0
+	var examples=[]
+	var winner=[]
+	var cells:Dictionary={}
+	if x.size()*y.size()>15000:
+		for j in y:
+			var u:=Vector3i((h.low[j]*25).floor())
+			var v:=Vector3i((h.high[j]*25).floor())
+			for bx in range(u.x,v.x+1):
+				for by in range(u.y,v.y+1):
+					for bz in range(u.z,v.z+1):
+						var key:=Vector3i(bx,by,bz)
+						if not cells.has(key):cells[key]=[]
+						cells[key].append(j)
+	var visited:=PackedInt32Array()
+	visited.resize(h.ids.size())
+	for i in x:
+		var l:=g.low[i]
+		var r:=g.high[i]
+		var ext:=Vector3.ONE*reach
+		var lo:=l-ext
+		var hi:=r+ext
+		var candidates:=y
+		if not cells.is_empty():
+			candidates=PackedInt32Array()
+			var u:=Vector3i((lo*25).floor())
+			var v:=Vector3i((hi*25).floor())
+			for bx in range(u.x,v.x+1):
+				for by in range(u.y,v.y+1):
+					for bz in range(u.z,v.z+1):
+						for j in cells.get(Vector3i(bx,by,bz),[]):
+							if visited[j]==i+1:continue
+							visited[j]=i+1
+							candidates.append(j)
+		for j in candidates:
+			var a:=h.low[j]
+			var b:=h.high[j]
+			if a.x>hi.x or b.x<lo.x or a.y>hi.y or b.y<lo.y or a.z>hi.z or b.z<lo.z:continue
+			var sep:=(a-r).max(l-b).max(Vector3.ZERO)
+			if sep.length_squared()>dsq+1e-12:continue
+			var t:=g.face(i)
+			var f:=h.face(j)
+			if sep==Vector3.ZERO:
+				var code:=crossing(t,f)|crossing(f,t)
+				if code:
+					hits+=1
+					if code==3:
+						strict+=1
+						if (g.flags[i]&32) and (h.flags[j]&64):narrow+=1
+					if examples.size()<5:examples.append([g.ids[i],h.ids[j]])
+					dsq=0.
+					reach=0.
+					witness=[]
+					continue
+			if exact and dsq>0:
+				var prior:=dsq
+				distance(t,f)
+				if dsq<prior:
+					reach=sqrt(dsq)+.000001
+					winner=[g.ids[i],h.ids[j]]
+	return {"hits":hits,"strict":strict,"skin0_pants5":narrow,"hits_sample":examples,"mm":sqrt(dsq)*1000 if exact else null,"points":witness,"nearest_ids":winner}
+
+
+var oa
+var ec
+var labels={1:"glove",2:"metal",4:"twill",8:"upper",16:"self",32:"head",64:"far",128:"near",256:"coat",512:"thumb",1024:"glass",2048:"hand",4096:"shell",8192:"fingers"}
+func setup():
+	oa=Model.new("oath",[4096])
+	ec=Model.new("echo",[512,2048])
+	assert(oa.regions[4096].ids.size()==4140)
+	print("HAND VERTICES ",ec.regions[2048].vertices.size())
+func evaluate(r):
+	assert(oa.names==r.oath.names and ec.names==r.echo.names)
+	ec.pose(r.echo)
+	oa.pose(r.oath)
+	var out={}
+	return palm()
+# Strict separation of projected support intervals certifies the entire
+# surfaces. A failed certificate is inconclusive and triggers containment.
+func separate(a:Region,b:Region)->float:
+	var d=a.bounds.get_center()-b.bounds.get_center()
+	var best:=-INF
+	for step in 12:
+		var normal:=d.normalized()
+		var h:=INF
+		var k:=-INF
+		var p:=Vector3.ZERO
+		var q:=Vector3.ZERO
+		for x in a.pos:
+			var t:=x.dot(normal)
+			if t<h:h=t;p=x
+		for x in b.pos:
+			var t:=x.dot(normal)
+			if t>k:k=t;q=x
+		best=maxf(best,h-k)
+		if best>.025 or h-k>0 and step>3:break
+		var v:Vector3=p-q-d
+		var u:float=clampf(-d.dot(v)/maxf(v.length_squared(),1e-10),0,1)
+		d+=v*u
+		if d.length()<.000001:break
+	return best*1000.
+
+func palm():
+	var shell:Region=oa.regions[4096]
+	var hand:Region=ec.regions[2048]
+	var bound:=separate(shell,hand)
+	var r={"lower_mm":maxf(0,bound),"inside":0,"thumb":0,"mixed":0}
+	if bound>.01:return r
+	var votes:=PackedByteArray()
+	votes.resize(hand.pos.size())
+	var thumbs:Dictionary={}
+	for k in ec.regions[512].vertices:thumbs[k]=true
+	for axis in 3:
+		var v:=(axis+1)%3
+		var w:=(axis+2)%3
+		var table={}
+		var left:=PackedByteArray()
+		var right:=PackedByteArray()
+		left.resize(votes.size())
+		right.resize(votes.size())
+		for i in hand.pos.size():
+			var point:Vector3=hand.pos[i]
+			if not shell.bounds.has_point(point):continue
+			var cell:=Vector2i(floori(point[v]*72),floori(point[w]*72))
+			if not table.has(cell):table[cell]=[]
+			table[cell].append(i)
+		if table.is_empty():break
+		for k in shell.ids.size():
+			var low:=shell.low[k]
+			var high:=shell.high[k]
+			var a:=shell.pos[shell.tri[3*k]]
+			var b:=shell.pos[shell.tri[3*k+1]]-a
+			var c:=shell.pos[shell.tri[3*k+2]]-a
+			var det:float=b[v]*c[w]-c[v]*b[w]
+			if absf(det)<1e-14:continue
+			for u in range(floori(low[v]*72),floori(high[v]*72)+1):
+				for y in range(floori(low[w]*72),floori(high[w]*72)+1):
+					var key:=Vector2i(u,y)
+					if not table.has(key):continue
+					for i in table[key]:
+						var p:Vector3=hand.pos[i]-a
+						var t:float=(p[v]*c[w]-p[w]*c[v])/det
+						if t<0 or t>1:continue
+						var s:float=(p[w]*b[v]-p[v]*b[w])/det
+						if s<0 or t+s>1:continue
+						if t*b[axis]+s*c[axis]>p[axis]:left[i]^=1
+						else:right[i]^=1
+		for i in votes.size():votes[i]+=left[i]+right[i]
+	for i in votes.size():
+		if votes[i]==6:
+			r.inside+=1
+			if thumbs.has(hand.vertices[i]):r.thumb+=1
+		elif votes[i]>0:r.mixed+=1
+	return r
+

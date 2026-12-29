@@ -1,0 +1,22 @@
+{
+ "pose_files": 456,
+ "direct": 138,
+ "cached": 81,
+ "fixed_held_rows": 92,
+ "point_mirror_rows": 237,
+ "matrix_mirror_pairs": 210,
+ "current_control_matches": 158,
+ "current_lightlow_same90_0": 4,
+ "current_lightlow_same90_1": 14,
+ "current_lightguard_same90_1": 38,
+ "current_lightguard_same90_0": 2,
+ "current_sweepguard_same90_1": 78,
+ "current_sweepguard_same90_0": 4,
+ "trial_control_matches": 158,
+ "trial_lightlow_same90_0": 10,
+ "trial_lightlow_same90_1": 8,
+ "trial_lightguard_same90_1": 8,
+ "trial_lightguard_same90_0": 32,
+ "trial_sweepguard_same90_1": 2,
+ "trial_sweepguard_same90_0": 80
+}

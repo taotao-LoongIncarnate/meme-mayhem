@@ -1,0 +1,63 @@
+--- before/visual/fighter_motion.gd
++++ after/visual/fighter_motion.gd
+@@ -35,6 +35,8 @@
+ 	var lift_arc := 0.0
+ 	var guard_lane := 0.0
+ 	var cover := 0.0
++	var high_ready := false
++	var dip_frame := -1
+ 	var lane_target := 0.0
+ 	var lane_frame := -1
+ 	var lane_state := ""
+@@ -143,6 +145,23 @@
+ 		_last_pose = null
+ 		_last_hit = false
+ 		_impact_from = null
++	# Echo lowers into guard immediately, but the leading elbow must
++	# decelerate from the relaxed stance. Reuse the pre-drop hand
++	# target during repeated samples; never delay a block or a hit.
++	if not _oath:
++		p.high_ready = f.state=="idle"
++		if f.state=="lowguard" and f.face==_last_face and is_instance_valid(_last_pose):
++			if _last_pose.high_ready:
++				p.dip_frame = f.frame
++				p.from_hand = _last_pose.hand_target
++			elif _last_pose.dip_frame>=0 and f.frame>=_last_pose.dip_frame:
++				p.dip_frame = _last_pose.dip_frame
++				p.from_hand = _last_pose.from_hand
++			if p.dip_frame>=0:
++				var settle := 1.0-smoothstep(0.,2.5,float(f.frame-p.dip_frame))
++				p.blend = .54*settle
++				p.hip.y += .086*settle
++				p.chest.x -= .085*settle
+ 	# During a cancel the torso can turn on the first frame. Keep
+ 	# the right hand moving from its actual last goal. The captured
+ 	# model-local reference stays fixed on repeat samples and hitstop.
+@@ -287,6 +306,13 @@
+ 					var recovery := float(f.frame)-float(jab[0]+jab[1]-1)
+ 					var pull := smoothstep(0.,3.0,recovery)
+ 					p.guard_lane = pull*(1.0-smoothstep(1.54,1.84,gap))
++				if f.move=="light" and not f.touched and not f.enhanced and other.id=="echo" and other.state=="guard":
++					# Keep the uncompressed mitt short of a raised palm as
++					# the fighters separate beyond a straight jab's reach.
++					var span := float(MOVES["light"][3])
++					var separate := smoothstep(span,span+.052,gap)
++					var braking := smoothstep(.0,.55,float(f.frame)/float(MOVES["light"][0]))
++					margin = lerpf(margin,.76,separate*braking)
+ 				p.lane_frame = f.frame
+ 				p.lane_state = f.state
+ 				p.lane_target = p.guard_lane
+@@ -353,8 +379,11 @@
+ 	# The front foot scores a sweep. Tuck only the non-striking
+ 	# gauntlet into the open lane beyond the guarding hand. Leave
+ 	# pelvis, kick, and support leg on their authored curves.
+-	if _oath and f.move=="sweep" and gap<1.53:
+-		p.cover = 1.0-smoothstep(1.04,1.53,gap)
++	if _oath and f.move=="sweep" and is_finite(gap):
++		# The foot outranges the hand. Carry the existing arm cover
++		# through sweep reach, then release it outside that arc.
++		var reach := float(MOVES["sweep"][3])
++		p.cover = 1.0-smoothstep(.74*reach,reach+.30,gap)
+ 		p.stop = lerpf(p.stop,minf(p.stop,maxf(0.595,gap-.355)),p.cover)
+ 	_solve(p)
+ 	_face(p)

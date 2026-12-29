@@ -1,0 +1,36 @@
+{
+  "scope": "Echo 30107a1d | 2026-12-28 offline trial | do not apply to the game",
+  "base": "project root",
+  "queue": {
+    "pid_while_waiting": 33508,
+    "stage": "exprimpact",
+    "instance": "e84230f46783b0d9ff419b62",
+    "recorded_peak_MiB": 132,
+    "job_cap_MiB": 384,
+    "peak_record": ".runs/next_fighters/tools/.peaks/stages/exprimpact-e84230f46783b0d9ff419b62",
+    "exit_code": null,
+    "artifacts_local_time": "2026-12-28 05:18:58 +08:00"
+  },
+  "historical_inputs_sha256": "a286a96f0d8238f2b03fbe8a156094b112d6d3dc9631ff75e1ce9b98a95e4508",
+  "files": {
+    "candidates/2b866e6d/game/fighters/echo.glb": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d",
+    "candidates/2b866e6d/game/fighters/oath.glb": "406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797",
+    "candidates/2b866e6d/evidence/qa/hero-bones/trajectory.tsv.157.0.json": "97b6277606cc4875d00dd029589e62836d7bbe5806cfd92f21185697cb8da443",
+    "candidates/2b866e6d/evidence/qa/hero-bones/trajectory.tsv.236.0.json": "04b1d0a6aca3d93f1f6625611ce41af788ef0c7ec1294cce1975ca9a8f10bd88",
+    "art/playable/review/expressions/handoff_20261229/records/trajectory.tsv.282.0.json": "ced126ba99ae415faf71eb50a2db20624bd9b446d75fa2ac0491fb336e6185a5",
+    "art/playable/review/expressions/handoff_20261229/records/final.tsv.wall_0_0.5.json": "4c36543f4adce960c397a8eb6c700b82539c55ce81c61a01e1686e8daa0f0d1a",
+    "art/playable/review/expressions/handoff_20261229/records/final.tsv.wall_0_0.16.json": "e179025d7a5aff4cb3383f4080eda3a95f0d4b2463cb0f1804d98781c68dee57",
+    "art/playable/review/expressions/handoff_20261229/records/final.tsv.wall_0_0.27.json": "b4823b69d35e6c886e7a65239c819cc6d0217a61f41b6bb3fb78cbcf922560b6",
+    "art/playable/review/expressions/inputs.json": "15d48919dff4a8712415c513f5d104316261ed70fcb41b63b47397f0a7a48ab8",
+    "art/playable/review/expressions/audit.py": "4747c2916c8c2dd7049c3c36b7765d06610ca1329fc5e3e08959d07a2e1b44d0",
+    "art/playable/review/expressions/audit.json": "8c2d7b4fe854a18137be2d944632410c7b5f5facf40fc92b05d3c69a5bb1b222",
+    "art/playable/review/expressions/impact/trial.py": "2db0908643c82a6776de3cc4052a730ff8de0b4cfb330280c8b0cd8c5459f3fb",
+    "art/playable/review/expressions/impact/trial.json": "2db0c289fac089b44c8cea50b3b7b1e1d5535d839735988689cbd911abfbec4e",
+    "art/playable/review/expressions/impact/key.json": "4af83ee0a675684e723b332aeb6f99845bb52d393a6064406e01f73135b78e05",
+    "art/playable/review/expressions/impact/compare.png": "f83ff97fad7b943ddf5fb8ee80570e9456ddee9701bcf0a0d7118eab9b17bba2",
+    "art/playable/review/expressions/impact/QUEUE.md": "389bc7162299c58818338f69f2800e71798cb3a16a0b0793f9fc575d26d90fe9",
+    "art/playable/review/expressions/handoff_20261229/blender_copy.py": "33bfa19608489bf8cd1588f1bbb21a518d96ff1511ace2f10e3561f1b585d61a",
+    "art/playable/review/expressions/handoff_20261229/records/rebound.head0.245.json": "201b4b4803fe87613a73091283bd35ee5cf06e1fc0504b0e7a9cb19c93211a34",
+    "art/playable/echo_v12/bearing/echo.blend": "05d7ba724dd41881712a97309bbd2c02ed3ee314c8e38a9ef175e1493e4034ed"
+  }
+}

@@ -1,0 +1,180 @@
+extends SceneTree
+# Appended to a scratch copy of the pinned manual's setup/one functions.
+# Record their input masks. The real scene receives keyboard events only.
+var tape=[]
+var start_at=0
+const DT=1.0/60.0
+const KEYS=[[KEY_A,KEY_D,KEY_W,KEY_S,KEY_J,KEY_K,KEY_L,KEY_I],
+	[KEY_LEFT,KEY_RIGHT,KEY_UP,KEY_DOWN,KEY_1,KEY_2,KEY_3,KEY_5]]
+const POINTS=["pelvis","chest","head","forearm.L","forearm.R","hand.L","hand.R","fist_socket.L","palm_socket.R","prop_socket.L","shin.L","shin.R","foot.L","foot.R","toe.L","toe.R","neck","glove.L","palm_socket.L","fist_socket.R"]
+var h
+var out
+var stage_mode
+var masks=[0,0]
+var visits=0
+var fail=0
+var sample_id=""
+var focus=0
+var tick_id=0
+var prev_pose=[[],[]]
+var skin
+
+func check(ok,msg):
+	if ok:return
+	fail+=1
+	if fail<20: print("BAD ",sample_id," ",focus," ",tick_id," ",msg)
+
+func key(k,on):
+	var e=InputEventKey.new()
+	e.keycode=k
+	e.physical_keycode=k
+	e.pressed=on
+	h._input(e)
+
+func tap(k):
+	key(k,true)
+	key(k,false)
+
+func send(next):
+	for on in [false,true]:
+		for i in 2:
+			for j in 8:
+				if ((masks[i]^next[i])&(1<<j)) and bool(next[i]&(1<<j))==on:
+					key(KEYS[i][j],on)
+	masks=next
+
+func active():
+	return h.mode=="fight" and not h.cpu and not h.training and not h.showing
+
+func begin(swapped):
+	send([0,0])
+	if h.mode=="fight":
+		tap(KEY_ESCAPE)
+		h._physics_process(DT)
+		tap(KEY_UP)
+		tap(KEY_ENTER)
+		h._physics_process(DT)
+	check(h.mode=="menu","not menu")
+	if h.cpu:tap(KEY_RIGHT)
+	if h.swap!=swapped:tap(KEY_TAB)
+	tap(KEY_ENTER)
+	for i in 64:h._physics_process(DT)
+	check(active() and h.swap==swapped and h.fast,"not local")
+	prev_pose=[[],[]]
+	tick_id=0
+
+func vec(v):
+	return [v.x,v.y,v.z]
+
+
+const REC=preload("res://freeze_record.gd")
+const VERSIONS={
+	"base": preload("res://visual/fighter_motion.gd"),
+	"current": preload("res://current.gd"),
+	"trial": preload("res://proposal.gd")}
+var geometry=preload("res://shell.gd").new()
+var cache={}
+var prefix
+var skin_actual=0
+var reused=0
+var records=0
+
+func _initialize():call_deferred("go")
+func go():
+	if DisplayServer.get_name()!="headless" or AudioServer.get_driver_name()!="Dummy" or Engine.max_fps!=60 or Engine.physics_ticks_per_second!=60 or ProjectSettings.get_setting("display/window/vsync/vsync_mode")!=1:
+		quit(2)
+		return
+	var start=Time.get_ticks_msec()
+	prefix=OS.get_cmdline_user_args()[0]
+	out=FileAccess.open(prefix,FileAccess.WRITE)
+	h=load("res://main.tscn").instantiate()
+	root.add_child(h)
+	h.set_physics_process(false)
+	for node in [h,h.stage,h.fx,h.overlay,h.hud]:node.set_process(false)
+	for device_id in h.controls.devices.keys():h._joy_changed(device_id,false)
+	h._notification(Node.NOTIFICATION_APPLICATION_FOCUS_IN)
+	tap(KEY_M)
+	geometry.setup()
+	for version in VERSIONS:
+		for seat in 2:
+			for kind in ["lightlow","lightguard","sweepguard"]:
+				lane(version,kind,seat,1 if kind=="lightlow" else 15,true)
+			await process_frame
+		print("FULL ",version," ",Time.get_ticks_msec()-start," ms")
+	# Control inputs at each side of the observed effect. The short
+	# window receives the same per-tick presentation as the main cases.
+	for kind in ["lightlow","lightguard","sweepguard"]:
+		var offsets=[0,5,12,20] if kind=="lightlow" else [0,12,13,14,16,17]
+		for n in offsets:
+			lane("trial",kind,0,n,false)
+		await process_frame
+	out.close()
+	print("REAL ",visits," samples ",records," inspected ",skin_actual," reused ",reused," errors ",fail," duration_ms ",Time.get_ticks_msec()-start)
+	h.free()
+	quit(int(fail>0))
+
+func xyz(actor,bone,f):
+	var point=actor.socket(bone)-Vector3(f.x,f.y,0)
+	return [point.x,point.y,point.z]
+
+func lane(version,kind,seat,n,full):
+	begin(bool(seat))
+	var forward=2 if seat==0 else 1
+	var low=kind=="lightlow"
+	var jab=kind.begins_with("light")
+	var stop=7 if low else 23 if jab else 43
+	var guard=136 if low else 128
+	var actors=[h.bodies[seat],h.bodies[1-seat]]
+	var f=h.duel.fighters[seat]
+	var enemy=h.duel.fighters[1-seat]
+	for actor in actors:
+		actor.motion=VERSIONS[version].new()
+		actor.motion.setup(actor.skeleton,actor.role)
+	check(actors[0].role=="oath" and actors[1].role=="echo","wrong models")
+	sample_id="%s_%s_%d_%d"%[version,kind,seat,n]
+	var prep=150+n
+	var prev=[]
+	var prior_hold=false
+	for j in range(-prep,stop):
+		var x=(forward if j < -n else 3-forward) if j<0 else ((16 if jab else 40) if j==0 else 0)
+		var y=forward if j < -n else (0 if j<0 else guard)
+		var locked=h.duel.freeze>0
+		send([x,y] if seat==0 else [y,x])
+		tick_id+=1
+		h._physics_process(DT)
+		h._process(DT)
+		h.fx._process(DT)
+		if j < -2:continue
+		var r={"id":sample_id,"label":version,"case":kind,"side":seat,"n":n,"step":tick_id,"j":j,"keys":[x,y],
+			"oath":[f.state,f.move,f.frame,f.x,f.face,f.touched,f.connected],"echo":[enemy.state,enemy.move,enemy.frame,enemy.x,enemy.face,enemy.hp],
+			"gap":absf(enemy.x-f.x),"freeze":h.duel.freeze,"held":locked,"points":[]}
+		for i in 2:
+			for k in ["forearm.R","forearm.L","hand.R","hand.L","fist_socket.L","palm_socket.R","foot.R","foot.L","pelvis","head"]:
+				r.points.append(xyz(actors[i],k,enemy if i else f))
+		if locked and prior_hold:check(prev==r.points,"freeze changed")
+		prev=r.points
+		prior_hold=h.duel.freeze>0
+		if full and low or full and f.move!="" or full and j in [-1,0] or full and (j==18 if jab else j in [38,39]) or not full and not low and f.frame in ([5,10,12] if jab else [9,12,19]) and not locked:
+			var bone=REC.frame(h,seat,tick_id,true)
+			var key=JSON.stringify([bone.oath.m,bone.echo.m],"",false,true)
+			var name=prefix.get_file()+"."+sample_id+"."+str(tick_id)+".json"
+			r["file"]=name
+			r["hash_input"]=key.sha256_text()
+			if seat==0 and not low:
+				if not cache.has(key):
+					var metric=geometry.evaluate(bone)
+					cache[key]=[name,metric]
+					skin_actual+=1
+				else:
+					reused+=1
+				r["ref"]=cache[key][0]
+				r["metric"]=cache[key][1]
+			var save=FileAccess.open(prefix.get_base_dir().path_join(name),FileAccess.WRITE)
+			save.store_line(JSON.stringify(bone,"",false,true))
+			save.close()
+			records+=1
+		out.store_line(JSON.stringify(r,"",false,true))
+	out.flush()
+	visits+=1
+
+

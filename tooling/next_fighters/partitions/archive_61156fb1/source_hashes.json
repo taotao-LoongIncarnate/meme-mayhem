@@ -1,0 +1,9 @@
+{
+ "inputs.json": "08fb6f24ba6e94fe5fe132449eeab3e1a38bf0b2bd7c1587d2257b706c84c4ef",
+ ".new/real.log": "a03cf6ce735f07de2a91bd39809e5c467aac2af7432de48360f1b889aa833710",
+ ".new/real.tsv": "951a74d059d10fb73fc813dc4f4200e773a5b205c181ec7763dac60f62058b2d",
+ ".new/game/real.gd": "472c03e6160d4ab337df56bb4c95fc1fdcb5eb96adf7db64898f91e30b1c18f1",
+ ".new/game/freeze_record.gd": "b65a47655e4746ed333d63c1b36e14e30657308b166600ce32e421cbcceee01e",
+ ".new/game/shell.gd": "2309d7587c3d57220d78deb3af1e0672afa3e8fec8909a96e8aad30372546ce2",
+ "proposed.diff": "4c6c2ba4799621e6f908dea9ca33159bde0f9cc73bf84cf83cec788d213d1959"
+}
