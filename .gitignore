@@ -71,9 +71,7 @@ Desktop.ini
 /dist/Meme-Mayhem-Heroes-*/*.exe
 /dist/Meme-Mayhem-Heroes-*/*.zip
 
-# 原生工程及较早的中间样本保留在本机。
-/art/maquette_refinements/**/*.blend
-/art/playable/**/*.blend
+# 早期中间样本留在本机。自制工程按实际版本纳管。
 /art/maquette_refinements/04_hands/Bolt.glb
 /art/maquette_refinements/04_hands/study/Study_L.glb
 /art/maquette_refinements/04_hands/study/Study_R.glb
@@ -93,3 +91,8 @@ Desktop.ini
 /tooling/skills/fighter-sculpt-review/releases/*.zip
 /tooling/next_fighters/sculpt_handoff/fighter-sculpt-review.zip
 /candidates/ede6484f/evidence/package/win64-ede6484f.json
+
+# Local working copies of existing models
+/art/maquette_refinements/41/revision/source/PSY.blend
+/art/maquette_refinements/14/v5/proof/assembled.blend
+/art/playable/review/corrective/oath/basis-copy.blend

@@ -1,0 +1,166 @@
+{
+  "static_only": true,
+  "comparison": "2b866e6d70978f9de056d43542d11a6387bd41737a9a58924aa28e77096f9ab9",
+  "source": "ede6484fc3301610a9daf5b3d89e01bf9a31ba2faded44d8c11f1cdb40443124",
+  "cache": "eb24f4fd2e20862e4f3059e606ec2279ac9a5a9fd0933748863c47de043744c7",
+  "identity": "e492b2eaa7636f8408fd14fb66f2853ea1e15f23ae552792d01698969b5f3ac9",
+  "motion": "61156fb15b6650b76781ce4dbb3d1a2b9c0b69e08d840388e89dd213f4dad57c",
+  "oath": "406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797",
+  "echo": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d",
+  "source_delta": {
+    "stage/market.gd": [
+      "cf110bf9686d5a102792d6a988c31d3e90561a15e7406990fcee7b485a0f14d8",
+      "a34e3ea58bc37c0f1f706805b17053f1375049bece94706e1976c5fb0f63fe3b"
+    ],
+    "visual/fighter_motion.gd": [
+      "5414d48c195f79f7c9a03d9d85c72d817430bb0a97d35a7216adabb33df13c01",
+      "61156fb15b6650b76781ce4dbb3d1a2b9c0b69e08d840388e89dd213f4dad57c"
+    ],
+    "visual/fighter_surface.gdshader": [
+      "ae2b23afda403f7d218b881077a43e05d71b2011fab2c7d5b5fb9753709ac454",
+      "3ff736bc820473b9a2e5afbb28b40f1efe5858b71e06b6356199a683bcfa55fc"
+    ],
+    "visual/sparks.gd": [
+      "5a4d2f5786e96944831503cf09b68da21255e968b88f914cfc35d13b12d06a64",
+      "04032ca4ce1b7757a1bf5c97c330e0f4740a496d0cd58a920bbe4e1a598b195a"
+    ]
+  },
+  "generated_delta": {},
+  "native": {
+    "origin": "517fed6bc0b063c9fbc529c7c18cf3dc2562b7f2208d7c74378e415cbf059734",
+    "approval": "e900c40b103ccf7714c5c88b40b949f7839776f9c21bb729dcc5409538d96a37",
+    "files": {
+      "import.complete": "b32c133ca3a8ccbc28ef6d6e6d44f5576f06699e6ca1f4c2e3daac4d1660b528",
+      "import.engine.log": "eb8848a7c569ef3328d75b71bd7492a0299099d71e75a808c3527538cde3e5bc",
+      "import.exit": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "import.queue.log": "fc0d3aa83eefb497203dd234d0a63584d245216b69f71fe388b9801c0a9b5046",
+      "import.ready.json": "8af15914c435eee0fa3c4e5051aabea33858c661c05475f4d301e27afc503fdc",
+      "import.started": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "groups": {
+    "fighters/echo.glb": {
+      "uid": "uid://bfc6qlr8dl331",
+      "source": "30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d",
+      "options": "c488db50f77a1931381b99c9e11a44b19fc015cc19cd477172dc8b4608101127",
+      "dest": ".godot/imported/echo.glb-0b4cb2f03dc3cbbe28f94448ebbdc044.scn",
+      "resource": "c4daa90f9cd0fc0d307540aeb086562c6fa2edb8829240a8545f4754da7ed384",
+      "md5": "5e78ace72b23b74deef842c56f4f04b2a01af38a2ca391b2852ec78d797929ca"
+    },
+    "fighters/echo_Twill.png": {
+      "uid": "uid://dtfmn7ia8uw2d",
+      "source": "c7e981a730a01e1c5606c717b9c426ac0210263a5f4fb5e2e1ece6482d4a33fa",
+      "options": "9180472b95e1cf6e8cfd352b8a4f04e180eedab6670050309428f89b4fca96a2",
+      "dest": ".godot/imported/echo_Twill.png-bc80ac1800ccfc4528c8773dafeb454e.ctex",
+      "resource": "d7f820b1bdb7d3b59f9c5fbec587deda5f40bb409aeffe7970b3df3d09dc5093",
+      "md5": "a5bf1336063c3fa5d2a742542becb28f7271b556081fd7db81456f7a8adca53f"
+    },
+    "fighters/oath.glb": {
+      "uid": "uid://dup2nlcmqmihg",
+      "source": "406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797",
+      "options": "304fdc4c26457b7e6478702e46f956af8b4b3cc7963984d837603c0c120992de",
+      "dest": ".godot/imported/oath.glb-16b6ba6fec9bea338c366a573137b875.scn",
+      "resource": "ae2642b1d6b5e0b60f6eeacb5ae9ab37f6b7597c1510b696e1fa99e7a54eb401",
+      "md5": "4ac6db01c45d945317455b936692bae14e1123897cb8cb98f2e923b15fc3f059"
+    },
+    "fighters/oath_00_Warm.png": {
+      "uid": "uid://bw6gjs0i0kib0",
+      "source": "682ade5821cae58e3b14f546a234e79a18ed541495a4dc6952474cc43c200aa4",
+      "options": "30c20facdae076acd099a869100243d665d92424f02b94b973a0b85dcf2991de",
+      "dest": ".godot/imported/oath_00_Warm.png-b146f3efd3f6f4f6116c1e0033b8fd50.ctex",
+      "resource": "0a7f111114c88f5ef30b6da8ad69ea460dc9a887289eaad95ee8f386836b3a20",
+      "md5": "70d02a8eb794b6696498888d667282cfa97f38810e9b41a01e987c686185d990"
+    },
+    "fighters/oath_01_Twill.png": {
+      "uid": "uid://opks1rnlevws",
+      "source": "c67ebbef3c0d5d8706701b84a651e5ccb941e2284978276c0152440d74036a6e",
+      "options": "5cff1f8de51b604a0e9b75680cbfb5eb81526b707801567245879ea283ec6986",
+      "dest": ".godot/imported/oath_01_Twill.png-b508e66c53b21ce1d9714302f5261aec.ctex",
+      "resource": "4f8512a2681c440b4f587abad0a67179e10524a9be796ea355cd5a487d39dd27",
+      "md5": "606fa3a4dc4ffe8620de454f712037f042f8202c834bf1e3ff9bb4a1e9335dee"
+    },
+    "fighters/oath_02_Hide.png": {
+      "uid": "uid://d64rofgkok74",
+      "source": "9f936c23f9f8c1ed654881dc596154216d5f6e896ee46c0724b5dba2d3b414b3",
+      "options": "ee1d9528541444a50f55474f9420fb9966df5f9e5a5d73c40590a38e1d9ccbc8",
+      "dest": ".godot/imported/oath_02_Hide.png-36cc5ba56e342c6f3b6f0b1ec1b5a6dd.ctex",
+      "resource": "b4e7edc894999a7a63db44ca72183b300a11c1f04190f9cf9b86c979a87a553e",
+      "md5": "41adffc4d67c719ab99c0c84af1308ed338f16bff14aab53f4021cb3da4b6196"
+    },
+    "fighters/oath_03_Brushed.png": {
+      "uid": "uid://dqok5yydgv524",
+      "source": "f23c0dce05f31f81a96dfdb401a6a55c593cc009d74427c15727fc8eaa4a50ca",
+      "options": "a4497066761fe81d12558bd20928c196fb05766bdbdd8988fa392769b5075eb8",
+      "dest": ".godot/imported/oath_03_Brushed.png-a3ad6709aa8ec67b477b9462dcf08310.ctex",
+      "resource": "3f0b817aa26d1d98e74867c9106e4a45fd2234eae9f10ab37dab7299858e89fb",
+      "md5": "09534fad46c8f76317883e4ecab4f7c227eded5e41520f66634fc15bf458bdea"
+    },
+    "fighters/oath_05_Chestnut.png": {
+      "uid": "uid://7fs57x5hpbsu",
+      "source": "aba562eb9e3a1e795c3c8f06e0008fc62a3527c24cbb2f746ec92b9ad24708b8",
+      "options": "9be021df00e0536f907e262eaf30f0f59b258d4fbb73e3e322629184ccdddafd",
+      "dest": ".godot/imported/oath_05_Chestnut.png-b138c3569e68ce72e8f227e902ab79dc.ctex",
+      "resource": "0fa9145e3a0989dc2b0d1ed0c42b43fc8a5ecdf67e65113383dc17bdf5b47c91",
+      "md5": "9258095bb167d39b56ca637ea33c5f3886cda7869fd27fe5a767e227c9ce6f74"
+    },
+    "fighters/oath_06_Stubble.png": {
+      "uid": "uid://bky85prb3rypc",
+      "source": "e288bfdd05dc85e09abd313d79f9c01bb538a3d410294558a3209406090ab227",
+      "options": "3394ab9b6af212501e7d12735dd150982aee5afbbc244eccffff4bb91d2582d7",
+      "dest": ".godot/imported/oath_06_Stubble.png-9b7f5ccd53636679426e1bbed50acd54.ctex",
+      "resource": "1433475385ca42f62569f95afead3fc68e56fdf6b264d37bf09be77a3c8820a6",
+      "md5": "01228f0a1bd4f7dd52c7fb235aca9b1ad0a74d2bcabe5c495a3ccb03980d94cd"
+    },
+    "stage/kitchens.png": {
+      "uid": "uid://w3oprt4d8bjn",
+      "source": "898704e0923e3ee4126e92733aecb680cf6241bb34aa033f7f190fee36da7927",
+      "options": "7e0d6f33b4d8927e9681166e633f56d13079b0939aef8a14cdef9780cec7a40e",
+      "dest": ".godot/imported/kitchens.png-8b64025e791b03071025849b99d8c15d.ctex",
+      "resource": "9962b896120b45f7b557766d4c4991484ca38ea01fbf89b2585703f865f80fe0",
+      "md5": "5a9715ebb8ac697901629dd761b23abb9a187c3cc2e40c3f47e39e5af5f29bda"
+    },
+    "stage/lettering.png": {
+      "uid": "uid://bk4hp6whmsqy6",
+      "source": "218e5031a2dcc4a42da6acf9f43addb4cc0f34261e106a2855b58051b5ec8a8d",
+      "options": "c29cfb8e825887558194fd6fe0137c5ec1b68395245a9bb9c14f900d11b0a620",
+      "dest": ".godot/imported/lettering.png-bbaf4b1ebb39f4a5ff5ca2f4bea60cd5.ctex",
+      "resource": "2ce167258851d3e92abbc4bbcbf95cdfc2aec6519b6f4a4f456189df26d73dce",
+      "md5": "5d267af291163bab78987fbb54c57be9b491f230517b63976dd28bd7f27f3c6b"
+    },
+    "stage/pavement.jpg": {
+      "uid": "uid://brm4bq4g7cclf",
+      "source": "a9a96a2ff0788554fa9f347e59e73af9379635193d62450cc47ac6b2770ada05",
+      "options": "4b8eed94af856fb658ec4979e0909788225665abf659b25d3c8f708f010b7fd9",
+      "dest": ".godot/imported/pavement.jpg-421df04a377e569fb8cfae75ec130e0d.ctex",
+      "resource": "769072ec37fd04daf7e0c63742c761534af982c9ee0abbdea8d42be5b5469a6a",
+      "md5": "9f729ea21551d5d29b169323ed92a83ef18e9cb0c0c40d6114bb990886792e03"
+    },
+    "stage/river.png": {
+      "uid": "uid://b62yed323yngm",
+      "source": "9edf63e3c1ab583dc7e6a29a12797cb96867bceaf9f2cb1fb509462dd0490841",
+      "options": "c1c28aef34d1026ad0cae9b3560feb1388b6935e4880ed18124d1ae54634da94",
+      "dest": ".godot/imported/river.png-914169ea9736c00c7871b1321fe2bcd8.ctex",
+      "resource": "5e2e2ffdba7395f2af37e3847725c7d9d0897b2e28467d70f2ddda35d2568fb6",
+      "md5": "6935e3f4f07fe7ae10aa62fcfd886eb2c89fee973df3665f940a418587437ad0"
+    },
+    "stage/wayfinding.png": {
+      "uid": "uid://ry8hdefirtfx",
+      "source": "16c316bf4e6541ea6797be215bd933f2fcc3d5ba74e192377375005c00a1cd32",
+      "options": "a61282da16a606af0c0d35ea24845a6d8e4cfa2f22a094bff7da1911711f7008",
+      "dest": ".godot/imported/wayfinding.png-7cbfc8aa4526769cd13179ea997a42b1.ctex",
+      "resource": "baf4803db5551e7d4f00c42438b4120e9f17350acbcdb1a0e7d74c2397cc3bfc",
+      "md5": "be401058660fed92a746978ea77002a1efad4e430728f3427dfa571bb9294e8e"
+    },
+    "ui/portraits.png": {
+      "uid": "uid://uateetpar1ek",
+      "source": "b055d15d30d9a6fda400de4a454c84d4757cbd379a56414f44a22fb83a777158",
+      "options": "ff31304cbf21e8292bb65631566f78d4ff89943ac678e0d68fb875a1bfce77db",
+      "dest": ".godot/imported/portraits.png-5bc8a5e75811c9e0cef0c7e07aad7adc.ctex",
+      "resource": "05723e15bb68a558d1e8d2522e71c18d5500fdca44992f055bf350487765131c",
+      "md5": "a63bfb2cf524b2ca65bd24a44e24ea69a0cf9744088b83f8c50ffa7f41e68101"
+    }
+  },
+  "plan": "opening,guard,echo",
+  "entry": "2f266f7d36ed15d005301a2297cfc304903c9e2b1626b37826362332a855f896",
+  "manifest": "adfbd1d86748e207f4bd7686c9373a933b5590caf0cb7062e40f1ea3eeea83a3"
+}
