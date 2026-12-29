@@ -1,0 +1,73 @@
+{
+  "scope": "review_tenth motion team only, separate from integration runs",
+  "threshold_mm": 400,
+  "failed": 40,
+  "max_mm": 485.9804961322707,
+  "penetration": [
+    {
+      "name": "expand10.tsv.lightguard_0_15.176.json",
+      "seat": "0",
+      "step": "176",
+      "gap": "1.6150000000000038",
+      "attack": "light",
+      "frame": "10",
+      "response": "guard",
+      "hold": "0",
+      "inside": "2343",
+      "mixed": "0",
+      "bound_mm": "0.0",
+      "pairs": "{\"glove_near\": 348, \"glove_hand\": 52, \"metal_hand\": 401}",
+      "sha256": "a11ad9789bddd74b3b1ee3a401c94eeeaa2a3d91792419100d89a22c27951350"
+    },
+    {
+      "name": "expand10.tsv.lightguard_1_15.176.json",
+      "seat": "1",
+      "step": "176",
+      "gap": "1.6150000000000038",
+      "attack": "light",
+      "frame": "10",
+      "response": "guard",
+      "hold": "0",
+      "inside": "2343",
+      "mixed": "0",
+      "bound_mm": "0.0",
+      "pairs": "{\"glove_near\": 348, \"glove_hand\": 52, \"metal_hand\": 401}",
+      "sha256": "93e8a800dcbab1bcb983a59dc916f669bbe5c1cbba951cc3ef770a2e04b2e04a"
+    },
+    {
+      "name": "expand10.tsv.sweepguard_0_15.175.json",
+      "seat": "0",
+      "step": "175",
+      "gap": "1.625000000000004",
+      "attack": "sweep",
+      "frame": "9",
+      "response": "hit",
+      "hold": "7",
+      "inside": "211",
+      "mixed": "0",
+      "bound_mm": "0.0",
+      "pairs": "{\"glove_hand\": 68, \"metal_twill\": 355, \"metal_upper\": 265}",
+      "sha256": "c35aac51041896eff5cdad505bedd4d454614c2f065cfbfeba5af7a161a1f305"
+    },
+    {
+      "name": "expand10.tsv.sweepguard_1_15.175.json",
+      "seat": "1",
+      "step": "175",
+      "gap": "1.625000000000004",
+      "attack": "sweep",
+      "frame": "9",
+      "response": "hit",
+      "hold": "7",
+      "inside": "211",
+      "mixed": "0",
+      "bound_mm": "0.0",
+      "pairs": "{\"glove_hand\": 68, \"metal_twill\": 355, \"metal_upper\": 265}",
+      "sha256": "6c46213b6e8147caf269bc92f7d9acb3f2f9b87175c96a4d4538b8c1e77e6e65"
+    }
+  ],
+  "source_files": {
+    "fighter_motion.gd": "61156fb15b6650b76781ce4dbb3d1a2b9c0b69e08d840388e89dd213f4dad57c",
+    "additional.tsv": "2218e0731115ef7871db3d06315b3eb3cf350525f2acb24ecb471514c339ce21",
+    "distance.tsv": "3bc8a58406784bea2a99a3c47e5c21a64d3dece58785163189f7a4bedaa563c3"
+  }
+}

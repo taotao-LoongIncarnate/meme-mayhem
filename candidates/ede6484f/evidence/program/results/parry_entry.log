@@ -1,0 +1,12 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PARITY fighters/oath.glb 406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797
+PARITY fighters/echo.glb 30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d
+PARITY visual/fighter_motion.gd 61156fb15b6650b76781ce4dbb3d1a2b9c0b69e08d840388e89dd213f4dad57c
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ENTRY seat=0 move=counter frame=0 freeze=6 mm=[135.421931743622, 147.426590323448, 118.138544261456, 199.341833591461, 200.22377371788, 263.65339756012]
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ENTRY seat=1 move=counter frame=0 freeze=6 mm=[135.421931743622, 147.426590323448, 118.138544261456, 199.341833591461, 200.22377371788, 263.65339756012]
+PARRY_ENTRY seats=2 frames=22 failures=0

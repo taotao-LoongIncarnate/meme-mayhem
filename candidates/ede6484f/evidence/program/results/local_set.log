@@ -1,0 +1,10 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ROUND 1 score [1, 0] hp 95/0
+LOCAL round=1 score=[1, 0] input_hits=8 tick=488
+ROUND 2 score [2, 0] hp 95/0
+LOCAL round=2 score=[2, 0] input_hits=8 tick=1071
+LOCAL rematch=[0, 0] hp=100/100 moves=light/upper
+LOCAL_SET ticks=1231 hits=16 errors=0

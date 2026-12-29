@@ -1,0 +1,19 @@
+[serial] waiting pid=21680 headless 0s free/commit_left=2725/2772MiB need=1792/1536 v2=6
+[serial] waiting pid=21680 headless 30s free/commit_left=2543/2547MiB need=1792/1536 v2=7
+[serial] waiting pid=21680 headless 60s free/commit_left=2477/2514MiB need=1792/1536 v2=7
+[serial] waiting pid=21680 headless 90s free/commit_left=2579/2563MiB need=1792/1536 v2=8
+[serial] waiting pid=21680 headless 120s free/commit_left=2179/2194MiB need=1792/1536 v2=10
+[serial] waiting pid=21680 headless 151s free/commit_left=1964/1956MiB need=1792/1536 v2=12
+[serial] waiting pid=21680 headless 181s free/commit_left=2194/2120MiB need=1792/1536 v2=12
+[serial] waiting pid=21680 headless 211s free/commit_left=2258/2157MiB need=1792/1536 v2=12
+[serial] waiting pid=21680 headless 241s free/commit_left=1919/1816MiB need=1792/1536 v2=12
+[serial] waiting pid=21680 headless 271s free/commit_left=2177/2157MiB need=1792/1536 v2=12
+[serial] waiting pid=21680 headless 301s free/commit_left=2248/2214MiB need=1792/1536 v2=12
+[serial] waiting pid=21680 headless 331s free/commit_left=2244/2189MiB need=1792/1536 v2=12
+[serial] waiting pid=21680 headless 361s free/commit_left=2216/2146MiB need=1792/1536 v2=12
+[serial] waiting pid=21680 headless 391s free/commit_left=2133/2092MiB need=1792/1536 v2=12
+[serial] waiting pid=21680 headless 421s free/commit_left=2435/2309MiB need=1792/1536 v2=12
+[serial] waiting pid=21680 headless 451s free/commit_left=2758/2670MiB need=1792/1536 v2=10
+[serial] waiting pid=21680 headless 481s free/commit_left=2818/2741MiB need=1792/1536 v2=10
+[serial] start pid=21680 headless waited=508.4s free=3020MiB commit_headroom=2999MiB need=1792/1536
+[serial] exit=0 direct_peak_ws=178MiB direct_peak_commit=136MiB

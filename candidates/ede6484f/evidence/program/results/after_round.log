@@ -1,0 +1,24 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+AIR ["2P  ·  本场被跳攻命中 2 次", "松开方向，按住 5（手柄 B） 站防跳攻"]
+RECOVERY ["1P  ·  本场收招时被打中 2 次", "用 J 轻击试探，被挡就停"]
+TIME hp=100/76 ["2P  ·  本场被扫腿命中 3 次", "按住 ↓＋5 蹲防扫腿"]
+QUALITY fast=true 3D=1.0 MSAA=1
+DUEL READY stage=LanternQuay external HUD=true renderer=gl_compatibility
+ROUND 1 score [1, 0] hp 100/0
+ROUND 2 score [2, 0] hp 100/0
+RESULT [2, 0] [{  }, { "sweep": 24, "light": 2 }] ["2P  ·  本场被扫腿命中 24 次", "按住 ↓＋5 蹲防扫腿"]
+ROUND 1 score [0, 1] hp 0/100
+ROUND 2 score [0, 2] hp 0/100
+RESULT [0, 2] [{ "throw": 16 }, {  }] ["1P  ·  本场被近投命中 16 次", "对手贴身时按 W 提前跳开"]
+ROUND 1 score [0, 1] hp 0/100
+ROUND 2 score [0, 2] hp 0/100
+CPU [0, 2] [{ "light": 10, "break": 7, "heavy": 3, "rush": 1 }, {  }] ["1P  ·  本场被轻击命中 10 次", "对手靠近时按住 I 防御"]
+ROUND 1 score [1, 0] hp 89/0
+ROUND 2 score [2, 0] hp 68/0
+PLAYER [2, 0] [{ "sweep": 2, "break": 1 }, { "light": 43 }] []
+FONT Quay Arena SC Bold max width [325.0, 406.0] ["1P  ·  本场被存招快击命中 999 次", "松开方向，按住 5（手柄 B） 站防跳攻"]
+METRICS 100 116.0 / 29.0
+METRICS 21 25.0 / 7.0
+METRICS 24 28.0 / 7.0
+AFTER_ROUND cases=290 failures=0

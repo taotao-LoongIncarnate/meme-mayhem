@@ -1,6 +1,8 @@
 # ede6484f · First Playable 里程碑候选
 
-**纯源已接收，待独立实测。** 本次封存程序组 retake04 的 ready-ede6484f。保留 [2b866e6d 原版及回退记录](../2b866e6d/README.md)。本版尚未指定为首选，未替换根工程或发布包。
+**程序回归通过，Windows 已封装。独立 QA 与本版实拍待补。** 新增距离条件仍有右肘超限及穿掌。[程序验收](evidence/program/README.md) · [首发记录](evidence/package/handoff-ede6484f/README.md) · [本机留存及局限](evidence/README.md) · [接收原文](README.intake.md)
+
+ 本次封存程序组 retake04 的 ready-ede6484f。保留 [2b866e6d 原版及回退记录](../2b866e6d/README.md)。未替换根工程或发布包。
 
 [工程](game/project.godot) · [141 项原始清单](manifest.json) · [逐项字节及摘要](files.tsv) · [身份与来源](intake.json) · [证据与已知问题](evidence/README.md) · [恢复工具](verify_source.py)
 
@@ -35,4 +37,4 @@ python -B -X utf8 candidates/ede6484f/verify_source.py
 python -B -X utf8 candidates/ede6484f/verify_source.py --restore .runs/restore-ede6484f
 ~~~
 
-[源码摘要](game.sha256)覆盖 game 内文件。[接收凭据](receipt.intake.sha256)绑定初始说明、身份、清单和证据。恢复只生成纯源工程，不能单靠摘要恢复丢失内容，也不含用户数据、缓存、外部编辑档或 EXE。
+[源码摘要](game.sha256)覆盖 game 内文件。[接收凭据](receipt.intake.sha256)绑定初始说明、身份、清单和证据。[现版凭据](receipt.sha256)包含新增归档。恢复只生成纯源工程，不能单靠摘要恢复丢失内容，也不含用户数据、缓存、外部编辑档或 EXE。

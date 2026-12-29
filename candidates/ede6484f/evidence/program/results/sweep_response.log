@@ -1,0 +1,15 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Sweep attacker=oath gap=6 CPU wins=4/5
+Sweep attacker=oath gap=12 CPU wins=4/5
+Sweep attacker=oath gap=18 CPU wins=5/5
+Sweep attacker=oath gap=30 CPU wins=5/5
+Sweep attacker=oath gap=36 CPU wins=5/5
+Sweep attacker=oath gap=48 CPU wins=5/5
+Sweep attacker=echo gap=6 CPU wins=5/5
+Sweep attacker=echo gap=12 CPU wins=1/5
+Sweep attacker=echo gap=18 CPU wins=4/5
+Sweep attacker=echo gap=30 CPU wins=3/5
+Sweep attacker=echo gap=36 CPU wins=3/5
+Sweep attacker=echo gap=48 CPU wins=5/5
+SWEEP_RESPONSE cases=302 failures=0

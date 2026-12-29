@@ -1,0 +1,8 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+ISOLATED <isolated-test-directory>
+LAYOUT window=(1280, 720) page=(1600.0, 900.0) draws=41 min_px=18.4
+LAYOUT window=(1600, 900) page=(1600.0, 900.0) draws=41 min_px=23.0
+LAYOUT window=(1920, 1080) page=(1600.0, 900.0) draws=41 min_px=27.6
+TYPE lines=5109 max_width_ratio=0.92452830188679 faults=0
+OPTIONS cases=203 failures=0

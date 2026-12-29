@@ -1,4 +1,22 @@
-# ede6484f 证据进度 · 接收时
+# ede6484f · 复核与交付
+
+## 首发归档进度
+
+**程序组已完成无头验收，Windows x64 已封装。独立 QA 与本版实拍待交接。** 原 23＋4 项及三项专项通过，双人按键赛 2∶0 完赛，再战清零、满血且双方可出招。新增距离检查仍有 40 个低防右肘超限样本和两类双向穿掌。保留 400 毫米门槛。没有 Windows 硬件帧率结论。
+
+[程序报告](program/README.md) · [84 件程序组交付清单](program/SHA256SUMS) · [Windows 首发与恢复](package/handoff-ede6484f/README.md) · [写入凭据](package/handoff-ede6484f/delivery.json) · [手册](../../../dist/Meme-Mayhem-Heroes-ede6484f/操作手册.md) · [初收记录](README.intake.md)
+
+程序清单 SHA-256 为 041af7b7dfc1b9bdd3cf8515cd3ab927680633e3eb02cd7a41180fdd0631a548，清单自身及其中 83 项均已核对。程序组核实了源目录和六份测试副本。仓库组未重跑引擎。
+
+### Windows 本机留存
+
+- EXE 共 123,010,760 字节，写入摘要 be8ba01e994af2febb6e9a31676f1c39f758d0387afc4ce062c3aa5e7490e335。
+- ZIP 共 58,543,672 字节，写入摘要 77ef3cb6e0a92c37a2a48a9afce90259655d82b9335158a8ce92776830e41e84。
+- 仓库组核对交付记录、两件体积、手册与许可等原文的 SHA-256，未读取、运行或解包二进制。按原路径补齐首发原件才可使用下载和启动入口。
+
+[准备](package/prepare_ede6484f.py) · [导出](package/export_ede6484f.py) · [预检](package/preflight.py) · [封装](package/handoff-ede6484f/bundle_ede6484f.py) · [现场输入清单](package/handoff-ede6484f/inputs.sha256)
+
+脚本按交付时目录设计，须配合原始导入快照、本地配置、工具和日志使用。带个人路径的配置、队列和日志未入库。共享队列已更新到 a2b9c54b。通过在内存中从专用队列 30d7224a 去除 queue_entry.py 声明的两处新增文本，恢复的旧脚本摘要与首发清单 a8ae50a1 一致。没有改写或启动任何队列。上游交接说明中的队列生成步骤只适用旧版输入。
 
 [返回候选](../README.md) · [程序组版本身份](source/identity.json) · [动作输入](motion/tenth_hashes.json)
 
@@ -17,7 +35,3 @@
 | 1.625 米扫击 | 动作组报告一例穿掌，超出此版小于 1.53 米的收拳范围 |
 
 两例穿掌的详细复现输入待补。新增距离条件不计入原 362 组的通过数。后续修订须独立封版，保留本次失败。
-
-## 待收件
-
-程序组本版回归、独立 QA、实拍、首发说明和 Windows 交付记录均待交接。后续按本候选身份分别纳入 program、qa、frames、launch、package 目录。开场、格挡与蒸汽对空原图预留本层 opening.png、guard.png、echo.png，未到件不建链接。未把旧版实拍、离线摆姿、过渡版结果或本次动作组样本计入整包验收。

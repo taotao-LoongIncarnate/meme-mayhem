@@ -1,0 +1,37 @@
+﻿山城夜市　｜　Windows x64　｜　ede6484f
+2026-12-28　Godot 4.8.stable.official.6b1d9928d　Win64 Release　内嵌 PCK
+
+制作范围
+以 517fed6b 原生导入快照为父版，保留时间戳与资源缓存。最终 141 项源码、193 项含缓存的输入，与父版相比仅动作、夜市、蒸汽特效和角色着色器变更。相对 fc96a5d0 仅更新动作。服饰及表情试验未入包。
+独立目录执行一次无头发布导出，Dummy 音频，单线程场景，60 FPS 上限。未另行导入。导出退出码 0，工作集峰值 822 MiB，提交峰值 741 MiB。
+导出日志记录了两名角色的导入场景、七张角色纹理、六张环境和界面纹理、动作与材质脚本、V4.1 着色器、三档中文字体及许可。交付目录不含项目源码和编辑器缓存。
+本记录依据输入与导出日志。未复开、解包或运行成品。对战、手柄、音画和跨机兼容性不在本次制作核验范围。
+
+已知边界
+交接记录列出回响切入低防时右肘位移曾达 485.98 毫米，超过 400 毫米。另有 1.615 米挥空轻击、1.625 米扫击穿掌两例。以上为扩展测试记录，未在本包复测。
+2026-12-28 导出，2026-12-29 离线封装。校验和来自写入时的数据流。
+
+源码清单 SHA-256　ede6484fc3301610a9daf5b3d89e01bf9a31ba2faded44d8c11f1cdb40443124
+含缓存清单 SHA-256　eb24f4fd2e20862e4f3059e606ec2279ac9a5a9fd0933748863c47de043744c7
+身份单 SHA-256　e492b2eaa7636f8408fd14fb66f2853ea1e15f23ae552792d01698969b5f3ac9
+交接清单 SHA-256　ae0dda0c1f98dbd38b50ce0943c6b2ad9e22f6105c6e4b738728ce281eefdec5
+父版源码清单 SHA-256　517fed6bc0b063c9fbc529c7c18cf3dc2562b7f2208d7c74378e415cbf059734
+导出日志 SHA-256　e8e0438deb55343601dd46f59a1b2cca24b6a2ad3303af76ec352a9cff5c8783
+
+关键输入
+406a4aac4623171d0478d0ac028c31b19e42d16f9731192f8b9e80d784a3a797  fighters/oath.glb
+30107a1dceec06b351b154f33a8961fd4ff4e7f05cef71f4268d426d72042b0d  fighters/echo.glb
+61156fb15b6650b76781ce4dbb3d1a2b9c0b69e08d840388e89dd213f4dad57c  visual/fighter_motion.gd
+91a17b9746a2efe24cb5f27a8755464e321d6bf517030db962e9d9575c604cee  visual/fighter_material.gd
+a34e3ea58bc37c0f1f706805b17053f1375049bece94706e1976c5fb0f63fe3b  stage/market.gd
+04032ca4ce1b7757a1bf5c97c330e0f4740a496d0cd58a920bbe4e1a598b195a  visual/sparks.gd
+b1d486f6662dc50082bcad616312512958b3ac3f14dd2c42f5cb1472d7a07586  project.godot
+3ff736bc820473b9a2e5afbb28b40f1efe5858b71e06b6356199a683bcfa55fc  visual/fighter_surface.gdshader
+f4afbbd465d5895ada7bb094669f54e0b20b96208dc3ba381f9f8991aae793af  fonts/NOTICE.txt
+1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9  fonts/OFL.txt
+820b130719e8aced86b427e193d9145aff573999c013f2d338bfac8d4cb5cb0b  export_presets.cfg
+
+引擎及模板
+8c7728414c31641c0ce9411dc0e00f2f06915890d7fbf94e63b6592379ee491c  Godot_v4.8-stable_win64.exe
+582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb  windows_release_x86_64.exe
+807045fc41f3a28a2340e142399b9985c39de764fee3f07dcd682da0596e9abe  windows_release_x86_64_console.exe

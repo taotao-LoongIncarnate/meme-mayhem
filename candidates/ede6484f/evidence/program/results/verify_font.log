@@ -1,0 +1,31 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+FACE res://fonts/QuayArenaSC-Medium.tres bytes=141352 font=Quay Arena SC Medium weight=500 asc/des at 22=26.0/7.0
+FACE res://fonts/QuayArenaSC-Bold.tres bytes=141168 font=Quay Arena SC Bold weight=700 asc/des at 22=26.0/7.0
+FACE res://fonts/QuayArenaSC-Black.tres bytes=141028 font=Quay Arena SC Black weight=900 asc/des at 22=26.0/7.0
+LAYOUT clock [0.8469387755102, "00", 83.0, 98.0]
+LAYOUT hp [1.11764705882353, "100", 57.0, 51.0]
+LAYOUT round [0.8019801980198, "第 1 回合", 81.0, 101.0]
+LAYOUT meter [0.66666666666667, "1", 26.0, 39.0]
+LAYOUT tag [1.10869565217391, "CPU", 51.0, 46.0]
+LAYOUT menu badge [0.92982456140351, "CPU", 53.0, 57.0]
+LAYOUT name [0.56637168141593, "誓约", 64.0, 113.0]
+LAYOUT mechanic [1.01633986928105, "只按技  或  前、后、下＋技 立誓", 311.0, 306.0]
+LAYOUT menu [0.88571428571429, "交换角色再战", 186.0, 210.0]
+LAYOUT menu value [0.81538461538462, "‹   单人 vs CPU   ›", 212.0, 260.0]
+LAYOUT seats [0.88829787234043, "1P  手柄 16     2P  练习靶（手柄 15 待用）     键盘常开     F6 / LS 换席", 668.0, 752.0]
+LAYOUT bottom [0.79640718562874, "命中再接重    /    前＋重 近投    /    F1 招表    /    Esc 暂停", 532.0, 668.0]
+LAYOUT options [0.92452830188679, "100%", 98.0, 106.0]
+LAYOUT notes [0.71090047393365, "高画质开启阴影和抗锯齿。", 300.0, 422.0]
+LAYOUT fact [0.64516129032258, "1P  ·  本场被存招快击命中 3 次", 300.0, 465.0]
+LAYOUT advice [0.87311827956989, "松开方向，按住 5（手柄 B） 站防跳攻", 406.0, 465.0]
+LAYOUT coach [0.9438202247191, "重击命中接前＋技＋防，消耗一格气", 336.0, 356.0]
+LAYOUT training strip [0.80862068965517, "RB 连续重击   LB 复位   RS 换人   Back 招表   LS 换课", 469.0, 580.0]
+LAYOUT selection [0.81147540983607, "A 命中  Y 留招  Y 放出", 198.0, 244.0]
+LAYOUT F3 [0.73170731707317, "双方都能行动。等对手抢攻再揭盖", 360.0, 492.0]
+LAYOUT pause [0.41925925925926, "↑ ↓ 选择     A 确认     B 返回     X 招表     Start 继续", 566.0, 1350.0]
+LAYOUT guide left [0.87301587301587, "轻 → 重 → 只按技", 220.0, 252.0]
+LAYOUT guide right [0.88141592920354, "重＋技打满八击，收招后 5 秒内只按技放第九击。可跳，防削 2。重开大招旧第九击作废。", 996.0, 1130.0]
+LAYOUT guide title [0.82461538461538, "誓约   /   快递员的弹簧拳", 536.0, 650.0]
+LAYOUT guide footer [0.84507042253521, "每回合 75 秒，先赢两回合    ·    越顶当拍不转身，收招后才能转向    ·    只按技时松开方向    ·    ＋ 同时按    → 依次按", 1200.0, 1420.0]
+RESULT glyphs=1899 layout=1083 tests=16931 failures=0

@@ -1,0 +1,5 @@
+FINISH pairs=2 checks=4254 failures=0
+KNOCKDOWN frames=12 positions=973494 failures=0
+UPPER COMPLETE 8
+RESULT glyphs=1899 layout=1083 tests=16931 failures=0
+VISUAL OK
