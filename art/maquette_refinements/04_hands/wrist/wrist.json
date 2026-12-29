@@ -1,0 +1,34 @@
+{
+  "L": {
+    "triangles": 4195,
+    "inward_before": 13,
+    "inward_after": 0,
+    "min_after": 0.8253886656863816,
+    "min_before": -0.9769165156171559,
+    "max_shift_mm": 6.7464068633789225,
+    "moved": 1960,
+    "arm_triangles": 154404,
+    "wrist_hand_triangles": 39371,
+    "disjoint_face_intersections": 0,
+    "euler": 2,
+    "unpaired_edges": 0,
+    "zero_area": 0
+  },
+  "R": {
+    "triangles": 3883,
+    "inward_before": 0,
+    "inward_after": 0,
+    "min_after": 0.825827557787517,
+    "min_before": 0.29460290515071985,
+    "max_shift_mm": 6.38734590861799,
+    "moved": 1818,
+    "arm_triangles": 214370,
+    "wrist_hand_triangles": 38915,
+    "disjoint_face_intersections": 0,
+    "euler": 2,
+    "unpaired_edges": 0,
+    "zero_area": 0
+  },
+  "glb": "2d342dd7caa4bf001a96f760ec7dc7b47e5f235bc5aacb59025fc939e05f71e8",
+  "blend": "333cd1482d35d2e1250c7a68f560398a611c3615375a6f0d2ea086e269baa230"
+}

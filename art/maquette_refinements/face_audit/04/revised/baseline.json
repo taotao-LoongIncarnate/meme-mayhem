@@ -1,0 +1,98 @@
+{
+  "original": {
+    "original_or_candidate": "Bolt.blend",
+    "zero_area": {
+      "03 • Smile creases and raised brows": {
+        "Ivory": 36
+      },
+      "04 • Laugh": {
+        "Mouth": 40,
+        "Tongue": 20
+      },
+      "12 • Side gussets and sprint slashes": {
+        "Carbone": 2
+      },
+      "23 • Fast stripe -1": {
+        "Canary race knit": 2
+      },
+      "26 • Heel, vamp and contrast wings -1": {
+        "Wing": 2
+      }
+    },
+    "topology": {
+      "15 • Right arm, triceps and trailing hand": {
+        "vertices": 114226,
+        "euler": 2,
+        "min_z": 0.9410685300827026
+      },
+      "17 • Left arm and loose fist": {
+        "vertices": 82362,
+        "euler": -14,
+        "min_z": 1.1734976768493652
+      },
+      "19 • High knee and medial calf": {
+        "vertices": 51036,
+        "euler": 2,
+        "min_z": 0.32260042428970337
+      },
+      "20 • Extended thigh, calf and Achilles": {
+        "vertices": 52582,
+        "euler": 2,
+        "min_z": 0.19748637080192566
+      },
+      "21 • Racing shorts": {
+        "vertices": 70964,
+        "euler": 2,
+        "min_z": 0.7045997381210327
+      }
+    }
+  },
+  "candidate": {
+    "original_or_candidate": "Bolt.blend",
+    "zero_area": {
+      "03 • Smile creases and raised brows": {
+        "Ivory": 36
+      },
+      "04 • Laugh": {
+        "Mouth": 40,
+        "Tongue": 20
+      },
+      "12 • Side gussets and sprint slashes": {
+        "Carbone": 2
+      },
+      "23 • Fast stripe -1": {
+        "Canary race knit": 2
+      },
+      "26 • Heel, vamp and contrast wings -1": {
+        "Wing": 2
+      }
+    },
+    "topology": {
+      "15 • Right arm, triceps and trailing hand": {
+        "vertices": 114226,
+        "euler": 2,
+        "min_z": 0.9410685300827026
+      },
+      "17 • Left arm and loose fist": {
+        "vertices": 82362,
+        "euler": -14,
+        "min_z": 1.1734976768493652
+      },
+      "19 • High knee and medial calf": {
+        "vertices": 51036,
+        "euler": 2,
+        "min_z": 0.32260042428970337
+      },
+      "20 • Extended thigh, calf and Achilles": {
+        "vertices": 52582,
+        "euler": 2,
+        "min_z": 0.19748637080192566
+      },
+      "21 • Racing shorts": {
+        "vertices": 70964,
+        "euler": 2,
+        "min_z": 0.7045997381210327
+      }
+    }
+  }
+}

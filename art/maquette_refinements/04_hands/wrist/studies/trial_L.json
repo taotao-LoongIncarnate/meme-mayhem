@@ -1,0 +1,26 @@
+{
+  "source": "2d342dd7caa4bf001a96f760ec7dc7b47e5f235bc5aacb59025fc939e05f71e8",
+  "side": "L",
+  "affected_faces": 6208,
+  "max_delta_mm": 1.7831127418552173,
+  "min_before_after_normal_dot": 0.9680441591241271,
+  "nail_width_over_digit": [
+    [
+      0.7368,
+      0.6302
+    ],
+    [
+      0.7352,
+      0.6316
+    ],
+    [
+      0.7345,
+      0.6254
+    ],
+    [
+      0.7333,
+      0.6123
+    ]
+  ],
+  "model_written": false
+}

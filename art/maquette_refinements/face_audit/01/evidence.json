@@ -1,0 +1,55 @@
+{
+  "source": "art/maquettes/wang/Zhenxiang.glb",
+  "name": "王境泽",
+  "pose": "head=pose((21,-38,715),('Z',-.075),('Y',.195),('X',-.065))",
+  "face": {
+    "vertices": 36608,
+    "triangles": 73212,
+    "boundary_edges": 0,
+    "overused_edges": 0,
+    "zero_area": 0,
+    "euler": 2
+  },
+  "height_mm": 1756.67,
+  "face_span_mm": 384.305,
+  "head_parts": [
+    "Face • continuous cheek and nose surface",
+    "Expression • lower lids / brows / ears",
+    "Laugh • sculpted cupid bow / incisors / tongue",
+    "Crop • crown / temple / nape",
+    "Crop • overlapping locks"
+  ],
+  "minimum_y_mm": {
+    "0 Face • continuous cheek and nose surface": 1404.878,
+    "1 Expression • lower lids / brows / ears": 1461.709,
+    "2 Laugh • sculpted cupid bow / incisors / tongue": 1473.012,
+    "3 Crop • crown / temple / nape": 1454.807,
+    "4 Crop • overlapping locks": 1430.182,
+    "5 Neck and T shirt": 1238.6,
+    "6 Body • gussets / welt pockets / zipper": 792.0,
+    "7 Gathered sleeve -1": 1067.443,
+    "8 Gathered sleeve 1": 997.043,
+    "9 Right • forearm and cuff": 1040.026,
+    "10 Left • forearm and cuff": 967.321,
+    "11 Left • palm cupping the foot ring": 1072.55,
+    "12 Right • grip and individual fingers": 1271.609,
+    "13 Pair • walnut chopsticks": 1336.443,
+    "14 Rice bowl • fired foot, glaze and rolled rim": 1111.0,
+    "15 Underglaze • blossom sprigs": 1158.532,
+    "16 Fried rice • grains, scallions and egg": 1168.2,
+    "17 Five-pocket jeans • waistband and fly": 699.6,
+    "18 Trouser • -1": 90.508,
+    "19 Trouser • 1": 90.508,
+    "20 Foxing and high top • -1": 0.0,
+    "21 Foxing and high top • 1": 0.0
+  },
+  "sha256": {
+    "Zhenxiang.glb": "2f9e5248ae69d1f564abf6de000f23f170fde2b7be062c9dab056b689e0bda00",
+    "Portrait.png": "1dabfd8622d916a7a6b7c9a10edb286603b41429bcf3cc528ecd02041ce95297",
+    "sculpt.py": "07d4c8d78f160d5b767ff8aa45ddd25e2c89b1012190d545f3bdf4cb2d48dd6e",
+    "Front.png": "ebcb6fa50475301ba955e6c624c6eb695b192b5f70256efb6e5931c01fe51db3",
+    "ThreeQuarter.png": "f1273b158494916bd42b38ae03e99e205564d59ba27dfce2596e132bcf6be917",
+    "Back.png": "7514bbb8a1c5efd17cbb06bbabf94823abc00915d42c9dea169a3a8bccb37d93"
+  },
+  "hash_in_original_report": true
+}

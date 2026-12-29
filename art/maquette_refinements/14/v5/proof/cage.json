@@ -1,0 +1,20 @@
+[
+  {
+    "side": -1,
+    "cage_quads": 2144,
+    "quads": 34304,
+    "wrist_boundary": 224,
+    "noncontiguous": 0,
+    "collision_pairs": 0,
+    "where": []
+  },
+  {
+    "side": 1,
+    "cage_quads": 2144,
+    "quads": 34304,
+    "wrist_boundary": 224,
+    "noncontiguous": 0,
+    "collision_pairs": 0,
+    "where": []
+  }
+]

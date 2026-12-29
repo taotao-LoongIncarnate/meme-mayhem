@@ -1,0 +1,126 @@
+{
+  "native": {
+    "meshes": 35,
+    "materials": 29,
+    "triangles": 1545068,
+    "bounds_m": [
+      [
+        -0.8810356,
+        -0.2953734,
+        0.0
+      ],
+      [
+        0.5842313,
+        0.2612579,
+        1.8485045
+      ]
+    ],
+    "changed_regions": {
+      "15 • Right arm, triceps and trailing hand": {
+        "triangles": 228448,
+        "signed_volume_mm3": 7102678.67,
+        "euler": 2,
+        "open_edges": 0,
+        "zero_area": 0
+      },
+      "17 • Left arm and loose fist": {
+        "triangles": 164752,
+        "signed_volume_mm3": 5710866.54,
+        "euler": -14,
+        "open_edges": 0,
+        "zero_area": 0
+      },
+      "19 • High knee and medial calf": {
+        "triangles": 102068,
+        "signed_volume_mm3": 13165895.376,
+        "euler": 2,
+        "open_edges": 0,
+        "zero_area": 0
+      },
+      "20 • Extended thigh, calf and Achilles": {
+        "triangles": 105160,
+        "signed_volume_mm3": 13878831.898,
+        "euler": 2,
+        "open_edges": 0,
+        "zero_area": 0
+      },
+      "21 • Racing shorts": {
+        "triangles": 141924,
+        "signed_volume_mm3": 28720603.723,
+        "euler": 2,
+        "open_edges": 0,
+        "zero_area": 0
+      }
+    },
+    "zero_area_all": 102
+  },
+  "glb": {
+    "meshes": 35,
+    "materials": 29,
+    "triangles": 1545068,
+    "bounds_m": [
+      [
+        -0.8810356,
+        -0.2953734,
+        0.0
+      ],
+      [
+        0.5842313,
+        0.2612579,
+        1.8485045
+      ]
+    ],
+    "changed_regions": {
+      "15 • Right arm, triceps and trailing hand": {
+        "triangles": 228448,
+        "signed_volume_mm3": 7102678.67,
+        "euler": 2,
+        "open_edges": 0,
+        "zero_area": 0
+      },
+      "17 • Left arm and loose fist": {
+        "triangles": 164752,
+        "signed_volume_mm3": 5710866.54,
+        "euler": -14,
+        "open_edges": 0,
+        "zero_area": 0
+      },
+      "19 • High knee and medial calf": {
+        "triangles": 102068,
+        "signed_volume_mm3": 13165895.376,
+        "euler": 2,
+        "open_edges": 0,
+        "zero_area": 0
+      },
+      "20 • Extended thigh, calf and Achilles": {
+        "triangles": 105160,
+        "signed_volume_mm3": 13878831.898,
+        "euler": 2,
+        "open_edges": 0,
+        "zero_area": 0
+      },
+      "21 • Racing shorts": {
+        "triangles": 141924,
+        "signed_volume_mm3": 28720603.723,
+        "euler": 2,
+        "open_edges": 0,
+        "zero_area": 0
+      }
+    },
+    "zero_area_all": 102
+  },
+  "actions": 0,
+  "armatures": 0,
+  "tracks": 0,
+  "drivers": 0,
+  "sounds": 0,
+  "external_glb_dependencies": 0,
+  "unchanged_GLTF_materials": true,
+  "readback_match": true,
+  "source_preserved": true,
+  "sha256": {
+    "Bolt.blend": "a9edab2effd700351d9d316a0f12f136d2363af5f7d4c121b6483091dc8fd4b5",
+    "Bolt.glb": "9b4e3b895200a496ade37b7ba9f995f4543fe3793d9b5ee7f64a3eb19b1d466f",
+    "changes.json": "c0229c5fd20962f5126ad3ced978880eb9799c483680235aab33027f4f8f5f9b"
+  }
+}

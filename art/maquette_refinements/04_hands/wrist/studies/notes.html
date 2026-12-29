@@ -1,0 +1,22 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>04 · 博尔特双手重塑</title>
+<style>
+body{margin:0;background:#111a23;color:#f4f0eb;font:16px/1.75 "Segoe UI","Microsoft YaHei",sans-serif}
+main{max-width:1260px;margin:auto;padding:3vw}h1{margin:6px 0;font-size:clamp(31px,5vw,60px);line-height:1.25}
+h2{font-size:28px;margin:2em 0 0}b{color:#f6c581}
+p{max-width:950px}a{color:#79d2e6;text-underline-offset:4px}
+nav{display:flex;flex-wrap:wrap;gap:1em;padding:1em 0 2em}
+img{display:block;width:100%;height:auto}figure{margin:1.5em 0}
+figcaption{background:#22303c;padding:10px 16px}
+details{padding:10px;background:#24323e}summary{cursor:pointer}
+legend{display:flex;flex-wrap:wrap;gap:1.4em}span:before{content:"";display:inline-block;width:12px;height:12px;background:var(--c);margin-right:6px}
+</style><base href="../"><main><!--fragment--><h2 id="local">局部试样　/　保留认可版</h2>
+<p><b>上排是 2d342dd7，下排是同网格试样。</b> 仅沿原有控制环调整甲缘和掌指体积，并改变左腕外缘的半径过渡。相机、光源、材质、三角面和法线计算方式在两排一致。没有改动下载区的两份模型。</p>
+<figure><a href="studies/trial_L.png"><img src="studies/trial_L.png" alt="松握手的甲缘与腕侧"></a><figcaption>左手 · 四枚长指甲收窄包角，甲面两侧露出更多指腹。腕侧的横向亮带减弱，仍有局部高光。拇指未改。</figcaption></figure>
+<figure><a href="studies/trial_R.png"><img src="studies/trial_R.png" alt="摆手的手背关节与掌垫"></a><figcaption>右手 · 指根的圆点感减弱，小指侧顺着掌弓降低。掌侧中间出现较硬的斜向亮线，部分关节顶部也偏平。整套试样不升为特写新候选。</figcaption></figure>
+<details open><summary>逐面求交　/　点击折叠</summary>
+<p>每幅上半部从食指到小指，甲面横向投影宽度除以同一截面的末节宽度。用各末节原有轴线固定切面。百分比顺序为认可版、试样。<br><span style="--c:#7d91b0">认可版皮肤　</span><span style="--c:#ff9c49">认可版甲面　</span><span style="--c:#5ae4d5">试样皮肤　</span><span style="--c:#ffe9a8">试样甲面</span></p>
+<figure><a href="studies/contour_L.png"><img src="studies/contour_L.png" alt="左末节和腕侧实切"></a><figcaption>左手 · 下方为沿腕轴的两条外缘纵切，方位相差 36°。仅显示腕外侧，向上为掌根方向。</figcaption></figure>
+<figure><a href="studies/contour_R.png"><img src="studies/contour_R.png" alt="右末节和掌指根实切"></a><figcaption>右手 · 下方从左到右为掌局部坐标 10.2、14.1 两处横切。上侧为手背，右侧为小指方向。</figcaption></figure>
+<p><a href="studies/trial_L.json">左手测量</a> · <a href="studies/trial_R.json">右手测量</a> · <a href="../polish.py">试样脚本</a>。比较两排对应三角面的法线未见翻转。试样没有另做全量面间碰撞检测，不能沿用认可版的无相交结果。</p></details><!--fragment--></main></html>

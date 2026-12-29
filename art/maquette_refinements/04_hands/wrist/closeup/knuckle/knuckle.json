@@ -1,0 +1,27 @@
+{
+  "R": {
+    "vertices_moved": 4000,
+    "max_delta_mm": 1.11291348002851,
+    "minimum_normal_dot": 0.9487125709750858,
+    "outside_region_vertices_changed": 0,
+    "changed_per_finger": [
+      1000,
+      1000,
+      1000,
+      1000
+    ],
+    "arm_triangles": 214370,
+    "wrist_hand_triangles": 38915,
+    "disjoint_face_intersections": 0,
+    "euler": 2,
+    "unpaired_edges": 0,
+    "zero_area": 0
+  },
+  "input": {
+    "glb": "774728c79efd580ef540414d3af11424b56173b36d1a344f009b1245a0f0e577",
+    "blend": "f91dc5e775632d8e7f0f5f89f5674cb5bfff71ade9558622ee66ea0bc08b6b63"
+  },
+  "animation_tracks": 0,
+  "glb": "b51f875fb5c7700ca8d4992d5d87132c3dc7b43ebbd6d2fa657aa960ea9c11fe",
+  "blend": "b4d45c7cfcbc50d4c8d3e051e01423f1ec9c58d751c7bbb290f7178c36a8f329"
+}

@@ -1,0 +1,358 @@
+{
+  "skill_sha256": "e6232657b9deae03417f0a91ee576f90cf1ffe9b88d4b7be633a36053778d3ad",
+  "v3_sha256": "3fffc1b615c99c7dd15304761176dec042ef94f2dcf44d9d5f9bedb61ff08263",
+  "v4_sha256": "27ca69d089a5b64d9ecf7e4758f093840e708d197a193d3bdd6c420b4311159b",
+  "art_sha256": "7dfd5b809bfc0886c2801173b671a260951d05f7c75814e1925ed6848c200896",
+  "unchanged_vertex_counts": {
+    "01.2  Right ear and concha": 1313,
+    "01.2  Left ear and concha": 1313,
+    "01.6  Oral vault": 4200,
+    "01.7  Incisors, canines and lower teeth": 2464,
+    "05.1  Right shorts | pressed fold and turned hem": 14049,
+    "05.2  Black seven | right front": 832,
+    "05.1  Left shorts | pressed fold and turned hem": 14049,
+    "05.3  Saddle seam": 1050,
+    "07.1  Right boot | cap, instep and heel": 9394,
+    "07.2  Right boot | laces": 2400,
+    "07.3  Right boot | eleven studs": 1386,
+    "07.1  Left boot | cap, instep and heel": 9394,
+    "07.2  Left boot | laces": 2400,
+    "07.3  Left boot | eleven studs": 1386
+  },
+  "hair_bounds_shift_mm": {
+    "02.1": [
+      [
+        0.0,
+        -0.00608,
+        0.0
+      ],
+      [
+        -0.04957,
+        0.0,
+        0.07106
+      ]
+    ],
+    "02.2": [
+      [
+        0.0,
+        0.01895,
+        0.0
+      ],
+      [
+        -0.02545,
+        0.0,
+        0.0
+      ]
+    ],
+    "02.3": [
+      [
+        0.0,
+        -0.00024,
+        -0.00014
+      ],
+      [
+        0.00017,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "world_bounds_mm": [
+    [
+      [
+        -561.6519,
+        0.0,
+        -148.9391
+      ],
+      [
+        594.4422,
+        1843.648,
+        192.6302
+      ]
+    ],
+    [
+      [
+        -559.6672,
+        0.0,
+        -148.5224
+      ],
+      [
+        592.586,
+        1843.648,
+        192.6302
+      ]
+    ]
+  ],
+  "whole": {
+    "0": {
+      "reference_only_px": 134,
+      "candidate_only_px": 157,
+      "shared_px": 22813,
+      "valid_px": 2283,
+      "max_added_sag_mm": 10.628,
+      "sample_px": [
+        175,
+        105
+      ],
+      "triangle": 266391,
+      "radius_mm": 102.62,
+      "view_span_mm": 2020.0
+    },
+    "40": {
+      "reference_only_px": 151,
+      "candidate_only_px": 205,
+      "shared_px": 21434,
+      "valid_px": 2003,
+      "max_added_sag_mm": 13.261,
+      "sample_px": [
+        178,
+        105
+      ],
+      "triangle": 266116,
+      "radius_mm": 102.62,
+      "view_span_mm": 2020.0
+    },
+    "90": {
+      "reference_only_px": 104,
+      "candidate_only_px": 90,
+      "shared_px": 12428,
+      "valid_px": 69,
+      "max_added_sag_mm": 16.559,
+      "sample_px": [
+        188,
+        110
+      ],
+      "triangle": 373634,
+      "radius_mm": 102.62,
+      "view_span_mm": 2020.0
+    },
+    "180": {
+      "reference_only_px": 134,
+      "candidate_only_px": 157,
+      "shared_px": 22813,
+      "valid_px": 2283,
+      "max_added_sag_mm": 4.998,
+      "sample_px": [
+        197,
+        112
+      ],
+      "triangle": 263607,
+      "radius_mm": 102.62,
+      "view_span_mm": 2020.0
+    }
+  },
+  "shoulders": {
+    "-20": {
+      "reference_only_px": 217,
+      "candidate_only_px": 145,
+      "shared_px": 39098,
+      "valid_px": 17667,
+      "max_added_sag_mm": 14.123,
+      "sample_px": [
+        149,
+        93
+      ],
+      "triangle": 231908,
+      "radius_mm": 41.05,
+      "view_span_mm": 780.0
+    },
+    "45": {
+      "reference_only_px": 200,
+      "candidate_only_px": 97,
+      "shared_px": 34554,
+      "valid_px": 14121,
+      "max_added_sag_mm": 38.607,
+      "sample_px": [
+        193,
+        194
+      ],
+      "triangle": 261443,
+      "radius_mm": 41.05,
+      "view_span_mm": 780.0
+    },
+    "110": {
+      "reference_only_px": 209,
+      "candidate_only_px": 140,
+      "shared_px": 26732,
+      "valid_px": 5414,
+      "max_added_sag_mm": 10.602,
+      "sample_px": [
+        164,
+        170
+      ],
+      "triangle": 265927,
+      "radius_mm": 41.05,
+      "view_span_mm": 780.0
+    }
+  },
+  "cheek": [
+    [
+      {
+        "side": -1,
+        "x": 20,
+        "depth_mm": [
+          100.54,
+          86.63,
+          88.98
+        ],
+        "chord_gap_mm": 7.92
+      },
+      {
+        "side": -1,
+        "x": 22,
+        "depth_mm": [
+          97.39,
+          80.68,
+          88.94
+        ],
+        "chord_gap_mm": 12.33
+      },
+      {
+        "side": -1,
+        "x": 24,
+        "depth_mm": [
+          93.32,
+          76.59,
+          87.58
+        ],
+        "chord_gap_mm": 13.75
+      },
+      {
+        "side": 1,
+        "x": 20,
+        "depth_mm": [
+          100.58,
+          86.61,
+          88.99
+        ],
+        "chord_gap_mm": 7.96
+      },
+      {
+        "side": 1,
+        "x": 22,
+        "depth_mm": [
+          97.43,
+          80.68,
+          88.94
+        ],
+        "chord_gap_mm": 12.34
+      },
+      {
+        "side": 1,
+        "x": 24,
+        "depth_mm": [
+          93.34,
+          76.59,
+          87.57
+        ],
+        "chord_gap_mm": 13.76
+      }
+    ],
+    [
+      {
+        "side": -1,
+        "x": 20,
+        "depth_mm": [
+          101.6,
+          100.69,
+          92.15
+        ],
+        "chord_gap_mm": -3.99
+      },
+      {
+        "side": -1,
+        "x": 22,
+        "depth_mm": [
+          98.4,
+          96.18,
+          91.1
+        ],
+        "chord_gap_mm": -1.57
+      },
+      {
+        "side": -1,
+        "x": 24,
+        "depth_mm": [
+          94.29,
+          91.8,
+          88.68
+        ],
+        "chord_gap_mm": -0.42
+      },
+      {
+        "side": 1,
+        "x": 20,
+        "depth_mm": [
+          101.6,
+          100.67,
+          92.16
+        ],
+        "chord_gap_mm": -3.96
+      },
+      {
+        "side": 1,
+        "x": 22,
+        "depth_mm": [
+          98.4,
+          96.18,
+          91.1
+        ],
+        "chord_gap_mm": -1.56
+      },
+      {
+        "side": 1,
+        "x": 24,
+        "depth_mm": [
+          94.3,
+          91.8,
+          88.68
+        ],
+        "chord_gap_mm": -0.42
+      }
+    ]
+  ],
+  "head": {
+    "0": {
+      "reference_only_px": 4,
+      "candidate_only_px": 244,
+      "shared_px": 35892,
+      "valid_px": 21386,
+      "max_added_sag_mm": 3.962,
+      "sample_px": [
+        103,
+        181
+      ],
+      "triangle": 30147,
+      "radius_mm": 16.5,
+      "view_span_mm": 328.0
+    },
+    "40": {
+      "reference_only_px": 11,
+      "candidate_only_px": 376,
+      "shared_px": 37997,
+      "valid_px": 20227,
+      "max_added_sag_mm": 10.44,
+      "sample_px": [
+        85,
+        224
+      ],
+      "triangle": 19155,
+      "radius_mm": 16.5,
+      "view_span_mm": 328.0
+    },
+    "90": {
+      "reference_only_px": 0,
+      "candidate_only_px": 239,
+      "shared_px": 39741,
+      "valid_px": 22872,
+      "max_added_sag_mm": 6.558,
+      "sample_px": [
+        88,
+        244
+      ],
+      "triangle": 13535,
+      "radius_mm": 16.5,
+      "view_span_mm": 328.0
+    }
+  }
+}

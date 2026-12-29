@@ -70,3 +70,15 @@ Desktop.ini
 # 本地 Windows 导出件。保留说明、许可证、资源及摘要清单。
 /dist/Meme-Mayhem-Heroes-*/*.exe
 /dist/Meme-Mayhem-Heroes-*/*.zip
+
+# 原生工程及较早的中间样本保留在本机。
+/art/maquette_refinements/**/*.blend
+/art/playable/**/*.blend
+/art/maquette_refinements/04_hands/Bolt.glb
+/art/maquette_refinements/04_hands/study/Study_L.glb
+/art/maquette_refinements/04_hands/study/Study_R.glb
+/art/maquette_refinements/04_hands/wrist/Bolt.glb
+/art/maquette_refinements/face_audit/04/final/Bolt.glb
+/art/maquette_refinements/face_audit/04/revised/Bolt.glb
+/art/maquette_refinements/face_audit/04/study/Bolt_Structure.glb
+/art/maquette_refinements/14/v4/first/Ronaldo.glb

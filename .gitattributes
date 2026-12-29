@@ -64,3 +64,13 @@ art/maquettes/yu/sculpt.py -text !eol diff merge=text
 # 发行记录保留生成时的换行。
 /dist/Meme-Mayhem-Heroes-*/** -text !eol whitespace=cr-at-eol,-blank-at-eof
 /dist/Meme-Mayhem-Heroes-*/licenses/OFL.txt whitespace=cr-at-eol,-blank-at-eol
+
+# 交付报告、验证样本和制作脚本按源字节保留。
+/art/maquette_refinements/04_hands/** -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
+/art/maquette_refinements/14/v4/** -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
+/art/maquette_refinements/14/v5/** -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
+/art/maquette_refinements/41/** -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
+/art/maquette_refinements/95_forearm/** -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
+/art/maquette_refinements/face_audit/** -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
+/art/maquette_refinements/visual_triage/** -text !eol whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
+*.npz binary

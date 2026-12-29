@@ -1,0 +1,116 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>静态手办｜基础造型审查</title><style>
+body{font:16px/1.65 "Microsoft YaHei",sans-serif;background:#edf0f2;color:#182731;margin:0}
+main{max-width:1360px;margin:auto;padding:3vw}h1{font-size:clamp(30px,4vw,54px);margin:4px 0;letter-spacing:-1px}
+nav{display:flex;gap:6px;flex-wrap:wrap}nav a{padding:6px 12px;background:#fff;border-radius:6px}
+a{color:#0a5c73;text-decoration:none}a:hover{text-decoration:underline}
+article{background:#fff;margin:25px 0;border-radius:10px;overflow:hidden}
+header{display:flex;gap:14px;align-items:center;flex-wrap:wrap;padding:12px 20px;background:#132c39;color:white}
+span{font:600 25px monospace;color:#f7c495}header b{margin-left:auto;color:#fbd6a7}h2{margin:0;font-size:22px}
+article p,footer,details{margin:12px 22px}summary{cursor:pointer;color:#006178}
+.label{color:#455966;padding:10px 20px;font-size:14px;letter-spacing:1px}
+img{display:block;width:100%;height:auto}details img{max-width:1080px;margin:12px auto}footer{font-size:13px;overflow-wrap:anywhere}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:12px;margin:22px 0}
+aside{background:#fffbf3;border-top:3px solid #d0955f;padding:16px}aside b{font-size:19px}
+</style><main id="top"><b>工作室审查记录　 /　18 件独立静态雕塑</b><h1>从全身轮廓看到局部结构</h1>
+<p>下方各编号展示审查时的原件，02 采用精修版，14 采用第三轮。返修候选单列在此处。点击灰模查看原尺寸，展开各条可核对原棚拍。</p>
+<div class="cards">
+<aside><b>04　重新分配运动体块</b><p>后摆肩臂、前摆上臂、屈伸两膝与小腿、短裤臀胯。观察后摆肩峰下缘和小腿外侧椭圆分界。</p>
+<a href="04/revised/shoulder_hip.png">肩臂及臀胯</a> · <a href="04/revised/knees_calves.png">膝与小腿</a> · <a href="04/ready/Studio_pair.png">棚拍</a><br>
+<a href="04/final/expression.png">眼口修复前后</a> · <a href="04/ready/seam.png">指缝修复前后</a> · <a href="04/ready/grip.png">握拳三面</a><br>
+<a href="04/ready/Bolt.blend">Blender</a> · <a href="04/ready/Bolt.glb">GLB</a> · <a href="04/ready/validation.json">复验</a></aside>
+<aside><b>61　修正内外方向</b><p>舌体 3,164 个三角面朝内。翻转绕序和法线，保留原坐标与独立沟线。双面材质下成片变化很小。</p>
+<a href="61/study/before_after.png">法线对照</a> · <a href="61/revised/Studio_pair.png">棚拍</a><br><a href="61/revised/Einstein.blend">Blender</a> · <a href="61/revised/Einstein.glb">GLB</a> · <a href="61/revised/validation.json">复验</a></aside>
+<aside><b>14　颧下凹面交原作者</b><p>鼻翼外侧到下颌角前方的低谷仍可见。复核时保留口腔、鼻唇沟及主动表情的区别。</p><a href="#n14">查看几何</a> · <a href="sections.json">面部截线</a></aside></div>
+<nav><a href="#n01">01 王境泽</a><a href="#n02">02 俞涛</a><a href="#n03">03 卡比·拉梅</a><a href="#n04">04 尤塞恩·博尔特</a><a href="#n05">05 努斯雷特·格克切</a><a href="#n09">09 道恩·强森</a><a href="#n12">12 姚明</a><a href="#n14">14 克里斯蒂亚诺·罗纳尔多</a><a href="#n16">16 斯蒂芬·库里</a><a href="#n19">19 麦凯拉·马罗尼</a><a href="#n30">30 梅丽尔·斯特里普</a><a href="#n41">41 朴载相</a><a href="#n43">43 里克·阿斯特利</a><a href="#n55">55 蔡亨愿</a><a href="#n61">61 阿尔伯特·爱因斯坦</a><a href="#n67">67 安德拉什·阿拉托</a><a href="#n69">69 雷娜塔·索拉</a><a href="#n95">95 葛优</a></nav><p><a href="portraits.png">18 件棚拍近景索引</a> · <a href="README.md">复现及局限</a></p>
+<p>灰模直接投影 GLB 三角面，所有材质视作不透明，细线可能出现采样锯齿。头部图临时去除颈部与手持物，末两列只显示主体脸网格。深色代表法线背光，不能仅据颜色判定凹陷或开洞。</p><article id="n01"><header><span>01</span><h2>王境泽</h2><b>优先复核牛仔裤</b></header>
+    <div class="label">全身几何  /  正面　－39°　侧面　背面</div><a href="01/body.png"><img loading="lazy" src="01/body.png" alt="全身四向素模"></a>
+    <p>背面裤腰下两侧裤管压出对称半圆边，膝上和踝部的压褶横穿裤线。正面分腿，侧面膝弯体积变化小。碗底在托掌上，筷尖与夹菜手靠近，但手指遮住夹点。</p><details><summary>展开原有棚拍与多视图</summary><a href="01/source.png"><img loading="lazy" src="01/source.png" alt="原成品"></a></details>
+    <div class="label">头部  /  正面　斜面　侧面　主体面片正面　主体面片反向斜面</div><a href="01/head.png"><img loading="lazy" src="01/head.png" alt="头部五列"></a>
+    <p>笑口的凹处和下唇分件重叠。下颌尖，鬓发呈并行条束。眼下到颊部起伏连续。</p>
+    <footer><a href="01/evidence.json">取证记录</a> · <a href="../../../art/maquettes/wang/Zhenxiang.glb">art/maquettes/wang/Zhenxiang.glb</a> · <a href="../../../art/maquettes/wang/Portrait.png">原近景</a> · <a href="#top">回到目录 ↑</a></footer></article><article id="n02"><header><span>02</span><h2>俞涛</h2><b>保留袖口，重看围裙</b></header>
+    <div class="label">全身几何  /  正面　－39°　侧面　背面</div><a href="02/body.png"><img loading="lazy" src="02/body.png" alt="全身四向素模"></a>
+    <p>精修版双手分托，侧面腕肘线比球状袖口连贯。腰带下三条腹前弧褶仍接近等距，背带与围裙侧边外张。双足承托。</p><details><summary>展开原有棚拍与多视图</summary><a href="02/source.png"><img loading="lazy" src="02/source.png" alt="原成品"></a></details>
+    <div class="label">头部  /  正面　斜面　侧面　主体面片正面　主体面片反向斜面</div><a href="02/head.png"><img loading="lazy" src="02/head.png" alt="头部五列"></a>
+    <p>眼周微收、唇角两点凹入都局限于表情区，颏下有一条平折。碎发根部有短搭接。</p>
+    <footer><a href="02/evidence.json">取证记录</a> · <a href="../../../art/maquette_refinements/02/YuTao.glb">art/maquette_refinements/02/YuTao.glb</a> · <a href="../../../art/maquette_refinements/02/YuTao_Portrait.png">原近景</a> · <a href="#top">回到目录 ↑</a></footer></article><article id="n03"><header><span>03</span><h2>卡比·拉梅</h2><b>复核双肘和髋下接片</b></header>
+    <div class="label">全身几何  /  正面　－39°　侧面　背面</div><a href="03/body.png"><img loading="lazy" src="03/body.png" alt="全身四向素模"></a>
+    <p>侧视肘内侧环线突然压近，袖管交叠出硬折。掌根从罗纹口伸出，两掌张开。背面髋下半圆接片及裤膝环褶与 01 相似。</p><details><summary>展开原有棚拍与多视图</summary><a href="03/source.png"><img loading="lazy" src="03/source.png" alt="原成品"></a></details>
+    <div class="label">头部  /  正面　斜面　侧面　主体面片正面　主体面片反向斜面</div><a href="03/head.png"><img loading="lazy" src="03/head.png" alt="头部五列"></a>
+    <p>鼻翼以下的凹线顺着嘴角走，眼睑分层较厚，后脑发粒密。面颊外侧没有等宽深坑。</p>
+    <footer><a href="03/evidence.json">取证记录</a> · <a href="../../../art/maquettes/khaby/Khaby.glb">art/maquettes/khaby/Khaby.glb</a> · <a href="../../../art/maquettes/khaby/Portrait.png">原近景</a> · <a href="#top">回到目录 ↑</a></footer></article><article id="n04"><header><span>04</span><h2>尤塞恩·博尔特</h2><b>已制作独立返修候选</b></header>
+    <div class="label">全身几何  /  正面　－39°　侧面　背面</div><a href="04/body.png"><img loading="lazy" src="04/body.png" alt="全身四向素模"></a>
+    <p>后摆臂肩峰与上臂之间呈一圈横台阶，伸展腿膝后变窄，小腿两头呈椭圆浮块，髋后上缘偏平。摆拳和后垂手可辨，伸展脚前掌为唯一低点。</p><details><summary>展开原有棚拍与多视图</summary><a href="04/source.png"><img loading="lazy" src="04/source.png" alt="原成品"></a></details>
+    <div class="label">头部  /  正面　斜面　侧面　主体面片正面　主体面片反向斜面</div><a href="04/head.png"><img loading="lazy" src="04/head.png" alt="头部五列"></a>
+    <p>高颧、鼻尖和笑纹明显，牙片遮住嘴内层。发粒强高频，剥离头发后颅顶分环仍可见。</p>
+    <footer><a href="04/evidence.json">取证记录</a> · <a href="../../../art/maquettes/bolt/Bolt.glb">art/maquettes/bolt/Bolt.glb</a> · <a href="../../../art/maquettes/bolt/Bolt_Detail.png">原近景</a> · <a href="#top">回到目录 ↑</a></footer></article><article id="n05"><header><span>05</span><h2>努斯雷特·格克切</h2><b>肩袖和下颊</b></header>
+    <div class="label">全身几何  /  正面　－39°　侧面　背面</div><a href="05/body.png"><img loading="lazy" src="05/body.png" alt="全身四向素模"></a>
+    <p>举手侧袖口收窄到近圆球，腋下剪影截断。下垂侧手腕过细，肩胸到腰线较直。盐粒独立悬置属造型。</p><details><summary>展开原有棚拍与多视图</summary><a href="05/source.png"><img loading="lazy" src="05/source.png" alt="原成品"></a></details>
+    <div class="label">头部  /  正面　斜面　侧面　主体面片正面　主体面片反向斜面</div><a href="05/head.png"><img loading="lazy" src="05/head.png" alt="头部五列"></a>
+    <p>眼镜遮挡眼睛。口角上方到颧下有双侧横向凹带，并非只有胡须颜色。鼻翼与下唇间的凹折另看。</p>
+    <footer><a href="05/evidence.json">取证记录</a> · <a href="../../../art/maquettes/nusret/Nusret.glb">art/maquettes/nusret/Nusret.glb</a> · <a href="../../../art/maquettes/nusret/Nusret_Detail.png">原近景</a> · <a href="#top">回到目录 ↑</a></footer></article><article id="n09"><header><span>09</span><h2>道恩·强森</h2><b>上臂和后脑</b></header>
+    <div class="label">全身几何  /  正面　－39°　侧面　背面</div><a href="09/body.png"><img loading="lazy" src="09/body.png" alt="全身四向素模"></a>
+    <p>插腰两侧上臂从肩头到肘尖都偏圆，黑色材质减弱了膨胀感。手指放射贴近腰线，双腕对称。侧面胸廓偏平。</p><details><summary>展开原有棚拍与多视图</summary><a href="09/source.png"><img loading="lazy" src="09/source.png" alt="原成品"></a></details>
+    <div class="label">头部  /  正面　斜面　侧面　主体面片正面　主体面片反向斜面</div><a href="09/head.png"><img loading="lazy" src="09/head.png" alt="头部五列"></a>
+    <p>眼窝因挑眉一高一低。侧面后脑在耳顶高度有横沟，脸颊两边收束快，鼻唇沟附线又加强了阴影。</p>
+    <footer><a href="09/evidence.json">取证记录</a> · <a href="../../../art/maquettes/johnson/Johnson.glb">art/maquettes/johnson/Johnson.glb</a> · <a href="../../../art/maquettes/johnson/Johnson_Detail.png">原近景</a> · <a href="#top">回到目录 ↑</a></footer></article><article id="n12"><header><span>12</span><h2>姚明</h2><b>口周和衬衫肩袖</b></header>
+    <div class="label">全身几何  /  正面　－39°　侧面　背面</div><a href="12/body.png"><img loading="lazy" src="12/body.png" alt="全身四向素模"></a>
+    <p>斜肩与长腿的比例清晰，侧视颈从领口到颏下接近等宽。扶腹手掌大，袖口平直。格纹遮住了肩前的折断。</p><details><summary>展开原有棚拍与多视图</summary><a href="12/source.png"><img loading="lazy" src="12/source.png" alt="原成品"></a></details>
+    <div class="label">头部  /  正面　斜面　侧面　主体面片正面　主体面片反向斜面</div><a href="12/head.png"><img loading="lazy" src="12/head.png" alt="头部五列"></a>
+    <p>笑口中心的深区来自主动压进口腔，外缘也有硬折。两侧口角附近的深差会混入张口，不能直接判脸塌。</p>
+    <footer><a href="12/evidence.json">取证记录</a> · <a href="../../../art/maquettes/yao/Yao.glb">art/maquettes/yao/Yao.glb</a> · <a href="../../../art/maquettes/yao/Yao_Detail.png">原近景</a> · <a href="#top">回到目录 ↑</a></footer></article><article id="n14"><header><span>14</span><h2>克里斯蒂亚诺·罗纳尔多</h2><b>交原作者复核颧下</b></header>
+    <div class="label">全身几何  /  正面　－39°　侧面　背面</div><a href="14/body.png"><img loading="lazy" src="14/body.png" alt="全身四向素模"></a>
+    <p>第三轮的下胸沿与袖山都有坚硬横界，膝前体块集中，袜口下方收成直锥。手指张开，侧视掌根细。两侧鞋钉最低点近地。</p><details><summary>展开原有棚拍与多视图</summary><a href="14/source.png"><img loading="lazy" src="14/source.png" alt="原成品"></a></details>
+    <div class="label">头部  /  正面　斜面　侧面　主体面片正面　主体面片反向斜面</div><a href="14/head.png"><img loading="lazy" src="14/head.png" alt="头部五列"></a>
+    <p>颧峰下方至口角外上侧左右各一片三角形低谷，去掉材质和口唇后仍在。源中颧骨凸起与负向体积相邻，另有张口压入。应分开调。</p>
+    <footer><a href="14/evidence.json">取证记录</a> · <a href="../../../art/maquette_refinements/14/v3/Ronaldo.glb">art/maquette_refinements/14/v3/Ronaldo.glb</a> · <a href="../../../art/maquette_refinements/14/v3/Ronaldo_Detail.png">原近景</a> · <a href="#top">回到目录 ↑</a></footer></article><article id="n16"><header><span>16</span><h2>斯蒂芬·库里</h2><b>复核肩带与肘膝</b></header>
+    <div class="label">全身几何  /  正面　－39°　侧面　背面</div><a href="16/body.png"><img loading="lazy" src="16/body.png" alt="全身四向素模"></a>
+    <p>正面两臂夹头，掌指并拢。后视肩峰各有一个突起，侧视膝前出现尖点，小腿外侧仍有体积，早期偏直判断仅部分成立。</p><details><summary>展开原有棚拍与多视图</summary><a href="16/source.png"><img loading="lazy" src="16/source.png" alt="原成品"></a></details>
+    <div class="label">头部  /  正面　斜面　侧面　主体面片正面　主体面片反向斜面</div><a href="16/head.png"><img loading="lazy" src="16/head.png" alt="头部五列"></a>
+    <p>掌遮一侧面颊。分离头部后可见闭眼弧和胡须独立，鼻唇纹与笑口近，额头有平行细纹。</p>
+    <footer><a href="16/evidence.json">取证记录</a> · <a href="../../../art/maquettes/curry/Curry.glb">art/maquettes/curry/Curry.glb</a> · <a href="../../../art/maquettes/curry/Curry_Detail.png">原近景</a> · <a href="#top">回到目录 ↑</a></footer></article><article id="n19"><header><span>19</span><h2>麦凯拉·马罗尼</h2><b>复核抱臂袖管</b></header>
+    <div class="label">全身几何  /  正面　－39°　侧面　背面</div><a href="19/body.png"><img loading="lazy" src="19/body.png" alt="全身四向素模"></a>
+    <p>外套腰背呈波浪，前臂袖上环褶过密。两只手分别持花、托臂，奖牌下缘贴近前臂。裤管并拢，站姿稳但膝部偏直。</p><details><summary>展开原有棚拍与多视图</summary><a href="19/source.png"><img loading="lazy" src="19/source.png" alt="原成品"></a></details>
+    <div class="label">头部  /  正面　斜面　侧面　主体面片正面　主体面片反向斜面</div><a href="19/head.png"><img loading="lazy" src="19/head.png" alt="头部五列"></a>
+    <p>嘴角向画面右侧抬起，压颊属于表情。下颌角与发际线较齐，高马尾遮住颈背。</p>
+    <footer><a href="19/evidence.json">取证记录</a> · <a href="../../../art/maquettes/maroney/Maroney.glb">art/maquettes/maroney/Maroney.glb</a> · <a href="../../../art/maquettes/maroney/Maroney_Detail.png">原近景</a> · <a href="#top">回到目录 ↑</a></footer></article><article id="n30"><header><span>30</span><h2>梅丽尔·斯特里普</h2><b>复核裙底与座面</b></header>
+    <div class="label">全身几何  /  正面　－39°　侧面　背面</div><a href="30/body.png"><img loading="lazy" src="30/body.png" alt="全身四向素模"></a>
+    <p>侧面裙底一段近水平，后臀到座垫之间局部出现暗隙，需查接触面积。肘部像折管，双手在脸旁。双鞋与椅脚最低点接近。</p><details><summary>展开原有棚拍与多视图</summary><a href="30/source.png"><img loading="lazy" src="30/source.png" alt="原成品"></a></details>
+    <div class="label">头部  /  正面　斜面　侧面　主体面片正面　主体面片反向斜面</div><a href="30/head.png"><img loading="lazy" src="30/head.png" alt="头部五列"></a>
+    <p>张口凹腔明确，深阴影集中在上牙下方。灰模忽略镜片透明度，须看原图判断眼神。发束规整。</p>
+    <footer><a href="30/evidence.json">取证记录</a> · <a href="../../../art/maquettes/streep/Streep.glb">art/maquettes/streep/Streep.glb</a> · <a href="../../../art/maquettes/streep/Streep_Detail.png">原近景</a> · <a href="#top">回到目录 ↑</a></footer></article><article id="n41"><header><span>41</span><h2>朴载相</h2><b>复核裤裆与支撑腿</b></header>
+    <div class="label">全身几何  /  正面　－39°　侧面　背面</div><a href="41/body.png"><img loading="lazy" src="41/body.png" alt="全身四向素模"></a>
+    <p>正面抬腿内侧与裤裆形成大块横梁，背面臀腿分界弱。灰模仍能看出支撑腿膝窝，未见该处断开。交腕前后关系可辨，一脚抬离。</p><details><summary>展开原有棚拍与多视图</summary><a href="41/source.png"><img loading="lazy" src="41/source.png" alt="原成品"></a></details>
+    <div class="label">头部  /  正面　斜面　侧面　主体面片正面　主体面片反向斜面</div><a href="41/head.png"><img loading="lazy" src="41/head.png" alt="头部五列"></a>
+    <p>笑口下方圆颏有双层褶。镜架遮眉，发际边像短齿，强反光会夸大鼻下凹线。</p>
+    <footer><a href="41/evidence.json">取证记录</a> · <a href="../../../art/maquettes/psy/PSY.glb">art/maquettes/psy/PSY.glb</a> · <a href="../../../art/maquettes/psy/PSY_Detail.png">原近景</a> · <a href="#top">回到目录 ↑</a></footer></article><article id="n43"><header><span>43</span><h2>里克·阿斯特利</h2><b>颊部与西装肩线</b></header>
+    <div class="label">全身几何  /  正面　－39°　侧面　背面</div><a href="43/body.png"><img loading="lazy" src="43/body.png" alt="全身四向素模"></a>
+    <p>肩宽向小腰收得快，偏高一侧袖山呈直角。膝部横褶在正背面几乎同高，双腕从袖口伸出，麦架独立。</p><details><summary>展开原有棚拍与多视图</summary><a href="43/source.png"><img loading="lazy" src="43/source.png" alt="原成品"></a></details>
+    <div class="label">头部  /  正面　斜面　侧面　主体面片正面　主体面片反向斜面</div><a href="43/head.png"><img loading="lazy" src="43/head.png" alt="头部五列"></a>
+    <p>颧下到笑窝有明显斜坡，嘴角外侧收得急。高发浪有大条块。灰模保留了凹折，棚拍浅色过渡削弱了它。</p>
+    <footer><a href="43/evidence.json">取证记录</a> · <a href="../../../art/maquettes/astley/Astley.glb">art/maquettes/astley/Astley.glb</a> · <a href="../../../art/maquettes/astley/Astley_Detail.png">原近景</a> · <a href="#top">回到目录 ↑</a></footer></article><article id="n55"><header><span>55</span><h2>蔡亨愿</h2><b>座椅与垂摆</b></header>
+    <div class="label">全身几何  /  正面　－39°　侧面　背面</div><a href="55/body.png"><img loading="lazy" src="55/body.png" alt="全身四向素模"></a>
+    <p>侧面大衣下摆盖住椅垫边缘，椅背和腰侧有间距，裤膝的圆盖偏硬。握杯手和吸管保留，另一腕垂在膝前，话筒在桌面。</p><details><summary>展开原有棚拍与多视图</summary><a href="55/source.png"><img loading="lazy" src="55/source.png" alt="原成品"></a></details>
+    <div class="label">头部  /  正面　斜面　侧面　主体面片正面　主体面片反向斜面</div><a href="55/head.png"><img loading="lazy" src="55/head.png" alt="头部五列"></a>
+    <p>摘出头部检查时移走杯与吸管，唇中央的小口是吸管位置。脸侧平滑，后脑几束头发近似圆条。</p>
+    <footer><a href="55/evidence.json">取证记录</a> · <a href="../../../art/maquettes/hyungwon/Hyungwon.glb">art/maquettes/hyungwon/Hyungwon.glb</a> · <a href="../../../art/maquettes/hyungwon/Hyungwon_Detail.png">原近景</a> · <a href="#top">回到目录 ↑</a></footer></article><article id="n61"><header><span>61</span><h2>阿尔伯特·爱因斯坦</h2><b>已制作独立返修候选</b></header>
+    <div class="label">全身几何  /  正面　－39°　侧面　背面</div><a href="61/body.png"><img loading="lazy" src="61/body.png" alt="全身四向素模"></a>
+    <p>大衣从肩膀下落到膝上，肘部一圈折线绕到背面，双手松垂，踝部裤脚堆叠。前倾头和围巾遮住颈胸连接。</p><details><summary>展开原有棚拍与多视图</summary><a href="61/source.png"><img loading="lazy" src="61/source.png" alt="原成品"></a></details>
+    <div class="label">头部  /  正面　斜面　侧面　主体面片正面　主体面片反向斜面</div><a href="61/head.png"><img loading="lazy" src="61/head.png" alt="头部五列"></a>
+    <p>舌体整体朝内，独立沟线朝外。原材质双面着色让错误难以察觉。眼袋、鼻唇沟和厚胡须仍应作为表情层保留。</p>
+    <footer><a href="61/evidence.json">取证记录</a> · <a href="../../../art/maquettes/einstein/Einstein.glb">art/maquettes/einstein/Einstein.glb</a> · <a href="../../../art/maquettes/einstein/Einstein_Detail.png">原近景</a> · <a href="#top">回到目录 ↑</a></footer></article><article id="n67"><header><span>67</span><h2>安德拉什·阿拉托</h2><b>手杯与腹腰</b></header>
+    <div class="label">全身几何  /  正面　－39°　侧面　背面</div><a href="67/body.png"><img loading="lazy" src="67/body.png" alt="全身四向素模"></a>
+    <p>举杯侧腕部从袖口直伸，四指与杯把在前视重叠，背侧夹持深度不可凭正面判断。侧面衬衣腹前突出，腰带处骤收。</p><details><summary>展开原有棚拍与多视图</summary><a href="67/source.png"><img loading="lazy" src="67/source.png" alt="原成品"></a></details>
+    <div class="label">头部  /  正面　斜面　侧面　主体面片正面　主体面片反向斜面</div><a href="67/head.png"><img loading="lazy" src="67/head.png" alt="头部五列"></a>
+    <p>笑裂牵到嘴角，因此这里的凹深混入口腔，胡须进一步挡住下颊。眼袋与颧部之间硬褶明显。</p>
+    <footer><a href="67/evidence.json">取证记录</a> · <a href="../../../art/maquettes/arato/Arato.glb">art/maquettes/arato/Arato.glb</a> · <a href="../../../art/maquettes/arato/Arato_Detail.png">原近景</a> · <a href="#top">回到目录 ↑</a></footer></article><article id="n69"><header><span>69</span><h2>雷娜塔·索拉</h2><b>髋腿接合和前臂</b></header>
+    <div class="label">全身几何  /  正面　－39°　侧面　背面</div><a href="69/body.png"><img loading="lazy" src="69/body.png" alt="全身四向素模"></a>
+    <p>斜前视能看到裤腰下中央圆块，髋向两根直裤管的过渡短。肘下袖口像整圈箍紧，手腕较细。透明板与人分开，鞋跟和底座低点近地。</p><details><summary>展开原有棚拍与多视图</summary><a href="69/source.png"><img loading="lazy" src="69/source.png" alt="原成品"></a></details>
+    <div class="label">头部  /  正面　斜面　侧面　主体面片正面　主体面片反向斜面</div><a href="69/head.png"><img loading="lazy" src="69/head.png" alt="头部五列"></a>
+    <p>眉心两条压线和颧下收折在几何上都存在。外轮廓碎发像圆管，镜侧的暗部还受发束遮光影响。</p>
+    <footer><a href="69/evidence.json">取证记录</a> · <a href="../../../art/maquettes/sorrah/Sorrah.glb">art/maquettes/sorrah/Sorrah.glb</a> · <a href="../../../art/maquettes/sorrah/Sorrah_Detail.png">原近景</a> · <a href="#top">回到目录 ↑</a></footer></article><article id="n95"><header><span>95</span><h2>葛优</h2><b>腕部与坐垫</b></header>
+    <div class="label">全身几何  /  正面　－39°　侧面　背面</div><a href="95/body.png"><img loading="lazy" src="95/body.png" alt="全身四向素模"></a>
+    <p>扶手上垂腕有短促折角，膝上裤褶密度高。躯干斜靠，背视主要被椅背遮挡。坐垫有压低形态，左右鞋底和沙发脚近地。</p><details><summary>展开原有棚拍与多视图</summary><a href="95/source.png"><img loading="lazy" src="95/source.png" alt="原成品"></a></details>
+    <div class="label">头部  /  正面　斜面　侧面　主体面片正面　主体面片反向斜面</div><a href="95/head.png"><img loading="lazy" src="95/head.png" alt="头部五列"></a>
+    <p>颧下有横向低谷，消瘦颊与半睁眼符合表情，边界较直。头发稀薄，嘴角细线是单独分件。</p>
+    <footer><a href="95/evidence.json">取证记录</a> · <a href="../../../art/maquettes/geyou/GeYou.glb">art/maquettes/geyou/GeYou.glb</a> · <a href="../../../art/maquettes/geyou/GeYou_Detail.png">原近景</a> · <a href="#top">回到目录 ↑</a></footer></article></main></html>

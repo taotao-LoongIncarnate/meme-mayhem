@@ -1,0 +1,169 @@
+{
+  "native": {
+    "meshes": 35,
+    "materials": 29,
+    "triangles": 1544966,
+    "bounds_m": [
+      [
+        -0.8810356,
+        -0.2953734,
+        0.0
+      ],
+      [
+        0.5842313,
+        0.2612579,
+        1.8485045
+      ]
+    ],
+    "changed_regions": {
+      "15 • Right arm, triceps and trailing hand": {
+        "triangles": 228448,
+        "signed_volume_mm3": 7102678.67,
+        "euler": 2,
+        "open_edges": 0,
+        "zero_area": 0
+      },
+      "17 • Left arm and loose fist": {
+        "triangles": 164752,
+        "signed_volume_mm3": 5710866.54,
+        "euler": -14,
+        "open_edges": 0,
+        "zero_area": 0
+      },
+      "19 • High knee and medial calf": {
+        "triangles": 102068,
+        "signed_volume_mm3": 13165895.376,
+        "euler": 2,
+        "open_edges": 0,
+        "zero_area": 0
+      },
+      "20 • Extended thigh, calf and Achilles": {
+        "triangles": 105160,
+        "signed_volume_mm3": 13878831.898,
+        "euler": 2,
+        "open_edges": 0,
+        "zero_area": 0
+      },
+      "21 • Racing shorts": {
+        "triangles": 141924,
+        "signed_volume_mm3": 28720603.723,
+        "euler": 2,
+        "open_edges": 0,
+        "zero_area": 0
+      }
+    },
+    "zero_area_all": 0
+  },
+  "removed_by_material": {
+    "Ivory": {
+      "removed": 36,
+      "preserved": 972,
+      "geometric_open_edges": 112
+    },
+    "Mouth": {
+      "removed": 40,
+      "preserved": 2520,
+      "geometric_open_edges": 128
+    },
+    "Tongue": {
+      "removed": 20,
+      "preserved": 540,
+      "geometric_open_edges": 56
+    },
+    "Carbone": {
+      "removed": 2,
+      "preserved": 43230,
+      "geometric_open_edges": 0
+    },
+    "Canary race knit": {
+      "removed": 2,
+      "preserved": 3538,
+      "geometric_open_edges": 0
+    },
+    "Wing": {
+      "removed": 2,
+      "preserved": 7950,
+      "geometric_open_edges": 0
+    }
+  },
+  "exact_GLTF_surviving_positions_and_normals": true,
+  "hand": {
+    "skin_component_polygons": [
+      82376
+    ],
+    "nonmanifold_vertices": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "wrist_and_fist_triangles": 46613,
+    "disjoint_triangle_overlap_pairs": 0
+  },
+  "glb": {
+    "meshes": 35,
+    "materials": 29,
+    "triangles": 1544966,
+    "bounds_m": [
+      [
+        -0.8810356,
+        -0.2953734,
+        0.0
+      ],
+      [
+        0.5842313,
+        0.2612579,
+        1.8485045
+      ]
+    ],
+    "changed_regions": {
+      "15 • Right arm, triceps and trailing hand": {
+        "triangles": 228448,
+        "signed_volume_mm3": 7102678.67,
+        "euler": 2,
+        "open_edges": 0,
+        "zero_area": 0
+      },
+      "17 • Left arm and loose fist": {
+        "triangles": 164752,
+        "signed_volume_mm3": 5710866.54,
+        "euler": -14,
+        "open_edges": 0,
+        "zero_area": 0
+      },
+      "19 • High knee and medial calf": {
+        "triangles": 102068,
+        "signed_volume_mm3": 13165895.376,
+        "euler": 2,
+        "open_edges": 0,
+        "zero_area": 0
+      },
+      "20 • Extended thigh, calf and Achilles": {
+        "triangles": 105160,
+        "signed_volume_mm3": 13878831.898,
+        "euler": 2,
+        "open_edges": 0,
+        "zero_area": 0
+      },
+      "21 • Racing shorts": {
+        "triangles": 141924,
+        "signed_volume_mm3": 28720603.723,
+        "euler": 2,
+        "open_edges": 0,
+        "zero_area": 0
+      }
+    },
+    "zero_area_all": 0
+  },
+  "actions": 0,
+  "armatures": 0,
+  "tracks": 0,
+  "drivers": 0,
+  "sounds": 0,
+  "external_glb_dependencies": 0,
+  "unchanged_GLTF_materials": true,
+  "readback_match": true,
+  "source_preserved": true,
+  "sha256": {
+    "Bolt.blend": "6bcbea8ba4c5e5e9546de23f388f54abbf969d54514a8b96103147cc8c7261f5",
+    "Bolt.glb": "da06c83a8aa1f14aeffd4c71bf941731c6f67cd5413b74c7a8ffc1c4125bb7c4",
+    "changes.json": "75956fdaaea4a608c225da091a24f3764d52f08d8ee3c81d50a0ef8651ee0b46"
+  }
+}

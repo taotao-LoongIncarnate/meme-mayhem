@@ -1,0 +1,35 @@
+{
+  "L": {
+    "vertices_moved": 3262,
+    "max_delta_mm": 1.78362219594419,
+    "minimum_normal_dot": 0.9680441078858214,
+    "outside_region_vertices_changed": 0,
+    "wrist_faces": 2312,
+    "inward_faces": 0,
+    "arm_triangles": 154404,
+    "wrist_hand_triangles": 39371,
+    "disjoint_face_intersections": 0,
+    "euler": 2,
+    "unpaired_edges": 0,
+    "zero_area": 0
+  },
+  "R": {
+    "vertices_moved": 2185,
+    "max_delta_mm": 1.7834221944212914,
+    "minimum_normal_dot": 0.9703315828292358,
+    "outside_region_vertices_changed": 0,
+    "arm_triangles": 214370,
+    "wrist_hand_triangles": 38915,
+    "disjoint_face_intersections": 0,
+    "euler": 2,
+    "unpaired_edges": 0,
+    "zero_area": 0
+  },
+  "input": {
+    "glb": "2d342dd7caa4bf001a96f760ec7dc7b47e5f235bc5aacb59025fc939e05f71e8",
+    "blend": "333cd1482d35d2e1250c7a68f560398a611c3615375a6f0d2ea086e269baa230"
+  },
+  "animation_tracks": 0,
+  "glb": "774728c79efd580ef540414d3af11424b56173b36d1a344f009b1245a0f0e577",
+  "blend": "f91dc5e775632d8e7f0f5f89f5674cb5bfff71ade9558622ee66ea0bc08b6b63"
+}

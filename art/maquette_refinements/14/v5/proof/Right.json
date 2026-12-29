@@ -1,0 +1,19 @@
+{
+  "side": "Right",
+  "input": "3942e76f92b109af5011b22aa64e60834925cab4b52557c9b3e6857fa0d3d91d",
+  "script": "ddd5446f2cf084a257e23e08ea668f41295aef06034b5e805bea9e7e1decb9c7",
+  "output": "ff81fb2e85d01e8f6fab28436d516757856596ee5df5bb6190cddee814a58381",
+  "counts": {
+    "arm": [
+      52855,
+      63399,
+      105706
+    ],
+    "nails": [
+      840,
+      730,
+      1660
+    ]
+  },
+  "nonadjacent_intersections": 0
+}

@@ -1,0 +1,53 @@
+{
+  "version": "14 / V5",
+  "source": "Local CPU build receipts for models and NPZ, SHA-256 of scripts, documents, images and audit evidence.",
+  "extra_blender_readback": false,
+  "sha256": {
+    "Ronaldo.blend": "3e5d8fda17811b4f4ccd742c8d643124371fea5becf0f81f542717f4051d4140",
+    "Ronaldo.glb": "fa527020a2650521c9bbbbcaade20215d498f76bac652598176ccef34dba01e3",
+    "proof/Right.npz": "ff81fb2e85d01e8f6fab28436d516757856596ee5df5bb6190cddee814a58381",
+    "proof/Left.npz": "3157b8f4236eaa32a3a215f3526377b11ba7a3c378cb500860120cb245ef943b",
+    "proof/assembled.blend": "49d56369c9af7025a481feb130801162971a1da78b7de63bb40f558a9604f9ab",
+    "单侧阶段.md": "274da996524faa5d343a314bc4b39ac73e467ef05707d24e71c8eab0ca2beb33",
+    "复验阶段.md": "e87dcf4a96d7a870421fa439c6e054dd1fecb6f19b10e733fbfd4823902421e1",
+    "Body.png": "eb5697453d98253da997b25adcfed0a7ce70af2d8785bad55e54fdc78cce2132",
+    "body.py": "51dcdca349160d5e84276abd297219f7e21b3b7255718f45135ffb6080b4ae82",
+    "control.py": "7a61c0190647db60d999195963f47a8f667c0d48fdf2f1660ff3df0cc1e7f27e",
+    "CPU审查.md": "733a3d8d27badcd01ea252b6ae103ab61ecdc54aa0c95f04506aa1d816269f43",
+    "evidence.py": "d613070578e1e26eaaea81dae95a2ad45b66af5546e3140793692a9f5ad12590",
+    "Hand_Left.png": "efd79df7dfdbaac6b94d8dced13d5d8ef9b3c89773327c09fd8ab4ac70b6b721",
+    "Hand_Right.png": "f9208c8a4cad7a35f63a0567671237e7c3c372e018c938c17a9448479f983ed4",
+    "layout.ps1": "bbf15beb41cf5d3c507e5006ce2de0e51e6b109acec606696a5391e617ed0f66",
+    "merge.py": "97f39578095a42ac6a1f21c3bcc4f1b19572728e982e370191fc6a478d15529a",
+    "plates.py": "6380a3324ce8d31bbc1f3c0432d524997428f08f9796f5d0cd2eb62e0ae68088",
+    "publish.py": "170c926c874546190f08dad1e421bd8a00bef1c6fb1210a68a4c60c2f1cd54dd",
+    "readback.py": "dccb5815aa166771d1cc4d3aea4914ffc711ad7507ac56fe9dba4876fa7a3123",
+    "README.md": "14691650329d7764d5eb41875726fd54da47c6f31ce66878cca303fa0d1a50f2",
+    "sculpt.py": "6c37d0db17b0d62887d32f361195da062b6b432f84ae41736bd462ff9a6a8442",
+    "single.py": "ddd5446f2cf084a257e23e08ea668f41295aef06034b5e805bea9e7e1decb9c7",
+    "stream.py": "3ebe5b5e9be60f8687ad4997e8671d2a4017fdf8d3b75be8ce68e37b19daf63f",
+    "verify.py": "6bb63368b681803d41de198ab5fd58f7e8fe2c5b73a0d389fd1088ae5cd29fac",
+    "proof/cage.json": "9b951bdd342fa4426c1cd5933b72c864d9a529cdc931b52e5f786ef9ffc9b5ec",
+    "proof/Left.json": "f6aa0fb0e1223a3c33ba29825bbe409d6f855627bcdf6f3e61b951ebb18aa5b4",
+    "proof/Right.json": "7ba68c33066ecb5d7e04d65891aa09eefff49f0b1d12046f2aea5ec53e72b88a"
+  },
+  "reference_sha256": {
+    "../v4/Ronaldo.blend": "3942e76f92b109af5011b22aa64e60834925cab4b52557c9b3e6857fa0d3d91d",
+    "../v4/Ronaldo.glb": "27ca69d089a5b64d9ecf7e4758f093840e708d197a193d3bdd6c420b4311159b",
+    "../../../../tooling/skills/fighter-sculpt-review/scripts/review.py": "e6232657b9deae03417f0a91ee576f90cf1ffe9b88d4b7be633a36053778d3ad",
+    "../../../../tooling/next_fighters/anatomy_review/fourteen_edges_fa527020.json": "200af508c3bc9a8fdb6a8512f24a862cd115e993a441b4b7915f67adb2285aab",
+    "../../../../tooling/next_fighters/anatomy_review/fourteen_nails_fa527020.json": "8597ef54f9494ad1897ed71aa5e16d25e487e9ce6bf763ddcd6f375138509a73",
+    "../../../../tooling/next_fighters/anatomy_review/fourteen_profiles_fa527020.png": "e5e5ed9e77c820a4a39c6efc819cf91d1a544f0371ef3c1425df78bab8b72c05",
+    "../../../../tooling/next_fighters/anatomy_review/fourteen_sections_fa527020.json": "33bbf881e892256eb1fd64e1d30b2c6a86ec8e2a5c7b43a7e073cdb81121d4b4",
+    "../../../../tooling/next_fighters/anatomy_review/fourteen_sharp_fa527020.json": "84c09650b0fce617031e57064449441117822c9082903033291a15baf6102c4b"
+  },
+  "stages": [
+    "cage14",
+    "single14 Right",
+    "single14 Left",
+    "merge14",
+    "stream14",
+    "evidence14",
+    "body14"
+  ]
+}

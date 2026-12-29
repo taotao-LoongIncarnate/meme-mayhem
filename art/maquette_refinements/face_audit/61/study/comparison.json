@@ -1,0 +1,26 @@
+{
+  "before": {
+    "vertices": 1584,
+    "triangles": 3164,
+    "boundary_edges": 0,
+    "overused_edges": 0,
+    "zero_area": 0,
+    "euler": 2,
+    "signed_mm3": -80645.121,
+    "centroid_normal_dot_mm": -22.773
+  },
+  "after": {
+    "vertices": 1584,
+    "triangles": 3164,
+    "boundary_edges": 0,
+    "overused_edges": 0,
+    "zero_area": 0,
+    "euler": 2,
+    "signed_mm3": 80645.121,
+    "centroid_normal_dot_mm": 22.773
+  },
+  "original": "48122ae7a00269b3d078d2702dbc6195e181668f1dfe78748eaa8465bc0d356c",
+  "sha256": "1ab1deed1a90666ca3c5e79e55b35c17d91b7c0de8f6e4548c9730d1d07168c7",
+  "all_other_bytes_equal": true,
+  "material_double_sided": true
+}

@@ -1,0 +1,104 @@
+{
+  "blend_original": "d19a202b49837d9f4e5ac9bce1c1cb7eafc4023488026a59c74f1b6b1a81f9d5",
+  "glb_original": "05755477f92b9d6a00f72f21714dce3a3191df9fe089f4101a3929572d7ae3ed",
+  "changed": {
+    "15 • Right arm, triceps and trailing hand": {
+      "changed_vertices": 49113,
+      "max_mm": 15.4196,
+      "p50_mm": 1.5621,
+      "triangles_flipped_or_collapsed": 0
+    },
+    "17 • Left arm and loose fist": {
+      "changed_vertices": 31462,
+      "max_mm": 13.7323,
+      "p50_mm": 0.7988,
+      "triangles_flipped_or_collapsed": 0
+    },
+    "19 • High knee and medial calf": {
+      "changed_vertices": 22276,
+      "max_mm": 8.4383,
+      "p50_mm": 1.0727,
+      "triangles_flipped_or_collapsed": 0
+    },
+    "20 • Extended thigh, calf and Achilles": {
+      "changed_vertices": 26900,
+      "max_mm": 7.9676,
+      "p50_mm": 1.1762,
+      "triangles_flipped_or_collapsed": 0
+    },
+    "21 • Racing shorts": {
+      "changed_vertices": 26380,
+      "max_mm": 13.9779,
+      "p50_mm": 1.0952,
+      "triangles_flipped_or_collapsed": 0
+    }
+  },
+  "blend": "6bcbea8ba4c5e5e9546de23f388f54abbf969d54514a8b96103147cc8c7261f5",
+  "glb": "da06c83a8aa1f14aeffd4c71bf941731c6f67cd5413b74c7a8ffc1c4125bb7c4",
+  "previous": {
+    "glb": "9b4e3b895200a496ade37b7ba9f995f4543fe3793d9b5ee7f64a3eb19b1d466f",
+    "blend": "a9edab2effd700351d9d316a0f12f136d2363af5f7d4c121b6483091dc8fd4b5"
+  },
+  "hand": {
+    "skin_component_polygons": [
+      82376
+    ],
+    "nonmanifold_vertices": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "wrist_and_fist_triangles": 46613,
+    "disjoint_triangle_overlap_pairs": 0
+  },
+  "cleanup": {
+    "03 • Smile creases and raised brows": {
+      "removed": {
+        "Ivory": 36
+      },
+      "merged": 36,
+      "max_normal_delta": 0.009018062613904476,
+      "baked": []
+    },
+    "04 • Laugh": {
+      "removed": {
+        "Mouth": 40,
+        "Tongue": 20
+      },
+      "merged": 60,
+      "max_normal_delta": 0.009304443374276161,
+      "baked": []
+    },
+    "12 • Side gussets and sprint slashes": {
+      "removed": {
+        "Carbone": 2
+      },
+      "merged": 1,
+      "max_normal_delta": 0.005998580250889063,
+      "baked": [
+        "SOLIDIFY",
+        "BEVEL"
+      ]
+    },
+    "23 • Fast stripe -1": {
+      "removed": {
+        "Canary race knit": 2
+      },
+      "merged": 1,
+      "max_normal_delta": 0.0005906749865971506,
+      "baked": [
+        "SOLIDIFY",
+        "BEVEL"
+      ]
+    },
+    "26 • Heel, vamp and contrast wings -1": {
+      "removed": {
+        "Wing": 2
+      },
+      "merged": 1,
+      "max_normal_delta": 0.0030778194777667522,
+      "baked": [
+        "SOLIDIFY",
+        "BEVEL"
+      ]
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "sha256": {
+    "blend": "333cd1482d35d2e1250c7a68f560398a611c3615375a6f0d2ea086e269baa230",
+    "glb": "2d342dd7caa4bf001a96f760ec7dc7b47e5f235bc5aacb59025fc939e05f71e8"
+  },
+  "glb_meshes": 33,
+  "glb_materials": 29,
+  "glb_skins": 0,
+  "glb_animations": 0,
+  "arms": {
+    "R": {
+      "vertices": 107187,
+      "native_polygons": 107303,
+      "glb_triangles": 214370,
+      "materials": [
+        "Sienna",
+        "Nails"
+      ],
+      "exact_xyz": true,
+      "oriented_boundaries_match": true,
+      "digits": {
+        "1": {
+          "vertices": 2321,
+          "triangles": 4600,
+          "shared_root_vertices": 40,
+          "nail_triangles": 160,
+          "shared_interior_vertices": 0
+        },
+        "2": {
+          "vertices": 2321,
+          "triangles": 4600,
+          "shared_root_vertices": 40,
+          "nail_triangles": 160,
+          "shared_interior_vertices": 0
+        },
+        "3": {
+          "vertices": 2321,
+          "triangles": 4600,
+          "shared_root_vertices": 40,
+          "nail_triangles": 160,
+          "shared_interior_vertices": 0
+        },
+        "4": {
+          "vertices": 2321,
+          "triangles": 4600,
+          "shared_root_vertices": 40,
+          "nail_triangles": 160,
+          "shared_interior_vertices": 0
+        },
+        "5": {
+          "vertices": 1681,
+          "triangles": 3320,
+          "shared_root_vertices": 40,
+          "nail_triangles": 160,
+          "shared_interior_vertices": 0
+        }
+      }
+    },
+    "L": {
+      "vertices": 77204,
+      "native_polygons": 77337,
+      "glb_triangles": 154404,
+      "materials": [
+        "Sienna",
+        "Nails"
+      ],
+      "exact_xyz": true,
+      "oriented_boundaries_match": true,
+      "digits": {
+        "1": {
+          "vertices": 2321,
+          "triangles": 4600,
+          "shared_root_vertices": 40,
+          "nail_triangles": 160,
+          "shared_interior_vertices": 0
+        },
+        "2": {
+          "vertices": 2321,
+          "triangles": 4600,
+          "shared_root_vertices": 40,
+          "nail_triangles": 160,
+          "shared_interior_vertices": 0
+        },
+        "3": {
+          "vertices": 2321,
+          "triangles": 4600,
+          "shared_root_vertices": 40,
+          "nail_triangles": 160,
+          "shared_interior_vertices": 0
+        },
+        "4": {
+          "vertices": 2321,
+          "triangles": 4600,
+          "shared_root_vertices": 40,
+          "nail_triangles": 160,
+          "shared_interior_vertices": 0
+        },
+        "5": {
+          "vertices": 1681,
+          "triangles": 3320,
+          "shared_root_vertices": 40,
+          "nail_triangles": 160,
+          "shared_interior_vertices": 0
+        }
+      }
+    }
+  },
+  "native_id_block_counts": {
+    "mesh": 34,
+    "action": 0,
+    "armature": 0,
+    "sound": 0,
+    "shape_key": 0
+  },
+  "scope": "Compressed BHead arrays for both arm meshes only. No Blender evaluation or driver check."
+}

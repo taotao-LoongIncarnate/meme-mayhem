@@ -1,0 +1,70 @@
+{
+  "native": {
+    "meshes": 61,
+    "materials": 38,
+    "triangles": 585798,
+    "bounds_m": [
+      [
+        -0.3698787,
+        -0.3271431,
+        0.0
+      ],
+      [
+        0.3479931,
+        0.1930741,
+        1.6673025
+      ]
+    ],
+    "changed_regions": {
+      "07 • Extended tongue with median sulcus": {
+        "triangles": 3164,
+        "signed_volume_mm3": 80645.121,
+        "euler": 2,
+        "open_edges": 0,
+        "zero_area": 0
+      }
+    },
+    "zero_area_all": 0
+  },
+  "glb": {
+    "meshes": 61,
+    "materials": 38,
+    "triangles": 585798,
+    "bounds_m": [
+      [
+        -0.3698787,
+        -0.3271431,
+        0.0
+      ],
+      [
+        0.3479931,
+        0.1930741,
+        1.6673025
+      ]
+    ],
+    "changed_regions": {
+      "07 • Extended tongue with median sulcus": {
+        "triangles": 3164,
+        "signed_volume_mm3": 80645.121,
+        "euler": 2,
+        "open_edges": 0,
+        "zero_area": 0
+      }
+    },
+    "zero_area_all": 0
+  },
+  "actions": 0,
+  "armatures": 0,
+  "tracks": 0,
+  "drivers": 0,
+  "sounds": 0,
+  "external_glb_dependencies": 0,
+  "unchanged_GLTF_materials": true,
+  "readback_match": true,
+  "source_preserved": true,
+  "sha256": {
+    "Einstein.blend": "3c518d31b1ee441a67e14790abeed41b0f3648abc15144cc0c468757bb18490e",
+    "Einstein.glb": "1ab1deed1a90666ca3c5e79e55b35c17d91b7c0de8f6e4548c9730d1d07168c7",
+    "changes.json": "db13208bfcc10c6a3f636e0697b24eeefb62f413f651f1df6ae4e4a486a95fee"
+  }
+}

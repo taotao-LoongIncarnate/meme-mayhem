@@ -1,0 +1,34 @@
+{
+  "palm_vertex_xyz_changes": 0,
+  "max_normal_delta": 0.0,
+  "1": {
+    "root_ring": 40,
+    "proximal_vertices": 360,
+    "changed": 0,
+    "max_normal_delta": 0.0
+  },
+  "2": {
+    "root_ring": 40,
+    "proximal_vertices": 360,
+    "changed": 0,
+    "max_normal_delta": 0.0
+  },
+  "3": {
+    "root_ring": 40,
+    "proximal_vertices": 360,
+    "changed": 0,
+    "max_normal_delta": 0.0
+  },
+  "4": {
+    "root_ring": 40,
+    "proximal_vertices": 360,
+    "changed": 0,
+    "max_normal_delta": 0.0
+  },
+  "5": {
+    "root_ring": 40,
+    "proximal_vertices": 360,
+    "changed": 0,
+    "max_normal_delta": 0.0
+  }
+}

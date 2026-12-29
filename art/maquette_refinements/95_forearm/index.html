@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>95 · 葛优躺 | 右前臂与垂腕</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b171f;color:#eef2ed;font:17px/1.64 "Microsoft YaHei",sans-serif}
+main{width:min(94%,1350px);margin:3.5rem auto}h1{font-size:clamp(28px,4vw,48px);line-height:1.25;margin:18px 0}
+h2{font-size:25px;margin:2.8rem 0 .7rem}p{margin:.5rem 0 1.25rem;color:#b7c8d3;max-width:55em}b,a,small{color:#69e5d4}small{letter-spacing:.12em}a{text-underline-offset:.25em}
+nav{margin-top:2rem;border-top:1px solid #315060;padding-top:1.4rem;display:flex;flex-wrap:wrap;gap:1.5rem}img{width:100%;display:block}
+input{appearance:none;width:1px;height:1px;margin:0;position:absolute}label{cursor:pointer;padding:.35em .8em;display:inline-block;border:1px solid #425666;margin:.2rem .28rem .7rem 0;font-size:16px}
+input:checked+label{background:#69e5d4;color:#0b171f;border-color:#69e5d4;font-weight:bold}input:focus-visible+label{outline:2px solid white}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;--x:0%}
+#side:checked~.pair{--x:33.33333%}#top:checked~.pair{--x:66.66667%}#face:checked~.pair{--x:100%}
+.pair div{aspect-ratio:476/375;background:url(fit.png) var(--x) 0%/400% 200%;color:#ffbc85;padding:.5em .8em;font-size:15px;font-weight:700}
+.pair div+div{color:#69e5d4;background-position:var(--x) 100%}
+@media(max-width:680px){.pair{grid-template-columns:1fr}main{margin:1.4rem auto}label{font-size:14px;padding:.3em .5em}p{font-size:16px}}
+</style></head><body><main><small>95　/　静态雕塑研究 · 局部修订</small>
+<h1>葛优躺　右前臂与垂腕</h1>
+<p>原件在腕前先隆起再下折，手背又有一道横沟，容易看成多出一节关节。修订保留肘部和扶手的承托关系，让前臂沿扶手向前收窄，到腕部再转向下垂的掌根。</p>
+<input id="main" type="radio" name="view" checked><label for="main">棚拍方向</label><input id="side" type="radio" name="view"><label for="side">外侧</label><input id="top" type="radio" name="view"><label for="top">俯视</label><input id="face" type="radio" name="view"><label for="face">正面</label>
+<section class="pair"><div>原件</div><div>修订</div></section>
+<p>同机位、同光的 <a href="fit.png">四向实网图</a>。截取右臂、指甲、扶手及滚边。棚拍方向采用原正交相机的朝向，局部放大，统一使用检查色。</p>
+<h2>腕背横沟从哪里来</h2>
+<p>关掉贴图，按面片重新计算法线，横沟仍在。第一步处理前臂后，正面仍有短暗带。第二步按沟槽两端的横截面分方向重接腕背，掌侧保留屈褶。</p>
+<a href="wrist.png"><img src="wrist.png" alt="原件、第一步、第二步的腕背近景"></a>
+<h2>支撑、腕点与拇指</h2>
+<p>在原机位，视线先穿过手掌外侧，再到拇指末节。俯视可见拇指位于掌侧，无法解释腕部上方的隆起。剖面中的桡尺侧来自表面与原控制线推定。</p>
+<a href="fit_audit.png"><img src="fit_audit.png" alt="肩肘以下的腕点、桡尺侧、掌根和支撑纵切面"></a>
+<p><b>图版与写入流的右臂顶点坐标一致。</b>写入时的几何检查未发现右臂与扶手或滚边相交。前臂顶点到扶手表面的单向采样最小间距为 0.84 mm。数值反映静态模型的表面轮廓，未测实物承重。成品未重新打开。</p>
+<nav><a href="GeYou.blend">可编辑 Blender</a><a href="GeYou.glb">独立 GLB</a><a href="README.md">方法与边界</a><a href="fit_sections.json">截面数据</a><a href="validation.json">构建记录</a><a href="../../maquettes/geyou/GeYou_Studio.png">原棚拍图</a></nav>
+</main></body></html>

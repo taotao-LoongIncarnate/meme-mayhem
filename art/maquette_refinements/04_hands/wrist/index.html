@@ -1,0 +1,37 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>04 · 博尔特双手重塑</title>
+<style>
+body{margin:0;background:#111a23;color:#f4f0eb;font:16px/1.75 "Segoe UI","Microsoft YaHei",sans-serif}
+main{max-width:1260px;margin:auto;padding:3vw}h1{margin:6px 0;font-size:clamp(31px,5vw,60px);line-height:1.25}
+h2{font-size:28px;margin:2em 0 0}b{color:#f6c581}
+p{max-width:950px}a{color:#79d2e6;text-underline-offset:4px}
+nav{display:flex;flex-wrap:wrap;gap:1em;padding:1em 0 2em}
+img{display:block;width:100%;height:auto}figure{margin:1.5em 0}
+figcaption{background:#22303c;padding:10px 16px}
+details{padding:10px;background:#24323e}summary{cursor:pointer}
+legend{display:flex;flex-wrap:wrap;gap:1.4em}span:before{content:"";display:inline-block;width:12px;height:12px;background:var(--c);margin-right:6px}
+</style><main>
+<b>04　/　独立静态手办　　几何复审</b><h1>博尔特的松握与摆手</h1>
+<p>上一版误把指间空隙当作破洞。靠近指甲的截面上，前三指之间存在实体皮肤桥，闭边和零自交都没有发现这个问题。新版从腕部重建双手。点击图片查看原尺寸。</p>
+
+<nav><a href="Bolt.blend">编辑工程 · 333cd148</a><a href="Bolt.glb">独立 GLB · 2d342dd7</a><a href="#local">局部试样</a><a href="README.md">重建说明</a><a href="wrist.json">腕手检查</a><a href="manifest.json">SHA-256</a></nav>
+<h2>直接查看 GLB 的手部材质</h2>
+<p>上排为旧版，下排为新候选。近景读取两件 GLB 的顶点法线、底色和粗糙度。轻量光照仅用于检查表面，未计算物体投影或间接光。</p>
+<figure><a href="material_L.png"><img src="material_L.png"></a><figcaption>左手松握，14°、90°、−46°。小指向掌弓内收。拇指与食指在斜角投影中部分重叠。</figcaption></figure>
+<figure><a href="material_R.png"><img src="material_R.png"></a><figcaption>右手摆臂，10°、90°、156°。原指甲贴球和黑色刻线已移除。</figcaption></figure>
+<p>独立评审补充了按新指甲位置重新定轴的
+<a href="../../../../tooling/next_fighters/anatomy_review/lead_B_2d342dd7.png">松握横切</a>、
+<a href="../../../../tooling/next_fighters/anatomy_review/lead_long_B_2d342dd7.png">松握纵切</a>和
+<a href="../../../../tooling/next_fighters/anatomy_review/trail_B_2d342dd7.png">摆手横切</a>。
+<a href="../../../../tooling/next_fighters/anatomy_review/bolt_second_2d342dd7.json">查看独立报告</a>。</p>
+<p>旧版的 <a href="../../../../tooling/next_fighters/anatomy_review/04_web_3a026064.png">指间截面</a> 显示前手的实体连片。新版按新指向对齐，前手连续 19 个切面有五个分开的轮廓，后手有 37 个。拇指离开切面后剩四个长指轮廓。指根处保留掌指蹼。不同方向的切面不能按像素比较。</p>
+<p>第一件接腕样本的左腕曾有 13 个三角面朝内。两侧按腕轴调整截面后，朝内计数均为 0。左、右腕手分别检查 39,371 和 38,915 个三角面，未检出不共顶点的相交面。左腕侧光下仍有亮带。<a href="../../../../tooling/next_fighters/anatomy_review/wrist_L_B_2d342dd7.png">左腕</a> · <a href="../../../../tooling/next_fighters/anatomy_review/wrist_R_B_2d342dd7.png">右腕</a></p><h2 id="local">局部试样　/　保留认可版</h2>
+<p><b>上排是 2d342dd7，下排是同网格试样。</b> 仅沿原有控制环调整甲缘和掌指体积，并改变左腕外缘的半径过渡。相机、光源、材质、三角面和法线计算方式在两排一致。没有改动下载区的两份模型。</p>
+<figure><a href="studies/trial_L.png"><img src="studies/trial_L.png" alt="松握手的甲缘与腕侧"></a><figcaption>左手 · 四枚长指甲收窄包角，甲面两侧露出更多指腹。腕侧的横向亮带减弱，仍有局部高光。拇指未改。</figcaption></figure>
+<figure><a href="studies/trial_R.png"><img src="studies/trial_R.png" alt="摆手的手背关节与掌垫"></a><figcaption>右手 · 指根的圆点感减弱，小指侧顺着掌弓降低。掌侧中间出现较硬的斜向亮线，部分关节顶部也偏平。整套试样不升为特写新候选。</figcaption></figure>
+<details open><summary>逐面求交　/　点击折叠</summary>
+<p>每幅上半部从食指到小指，甲面横向投影宽度除以同一截面的末节宽度。用各末节原有轴线固定切面。百分比顺序为认可版、试样。<br><span style="--c:#7d91b0">认可版皮肤　</span><span style="--c:#ff9c49">认可版甲面　</span><span style="--c:#5ae4d5">试样皮肤　</span><span style="--c:#ffe9a8">试样甲面</span></p>
+<figure><a href="studies/contour_L.png"><img src="studies/contour_L.png" alt="左末节和腕侧实切"></a><figcaption>左手 · 下方为沿腕轴的两条外缘纵切，方位相差 36°。仅显示腕外侧，向上为掌根方向。</figcaption></figure>
+<figure><a href="studies/contour_R.png"><img src="studies/contour_R.png" alt="右末节和掌指根实切"></a><figcaption>右手 · 下方从左到右为掌局部坐标 10.2、14.1 两处横切。上侧为手背，右侧为小指方向。</figcaption></figure>
+<p><a href="studies/trial_L.json">左手测量</a> · <a href="studies/trial_R.json">右手测量</a> · <a href="../polish.py">试样脚本</a>。比较两排对应三角面的法线未见翻转。试样没有另做全量面间碰撞检测，不能沿用认可版的无相交结果。</p></details><h2>验证范围</h2><p><a href="binary_check.json">源文件和 GLB 二进制读回</a> · 双臂共 184,391 个原生顶点，GLB 共 368,774 个双臂三角面。两侧逐一比对顶点坐标、面有向边界与材质分组。每指仅根环 40 点与其他区域共用，甲面各有 160 个三角面。GLB 的动画和蒙皮计数为零。二进制核对没有执行场景驱动。</p><p>工程与 GLB 已核对文件摘要。腕手几何在生成时检查，GLB 已另行切片。完整 Blender 独立读回结果尚未收录。 这些检查不覆盖所有共顶点折叠或实物承重。仅供独立静态雕塑展示。</p></main></html>

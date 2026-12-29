@@ -1,0 +1,25 @@
+{
+  "sha256": {
+    "binary_check.json": "53fdd164019e50fa44cecd142a3d54457b2717baf3b6704680be56d7608b7bb9",
+    "Bolt.blend": "f91dc5e775632d8e7f0f5f89f5674cb5bfff71ade9558622ee66ea0bc08b6b63",
+    "Bolt.glb": "774728c79efd580ef540414d3af11424b56173b36d1a344f009b1245a0f0e577",
+    "check.py": "036f0b4afe9475a2bab7178ff95803c3e89fd47eda89da34bdf371153b273c33",
+    "closeup.json": "ccb656394a84dd5c8c6b7e0b70af706506d639c3f9849a45071e285061a828e3",
+    "compare.py": "3b48b5e0c52884c8244bd46dcc7bbdad0fd2011676ec6eb92c768af1825cc8d5",
+    "compare_L.png": "c258955fdb75d2cbe5a20a4e2766952c8407c4231807473cf960de338cffc530",
+    "compare_R.png": "3d3fcea5f2cfcf615036cb1321b73e466518307ad00209e0cf342cc6262f00c6",
+    "cut_L.png": "7614a0b5e1b889513459cdb2769beeba90a7df2d457ca3452c45b528010c5fc3",
+    "cut_R.png": "455f956ed6dd742f38a62597b4a44566d8c7dc6e62bb03cdfe52fa73e99d2c6e",
+    "diff_L.json": "8273b7d97158e6dacffab5e94ae3e29111f59301ef2782907399969d6a05d45e",
+    "diff_R.json": "f26322644cf4f4abab18117d1312fc5e39e4497603633c5431d7e171cbead53a",
+    "index.html": "14fc9031dde880788f8c4eb195f3b0b51401099159ff30d21311cba474b842be",
+    "page.py": "88cb39cc93da2a8384723b4b07ee8b3f2c12e89bdd2de981b55e8ee7f2ebe1e9",
+    "README.md": "f30f8b0cb05caab6e8324756c3c9f6f373cde56cf92475e7b1d669f887146a13",
+    "roots.py": "9ac4c4113b9f33e8a22ac2770a5fad47277c5da4ff4af502bc8487185d0f9a7f",
+    "root_L.json": "8ebc3ff8424df08104097b70caada91b6eff7e3771d193350229bd3aeaec308a",
+    "root_R.json": "8ebc3ff8424df08104097b70caada91b6eff7e3771d193350229bd3aeaec308a",
+    "wrist_cut.png": "e7c220da39f9af7ebb443f0962aa427cdeeead6042d0fd99b2f9d4d7494d22fe",
+    "../../closeup.py": "8a11427bbcfa3730a8a882fbd0862cc2705c4601927c03b888ea600ab2670361",
+    "../../fingers.py": "3d783827c332cf18ad027447a8d66af621c269cd945c499ea4ed6422139bee2a"
+  }
+}

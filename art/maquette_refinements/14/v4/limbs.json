@@ -1,0 +1,284 @@
+{
+  "earlier": "f8cf3291bd8605023054ab4bac2431864fa8395d9432dc82e4023937beb7d1cc",
+  "later": "27ca69d089a5b64d9ecf7e4758f093840e708d197a193d3bdd6c420b4311159b",
+  "height": [
+    [
+      [
+        -561.6519,
+        0.0,
+        -148.5277
+      ],
+      [
+        594.4422,
+        1843.648,
+        192.6302
+      ]
+    ],
+    [
+      [
+        -559.6672,
+        0.0,
+        -148.5224
+      ],
+      [
+        592.586,
+        1843.648,
+        192.6302
+      ]
+    ]
+  ],
+  "Hands": {
+    "-44": {
+      "reference_only_px": 948,
+      "candidate_only_px": 880,
+      "shared_px": 21227,
+      "valid_px": 6499,
+      "max_added_sag_mm": 5.383,
+      "sample_px": [
+        100,
+        171
+      ],
+      "triangle": 330928,
+      "radius_mm": 12.65,
+      "view_span_mm": 253.0
+    },
+    "0": {
+      "reference_only_px": 518,
+      "candidate_only_px": 143,
+      "shared_px": 24969,
+      "valid_px": 8396,
+      "max_added_sag_mm": 2.576,
+      "sample_px": [
+        160,
+        133
+      ],
+      "triangle": 338688,
+      "radius_mm": 12.65,
+      "view_span_mm": 253.0
+    },
+    "57": {
+      "reference_only_px": 803,
+      "candidate_only_px": 468,
+      "shared_px": 19804,
+      "valid_px": 4160,
+      "max_added_sag_mm": 5.631,
+      "sample_px": [
+        170,
+        196
+      ],
+      "triangle": 339059,
+      "radius_mm": 12.65,
+      "view_span_mm": 253.0
+    },
+    "180": {
+      "reference_only_px": 518,
+      "candidate_only_px": 143,
+      "shared_px": 24969,
+      "valid_px": 8388,
+      "max_added_sag_mm": 2.245,
+      "sample_px": [
+        159,
+        110
+      ],
+      "triangle": 334519,
+      "radius_mm": 12.65,
+      "view_span_mm": 253.0
+    }
+  },
+  "Calves": {
+    "0": {
+      "reference_only_px": 98,
+      "candidate_only_px": 237,
+      "shared_px": 14603,
+      "valid_px": 1268,
+      "max_added_sag_mm": 17.734,
+      "sample_px": [
+        190,
+        83
+      ],
+      "triangle": 493387,
+      "radius_mm": 42.11,
+      "view_span_mm": 829.0
+    },
+    "50": {
+      "reference_only_px": 165,
+      "candidate_only_px": 311,
+      "shared_px": 16161,
+      "valid_px": 2481,
+      "max_added_sag_mm": 5.909,
+      "sample_px": [
+        162,
+        153
+      ],
+      "triangle": 507223,
+      "radius_mm": 42.11,
+      "view_span_mm": 829.0
+    },
+    "90": {
+      "reference_only_px": 128,
+      "candidate_only_px": 230,
+      "shared_px": 16620,
+      "valid_px": 3544,
+      "max_added_sag_mm": 7.336,
+      "sample_px": [
+        176,
+        168
+      ],
+      "triangle": 506133,
+      "radius_mm": 42.11,
+      "view_span_mm": 829.0
+    },
+    "180": {
+      "reference_only_px": 98,
+      "candidate_only_px": 237,
+      "shared_px": 14603,
+      "valid_px": 1296,
+      "max_added_sag_mm": 14.233,
+      "sample_px": [
+        162,
+        176
+      ],
+      "triangle": 505529,
+      "radius_mm": 42.11,
+      "view_span_mm": 829.0
+    }
+  },
+  "Sleeves": {
+    "0": {
+      "reference_only_px": 93,
+      "candidate_only_px": 3,
+      "shared_px": 40784,
+      "valid_px": 21215,
+      "max_added_sag_mm": 2.141,
+      "sample_px": [
+        73,
+        149
+      ],
+      "triangle": 295713,
+      "radius_mm": 37.71,
+      "view_span_mm": 729.0
+    },
+    "45": {
+      "reference_only_px": 49,
+      "candidate_only_px": 10,
+      "shared_px": 34620,
+      "valid_px": 15437,
+      "max_added_sag_mm": 3.583,
+      "sample_px": [
+        181,
+        150
+      ],
+      "triangle": 376385,
+      "radius_mm": 37.71,
+      "view_span_mm": 729.0
+    },
+    "180": {
+      "reference_only_px": 93,
+      "candidate_only_px": 3,
+      "shared_px": 40784,
+      "valid_px": 21205,
+      "max_added_sag_mm": 1.724,
+      "sample_px": [
+        214,
+        150
+      ],
+      "triangle": 295783,
+      "radius_mm": 37.71,
+      "view_span_mm": 729.0
+    }
+  },
+  "right_sock_XZ_mm": [
+    {
+      "140": [
+        79.72,
+        86.45
+      ],
+      "165": [
+        75.73,
+        85.73
+      ],
+      "181": [
+        76.23,
+        86.39
+      ],
+      "210": [
+        82.13,
+        92.51
+      ],
+      "260": [
+        96.59,
+        110.2
+      ],
+      "315": [
+        116.89,
+        129.92
+      ],
+      "350": [
+        130.85,
+        138.89
+      ],
+      "385": [
+        141.72,
+        141.19
+      ],
+      "412": [
+        145.87,
+        138.08
+      ],
+      "440": [
+        150.14,
+        136.95
+      ],
+      "470": [
+        153.16,
+        146.36
+      ]
+    },
+    {
+      "140": [
+        89.38,
+        86.05
+      ],
+      "165": [
+        78.32,
+        81.33
+      ],
+      "181": [
+        74.06,
+        84.13
+      ],
+      "210": [
+        79.37,
+        91.29
+      ],
+      "260": [
+        100.52,
+        108.96
+      ],
+      "315": [
+        128.3,
+        141.05
+      ],
+      "350": [
+        140.15,
+        150.28
+      ],
+      "385": [
+        145.54,
+        145.5
+      ],
+      "412": [
+        144.82,
+        138.28
+      ],
+      "440": [
+        147.48,
+        135.8
+      ],
+      "470": [
+        150.06,
+        146.17
+      ]
+    }
+  ]
+}

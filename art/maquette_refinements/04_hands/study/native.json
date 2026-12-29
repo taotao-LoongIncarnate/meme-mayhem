@@ -1,0 +1,21 @@
+{
+  "L": {
+    "arm_triangles": 154404,
+    "wrist_hand_triangles": 39371,
+    "disjoint_face_intersections": 0,
+    "euler": 2,
+    "unpaired_edges": 0,
+    "zero_area": 0,
+    "sha256": "aadf44d0917cbef97baf806539d589bcf19a5d2f80674b4cea3c4b6bdd0636f6"
+  },
+  "R": {
+    "arm_triangles": 214370,
+    "wrist_hand_triangles": 38915,
+    "disjoint_face_intersections": 0,
+    "euler": 2,
+    "unpaired_edges": 0,
+    "zero_area": 0,
+    "sha256": "059c533b07860e4d31866f1eb89878e1b9b822dd8798d1c4fb3816f05d741267"
+  },
+  "blend": "42c302178ed6711dc31c32f8af8e5f6131bf87724f24f06191dc6314ac317274"
+}

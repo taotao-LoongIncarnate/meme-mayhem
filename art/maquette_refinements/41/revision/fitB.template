@@ -1,0 +1,221 @@
+"""41 | join approved palm patch and keep proximal wrist and scene. No render / no GLB import."""
+import os,sys,math,json,hashlib
+from pathlib import Path
+import bpy as b,bmesh,numpy as np
+from mathutils import Vector as V,Matrix
+from mathutils.bvhtree import BVHTree
+from math import sqrt,pi,cos,sin
+assert os.environ.get('NEXT_FIGHTERS_SERIAL_ACTIVE') and b.app.background and b.app.version==(4,5,18)
+assert sys.argv[-1]=='fit'
+D=Path(__file__).resolve().parent
+A=D/'source/PSY.blend'
+B=D/'TRIAL/surface.npz'
+O=D/Path(__file__).stem
+assert not O.exists()
+def digest(path):
+    h=hashlib.sha256()
+    with path.open('rb') as f:
+        while data:=f.read(65536):h.update(data)
+    return h.hexdigest()
+assert digest(A)=='d77af277f85f3bee0e7fab5b4cc941d54518170e318f5d1b0e48005a0544dd91'
+assert B.stat().st_size<2100000 and digest(B)=='EXPECTED'
+with np.load(B,allow_pickle=False) as part:
+    vv,ff,tag=part['v'],part['f'],part['tag']
+assert len(vv)<32000 and len(ff)<32000 and len(tag)==len(vv)
+O.mkdir()
+b.ops.wm.open_mainfile(filepath=str(A),load_ui=False,use_scripts=False)
+b.context.preferences.filepaths.save_version=0
+scene=b.context.scene;scene.render.threads_mode='FIXED';scene.render.threads=2;scene.cycles.device='CPU'
+scene.render.filepath='//';scene.render.use_stamp=False
+assert not b.data.actions and not b.data.armatures and all(not o.animation_data for o in scene.objects)
+assert len([o for o in scene.objects if o.type=='MESH' and o.name!='Seamless'])==50
+obj={o.name[:2]+o.name[-1]:o for o in scene.objects if o.name[:2] in ('20','21','22','23','24') and o.name[-1] in 'RL'}
+assert len(obj)==10
+U=.00214
+report={'source':digest(A),'patch':digest(B),'code':digest(Path(__file__)),'hands':{}}
+raw={}
+def border(faces):
+    from collections import Counter
+    C=Counter(tuple(sorted(e)) for f in faces for e in zip(f,f[1:]+f[:1]))
+    adj={}
+    for (i,j),n in C.items():
+        assert n in (1,2)
+        if n==1:
+            adj.setdefault(i,[]).append(j);adj.setdefault(j,[]).append(i)
+    assert all(len(v)==2 for v in adj.values())
+    a=next(iter(adj));out=[a]
+    while True:
+        j=next(k for k in adj[out[-1]] if len(out)<2 or k!=out[-2])
+        if j==a:break
+        out.append(j)
+    assert len(out)==len(adj)
+    return out
+def shape(name,points,faces):
+    me=b.data.meshes.new(name)
+    me.from_pydata(points,[],faces);me.update()
+    assert not me.validate()
+    bm=bmesh.new();bm.from_mesh(me)
+    bmesh.ops.recalc_face_normals(bm,faces=list(bm.faces));bm.normal_update()
+    if bm.calc_volume(signed=True)<0:bmesh.ops.reverse_faces(bm,faces=list(bm.faces))
+    bm.to_mesh(me);bm.free()
+    me.polygons.foreach_set('use_smooth',np.ones(len(me.polygons),bool));me.update()
+    return me
+def replace(o,m,nails=False):
+    old=o.data
+    if nails:m.materials.append(next(x for x in old.materials if x.name.startswith('Nails')))
+    else:m.materials.append(old.materials[0])
+    o.data=m;b.data.meshes.remove(old);m.name=o.name
+def tree(me):
+    me.calc_loop_triangles()
+    return BVHTree.FromPolygons([v.co for v in me.vertices],[tuple(f.vertices) for f in me.loop_triangles],all_triangles=True)
+def qa(me):
+    bm=bmesh.new();bm.from_mesh(me)
+    assert all(e.is_contiguous and e.is_manifold for e in bm.edges)
+    assert len(bm.verts)-len(bm.edges)+len(bm.faces)==2 and bm.calc_volume(signed=True)>0
+    bm.free()
+    bv=tree(me);tt=me.loop_triangles
+    assert min(t.area for t in tt)>0
+    pairs=[(i,j) for i,j in bv.overlap(bv) if i<j and not set(tt[i].vertices).intersection(tt[j].vertices)]
+    if pairs:print('INTERSECTION',me.name,len(pairs),[(tuple(tt[i].center),tuple(tt[j].center)) for i,j in pairs[:4]],flush=True)
+    return bv,len(pairs)
+def arm(side):
+    sign=1 if side=='R' else -1
+    o=obj['23'+side]
+    w=V((4,-240,517) if sign==1 else (-36,-209.63,487))
+    c=1/sqrt(1.0049);s=.07*c
+    M=Matrix(((sign*c,0,s),(0,1,0),(-sign*s,0,c)))
+    def loc(p):return M@(p/U-w)
+    def world(p):return (w+M.transposed()@V(p))*U
+    log=report['hands'][side]={}
+    cut=9.35
+    bm=bmesh.new();bm.from_mesh(o.data)
+    bmesh.ops.bisect_plane(bm,geom=list(bm.verts)+list(bm.edges)+list(bm.faces),dist=1e-7,
+                          plane_co=world((0,0,cut)),plane_no=M[2],clear_inner=True)
+    bmesh.ops.remove_doubles(bm,verts=[v for v in bm.verts if abs(loc(v.co).z-cut)<.015],dist=.00025)
+    bm.verts.index_update()
+    P=[v.co.copy() for v in bm.verts];F=[tuple(v.index for v in f.verts) for f in bm.faces]
+    bm.free()
+    # Orient both loops from little finger to index across the dorsum.
+    L=[loc(p) for p in P]+[V(x) for x in vv]
+    def ordered(a):
+        if sum(L[i].x*L[j].y-L[j].x*L[i].y for i,j in zip(a,a[1:]+a[:1]))<0:a.reverse()
+        return a
+    a=ordered(border(F));n=len(P)
+    patch=[tuple(int(i)+n for i in f) for f in ff]
+    b1=ordered(border(patch))
+    F+=patch
+    print('SEW',side,len(a),len(b1),flush=True)
+    def near(i,j):return (L[i]-L[j]).length_squared
+    # Parametrize both rings by perimeter; choose least-square cyclic offset.
+    def rotate(q,k):return q[k:]+q[:k]
+    def lengths(q):
+        lens=[(L[i]-L[j]).length for i,j in zip(q,q[1:]+q[:1])]
+        t=np.r_[0,np.cumsum(lens)]
+        return t/t[-1]
+    def interp(q,t):
+        coord=np.array([tuple(L[i]) for i in q+[q[0]]])
+        xx=lengths(q)
+        return np.column_stack([np.interp(t,xx,x) for x in coord.T])
+    target=lengths(b1)[:-1]
+    WA=np.array([tuple(L[i]) for i in b1])
+    samples=lengths(a)[:-1]
+    cost=[float(((interp(a,(target+t)%1)-WA)**2).sum()) for t in samples]
+    a=rotate(a,int(np.argmin(cost)))
+    WAold=interp(a,target)
+    # Blend only open edge and transition strip. Preserve every archived vertex above cut + 2.
+    for ii,q in enumerate(b1):
+        L[q]=L[q].lerp(V(WAold[ii]),.48)
+    P.extend(world(p) for p in L[n:])
+    sa=lengths(a);sb=lengths(b1)
+    a.append(a[0]);b1.append(b1[0])
+    i=j=0
+    while i<len(a)-1 or j<len(b1)-1:
+        if j==len(b1)-1 or (i<len(a)-1 and sa[i+1]<sb[j+1]):
+            F.append((a[i],a[i+1],b1[j]));i+=1
+        else:
+            F.append((b1[j],a[i],b1[j+1]));j+=1
+    me=shape('Palm',P,F)
+    bm=bmesh.new();bm.from_mesh(me)
+    band=[v for v in bm.verts if 5.08<loc(v.co).z<cut+1.65]
+    for _ in range(14):bmesh.ops.smooth_vert(bm,verts=band,factor=.45,use_axis_x=True,use_axis_y=True,use_axis_z=True)
+    bm.to_mesh(me);bm.free();me.update()
+    preserved={tuple(v.co) for v in o.data.vertices if loc(v.co).z>cut+2}
+    assert preserved and preserved.issubset(set(tuple(v.co) for v in me.vertices))
+    log['unchanged_proximal_vertices']=len(preserved)
+    replace(o,me)
+    # Check against the superior wrist before fitting the distal nails.
+    bv,bad=qa(me)
+    log['skin_self']=bad
+    print('SKIN',side,len(me.vertices),bad,flush=True)
+    assert not bad
+    pts=[];faces=[]
+    # Thumbnail follows the actual rounded, outward-facing nail bed. No simulated finger lines.
+    C=V((10.96,21.45,-18.72));T=V((-.97,-.09,-.13)).normalized()
+    W=T.cross(V((0,.53,-.85))).normalized()
+    Z=W.cross(T).normalized()
+    K=32
+    for q,(radius,lift) in enumerate([(.23,-.39),(.87,-.29),(.99,-.08),(1.,.038),(.97,.13),(.8,.2),(.45,.254),(.2,.26)]):
+        for i in range(K):
+            t=2*pi*i/K
+            p=C+(T*(3.63*cos(t))+W*(2.96*sin(t)))*radius
+            hit,normal,face,d=bv.ray_cast(world(p+Z*10),M.transposed()@(-Z),U*11)
+            assert hit is not None and normal.dot(M.transposed()@Z)>.32
+            pts.append(hit+normal*(lift*U))
+            if q:
+                a=(q-1)*K+i;j=(q-1)*K+(i+1)%K
+                faces.append((a,j,j+K,a+K))
+    faces.extend([tuple(range(K)),tuple(range(7*K,8*K))])
+    nail=shape('Thumbnail',pts,faces)
+    replace(obj['24'+side],nail,True)
+    nb,nerr=qa(nail);assert not nerr
+    log['nail_self']=nerr
+    log['nail_skin_overlap_pairs']=len(nb.overlap(bv));assert log['nail_skin_overlap_pairs']>0
+    return bv,nb
+
+trees={}
+for side in 'RL':
+    trees['23'+side],trees['24'+side]=arm(side)
+b.context.view_layer.update()
+dg=b.context.evaluated_depsgraph_get()
+for code,o in obj.items():
+    assert all(abs(o.matrix_world[i][j]-(i==j))<1.e-7 for i in range(4) for j in range(4))
+    if code not in trees:trees[code]=tree(o.evaluated_get(dg).data)
+collisions={}
+for i in ('23R','24R','23L','24L'):
+    for j in sorted(trees):
+        if (j[:2] in ('23','24') and (i[-1]==j[-1] or i>=j)):continue
+        pairs=trees[i].overlap(trees[j])
+        collisions[i+'_'+j]=len(pairs)
+        if pairs:
+            print('CLASH',i,j,len(pairs),[tuple(obj[i].data.loop_triangles[q[0]].center) for q in pairs[:3]],flush=True)
+report['pairs']=collisions
+assert not sum(collisions.values())
+gap=min(trees[a].find_nearest(v.co)[3] for a,i in [('23R','23L'),('23L','23R')] for v in obj[i].data.vertices)
+report['sampled_gap_mm']=gap*1000
+print('HAND GAP',gap*1000,flush=True)
+assert 0<gap<.0025
+def array(source,key,width,dtype):
+    ar=np.empty((len(source),width),dtype=dtype)
+    source.foreach_get(key,ar.ravel())
+    return ar
+for code in ('23R','24R','23L','24L'):
+    me=obj[code].data;me.calc_loop_triangles()
+    co=array(me.vertices,'co',3,np.float32)
+    ix=array(me.loop_triangles,'vertices',3,np.int32)
+    no=array(me.vertices,'normal',3,np.float32)
+    assert np.isfinite(co).all() and np.isfinite(no).all() and np.linalg.norm(no,axis=1).min()>.99
+    raw[code+'co']=co;raw[code+'no']=no;raw[code+'ix']=ix
+    report[code]=[len(co),len(ix),me.materials[0].name]
+    print(code,report[code],flush=True)
+assert sum(v.nbytes for v in raw.values())<5600000
+
+import io
+buf=io.BytesIO()
+np.savez(buf,**raw)
+report['hands_npz']=hashlib.sha256(buf.getbuffer()).hexdigest()
+with (O/'hands.npz').open('xb') as f:f.write(buf.getbuffer())
+buf.close()
+b.ops.wm.save_as_mainfile(filepath=str(O/'work.blend'),compress=False,relative_remap=False)
+report['assembled_bytes']=(O/'work.blend').stat().st_size
+(O/'build.json').write_text(json.dumps(report,indent=2),encoding='utf8')
+print('OK',report['assembled_bytes'],report['hands_npz'],flush=True)

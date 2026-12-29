@@ -1,0 +1,23 @@
+{
+  "original": "05755477f92b9d6a00f72f21714dce3a3191df9fe089f4101a3929572d7ae3ed",
+  "changed": {
+    "15 • Right arm, triceps and trailing hand": {
+      "changed_vertices": 49113,
+      "max_mm": 15.4196,
+      "p50_mm": 1.56,
+      "triangles_flipped_or_collapsed": 0
+    },
+    "20 • Extended thigh, calf and Achilles": {
+      "changed_vertices": 16141,
+      "max_mm": 7.7806,
+      "p50_mm": 1.1483,
+      "triangles_flipped_or_collapsed": 0
+    }
+  },
+  "altered_attributes": [
+    "POSITION",
+    "NORMAL"
+  ],
+  "unit": "mm",
+  "sha256": "7bd941f5bd97d5cfb72897fbdd465cfc40073b4ff6be48220838d3e9635024a4"
+}

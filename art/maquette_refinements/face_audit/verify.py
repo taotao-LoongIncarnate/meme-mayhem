@@ -1,0 +1,88 @@
+"""Static native / GLB readback for the two independent studies. Run in Blender 4.5.18."""
+from pathlib import Path
+import bpy as b, numpy as np, sys,hashlib,struct,json,gzip,os
+A=Path(__file__).resolve().parent;P=A.parents[2];k=sys.argv[-1]
+D=A/k/'revised'
+evidence=json.loads((A/k/'evidence.json').read_text('utf8'))
+g=P/evidence['source']
+file=D/g.name
+native=file.with_suffix('.blend')
+info=json.loads((D/'changes.json').read_text('utf8'))
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def check_scene(native):
+    sc=b.context.scene;dg=b.context.evaluated_depsgraph_get()
+    assert not (b.data.actions or b.data.armatures or b.data.sounds or b.data.shape_keys or b.data.libraries)
+    ids=[sc,*b.data.materials,*b.data.objects,*b.data.meshes,*b.data.lights,*b.data.cameras,*b.data.worlds,*b.data.node_groups]
+    for part in ids+[i.node_tree for i in ids if getattr(i,'node_tree',None)]:
+        a=part.animation_data
+        assert not a or not (a.drivers or a.nla_tracks or a.action)
+    assert not sc.sequence_editor or not sc.sequence_editor.strips_all
+    if native:assert sc.camera and sc.cycles.device=='CPU' and sc.render.threads==2
+    else:assert all(o.type=='MESH' for o in sc.objects)
+    data={};mats=set();ntri=0;vmin=np.ones(3)*100;vmax=-vmin;changed={}
+    for o in sc.objects:
+        if o.type!='MESH' or o.name=='Seamless':continue
+        obj=o.evaluated_get(dg);m=obj.data
+        temp=m.copy();assert not temp.validate(clean_customdata=False),o.name;b.data.meshes.remove(temp)
+        p=np.empty(len(m.vertices)*3,'f4');m.vertices.foreach_get('co',p)
+        W=np.array(obj.matrix_world)
+        p=p.reshape(-1,3)@W[:3,:3].T+W[:3,3]
+        assert np.isfinite(p).all()
+        lo=p.min(0);hi=p.max(0);vmin=np.minimum(lo,vmin);vmax=np.maximum(hi,vmax)
+        tr=np.empty(len(m.loop_triangles)*3,'i4');m.loop_triangles.foreach_get('vertices',tr);tr=tr.reshape(-1,3)
+        mid=np.empty(len(tr),'i4');m.loop_triangles.foreach_get('material_index',mid)
+        assert 0<=mid.min()<=mid.max()<len(m.materials)
+        faces={x.name:int((mid==i).sum()) for i,x in enumerate(m.materials)}
+        mats.update(faces);ntri+=len(tr)
+        x,y,z=p[tr].transpose(1,0,2);n=np.cross(y-x,z-x);area=np.linalg.norm(n,axis=1)
+        zero=int(np.count_nonzero(area==0))
+        data[o.name]=(faces,np.r_[lo,hi],float(area.sum()*.5),zero)
+        if o.name in info.get('changed',{}) or (k=='61' and o.name.startswith('07 • Extended tongue')):
+            t=tr
+            if k=='61':t=t[mid==next(j for j,mate in enumerate(m.materials) if mate.name=='Tongue')]
+            idx,t=np.unique(t.ravel(),return_inverse=True);t=t.reshape(-1,3)
+            xyz=p[idx];edges=np.concatenate([t[:,[i,(i+1)%3]] for i in range(3)]).astype('i8')
+            code=edges[:,0]*len(idx)+edges[:,1]
+            assert np.array_equal(np.sort(code),np.sort(edges[:,1]*len(idx)+edges[:,0]))
+            assert len(np.unique(code))==len(code)
+            x,y,z=(xyz-xyz.mean(axis=0))[t].transpose(1,0,2)
+            vol=float((x*np.cross(y,z)).sum()/6*1e9)
+            assert zero==0 and vol>0,(o.name,zero,vol)
+            changed[o.name]=dict(triangles=len(t),signed_volume_mm3=round(vol,3),euler=len(idx)-len(edges)//2+len(t),open_edges=0,zero_area=0)
+    assert len(data)==(35 if k=='04' else 61) and len(changed)==(5 if k=='04' else 1)
+    assert abs(vmin[2])<1.e-6
+    return data,dict(meshes=len(data),materials=len(mats),triangles=ntri,bounds_m=[vmin.round(7).tolist(),vmax.round(7).tolist()],changed_regions=changed,zero_area_all=sum(x[3] for x in data.values()))
+assert sha(g)==info['glb_original'] and sha(g.with_suffix('.blend'))==info['blend_original']
+assert sha(file)==info['glb'] and sha(native)==info['blend']
+def document(p):
+    with p.open('rb') as f:
+        m,v,total,n,tag=struct.unpack('<4sIII4s',f.read(20));assert m==b'glTF' and v==2 and total==p.stat().st_size
+        doc=json.loads(f.read(n));size,tag=struct.unpack('<I4s',f.read(8))
+        assert size+n+28==total and tag==b'BIN\0'
+        return doc
+old=document(g);new=document(file)
+assert not any(new.get(x) for x in ['animations','skins','cameras'])
+assert len(new['buffers'])==1 and 'uri' not in new['buffers'][0]
+assert not any('uri' in x for x in new.get('images',[]))
+assert all('targets' not in p for m in new['meshes'] for p in m['primitives'])
+for item in ['meshes','nodes','materials','bufferViews','images','textures']:
+    assert old.get(item)==new.get(item)
+for raw in [gzip.decompress(native.read_bytes()),file.read_bytes()]:
+    for s in [str(Path.home()),Path.home().as_posix(),os.environ.get('COMPUTERNAME','')]:
+        if len(s)>4:assert s.lower().encode() not in raw.lower()
+del raw
+b.ops.wm.open_mainfile(filepath=str(native),load_ui=False)
+a,sa=check_scene(True)
+b.ops.wm.read_factory_settings(use_empty=True)
+b.ops.import_scene.gltf(filepath=str(file))
+c,sc=check_scene(False)
+assert a.keys()==c.keys()
+for label,(faces,box,area,zero) in a.items():
+    f,bounds,s,z=c[label]
+    assert f==faces and z==zero and np.allclose(box,bounds,atol=1e-6,rtol=0) and np.isclose(area,s,rtol=1e-5,atol=1e-7),label
+for key,o in sa['changed_regions'].items():
+    u=sc['changed_regions'][key]
+    assert o['euler']==u['euler'] and np.isclose(o['signed_volume_mm3'],u['signed_volume_mm3'],rtol=1e-5)
+res=dict(native=sa,glb=sc,actions=0,armatures=0,tracks=0,drivers=0,sounds=0,external_glb_dependencies=0,unchanged_GLTF_materials=True,readback_match=True,source_preserved=True,sha256={p.name:sha(p) for p in [native,file,D/'changes.json']})
+(D/'validation.json').write_text(json.dumps(res,ensure_ascii=False,indent=2),'utf8')
+print(sa)

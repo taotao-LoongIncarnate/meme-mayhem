@@ -1,0 +1,38 @@
+{
+  "blend_original": "d19a202b49837d9f4e5ac9bce1c1cb7eafc4023488026a59c74f1b6b1a81f9d5",
+  "glb_original": "05755477f92b9d6a00f72f21714dce3a3191df9fe089f4101a3929572d7ae3ed",
+  "changed": {
+    "15 • Right arm, triceps and trailing hand": {
+      "changed_vertices": 49113,
+      "max_mm": 15.4196,
+      "p50_mm": 1.5621,
+      "triangles_flipped_or_collapsed": 0
+    },
+    "17 • Left arm and loose fist": {
+      "changed_vertices": 31462,
+      "max_mm": 13.7323,
+      "p50_mm": 0.7988,
+      "triangles_flipped_or_collapsed": 0
+    },
+    "19 • High knee and medial calf": {
+      "changed_vertices": 22276,
+      "max_mm": 8.4383,
+      "p50_mm": 1.0727,
+      "triangles_flipped_or_collapsed": 0
+    },
+    "20 • Extended thigh, calf and Achilles": {
+      "changed_vertices": 26900,
+      "max_mm": 7.9676,
+      "p50_mm": 1.1762,
+      "triangles_flipped_or_collapsed": 0
+    },
+    "21 • Racing shorts": {
+      "changed_vertices": 26380,
+      "max_mm": 13.9779,
+      "p50_mm": 1.0952,
+      "triangles_flipped_or_collapsed": 0
+    }
+  },
+  "blend": "a9edab2effd700351d9d316a0f12f136d2363af5f7d4c121b6483091dc8fd4b5",
+  "glb": "9b4e3b895200a496ade37b7ba9f995f4543fe3793d9b5ee7f64a3eb19b1d466f"
+}

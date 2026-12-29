@@ -1,0 +1,248 @@
+{
+  "crossings": [
+    {
+      "stage": "final",
+      "x": 150.65,
+      "z": 630.35,
+      "fingers_y": [],
+      "unit_mm": 2.38
+    },
+    {
+      "stage": "final",
+      "x": 151.6,
+      "z": 631.05,
+      "fingers_y": [],
+      "unit_mm": 2.38
+    },
+    {
+      "stage": "final",
+      "x": 153.2,
+      "z": 631.9,
+      "fingers_y": [],
+      "unit_mm": 2.38
+    },
+    {
+      "stage": "final",
+      "x": 155.05,
+      "z": 633.18,
+      "fingers_y": [],
+      "unit_mm": 2.38
+    },
+    {
+      "stage": "ready",
+      "x": 150.65,
+      "z": 630.35,
+      "fingers_y": [
+        55.56203,
+        56.37376
+      ],
+      "unit_mm": 2.38
+    },
+    {
+      "stage": "ready",
+      "x": 151.6,
+      "z": 631.05,
+      "fingers_y": [
+        55.58001,
+        56.60599
+      ],
+      "unit_mm": 2.38
+    },
+    {
+      "stage": "ready",
+      "x": 153.2,
+      "z": 631.9,
+      "fingers_y": [
+        55.95864,
+        56.98584
+      ],
+      "unit_mm": 2.38
+    },
+    {
+      "stage": "ready",
+      "x": 155.05,
+      "z": 633.18,
+      "fingers_y": [
+        56.34486,
+        57.92105
+      ],
+      "unit_mm": 2.38
+    }
+  ],
+  "contact": {
+    "before_triangles": 193,
+    "after_triangles": 173,
+    "outer_border": 39,
+    "inner_border": 30,
+    "unaffected_quads": 82272,
+    "changed_vertices_interior_old": 125,
+    "new_interior": 54
+  },
+  "native": {
+    "meshes": 35,
+    "materials": 29,
+    "triangles": 1544946,
+    "bounds_m": [
+      [
+        -0.8810356,
+        -0.2953734,
+        0.0
+      ],
+      [
+        0.5842313,
+        0.2612579,
+        1.8485045
+      ]
+    ],
+    "changed_regions": {
+      "15 • Right arm, triceps and trailing hand": {
+        "triangles": 228448,
+        "signed_volume_mm3": 7102678.67,
+        "euler": 2,
+        "open_edges": 0,
+        "zero_area": 0
+      },
+      "17 • Left arm and loose fist": {
+        "triangles": 164732,
+        "signed_volume_mm3": 5710938.989,
+        "euler": -6,
+        "open_edges": 0,
+        "zero_area": 0
+      },
+      "19 • High knee and medial calf": {
+        "triangles": 102068,
+        "signed_volume_mm3": 13165895.376,
+        "euler": 2,
+        "open_edges": 0,
+        "zero_area": 0
+      },
+      "20 • Extended thigh, calf and Achilles": {
+        "triangles": 105160,
+        "signed_volume_mm3": 13878831.898,
+        "euler": 2,
+        "open_edges": 0,
+        "zero_area": 0
+      },
+      "21 • Racing shorts": {
+        "triangles": 141924,
+        "signed_volume_mm3": 28720603.723,
+        "euler": 2,
+        "open_edges": 0,
+        "zero_area": 0
+      }
+    },
+    "zero_area_all": 0
+  },
+  "removed_by_material": {
+    "Ivory": {
+      "removed": 36,
+      "preserved": 972,
+      "geometric_open_edges": 112
+    },
+    "Mouth": {
+      "removed": 40,
+      "preserved": 2520,
+      "geometric_open_edges": 128
+    },
+    "Tongue": {
+      "removed": 20,
+      "preserved": 540,
+      "geometric_open_edges": 56
+    },
+    "Carbone": {
+      "removed": 2,
+      "preserved": 43230,
+      "geometric_open_edges": 0
+    },
+    "Canary race knit": {
+      "removed": 2,
+      "preserved": 3538,
+      "geometric_open_edges": 0
+    },
+    "Wing": {
+      "removed": 2,
+      "preserved": 7950,
+      "geometric_open_edges": 0
+    }
+  },
+  "exact_GLTF_surviving_positions_and_normals_except_contact_mesh": true,
+  "hand": {
+    "skin_component_polygons": [
+      82460
+    ],
+    "nonmanifold_vertices": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "wrist_and_fist_triangles": 46593,
+    "disjoint_triangle_overlap_pairs": 0
+  },
+  "glb": {
+    "meshes": 35,
+    "materials": 29,
+    "triangles": 1544946,
+    "bounds_m": [
+      [
+        -0.8810356,
+        -0.2953734,
+        0.0
+      ],
+      [
+        0.5842313,
+        0.2612579,
+        1.8485045
+      ]
+    ],
+    "changed_regions": {
+      "15 • Right arm, triceps and trailing hand": {
+        "triangles": 228448,
+        "signed_volume_mm3": 7102678.67,
+        "euler": 2,
+        "open_edges": 0,
+        "zero_area": 0
+      },
+      "17 • Left arm and loose fist": {
+        "triangles": 164732,
+        "signed_volume_mm3": 5710938.989,
+        "euler": -6,
+        "open_edges": 0,
+        "zero_area": 0
+      },
+      "19 • High knee and medial calf": {
+        "triangles": 102068,
+        "signed_volume_mm3": 13165895.376,
+        "euler": 2,
+        "open_edges": 0,
+        "zero_area": 0
+      },
+      "20 • Extended thigh, calf and Achilles": {
+        "triangles": 105160,
+        "signed_volume_mm3": 13878831.898,
+        "euler": 2,
+        "open_edges": 0,
+        "zero_area": 0
+      },
+      "21 • Racing shorts": {
+        "triangles": 141924,
+        "signed_volume_mm3": 28720603.723,
+        "euler": 2,
+        "open_edges": 0,
+        "zero_area": 0
+      }
+    },
+    "zero_area_all": 0
+  },
+  "actions": 0,
+  "armatures": 0,
+  "tracks": 0,
+  "drivers": 0,
+  "sounds": 0,
+  "external_glb_dependencies": 0,
+  "unchanged_GLTF_materials": true,
+  "readback_match": true,
+  "source_preserved": true,
+  "sha256": {
+    "Bolt.blend": "330cf04d43241fbbf82065b92493270d8eb2ab7faf00cd42ae6c5bb540b6a4c2",
+    "Bolt.glb": "3a026064f8b492985c38f777cae15f3d67bb2e17e903b71079e21e220eb57f26",
+    "changes.json": "efe48f12cd89aac13b64d6467d64caa18fbd7edbd98c23078511d16a118d227d"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "right": {
+    "arm_vertices": 55950,
+    "triangles": 111896,
+    "vertices_moved": 14349,
+    "max_delta_mm": 15.77848196029663,
+    "minimum_same_triangle_normal_dot": 0.6669488271985109,
+    "zero_area": 0,
+    "unpaired_edges": 0,
+    "euler": 2,
+    "retessellated_triangles": 0,
+    "arm_position_buffer_sha256": "1ee6d25556a02921be408439d0fffd5c11e416510f7c411ce62aa354f2477c6c",
+    "native_mesh_name": "36 \u2022 Arm and relaxed hand -1",
+    "disjoint_intersections_touched": 0,
+    "33": {
+      "triangle_pairs": 0,
+      "nearest_sampled_mm": 0.8361378568224609
+    },
+    "34": {
+      "triangle_pairs": 0,
+      "nearest_sampled_mm": 7.014759816229343
+    },
+    "glb_position_stream_sha256": "ce59909e356f2a27565067526ffc03d83308772916f26a7b0fe7ef3a4ded7cc5",
+    "glb_triangles_sha256": "429f35445c86d6c496ade205e170cc5ae807b931d966786625346154ba227fda"
+  },
+  "input": {
+    "glb": "9b3d46accc721b6d2b3399315ccd3db84f2f0237b6b7ee1e947761e1fb97f855",
+    "blend": "266a08579aa5c5dfdfc3ccccb68ecca509399f6f09f1a4a3d56ff7298b64a5f1"
+  },
+  "animation_tracks": 0,
+  "script": "2ae6f3c4cf11aa0026e7e99ed37f96d762080be5d617e9d7444658c35689abdf",
+  "readback": false,
+  "sha256_method": "in-flight output streams",
+  "external_images": 0,
+  "glb": "616692c2c84443b82d61e871c4e26ef3ebd07fc50b81c7b30784fe4e73c23c8e",
+  "blend": "6ab5c1e0490e825a0fc2d890eda37e7f2800c4d4bb8ca455a8e910cdd264597e"
+}
